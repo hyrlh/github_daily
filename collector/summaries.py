@@ -1,11 +1,13 @@
-"""Summary generation with optional OpenAI-compatible LLM and safe fallback."""
+"""Summary generation with optional translation/LLM providers and safe fallback."""
 from __future__ import annotations
 
 import hashlib
+import html
 import json
 import re
 from dataclasses import dataclass
 from typing import Any, Protocol
+from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
 from urllib.request import Request, urlopen
 
 from .models import RepositorySnapshot
@@ -24,6 +26,8 @@ def _excerpt(text: str, limit: int = 420) -> str:
 @dataclass(slots=True)
 class FallbackSummaryProvider:
     """A deterministic summary that never requires network access."""
+
+    cache_namespace = "fallback"
 
     def summarize(self, repository: RepositorySnapshot) -> dict[str, Any]:
         zh_source = _excerpt(repository.readme_zh or repository.description or repository.readme)
@@ -53,6 +57,12 @@ class OpenAICompatibleSummaryProvider:
     model: str = "gpt-4o-mini"
     timeout: float = 45.0
     fallback: SummaryProvider | None = None
+
+    @property
+    def cache_namespace(self) -> str:
+        # Keep credentials and custom endpoint query parameters out of the
+        # generated JSON cache metadata.
+        return f"llm:{self.model}"
 
     def __post_init__(self) -> None:
         # Accept either a complete Chat Completions URL or an OpenAI-style
@@ -112,6 +122,83 @@ class OpenAICompatibleSummaryProvider:
             return fallback_result
 
 
+@dataclass(slots=True)
+class GoogleTranslateSummaryProvider:
+    """Translate the source description or README with Google Cloud Translation.
+
+    This adapter uses the Google Cloud Translation Basic v2 REST endpoint. A
+    Google Cloud API key is sufficient for the request, so no service-account
+    JSON needs to be checked into the repository or exposed to the browser.
+    The provider deliberately translates only the short source excerpt used for
+    the card summary. Existing Chinese README content is kept verbatim.
+    """
+
+    api_key: str
+    endpoint: str = "https://translation.googleapis.com/language/translate/v2"
+    target_language: str = "zh-CN"
+    timeout: float = 30.0
+    fallback: SummaryProvider | None = None
+
+    def __post_init__(self) -> None:
+        self.endpoint = self.endpoint.rstrip("?")
+
+    @property
+    def cache_namespace(self) -> str:
+        return f"google-translate:{self.target_language}"
+
+    def _request_url(self) -> str:
+        parts = urlsplit(self.endpoint)
+        query = dict(parse_qsl(parts.query, keep_blank_values=True))
+        query["key"] = self.api_key
+        return urlunsplit((parts.scheme, parts.netloc, parts.path, urlencode(query), parts.fragment))
+
+    def summarize(self, repository: RepositorySnapshot) -> dict[str, Any]:
+        fallback = self.fallback or FallbackSummaryProvider()
+        fallback_result = fallback.summarize(repository)
+        # A repository-maintained Chinese README is more authoritative than an
+        # automatic translation and should remain unchanged.
+        if repository.readme_zh.strip() or not self.api_key:
+            return fallback_result
+
+        source = _excerpt(repository.description or repository.readme, 1200)
+        if not source:
+            return fallback_result
+
+        payload = {
+            "q": [source],
+            "target": self.target_language,
+            "format": "text",
+        }
+        request = Request(
+            self._request_url(),
+            data=json.dumps(payload, ensure_ascii=False).encode("utf-8"),
+            headers={"Content-Type": "application/json"},
+            method="POST",
+        )
+        try:
+            with urlopen(request, timeout=self.timeout) as response:
+                body = json.loads(response.read().decode("utf-8"))
+            translations = ((body.get("data") or {}).get("translations") or [])
+            if not translations or not translations[0].get("translatedText"):
+                raise ValueError("Google Translation response missing translatedText")
+            translation = translations[0]
+            translated_text = html.unescape(str(translation["translatedText"])).strip()
+            if not translated_text:
+                raise ValueError("Google Translation response returned an empty translation")
+            return {
+                **fallback_result,
+                "zh": translated_text,
+                "generatedBy": "google-translate",
+                "source": "Google Cloud Translation + GitHub description/README",
+                "translationAvailable": True,
+                "translationProvider": "google-cloud-translation",
+                "sourceLanguage": str(translation.get("detectedSourceLanguage") or "source-text"),
+            }
+        except Exception:
+            fallback_result["translationError"] = True
+            return fallback_result
+
+
 class CachedSummaryProvider:
     def __init__(self, provider: SummaryProvider, store: DataStore) -> None:
         self.provider = provider
@@ -123,11 +210,15 @@ class CachedSummaryProvider:
         return hashlib.sha256(content.encode("utf-8")).hexdigest()[:24]
 
     def summarize(self, repository: RepositorySnapshot) -> dict[str, Any]:
-        key = self.cache_key(repository)
+        namespace = str(getattr(self.provider, "cache_namespace", self.provider.__class__.__name__))
+        key = hashlib.sha256(f"{self.cache_key(repository)}\n{namespace}".encode("utf-8")).hexdigest()[:24]
         cached = self.store.load_summary(key)
         if cached is not None:
             return cached
         result = self.provider.summarize(repository)
-        result = {**result, "cacheKey": key}
-        self.store.save_summary(key, result)
+        result = {**result, "cacheKey": key, "cacheNamespace": namespace}
+        # Transient provider failures should be retried on the next run instead
+        # of being persisted as a permanent fallback result.
+        if not result.get("llmError") and not result.get("translationError"):
+            self.store.save_summary(key, result)
         return result

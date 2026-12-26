@@ -13,7 +13,12 @@ from .github import GitHubClient
 from .models import Board, Period, RepositorySnapshot, Snapshot
 from .rankings import build_all_reports
 from .storage import DataStore
-from .summaries import CachedSummaryProvider, FallbackSummaryProvider, OpenAICompatibleSummaryProvider
+from .summaries import (
+    CachedSummaryProvider,
+    FallbackSummaryProvider,
+    GoogleTranslateSummaryProvider,
+    OpenAICompatibleSummaryProvider,
+)
 
 TIMEZONE = ZoneInfo("Asia/Shanghai")
 
@@ -29,13 +34,32 @@ def _parse_at(value: str | None) -> datetime | None:
 
 
 def _summary_provider(args: argparse.Namespace, store: DataStore):
+    google_key = args.google_translate_api_key or os.getenv("GOOGLE_TRANSLATE_API_KEY")
+    fallback = FallbackSummaryProvider()
+    if google_key:
+        google_endpoint = (
+            args.google_translate_endpoint
+            or os.getenv("GOOGLE_TRANSLATE_BASE_URL")
+            or "https://translation.googleapis.com/language/translate/v2"
+        )
+        google_target = (
+            args.google_translate_target
+            or os.getenv("GOOGLE_TRANSLATE_TARGET")
+            or "zh-CN"
+        )
+        fallback = GoogleTranslateSummaryProvider(
+            google_key,
+            endpoint=google_endpoint,
+            target_language=google_target,
+            fallback=fallback,
+        )
     key = args.llm_api_key or os.getenv("LLM_API_KEY")
     if key:
         endpoint = args.llm_endpoint or os.getenv("LLM_BASE_URL") or "https://api.openai.com/v1/chat/completions"
         model = args.llm_model or os.getenv("LLM_MODEL") or "gpt-4o-mini"
-        provider = OpenAICompatibleSummaryProvider(key, endpoint=endpoint, model=model, fallback=FallbackSummaryProvider())
+        provider = OpenAICompatibleSummaryProvider(key, endpoint=endpoint, model=model, fallback=fallback)
     else:
-        provider = FallbackSummaryProvider()
+        provider = fallback
     return CachedSummaryProvider(provider, store)
 
 
@@ -207,6 +231,9 @@ def build_parser() -> argparse.ArgumentParser:
     common.add_argument("--llm-api-key", default=None)
     common.add_argument("--llm-endpoint", default=None)
     common.add_argument("--llm-model", default=None)
+    common.add_argument("--google-translate-api-key", default=None)
+    common.add_argument("--google-translate-endpoint", default=None)
+    common.add_argument("--google-translate-target", default=None)
     generate = sub.add_parser("generate", parents=[common], help="Generate reports from stored snapshots")
     generate.set_defaults(func=command_generate)
     collect = sub.add_parser("collect", parents=[common], help="Collect repositories from GitHub and generate reports")

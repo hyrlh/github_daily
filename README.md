@@ -9,6 +9,7 @@ GitHub Radar 是一个静态的 GitHub 开源项目趋势看板。项目按中�
 - 默认每个榜单展示 Top 10
 - 语言、Topic 和关键词筛选
 - 中文和英文双语项目卡片
+- 没有中文 README 时，可选用 Google Cloud Translation 自动生成中文速览
 - 展示统计区间、实际抓取时间和候选集覆盖范围
 - 首次运行没有历史快照时，明确标记周期增量不可用
 - GitHub Actions 定时采集，并自动部署到 GitHub Pages
@@ -68,6 +69,20 @@ cp .env.example .env
 export GITHUB_TOKEN='your-token'
 python -m collector.cli collect --output-dir data
 ```
+
+如果希望没有中文 README 的项目也显示中文速览，可以配置 Google Cloud
+Translation API v2 的 API Key。密钥只在 GitHub Actions 采集步骤中使用，不会
+写入网页或提交的数据文件。
+
+```bash
+export GOOGLE_TRANSLATE_API_KEY='your-google-cloud-api-key'
+python -m collector.cli collect --output-dir data
+```
+
+也可以在仓库的 Settings → Secrets and variables → Actions 中添加同名的
+`GOOGLE_TRANSLATE_API_KEY`。需要先在 Google Cloud 项目中启用 Cloud Translation
+API，并按 Google Cloud 账户的配额和计费规则使用。没有该密钥时，页面继续使用
+中文 README 或原文回退，不影响 GitHub 数据采集和部署。
 
 采集命令会发现候选仓库、扫描最近 365 天、30 天和 7 天内 pushed/created 的仓库、保存每日快照并生成四个周期和五类榜单。已有快照可以单独重新计算报告。
 

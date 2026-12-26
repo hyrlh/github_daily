@@ -60,6 +60,9 @@ jobs:
           LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
           LLM_BASE_URL: ${{ secrets.LLM_BASE_URL }}
           LLM_MODEL: ${{ secrets.LLM_MODEL }}
+          GOOGLE_TRANSLATE_API_KEY: ${{ secrets.GOOGLE_TRANSLATE_API_KEY }}
+          GOOGLE_TRANSLATE_BASE_URL: ${{ secrets.GOOGLE_TRANSLATE_BASE_URL }}
+          GOOGLE_TRANSLATE_TARGET: ${{ secrets.GOOGLE_TRANSLATE_TARGET }}
         run: python -m collector.cli collect --output-dir "$DATA_DIR"
 
       - name: Keep generated data in the repository
