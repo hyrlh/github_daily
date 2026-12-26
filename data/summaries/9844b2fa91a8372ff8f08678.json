@@ -1,0 +1,12 @@
+{
+  "cacheKey": "9844b2fa91a8372ff8f08678",
+  "cacheNamespace": "fallback",
+  "en": "Native Rust alternative to OpenAI Skydive (<= 21 MiB) for Linux, macOS & Windows. <6 ms capture, instant takeover, zero telemetry, any model + MCP.",
+  "generatedBy": "fallback",
+  "highlights": [],
+  "source": "GitHub description/README",
+  "sourceLanguage": "zh-readme",
+  "translationAvailable": true,
+  "useCases": [],
+  "zh": "--- name: deskdive description: 原生 Rust 跨平台桌面操控工具，支持 Linux、macOS 和 Windows。单个精简二进制小于 25 MiB，物理键鼠优先接管，高风险操作仅限本机确认，内置 stdio MCP。 --- <div align=\"center\"> <picture> <source media=\"(prefers-color-scheme: dark)\" srcset=\"assets/deskdive-logo-dark.png\"> <source media=\"(prefers-color-scheme: light)\" srcset=\"assets/deskdive-logo-light.png\"> <img alt=\"DeskDive\" src=\"assets/deskdive-logo-light.png\" width=\"260\"> </picture> <p><…"
+}

@@ -1,0 +1,12 @@
+{
+  "cacheKey": "2cfb56c53be440864e987e5f",
+  "cacheNamespace": "fallback",
+  "en": "XiaoZhi AI · Real-time voice & multimodal AI interaction system for smart hardware — open-source ESP32 implementation & open protocols (companions, AI toys, smart devices, MCP) | 小智 AI · 面向智能硬件的实时语音与多模态 AI 交互系统（开源 ESP32 硬件端实现与通信协议，支持陪伴机器人、AI 玩具等智能设备及 MCP 控制）",
+  "generatedBy": "fallback",
+  "highlights": [],
+  "source": "GitHub description/README",
+  "sourceLanguage": "zh-readme",
+  "translationAvailable": true,
+  "useCases": [],
+  "zh": "# 小智 AI · 实时语音与多模态 AI 交互系统 （中文 | [English](README.md) | [日本語](README_ja.md)） [![GitHub Stars](https://img.shields.io/github/stars/78/xiaozhi-esp32?style=social)](https://github.com/78/xiaozhi-esp32/stargazers) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) ## 介绍 📖 [小智 AI 教程与帮助](https://docs.xiaozhi.me/zh/) 👉 [人类：给 AI 装摄像头 vs AI：当场发现主人三天没洗头【bilibili】](https://www.bilibili.com/video/BV…"
+}

@@ -1,0 +1,12 @@
+{
+  "cacheKey": "b41325b6b586738dfa608c2f",
+  "cacheNamespace": "fallback",
+  "en": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+  "generatedBy": "fallback",
+  "highlights": [],
+  "source": "GitHub description/README",
+  "sourceLanguage": "source-text",
+  "translationAvailable": false,
+  "useCases": [],
+  "zh": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime."
+}
