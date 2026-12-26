@@ -34,6 +34,7 @@ class RepositorySnapshot:
     topics: list[str] = field(default_factory=list)
     description: str = ""
     readme: str = ""
+    readme_zh: str = ""
     created_at: str | None = None
     updated_at: str | None = None
     pushed_at: str | None = None
@@ -46,7 +47,12 @@ class RepositorySnapshot:
     activity: dict[str, float] = field(default_factory=dict)
 
     @classmethod
-    def from_github(cls, payload: Mapping[str, Any], readme: str = "") -> "RepositorySnapshot":
+    def from_github(
+        cls,
+        payload: Mapping[str, Any],
+        readme: str = "",
+        readme_zh: str = "",
+    ) -> "RepositorySnapshot":
         """Create a snapshot from a REST repository/search response."""
         owner = payload.get("owner") or {}
         full_name = str(payload.get("full_name") or "")
@@ -65,6 +71,7 @@ class RepositorySnapshot:
             topics=[str(item) for item in topics],
             description=str(payload.get("description") or ""),
             readme=readme,
+            readme_zh=readme_zh,
             created_at=payload.get("created_at"),
             updated_at=payload.get("updated_at"),
             pushed_at=payload.get("pushed_at"),
@@ -82,7 +89,11 @@ class RepositorySnapshot:
 
     @classmethod
     def from_dict(cls, payload: Mapping[str, Any]) -> "RepositorySnapshot":
-        return cls.from_github(payload, readme=str(payload.get("readme") or ""))
+        return cls.from_github(
+            payload,
+            readme=str(payload.get("readme") or ""),
+            readme_zh=str(payload.get("readme_zh") or payload.get("readmeZh") or ""),
+        )
 
 
 @dataclass(slots=True)

@@ -69,7 +69,7 @@ export GITHUB_TOKEN='your-token'
 python -m collector.cli collect --output-dir data
 ```
 
-采集命令会发现候选仓库、保存每日快照并生成四个周期和五类榜单。已有快照可以单独重新计算报告。
+采集命令会发现候选仓库、扫描最近 365 天、30 天和 7 天内 pushed/created 的仓库、保存每日快照并生成四个周期和五类榜单。已有快照可以单独重新计算报告。
 
 ```bash
 python -m collector.cli generate --output-dir data
@@ -101,7 +101,7 @@ npm run preview
 | `TIMEZONE` | 预留配置项，当前版本固定使用 `Asia/Shanghai` |
 | `TOP_N` | 每个榜单的默认条数，默认 `10` |
 
-没有配置 LLM 时，项目仍然可以生成。页面会保留 GitHub description 和 README 摘要，并标识缺少自动翻译的字段。
+没有配置 LLM 时，项目仍然可以生成。采集器会优先查找 README.zh-CN、README_zh 等中文 README，找不到时回退到 description 或英文 README。页面会标识中文速览是否使用了原文回退。
 
 ## 排名口径
 
@@ -161,6 +161,7 @@ npm run build
 ## 已知限制
 
 - GitHub API 的速率限制会影响候选仓库数量和采集速度
+- 每次采集会主动扫描最近 365 天、30 天和 7 天的 pushed/created 窗口，窗口扫描用于更新候选集，不会凭空补出历史 Star 快照
 - 由于历史快照从上线后开始积累，系统无法在首日准确计算过去一周、一个月或一年的新增 Star
 - LLM 摘要依赖外部服务，失败时会回退到原始 GitHub 文本
 - GitHub Actions 的定时任务可能晚于计划时间启动

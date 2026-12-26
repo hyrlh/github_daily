@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useState } from 'react'
 import {
   entryForks,
+  entryChineseBrief,
   entryHighlights,
   entryLanguage,
   entryStars,
@@ -57,6 +58,9 @@ const copy = {
     noHistory: '历史数据不足',
     dataNote: '排名基于已采集候选集，不代表全 GitHub 的绝对排名。',
     fixtureNote: '当前展示的是离线示例数据。运行采集命令后，这里会替换为 GitHub 实时快照。',
+    briefTitle: '中文速览',
+    briefFallback: '暂以项目原文展示',
+    briefSource: '中文摘要或 README',
   },
   en: {
     eyebrow: 'GITHUB RADAR / OPEN SOURCE INTELLIGENCE',
@@ -86,6 +90,9 @@ const copy = {
     noHistory: 'Not enough history',
     dataNote: 'Rankings use the collected candidate set and are not an absolute ranking of all GitHub.',
     fixtureNote: 'Offline fixture data is currently shown. Run the collector to replace it with GitHub snapshots.',
+    briefTitle: 'Chinese brief',
+    briefFallback: 'Showing the source text for now',
+    briefSource: 'Chinese summary or README',
   },
 } as const
 
@@ -138,6 +145,16 @@ function coverageText(report: Report | null, locale: Locale): string {
   if (fetched !== undefined) return formatNumber(fetched)
   if (report.coverage.note && typeof report.coverage.note === 'string') return report.coverage.note
   return locale === 'zh' ? '已采集' : 'Collected'
+}
+
+function lookbackText(report: Report | null, locale: Locale): string {
+  if (!report?.coverage || typeof report.coverage === 'string' || !Array.isArray(report.coverage.lookbackWindows)) return ''
+  const days = report.coverage.lookbackWindows
+    .map((window) => window && typeof window.days === 'number' ? window.days : undefined)
+    .filter((value): value is number => value !== undefined)
+  if (!days.length) return ''
+  const labels = days.map((value) => `${value}${locale === 'zh' ? '天' : 'd'}`).join(' / ')
+  return `${locale === 'zh' ? '扫描窗口' : 'Scanned windows'} · ${labels}`
 }
 
 function isFixtureReport(report: Report | null): boolean {
@@ -291,6 +308,7 @@ function App() {
               <div className="board-stats">
                 <span>{filteredEntries.length} {t.result}</span>
                 <span>{t.coverage} · {coverageText(report, locale)}</span>
+                {lookbackText(report, locale) && <span>{lookbackText(report, locale)}</span>}
               </div>
             </div>
             {isFixtureReport(report) && <div className="fixture-banner" role="status">{t.fixtureNote}</div>}
@@ -362,6 +380,7 @@ function ProjectCard({ entry, board, locale, rank, t, report }: { entry: Entry; 
   const hasHistory = starDelta !== null && starDelta !== undefined
   const highlights = entryHighlights(entry, locale)
   const useCases = entryUseCases(entry, locale)
+  const chineseBrief = entryChineseBrief(entry)
   return (
     <article className="project-card">
       <div className="rank-column">
@@ -398,6 +417,13 @@ function ProjectCard({ entry, board, locale, rank, t, report }: { entry: Entry; 
           </div>
         </details>
       </div>
+      <aside className="brief-panel" aria-label={t.briefTitle}>
+        <div className="brief-label">{t.briefTitle}</div>
+        <p className="brief-text">{chineseBrief.text}</p>
+        <span className={`brief-source ${chineseBrief.fallback ? 'is-fallback' : ''}`}>
+          {chineseBrief.fallback ? t.briefFallback : t.briefSource}
+        </span>
+      </aside>
       <a className="external-link" href={repositoryUrl(entry)} target="_blank" rel="noreferrer" aria-label={`${t.source}: ${repository}`}>↗</a>
     </article>
   )

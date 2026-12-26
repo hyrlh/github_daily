@@ -108,6 +108,46 @@ export function entrySummary(entry: Entry, locale: 'zh' | 'en'): string {
   return candidates.map((candidate) => entryText(candidate, locale)).find(Boolean) || '暂无项目简介'
 }
 
+function explicitChineseText(value: unknown): string {
+  if (typeof value === 'string') return ''
+  if (!value || typeof value !== 'object' || Array.isArray(value)) return ''
+  const record = value as Record<string, unknown>
+  const candidates = [record.zh, record['zh-CN'], record['zh_CN']]
+  return candidates.find((candidate): candidate is string => typeof candidate === 'string' && candidate.trim().length > 0)?.trim() || ''
+}
+
+export function entryChineseBrief(entry: Entry): { text: string; fallback: boolean } {
+  const summaryText = explicitChineseText(entry.summary)
+  if (summaryText) {
+    const summaryRecord = entry.summary && typeof entry.summary === 'object'
+      ? entry.summary as Record<string, unknown>
+      : undefined
+    const hasChineseSource = summaryRecord?.sourceLanguage === 'zh-readme'
+    const fallback = !hasChineseSource && (summaryRecord?.generatedBy === 'fallback' || summaryRecord?.translationAvailable === false)
+    return { text: summaryText, fallback }
+  }
+
+  const descriptionText = explicitChineseText(entry.description)
+  if (descriptionText) return { text: descriptionText, fallback: false }
+  if (entry.descriptionZh?.trim()) return { text: entry.descriptionZh.trim(), fallback: false }
+
+  if (typeof entry.summary === 'string' && entry.summary.trim()) {
+    return { text: entry.summary.trim(), fallback: true }
+  }
+
+  const fallbackCandidates = [
+    typeof entry.summary === 'string' ? entry.summary : '',
+    typeof entry.description === 'string' ? entry.description : '',
+    typeof entry.repository === 'object' ? entry.repository.description : '',
+    entry.readmeExcerpt,
+  ]
+  const text = fallbackCandidates.find((candidate): candidate is string => typeof candidate === 'string' && candidate.trim().length > 0)?.trim()
+  return {
+    text: text || '暂无中文简介',
+    fallback: true,
+  }
+}
+
 export function entryHighlights(entry: Entry, locale: 'zh' | 'en'): string {
   return entryText(entry.highlights, locale)
 }

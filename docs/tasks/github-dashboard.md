@@ -28,6 +28,7 @@
 - [x] 实现 Actions 和文档
 - [x] 联调、测试和审查
 - [x] 创建本地 Git commit
+- [ ] 发布历史扫描和中文速览增强
 
 ## 关键决策
 - 使用静态 JSON 作为前端数据接口
@@ -41,3 +42,5 @@
 - `cd site && npm run build`，通过
 - fixture 端到端生成 4 周期 × 5 榜单，并校验 JSON 数据契约
 - Vite preview 通过 HTTP 读取静态首页和报告 JSON
+- 17 项 Python 单测通过，覆盖历史扫描窗口和中文 README 回退
+- 前端 typecheck/build 通过

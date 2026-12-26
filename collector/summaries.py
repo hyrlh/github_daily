@@ -26,17 +26,21 @@ class FallbackSummaryProvider:
     """A deterministic summary that never requires network access."""
 
     def summarize(self, repository: RepositorySnapshot) -> dict[str, Any]:
-        source = _excerpt(repository.description or repository.readme)
-        if not source:
-            source = f"{repository.full_name} is an open-source GitHub repository."
+        zh_source = _excerpt(repository.readme_zh or repository.description or repository.readme)
+        en_source = _excerpt(repository.description or repository.readme or repository.readme_zh)
+        if not zh_source:
+            zh_source = f"{repository.full_name} 是一个 GitHub 开源项目。"
+        if not en_source:
+            en_source = f"{repository.full_name} is an open-source GitHub repository."
         return {
-            "zh": source,
-            "en": source,
+            "zh": zh_source,
+            "en": en_source,
             "highlights": [],
             "useCases": [],
             "generatedBy": "fallback",
             "source": "GitHub description/README",
-            "translationAvailable": False,
+            "translationAvailable": bool(repository.readme_zh.strip()),
+            "sourceLanguage": "zh-readme" if repository.readme_zh.strip() else "source-text",
         }
 
 
@@ -63,11 +67,13 @@ class OpenAICompatibleSummaryProvider:
         if not self.api_key:
             return fallback.summarize(repository)
         source = _excerpt(repository.description or repository.readme, 6000)
+        chinese_source = _excerpt(repository.readme_zh, 6000)
         prompt = (
             "Summarize this open-source GitHub project in JSON. Return exactly keys "
             "zh, en, highlights, useCases. zh and en are concise 2-3 sentence summaries, "
             "highlights and useCases are arrays of short strings. Do not invent facts.\n\n"
-            f"Repository: {repository.full_name}\nDescription/README:\n{source}"
+            f"Repository: {repository.full_name}\nDescription/README:\n{source}\n"
+            f"Chinese README (use it for the zh summary when present):\n{chinese_source}"
         )
         payload = {
             "model": self.model,
@@ -113,7 +119,7 @@ class CachedSummaryProvider:
 
     @staticmethod
     def cache_key(repository: RepositorySnapshot) -> str:
-        content = "\n".join([repository.full_name, repository.description, repository.readme])
+        content = "\n".join([repository.full_name, repository.description, repository.readme, repository.readme_zh])
         return hashlib.sha256(content.encode("utf-8")).hexdigest()[:24]
 
     def summarize(self, repository: RepositorySnapshot) -> dict[str, Any]:

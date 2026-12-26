@@ -5,9 +5,10 @@ import base64
 import json
 import time
 from dataclasses import dataclass
+from datetime import datetime, timedelta
 from typing import Any, Callable, Iterable, Mapping
 from urllib.error import HTTPError, URLError
-from urllib.parse import urlencode
+from urllib.parse import quote, urlencode
 from urllib.request import Request, urlopen
 
 from .models import RepositorySnapshot
@@ -108,6 +109,58 @@ class GitHubClient:
                 return ""
         return str(content)
 
+    def get_readme_path(self, full_name: str, path: str) -> str:
+        """Read a named repository file, returning an empty string when absent."""
+        try:
+            payload = self.request_json(f"/repos/{full_name}/contents/{quote(path, safe='')}")
+        except GitHubError:
+            return ""
+        content = payload.get("content") or "" if isinstance(payload, dict) else ""
+        if isinstance(payload, dict) and payload.get("encoding") == "base64":
+            try:
+                return base64.b64decode(content).decode("utf-8", errors="replace")
+            except (ValueError, base64.binascii.Error):
+                return ""
+        return str(content)
+
+    def get_readme_zh(self, full_name: str) -> str:
+        """Find a conventional Chinese README filename with one directory request."""
+        try:
+            payload = self.request_json(f"/repos/{full_name}/contents/")
+        except GitHubError:
+            return ""
+        if not isinstance(payload, list):
+            return ""
+        names = {
+            str(item.get("name")): str(item.get("path") or item.get("name"))
+            for item in payload
+            if isinstance(item, dict) and item.get("type") == "file"
+        }
+        preferred = (
+            "README.zh-CN.md",
+            "README_zh.md",
+            "README.zh.md",
+            "README_ZH.md",
+            "README_CN.md",
+            "README-zh.md",
+            "README.cn.md",
+        )
+        lower_names = {name.lower(): path for name, path in names.items()}
+        for candidate in preferred:
+            path = lower_names.get(candidate.lower())
+            if path:
+                content = self.get_readme_path(full_name, path)
+                if content.strip():
+                    return content
+        # Also accept less common names such as README.zh-CN.markdown.
+        for name, path in names.items():
+            normalized = name.lower().replace("_", "-")
+            if normalized.startswith("readme") and ("zh" in normalized or "cn" in normalized):
+                content = self.get_readme_path(full_name, path)
+                if content.strip():
+                    return content
+        return ""
+
     def get_activity(self, full_name: str, per_page: int = 100) -> dict[str, float]:
         """Count recent public repository events for the activity board.
 
@@ -147,22 +200,47 @@ class GitHubClient:
         per_page: int = 100,
         include_readme: bool = True,
         include_activity: bool = True,
+        at: datetime | None = None,
+        lookback_days: Iterable[int] = (365, 30, 7),
     ) -> tuple[list[RepositorySnapshot], dict[str, Any], list[str]]:
         base = "is:public fork:false archived:false"
         queries = [base]
+        query_specs: list[tuple[str, tuple[str, ...]]] = [(base, ("stars", "forks", "updated"))]
         for language in languages:
-            queries.append(f"{base} language:{language}")
+            query = f"{base} language:{language}"
+            queries.append(query)
+            query_specs.append((query, ("stars", "forks", "updated")))
         for topic in topics:
-            queries.append(f"{base} topic:{topic}")
+            query = f"{base} topic:{topic}"
+            queries.append(query)
+            query_specs.append((query, ("stars", "forks", "updated")))
         for keyword in keywords:
-            queries.append(f'{base} {keyword}')
+            query = f'{base} {keyword}'
+            queries.append(query)
+            query_specs.append((query, ("stars", "forks", "updated")))
         if len(queries) == 1:
-            queries.append(f"{base} stars:>=100")
+            query = f"{base} stars:>=100"
+            queries.append(query)
+            query_specs.append((query, ("stars", "forks", "updated")))
+        current_date = (at or datetime.now().astimezone()).date()
+        lookback_windows: list[dict[str, Any]] = []
+        for days in sorted({int(value) for value in lookback_days if int(value) > 0}, reverse=True):
+            start_date = current_date - timedelta(days=days)
+            window = {
+                "days": days,
+                "startDate": start_date.isoformat(),
+                "filters": [f"pushed:>={start_date.isoformat()}", f"created:>={start_date.isoformat()}"],
+            }
+            lookback_windows.append(window)
+            pushed_query = f"{base} {window['filters'][0]}"
+            created_query = f"{base} {window['filters'][1]}"
+            queries.extend((pushed_query, created_query))
+            query_specs.extend(((pushed_query, ("updated",)), (created_query, ("stars",))))
         found: dict[str, RepositorySnapshot] = {}
         errors: list[str] = []
         sorts = ("stars", "forks", "updated")
-        for query in queries:
-            for sort in sorts:
+        for query, query_sorts in query_specs:
+            for sort in query_sorts:
                 for page in range(1, max(1, pages) + 1):
                     try:
                         items = self.search_repositories(query, page=page, per_page=per_page, sort=sort)
@@ -182,7 +260,8 @@ class GitHubClient:
                         except GitHubError:
                             pass
                         readme = self.get_readme(full_name) if include_readme else ""
-                        snapshot = RepositorySnapshot.from_github(details, readme=readme)
+                        readme_zh = self.get_readme_zh(full_name) if include_readme else ""
+                        snapshot = RepositorySnapshot.from_github(details, readme=readme, readme_zh=readme_zh)
                         if include_activity:
                             snapshot.activity = self.get_activity(full_name)
                         found[full_name] = snapshot
@@ -190,9 +269,11 @@ class GitHubClient:
             "source": "GitHub REST Search API",
             "queries": queries,
             "sorts": list(sorts),
+            "querySorts": {query: list(query_sorts) for query, query_sorts in query_specs},
             "pages": pages,
             "perPage": per_page,
             "candidateCount": len(found),
+            "lookbackWindows": lookback_windows,
             "limitations": "Candidate set is bounded by configured searches and GitHub Search result limits.",
         }
         return list(found.values()), coverage, errors

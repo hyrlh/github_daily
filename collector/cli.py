@@ -111,6 +111,12 @@ def command_collect(args: argparse.Namespace) -> int:
     store = DataStore(args.output_dir)
     token = args.token or os.getenv("GITHUB_TOKEN")
     client = GitHubClient(token=token, retries=2)
+    collection_at = datetime.now(TIMEZONE)
+    lookback_days = tuple(
+        int(item.strip())
+        for item in (args.lookback_days or "365,30,7").split(",")
+        if item.strip().isdigit() and int(item.strip()) > 0
+    )
     try:
         repos, coverage, errors = client.discover(
             languages=[item for item in args.languages.split(",") if item] if args.languages else (),
@@ -119,11 +125,13 @@ def command_collect(args: argparse.Namespace) -> int:
             pages=args.pages,
             per_page=args.per_page,
             include_readme=not args.skip_readme,
+            at=collection_at,
+            lookback_days=lookback_days,
         )
     except Exception as error:
         print(f"GitHub collection failed: {error}", file=sys.stderr)
         return 1
-    snapshot = Snapshot(captured_at=_now_iso(), repositories=repos, coverage=coverage, errors=errors)
+    snapshot = Snapshot(captured_at=collection_at.isoformat(timespec="seconds"), repositories=repos, coverage=coverage, errors=errors)
     store.save_snapshot(snapshot)
     paths = _write_reports(store, snapshot, args)
     print(f"Collected {len(repos)} repositories and generated {len(paths)} reports")
@@ -209,6 +217,7 @@ def build_parser() -> argparse.ArgumentParser:
     collect.add_argument("--pages", type=int, default=1)
     collect.add_argument("--per-page", type=int, default=50)
     collect.add_argument("--skip-readme", action="store_true")
+    collect.add_argument("--lookback-days", default="365,30,7", help="Comma-separated recent scan windows")
     collect.set_defaults(func=command_collect)
     fixture = sub.add_parser("fixture", parents=[common], help="Generate deterministic local fixture data")
     fixture.add_argument("--at", default=None, help="ISO timestamp for deterministic fixture generation")

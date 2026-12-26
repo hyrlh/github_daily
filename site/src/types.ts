@@ -7,6 +7,7 @@ export interface Coverage {
   fetchedCount?: number
   includedCount?: number
   rankedCount?: number
+  lookbackWindows?: Array<{ days?: number; startDate?: string; filters?: string[] }>
   source?: string
   note?: string
   [key: string]: unknown
@@ -56,6 +57,7 @@ export interface Entry {
   description?: LocalizedText | string
   descriptionZh?: string
   descriptionEn?: string
+  readmeExcerpt?: string
   highlights?: LocalizedText | string[]
   useCases?: LocalizedText | string[]
   source?: string
