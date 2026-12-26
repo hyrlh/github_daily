@@ -1,0 +1,10 @@
+{
+  "cacheKey": "19e563e742f679fb9a159386",
+  "en": "# Browser RTS A real-time strategy game for the browser, with trenches, cover and bunkers. It began as an engine slice, which is finished, and is now being made into the full game. The brief is in `rts-engine-prompt.md`. Design choices and reasons are in `docs/decisions.md`. Needs Rust (through `rustup`, which reads `rust-toolchain.toml`) and Node 22.12 or later. ``` scripts/build.sh build the headless runner and th…",
+  "generatedBy": "fallback",
+  "highlights": [],
+  "source": "GitHub description/README",
+  "translationAvailable": false,
+  "useCases": [],
+  "zh": "# Browser RTS A real-time strategy game for the browser, with trenches, cover and bunkers. It began as an engine slice, which is finished, and is now being made into the full game. The brief is in `rts-engine-prompt.md`. Design choices and reasons are in `docs/decisions.md`. Needs Rust (through `rustup`, which reads `rust-toolchain.toml`) and Node 22.12 or later. ``` scripts/build.sh build the headless runner and th…"
+}

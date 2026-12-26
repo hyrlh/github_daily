@@ -1,0 +1,10 @@
+{
+  "cacheKey": "a2e998c8cf9469b10258902f",
+  "en": "Phishing Domains, urls websites and threats database. We use the PyFunceble testing tool to validate the status of all known Phishing domains and provide stats to reveal how many unique domains used for Phishing are still active.",
+  "generatedBy": "fallback",
+  "highlights": [],
+  "source": "GitHub description/README",
+  "translationAvailable": false,
+  "useCases": [],
+  "zh": "Phishing Domains, urls websites and threats database. We use the PyFunceble testing tool to validate the status of all known Phishing domains and provide stats to reveal how many unique domains used for Phishing are still active."
+}
