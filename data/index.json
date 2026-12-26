@@ -1,0 +1,226 @@
+{
+  "generatedAt": "2026-12-26T08:15:00+08:00",
+  "periods": {
+    "daily": {
+      "activity": "reports/daily/activity.json",
+      "forks": "reports/daily/forks.json",
+      "heat": "reports/daily/heat.json",
+      "popularity": "reports/daily/popularity.json",
+      "trending": "reports/daily/trending.json"
+    },
+    "monthly": {
+      "activity": "reports/monthly/activity.json",
+      "forks": "reports/monthly/forks.json",
+      "heat": "reports/monthly/heat.json",
+      "popularity": "reports/monthly/popularity.json",
+      "trending": "reports/monthly/trending.json"
+    },
+    "weekly": {
+      "activity": "reports/weekly/activity.json",
+      "forks": "reports/weekly/forks.json",
+      "heat": "reports/weekly/heat.json",
+      "popularity": "reports/weekly/popularity.json",
+      "trending": "reports/weekly/trending.json"
+    },
+    "yearly": {
+      "activity": "reports/yearly/activity.json",
+      "forks": "reports/yearly/forks.json",
+      "heat": "reports/yearly/heat.json",
+      "popularity": "reports/yearly/popularity.json",
+      "trending": "reports/yearly/trending.json"
+    }
+  },
+  "reportList": [
+    {
+      "board": "heat",
+      "endDate": "2026-12-26",
+      "entries": 10,
+      "path": "reports/daily/heat.json",
+      "period": "daily",
+      "startDate": "2026-12-26"
+    },
+    {
+      "board": "trending",
+      "endDate": "2026-12-26",
+      "entries": 10,
+      "path": "reports/daily/trending.json",
+      "period": "daily",
+      "startDate": "2026-12-26"
+    },
+    {
+      "board": "popularity",
+      "endDate": "2026-12-26",
+      "entries": 10,
+      "path": "reports/daily/popularity.json",
+      "period": "daily",
+      "startDate": "2026-12-26"
+    },
+    {
+      "board": "forks",
+      "endDate": "2026-12-26",
+      "entries": 10,
+      "path": "reports/daily/forks.json",
+      "period": "daily",
+      "startDate": "2026-12-26"
+    },
+    {
+      "board": "activity",
+      "endDate": "2026-12-26",
+      "entries": 10,
+      "path": "reports/daily/activity.json",
+      "period": "daily",
+      "startDate": "2026-12-26"
+    },
+    {
+      "board": "heat",
+      "endDate": "2026-12-27",
+      "entries": 10,
+      "path": "reports/weekly/heat.json",
+      "period": "weekly",
+      "startDate": "2026-12-21"
+    },
+    {
+      "board": "trending",
+      "endDate": "2026-12-27",
+      "entries": 10,
+      "path": "reports/weekly/trending.json",
+      "period": "weekly",
+      "startDate": "2026-12-21"
+    },
+    {
+      "board": "popularity",
+      "endDate": "2026-12-27",
+      "entries": 10,
+      "path": "reports/weekly/popularity.json",
+      "period": "weekly",
+      "startDate": "2026-12-21"
+    },
+    {
+      "board": "forks",
+      "endDate": "2026-12-27",
+      "entries": 10,
+      "path": "reports/weekly/forks.json",
+      "period": "weekly",
+      "startDate": "2026-12-21"
+    },
+    {
+      "board": "activity",
+      "endDate": "2026-12-27",
+      "entries": 10,
+      "path": "reports/weekly/activity.json",
+      "period": "weekly",
+      "startDate": "2026-12-21"
+    },
+    {
+      "board": "heat",
+      "endDate": "2026-12-31",
+      "entries": 10,
+      "path": "reports/monthly/heat.json",
+      "period": "monthly",
+      "startDate": "2026-12-01"
+    },
+    {
+      "board": "trending",
+      "endDate": "2026-12-31",
+      "entries": 10,
+      "path": "reports/monthly/trending.json",
+      "period": "monthly",
+      "startDate": "2026-12-01"
+    },
+    {
+      "board": "popularity",
+      "endDate": "2026-12-31",
+      "entries": 10,
+      "path": "reports/monthly/popularity.json",
+      "period": "monthly",
+      "startDate": "2026-12-01"
+    },
+    {
+      "board": "forks",
+      "endDate": "2026-12-31",
+      "entries": 10,
+      "path": "reports/monthly/forks.json",
+      "period": "monthly",
+      "startDate": "2026-12-01"
+    },
+    {
+      "board": "activity",
+      "endDate": "2026-12-31",
+      "entries": 10,
+      "path": "reports/monthly/activity.json",
+      "period": "monthly",
+      "startDate": "2026-12-01"
+    },
+    {
+      "board": "heat",
+      "endDate": "2026-12-31",
+      "entries": 10,
+      "path": "reports/yearly/heat.json",
+      "period": "yearly",
+      "startDate": "2026-01-01"
+    },
+    {
+      "board": "trending",
+      "endDate": "2026-12-31",
+      "entries": 10,
+      "path": "reports/yearly/trending.json",
+      "period": "yearly",
+      "startDate": "2026-01-01"
+    },
+    {
+      "board": "popularity",
+      "endDate": "2026-12-31",
+      "entries": 10,
+      "path": "reports/yearly/popularity.json",
+      "period": "yearly",
+      "startDate": "2026-01-01"
+    },
+    {
+      "board": "forks",
+      "endDate": "2026-12-31",
+      "entries": 10,
+      "path": "reports/yearly/forks.json",
+      "period": "yearly",
+      "startDate": "2026-01-01"
+    },
+    {
+      "board": "activity",
+      "endDate": "2026-12-31",
+      "entries": 10,
+      "path": "reports/yearly/activity.json",
+      "period": "yearly",
+      "startDate": "2026-01-01"
+    }
+  ],
+  "reports": {
+    "daily": {
+      "activity": "reports/daily/activity.json",
+      "forks": "reports/daily/forks.json",
+      "heat": "reports/daily/heat.json",
+      "popularity": "reports/daily/popularity.json",
+      "trending": "reports/daily/trending.json"
+    },
+    "monthly": {
+      "activity": "reports/monthly/activity.json",
+      "forks": "reports/monthly/forks.json",
+      "heat": "reports/monthly/heat.json",
+      "popularity": "reports/monthly/popularity.json",
+      "trending": "reports/monthly/trending.json"
+    },
+    "weekly": {
+      "activity": "reports/weekly/activity.json",
+      "forks": "reports/weekly/forks.json",
+      "heat": "reports/weekly/heat.json",
+      "popularity": "reports/weekly/popularity.json",
+      "trending": "reports/weekly/trending.json"
+    },
+    "yearly": {
+      "activity": "reports/yearly/activity.json",
+      "forks": "reports/yearly/forks.json",
+      "heat": "reports/yearly/heat.json",
+      "popularity": "reports/yearly/popularity.json",
+      "trending": "reports/yearly/trending.json"
+    }
+  },
+  "timezone": "Asia/Shanghai"
+}

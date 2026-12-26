@@ -1,0 +1,334 @@
+{
+  "capturedAt": "2026-12-18T08:15:00+08:00",
+  "coverage": {
+    "historical": true,
+    "source": "fixture"
+  },
+  "errors": [],
+  "repositories": [
+    {
+      "activity": {
+        "issues": 180.0,
+        "prs": 75.0,
+        "releases": 12.0
+      },
+      "created_at": "2025-08-13T08:15:00+08:00",
+      "description": "AI workflow automation for teams",
+      "forks": 11656,
+      "full_name": "acme/nebula",
+      "is_archived": false,
+      "is_fork": false,
+      "language": "Python",
+      "open_issues": 180,
+      "pull_requests": 75,
+      "pushed_at": "2026-12-26T08:15:00+08:00",
+      "readme": "# nebula\n\nAI workflow automation for teams. Built for maintainable open-source projects.",
+      "releases": 12,
+      "stars": 92590,
+      "topics": [
+        "ai",
+        "automation"
+      ],
+      "updated_at": "2026-12-26T08:15:00+08:00",
+      "url": "https://github.com/acme/nebula",
+      "watchers": 0
+    },
+    {
+      "activity": {
+        "issues": 130.0,
+        "prs": 48.0,
+        "releases": 8.0
+      },
+      "created_at": "2025-07-14T08:15:00+08:00",
+      "description": "A fast, modular web framework",
+      "forks": 6768,
+      "full_name": "acme/harbor",
+      "is_archived": false,
+      "is_fork": false,
+      "language": "TypeScript",
+      "open_issues": 130,
+      "pull_requests": 48,
+      "pushed_at": "2026-12-25T07:15:00+08:00",
+      "readme": "# harbor\n\nA fast, modular web framework. Built for maintainable open-source projects.",
+      "releases": 8,
+      "stars": 71910,
+      "topics": [
+        "web",
+        "framework"
+      ],
+      "updated_at": "2026-12-25T07:15:00+08:00",
+      "url": "https://github.com/acme/harbor",
+      "watchers": 0
+    },
+    {
+      "activity": {
+        "issues": 90.0,
+        "prs": 34.0,
+        "releases": 5.0
+      },
+      "created_at": "2025-06-14T08:15:00+08:00",
+      "description": "Data processing primitives for Python",
+      "forks": 5452,
+      "full_name": "acme/atlas",
+      "is_archived": false,
+      "is_fork": false,
+      "language": "Python",
+      "open_issues": 90,
+      "pull_requests": 34,
+      "pushed_at": "2026-12-24T06:15:00+08:00",
+      "readme": "# atlas\n\nData processing primitives for Python. Built for maintainable open-source projects.",
+      "releases": 5,
+      "stars": 60348,
+      "topics": [
+        "data",
+        "python"
+      ],
+      "updated_at": "2026-12-24T06:15:00+08:00",
+      "url": "https://github.com/acme/atlas",
+      "watchers": 0
+    },
+    {
+      "activity": {
+        "issues": 75.0,
+        "prs": 29.0,
+        "releases": 7.0
+      },
+      "created_at": "2025-05-15T08:15:00+08:00",
+      "description": "Observability toolkit for cloud-native apps",
+      "forks": 4041,
+      "full_name": "acme/orbit",
+      "is_archived": false,
+      "is_fork": false,
+      "language": "Go",
+      "open_issues": 75,
+      "pull_requests": 29,
+      "pushed_at": "2026-12-23T05:15:00+08:00",
+      "readme": "# orbit\n\nObservability toolkit for cloud-native apps. Built for maintainable open-source projects.",
+      "releases": 7,
+      "stars": 48974,
+      "topics": [
+        "observability",
+        "cloud"
+      ],
+      "updated_at": "2026-12-23T05:15:00+08:00",
+      "url": "https://github.com/acme/orbit",
+      "watchers": 0
+    },
+    {
+      "activity": {
+        "issues": 42.0,
+        "prs": 20.0,
+        "releases": 9.0
+      },
+      "created_at": "2025-04-15T08:15:00+08:00",
+      "description": "A delightful Rust CLI toolkit",
+      "forks": 3290,
+      "full_name": "acme/spark",
+      "is_archived": false,
+      "is_fork": false,
+      "language": "Rust",
+      "open_issues": 42,
+      "pull_requests": 20,
+      "pushed_at": "2026-12-22T04:15:00+08:00",
+      "readme": "# spark\n\nA delightful Rust CLI toolkit. Built for maintainable open-source projects.",
+      "releases": 9,
+      "stars": 41172,
+      "topics": [
+        "rust",
+        "cli"
+      ],
+      "updated_at": "2026-12-22T04:15:00+08:00",
+      "url": "https://github.com/acme/spark",
+      "watchers": 0
+    },
+    {
+      "activity": {
+        "issues": 60.0,
+        "prs": 25.0,
+        "releases": 4.0
+      },
+      "created_at": "2025-03-16T08:15:00+08:00",
+      "description": "Composable design system components",
+      "forks": 2914,
+      "full_name": "acme/forge",
+      "is_archived": false,
+      "is_fork": false,
+      "language": "TypeScript",
+      "open_issues": 60,
+      "pull_requests": 25,
+      "pushed_at": "2026-12-21T03:15:00+08:00",
+      "readme": "# forge\n\nComposable design system components. Built for maintainable open-source projects.",
+      "releases": 4,
+      "stars": 35344,
+      "topics": [
+        "design-system",
+        "ui"
+      ],
+      "updated_at": "2026-12-21T03:15:00+08:00",
+      "url": "https://github.com/acme/forge",
+      "watchers": 0
+    },
+    {
+      "activity": {
+        "issues": 30.0,
+        "prs": 12.0,
+        "releases": 3.0
+      },
+      "created_at": "2025-02-14T08:15:00+08:00",
+      "description": "Event streaming utilities",
+      "forks": 2350,
+      "full_name": "acme/stream",
+      "is_archived": false,
+      "is_fork": false,
+      "language": "Java",
+      "open_issues": 30,
+      "pull_requests": 12,
+      "pushed_at": "2026-12-20T02:15:00+08:00",
+      "readme": "# stream\n\nEvent streaming utilities. Built for maintainable open-source projects.",
+      "releases": 3,
+      "stars": 27354,
+      "topics": [
+        "streaming",
+        "events"
+      ],
+      "updated_at": "2026-12-20T02:15:00+08:00",
+      "url": "https://github.com/acme/stream",
+      "watchers": 0
+    },
+    {
+      "activity": {
+        "issues": 22.0,
+        "prs": 9.0,
+        "releases": 2.0
+      },
+      "created_at": "2025-01-15T08:15:00+08:00",
+      "description": "Lightweight metrics collector",
+      "forks": 1786,
+      "full_name": "acme/pulse",
+      "is_archived": false,
+      "is_fork": false,
+      "language": "Go",
+      "open_issues": 22,
+      "pull_requests": 9,
+      "pushed_at": "2026-12-19T01:15:00+08:00",
+      "readme": "# pulse\n\nLightweight metrics collector. Built for maintainable open-source projects.",
+      "releases": 2,
+      "stars": 20116,
+      "topics": [
+        "metrics",
+        "monitoring"
+      ],
+      "updated_at": "2026-12-19T01:15:00+08:00",
+      "url": "https://github.com/acme/pulse",
+      "watchers": 0
+    },
+    {
+      "activity": {
+        "issues": 18.0,
+        "prs": 7.0,
+        "releases": 1.0
+      },
+      "created_at": "2024-12-16T08:15:00+08:00",
+      "description": "Collaborative notebook engine",
+      "forks": 1222,
+      "full_name": "acme/loom",
+      "is_archived": false,
+      "is_fork": false,
+      "language": "JavaScript",
+      "open_issues": 18,
+      "pull_requests": 7,
+      "pushed_at": "2026-12-18T00:15:00+08:00",
+      "readme": "# loom\n\nCollaborative notebook engine. Built for maintainable open-source projects.",
+      "releases": 1,
+      "stars": 15698,
+      "topics": [
+        "notebook",
+        "collaboration"
+      ],
+      "updated_at": "2026-12-18T00:15:00+08:00",
+      "url": "https://github.com/acme/loom",
+      "watchers": 0
+    },
+    {
+      "activity": {
+        "issues": 12.0,
+        "prs": 4.0,
+        "releases": 2.0
+      },
+      "created_at": "2024-11-16T08:15:00+08:00",
+      "description": "Markdown publishing pipeline",
+      "forks": 846,
+      "full_name": "acme/quill",
+      "is_archived": false,
+      "is_fork": false,
+      "language": "Python",
+      "open_issues": 12,
+      "pull_requests": 4,
+      "pushed_at": "2026-12-16T23:15:00+08:00",
+      "readme": "# quill\n\nMarkdown publishing pipeline. Built for maintainable open-source projects.",
+      "releases": 2,
+      "stars": 10528,
+      "topics": [
+        "markdown",
+        "publishing"
+      ],
+      "updated_at": "2026-12-16T23:15:00+08:00",
+      "url": "https://github.com/acme/quill",
+      "watchers": 0
+    },
+    {
+      "activity": {
+        "issues": 8.0,
+        "prs": 3.0,
+        "releases": 1.0
+      },
+      "created_at": "2024-10-17T08:15:00+08:00",
+      "description": "Reliable service-to-service messaging",
+      "forks": 611,
+      "full_name": "acme/relay",
+      "is_archived": false,
+      "is_fork": false,
+      "language": "Go",
+      "open_issues": 8,
+      "pull_requests": 3,
+      "pushed_at": "2026-12-15T22:15:00+08:00",
+      "readme": "# relay\n\nReliable service-to-service messaging. Built for maintainable open-source projects.",
+      "releases": 1,
+      "stars": 8083,
+      "topics": [
+        "messaging",
+        "distributed"
+      ],
+      "updated_at": "2026-12-15T22:15:00+08:00",
+      "url": "https://github.com/acme/relay",
+      "watchers": 0
+    },
+    {
+      "activity": {
+        "issues": 4.0,
+        "prs": 2.0,
+        "releases": 1.0
+      },
+      "created_at": "2024-09-17T08:15:00+08:00",
+      "description": "Tiny embedded database",
+      "forks": 394,
+      "full_name": "acme/grove",
+      "is_archived": false,
+      "is_fork": false,
+      "language": "C++",
+      "open_issues": 4,
+      "pull_requests": 2,
+      "pushed_at": "2026-12-14T21:15:00+08:00",
+      "readme": "# grove\n\nTiny embedded database. Built for maintainable open-source projects.",
+      "releases": 1,
+      "stars": 4606,
+      "topics": [
+        "database",
+        "embedded"
+      ],
+      "updated_at": "2026-12-14T21:15:00+08:00",
+      "url": "https://github.com/acme/grove",
+      "watchers": 0
+    }
+  ]
+}

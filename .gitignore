@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+
+# Local configuration and secrets
+.env
+.env.*.local
+!.env.example
+
+# Frontend dependencies and generated output
+site/node_modules/
+site/dist/
+site/public/data/
+*.tsbuildinfo
+site/vite.config.js
+site/vite.config.d.ts
+
+# OS/editor files
+.DS_Store
+.idea/
+.vscode/

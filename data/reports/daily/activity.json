@@ -1,0 +1,449 @@
+{
+  "board": "activity",
+  "coverage": {
+    "candidateCount": 12,
+    "dataLimitations": "Period deltas are unavailable until a prior snapshot exists.",
+    "historyAvailable": false,
+    "limitations": "Fixture data for local development.",
+    "rankedCount": 12,
+    "source": "fixture",
+    "topN": 10
+  },
+  "endDate": "2026-12-26",
+  "entries": [
+    {
+      "activity": {
+        "issues": 180.0,
+        "prs": 75.0,
+        "releases": 12.0,
+        "score": 0.89
+      },
+      "activityScore": 0.89,
+      "capturedAt": "2026-12-26T08:15:00+08:00",
+      "dataComplete": false,
+      "description": "AI workflow automation for teams",
+      "forkDelta": null,
+      "forks": 12400,
+      "highlights": [],
+      "language": "Python",
+      "pushedAt": "2026-12-26T08:15:00+08:00",
+      "rank": 1,
+      "readmeExcerpt": "# nebula AI workflow automation for teams. Built for maintainable open-source projects.",
+      "repository": "acme/nebula",
+      "score": 0.89,
+      "source": "GitHub description/README",
+      "starDelta": null,
+      "stars": 98500,
+      "summary": {
+        "cacheKey": "8e08f412fd711a9cb0272953",
+        "en": "AI workflow automation for teams",
+        "generatedBy": "fallback",
+        "highlights": [],
+        "source": "GitHub description/README",
+        "translationAvailable": false,
+        "useCases": [],
+        "zh": "AI workflow automation for teams"
+      },
+      "topics": [
+        "ai",
+        "automation"
+      ],
+      "trendingScore": null,
+      "updatedAt": "2026-12-26T08:15:00+08:00",
+      "url": "https://github.com/acme/nebula",
+      "useCases": []
+    },
+    {
+      "activity": {
+        "issues": 130.0,
+        "prs": 48.0,
+        "releases": 8.0,
+        "score": 0.790375
+      },
+      "activityScore": 0.790375,
+      "capturedAt": "2026-12-26T08:15:00+08:00",
+      "dataComplete": false,
+      "description": "A fast, modular web framework",
+      "forkDelta": null,
+      "forks": 7200,
+      "highlights": [],
+      "language": "TypeScript",
+      "pushedAt": "2026-12-25T07:15:00+08:00",
+      "rank": 2,
+      "readmeExcerpt": "# harbor A fast, modular web framework. Built for maintainable open-source projects.",
+      "repository": "acme/harbor",
+      "score": 0.790375,
+      "source": "GitHub description/README",
+      "starDelta": null,
+      "stars": 76500,
+      "summary": {
+        "cacheKey": "0e1a6ea6caae1d684b0a90d7",
+        "en": "A fast, modular web framework",
+        "generatedBy": "fallback",
+        "highlights": [],
+        "source": "GitHub description/README",
+        "translationAvailable": false,
+        "useCases": [],
+        "zh": "A fast, modular web framework"
+      },
+      "topics": [
+        "web",
+        "framework"
+      ],
+      "trendingScore": null,
+      "updatedAt": "2026-12-25T07:15:00+08:00",
+      "url": "https://github.com/acme/harbor",
+      "useCases": []
+    },
+    {
+      "activity": {
+        "issues": 90.0,
+        "prs": 34.0,
+        "releases": 5.0,
+        "score": 0.7042499999999999
+      },
+      "activityScore": 0.70425,
+      "capturedAt": "2026-12-26T08:15:00+08:00",
+      "dataComplete": false,
+      "description": "Data processing primitives for Python",
+      "forkDelta": null,
+      "forks": 5800,
+      "highlights": [],
+      "language": "Python",
+      "pushedAt": "2026-12-24T06:15:00+08:00",
+      "rank": 3,
+      "readmeExcerpt": "# atlas Data processing primitives for Python. Built for maintainable open-source projects.",
+      "repository": "acme/atlas",
+      "score": 0.70425,
+      "source": "GitHub description/README",
+      "starDelta": null,
+      "stars": 64200,
+      "summary": {
+        "cacheKey": "b697f0f39195b234f3ee0d87",
+        "en": "Data processing primitives for Python",
+        "generatedBy": "fallback",
+        "highlights": [],
+        "source": "GitHub description/README",
+        "translationAvailable": false,
+        "useCases": [],
+        "zh": "Data processing primitives for Python"
+      },
+      "topics": [
+        "data",
+        "python"
+      ],
+      "trendingScore": null,
+      "updatedAt": "2026-12-24T06:15:00+08:00",
+      "url": "https://github.com/acme/atlas",
+      "useCases": []
+    },
+    {
+      "activity": {
+        "issues": 75.0,
+        "prs": 29.0,
+        "releases": 7.0,
+        "score": 0.6636250000000001
+      },
+      "activityScore": 0.663625,
+      "capturedAt": "2026-12-26T08:15:00+08:00",
+      "dataComplete": false,
+      "description": "Observability toolkit for cloud-native apps",
+      "forkDelta": null,
+      "forks": 4300,
+      "highlights": [],
+      "language": "Go",
+      "pushedAt": "2026-12-23T05:15:00+08:00",
+      "rank": 4,
+      "readmeExcerpt": "# orbit Observability toolkit for cloud-native apps. Built for maintainable open-source projects.",
+      "repository": "acme/orbit",
+      "score": 0.663625,
+      "source": "GitHub description/README",
+      "starDelta": null,
+      "stars": 52100,
+      "summary": {
+        "cacheKey": "929d5d177ac5a8200be348c7",
+        "en": "Observability toolkit for cloud-native apps",
+        "generatedBy": "fallback",
+        "highlights": [],
+        "source": "GitHub description/README",
+        "translationAvailable": false,
+        "useCases": [],
+        "zh": "Observability toolkit for cloud-native apps"
+      },
+      "topics": [
+        "observability",
+        "cloud"
+      ],
+      "trendingScore": null,
+      "updatedAt": "2026-12-23T05:15:00+08:00",
+      "url": "https://github.com/acme/orbit",
+      "useCases": []
+    },
+    {
+      "activity": {
+        "issues": 42.0,
+        "prs": 20.0,
+        "releases": 9.0,
+        "score": 0.5790000000000001
+      },
+      "activityScore": 0.579,
+      "capturedAt": "2026-12-26T08:15:00+08:00",
+      "dataComplete": false,
+      "description": "A delightful Rust CLI toolkit",
+      "forkDelta": null,
+      "forks": 3500,
+      "highlights": [],
+      "language": "Rust",
+      "pushedAt": "2026-12-22T04:15:00+08:00",
+      "rank": 5,
+      "readmeExcerpt": "# spark A delightful Rust CLI toolkit. Built for maintainable open-source projects.",
+      "repository": "acme/spark",
+      "score": 0.579,
+      "source": "GitHub description/README",
+      "starDelta": null,
+      "stars": 43800,
+      "summary": {
+        "cacheKey": "dd62e328c2326fb243ddcf66",
+        "en": "A delightful Rust CLI toolkit",
+        "generatedBy": "fallback",
+        "highlights": [],
+        "source": "GitHub description/README",
+        "translationAvailable": false,
+        "useCases": [],
+        "zh": "A delightful Rust CLI toolkit"
+      },
+      "topics": [
+        "rust",
+        "cli"
+      ],
+      "trendingScore": null,
+      "updatedAt": "2026-12-22T04:15:00+08:00",
+      "url": "https://github.com/acme/spark",
+      "useCases": []
+    },
+    {
+      "activity": {
+        "issues": 60.0,
+        "prs": 25.0,
+        "releases": 4.0,
+        "score": 0.571875
+      },
+      "activityScore": 0.571875,
+      "capturedAt": "2026-12-26T08:15:00+08:00",
+      "dataComplete": false,
+      "description": "Composable design system components",
+      "forkDelta": null,
+      "forks": 3100,
+      "highlights": [],
+      "language": "TypeScript",
+      "pushedAt": "2026-12-21T03:15:00+08:00",
+      "rank": 6,
+      "readmeExcerpt": "# forge Composable design system components. Built for maintainable open-source projects.",
+      "repository": "acme/forge",
+      "score": 0.571875,
+      "source": "GitHub description/README",
+      "starDelta": null,
+      "stars": 37600,
+      "summary": {
+        "cacheKey": "c38e4ee4e964cc10599e5d97",
+        "en": "Composable design system components",
+        "generatedBy": "fallback",
+        "highlights": [],
+        "source": "GitHub description/README",
+        "translationAvailable": false,
+        "useCases": [],
+        "zh": "Composable design system components"
+      },
+      "topics": [
+        "design-system",
+        "ui"
+      ],
+      "trendingScore": null,
+      "updatedAt": "2026-12-21T03:15:00+08:00",
+      "url": "https://github.com/acme/forge",
+      "useCases": []
+    },
+    {
+      "activity": {
+        "issues": 30.0,
+        "prs": 12.0,
+        "releases": 3.0,
+        "score": 0.46275000000000005
+      },
+      "activityScore": 0.46275,
+      "capturedAt": "2026-12-26T08:15:00+08:00",
+      "dataComplete": false,
+      "description": "Event streaming utilities",
+      "forkDelta": null,
+      "forks": 2500,
+      "highlights": [],
+      "language": "Java",
+      "pushedAt": "2026-12-20T02:15:00+08:00",
+      "rank": 7,
+      "readmeExcerpt": "# stream Event streaming utilities. Built for maintainable open-source projects.",
+      "repository": "acme/stream",
+      "score": 0.46275,
+      "source": "GitHub description/README",
+      "starDelta": null,
+      "stars": 29100,
+      "summary": {
+        "cacheKey": "9240104dc23df62489074ddc",
+        "en": "Event streaming utilities",
+        "generatedBy": "fallback",
+        "highlights": [],
+        "source": "GitHub description/README",
+        "translationAvailable": false,
+        "useCases": [],
+        "zh": "Event streaming utilities"
+      },
+      "topics": [
+        "streaming",
+        "events"
+      ],
+      "trendingScore": null,
+      "updatedAt": "2026-12-20T02:15:00+08:00",
+      "url": "https://github.com/acme/stream",
+      "useCases": []
+    },
+    {
+      "activity": {
+        "issues": 22.0,
+        "prs": 9.0,
+        "releases": 2.0,
+        "score": 0.417625
+      },
+      "activityScore": 0.417625,
+      "capturedAt": "2026-12-26T08:15:00+08:00",
+      "dataComplete": false,
+      "description": "Lightweight metrics collector",
+      "forkDelta": null,
+      "forks": 1900,
+      "highlights": [],
+      "language": "Go",
+      "pushedAt": "2026-12-19T01:15:00+08:00",
+      "rank": 8,
+      "readmeExcerpt": "# pulse Lightweight metrics collector. Built for maintainable open-source projects.",
+      "repository": "acme/pulse",
+      "score": 0.417625,
+      "source": "GitHub description/README",
+      "starDelta": null,
+      "stars": 21400,
+      "summary": {
+        "cacheKey": "f9f4df4500b2aaeb72c75bc0",
+        "en": "Lightweight metrics collector",
+        "generatedBy": "fallback",
+        "highlights": [],
+        "source": "GitHub description/README",
+        "translationAvailable": false,
+        "useCases": [],
+        "zh": "Lightweight metrics collector"
+      },
+      "topics": [
+        "metrics",
+        "monitoring"
+      ],
+      "trendingScore": null,
+      "updatedAt": "2026-12-19T01:15:00+08:00",
+      "url": "https://github.com/acme/pulse",
+      "useCases": []
+    },
+    {
+      "activity": {
+        "issues": 18.0,
+        "prs": 7.0,
+        "releases": 1.0,
+        "score": 0.3825
+      },
+      "activityScore": 0.3825,
+      "capturedAt": "2026-12-26T08:15:00+08:00",
+      "dataComplete": false,
+      "description": "Collaborative notebook engine",
+      "forkDelta": null,
+      "forks": 1300,
+      "highlights": [],
+      "language": "JavaScript",
+      "pushedAt": "2026-12-18T00:15:00+08:00",
+      "rank": 9,
+      "readmeExcerpt": "# loom Collaborative notebook engine. Built for maintainable open-source projects.",
+      "repository": "acme/loom",
+      "score": 0.3825,
+      "source": "GitHub description/README",
+      "starDelta": null,
+      "stars": 16700,
+      "summary": {
+        "cacheKey": "07f719b8eb0cfdc93faf7dd0",
+        "en": "Collaborative notebook engine",
+        "generatedBy": "fallback",
+        "highlights": [],
+        "source": "GitHub description/README",
+        "translationAvailable": false,
+        "useCases": [],
+        "zh": "Collaborative notebook engine"
+      },
+      "topics": [
+        "notebook",
+        "collaboration"
+      ],
+      "trendingScore": null,
+      "updatedAt": "2026-12-18T00:15:00+08:00",
+      "url": "https://github.com/acme/loom",
+      "useCases": []
+    },
+    {
+      "activity": {
+        "issues": 12.0,
+        "prs": 4.0,
+        "releases": 2.0,
+        "score": 0.35637500000000005
+      },
+      "activityScore": 0.356375,
+      "capturedAt": "2026-12-26T08:15:00+08:00",
+      "dataComplete": false,
+      "description": "Markdown publishing pipeline",
+      "forkDelta": null,
+      "forks": 900,
+      "highlights": [],
+      "language": "Python",
+      "pushedAt": "2026-12-16T23:15:00+08:00",
+      "rank": 10,
+      "readmeExcerpt": "# quill Markdown publishing pipeline. Built for maintainable open-source projects.",
+      "repository": "acme/quill",
+      "score": 0.356375,
+      "source": "GitHub description/README",
+      "starDelta": null,
+      "stars": 11200,
+      "summary": {
+        "cacheKey": "96af7fc637a36f50508ef016",
+        "en": "Markdown publishing pipeline",
+        "generatedBy": "fallback",
+        "highlights": [],
+        "source": "GitHub description/README",
+        "translationAvailable": false,
+        "useCases": [],
+        "zh": "Markdown publishing pipeline"
+      },
+      "topics": [
+        "markdown",
+        "publishing"
+      ],
+      "trendingScore": null,
+      "updatedAt": "2026-12-16T23:15:00+08:00",
+      "url": "https://github.com/acme/quill",
+      "useCases": []
+    }
+  ],
+  "generatedAt": "2026-12-26T08:15:00+08:00",
+  "period": "daily",
+  "ranking": {
+    "approximate": false,
+    "primaryMetric": "push, issue, pull request and release activity",
+    "weights": {
+      "issues": 0.2,
+      "prs": 0.2,
+      "push": 0.45,
+      "releases": 0.15
+    }
+  },
+  "startDate": "2026-12-26",
+  "timezone": "Asia/Shanghai"
+}

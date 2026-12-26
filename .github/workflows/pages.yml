@@ -1,0 +1,116 @@
+name: Refresh data and deploy dashboard
+
+on:
+  # 08:15 Asia/Shanghai is 00:15 UTC. GitHub may delay scheduled jobs under load.
+  schedule:
+    - cron: '15 0 * * *'
+  workflow_dispatch:
+    inputs:
+      refresh_data:
+        description: 'Collect fresh GitHub data before building the site'
+        required: false
+        default: true
+        type: boolean
+  push:
+    branches:
+      - main
+    paths:
+      - '.github/workflows/pages.yml'
+      - 'collector/**'
+      - 'site/**'
+      - 'README.md'
+      - '.env.example'
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: github-dashboard-pages
+  cancel-in-progress: false
+
+env:
+  PYTHON_VERSION: '3.12'
+  NODE_VERSION: '22'
+  DATA_DIR: data
+  SITE_DIR: site
+
+jobs:
+  refresh-build-deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: ${{ env.PYTHON_VERSION }}
+
+      - name: Collect GitHub snapshots and reports
+        if: ${{ github.event_name != 'workflow_dispatch' || inputs.refresh_data }}
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+          LLM_BASE_URL: ${{ secrets.LLM_BASE_URL }}
+          LLM_MODEL: ${{ secrets.LLM_MODEL }}
+        run: python -m collector.cli collect --output-dir "$DATA_DIR"
+
+      - name: Keep generated data in the repository
+        if: ${{ github.ref == format('refs/heads/{0}', github.event.repository.default_branch) }}
+        env:
+          DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add "$DATA_DIR"
+          if git diff --cached --quiet; then
+            echo 'No data changes to commit.'
+            git reset
+            exit 0
+          fi
+          git commit -m 'chore(data): refresh GitHub trend snapshots'
+          git push "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" "HEAD:${DEFAULT_BRANCH}"
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: ${{ env.NODE_VERSION }}
+
+      - name: Install frontend dependencies
+        working-directory: ${{ env.SITE_DIR }}
+        run: |
+          if [ -f package-lock.json ]; then
+            npm ci
+          else
+            npm install
+          fi
+
+      - name: Copy generated data into the static site
+        run: |
+          mkdir -p "$SITE_DIR/public"
+          rm -rf "$SITE_DIR/public/data"
+          cp -R "$DATA_DIR" "$SITE_DIR/public/data"
+
+      - name: Build dashboard
+        working-directory: ${{ env.SITE_DIR }}
+        run: npm run build
+
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: ${{ env.SITE_DIR }}/dist
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
