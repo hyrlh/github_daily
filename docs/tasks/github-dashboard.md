@@ -18,6 +18,7 @@
 - Asia/Shanghai，默认每日 08:15 运行
 - GitHub Actions + GitHub Pages
 - LLM 摘要适配器可配置，失败回退原文
+- 没有中文 README 时可使用 Google Cloud Translation 生成中文速览，翻译失败不写入缓存
 - 历史数据从上线当天积累
 - Trending 为基于已采集候选集的近似榜
 
@@ -28,7 +29,8 @@
 - [x] 实现 Actions 和文档
 - [x] 联调、测试和审查
 - [x] 创建本地 Git commit
-- [ ] 发布历史扫描和中文速览增强
+- [x] 发布历史扫描和中文速览增强
+- [x] 接入可选 Google Cloud Translation 中文翻译回退
 
 ## 关键决策
 - 使用静态 JSON 作为前端数据接口
@@ -43,4 +45,6 @@
 - fixture 端到端生成 4 周期 × 5 榜单，并校验 JSON 数据契约
 - Vite preview 通过 HTTP 读取静态首页和报告 JSON
 - 17 项 Python 单测通过，覆盖历史扫描窗口和中文 README 回退
+- 21 项 Python 单测通过，覆盖 Google 翻译、中文 README 保留和缓存隔离
 - 前端 typecheck/build 通过
+- GitHub Actions run `51970855301` 成功，Pages 返回 200，线上索引生成时间为 `2026-12-26T23:50:57+08:00`
