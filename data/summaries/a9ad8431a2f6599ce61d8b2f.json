@@ -1,0 +1,11 @@
+{
+  "cacheKey": "a9ad8431a2f6599ce61d8b2f",
+  "en": "Clean-room Rust Linux kernel driver for NVIDIA GPUs (Maxwell through Blackwell) with stock 580/620 CUDA, NVML, Vulkan, and DRM/KMS compatibility",
+  "generatedBy": "fallback",
+  "highlights": [],
+  "source": "GitHub description/README",
+  "sourceLanguage": "source-text",
+  "translationAvailable": false,
+  "useCases": [],
+  "zh": "Clean-room Rust Linux kernel driver for NVIDIA GPUs (Maxwell through Blackwell) with stock 580/620 CUDA, NVML, Vulkan, and DRM/KMS compatibility"
+}

@@ -1,0 +1,11 @@
+{
+  "cacheKey": "38baf0063f4af9bb6082c3a0",
+  "en": "The open-source cloud for agents & devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more",
+  "generatedBy": "fallback",
+  "highlights": [],
+  "source": "GitHub description/README",
+  "sourceLanguage": "zh-readme",
+  "translationAvailable": true,
+  "useCases": [],
+  "zh": "<img width=\"1920\" height=\"1080\" alt=\"image\" src=\"https://github.com/user-attachments/assets/55a81268-4ecc-46cd-bdf5-73f7e8662fee\" /> <br /> <p align=\"center\"> <h1>Appwrite</h1> <b>面向智能体与开发者的开源云。Appwrite 是面向 MCP 与智能体的平台，用于构建和扩展应用。为你的智能体提供 Auth、数据库、存储、云函数、消息、实时和托管，全部集中在一处。</b> <br /> <br /> </p> [![Discord](https://img.shields.io/badge/chat-5865F2?style=flat-square&logo=discord&logoColor=white)](https://appwrite.io/di…"
+}

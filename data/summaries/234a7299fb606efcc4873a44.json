@@ -1,0 +1,11 @@
+{
+  "cacheKey": "234a7299fb606efcc4873a44",
+  "en": "Builds feature requests from a repository, tests them itself, has them reviewed independently and merges them.",
+  "generatedBy": "fallback",
+  "highlights": [],
+  "source": "GitHub description/README",
+  "sourceLanguage": "source-text",
+  "translationAvailable": false,
+  "useCases": [],
+  "zh": "Builds feature requests from a repository, tests them itself, has them reviewed independently and merges them."
+}
