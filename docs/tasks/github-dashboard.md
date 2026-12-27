@@ -33,6 +33,7 @@
 - [x] 发布历史扫描和中文速览增强
 - [x] 接入可选 Google Cloud Translation 中文翻译回退
 - [x] 配置第三方中转 LLM Secret 并验证线上中文简介
+- [x] 调整项目卡片为左侧原文、右侧中文速览
 
 ## 关键决策
 - 使用静态 JSON 作为前端数据接口
@@ -52,3 +53,4 @@
 - 前端 typecheck/build 通过
 - GitHub Actions run `51970855301` 成功，Pages 返回 200，线上索引生成时间为 `2026-12-26T23:50:57+08:00`
 - GitHub Actions run `52045232186` 成功，线上报告中的项目简介 `generatedBy` 为 `llm`
+- 左侧项目描述已固定使用 GitHub 原文，中文速览继续使用 LLM 生成内容

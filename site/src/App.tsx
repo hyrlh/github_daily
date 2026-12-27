@@ -4,6 +4,7 @@ import {
   entryChineseBrief,
   entryHighlights,
   entryLanguage,
+  entryOriginalSummary,
   entryStars,
   entrySummary,
   entryUseCases,
@@ -398,7 +399,7 @@ function ProjectCard({ entry, board, locale, rank, t, report }: { entry: Entry; 
             <span>{metric.label}</span>
           </div>
         </div>
-        <p className="project-description">{entrySummary(entry, locale)}</p>
+        <p className="project-description">{entryOriginalSummary(entry) || t.noDescription}</p>
         <div className="project-meta">
           <span className="language-chip"><i style={{ background: languageColor(entryLanguage(entry)) }} />{entryLanguage(entry)}</span>
           <span>{formatNumber(entryStars(entry))} {t.stars}</span>

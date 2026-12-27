@@ -108,6 +108,20 @@ export function entrySummary(entry: Entry, locale: 'zh' | 'en'): string {
   return candidates.map((candidate) => entryText(candidate, locale)).find(Boolean) || '暂无项目简介'
 }
 
+export function entryOriginalSummary(entry: Entry): string {
+  const description = typeof entry.description === 'string'
+    ? entry.description
+    : entryText(entry.description, 'en')
+  const candidates = [
+    description,
+    typeof entry.repository === 'object' ? entry.repository.description : undefined,
+    entry.readmeExcerpt,
+    entry.descriptionEn,
+    entryText(entry.summary, 'en'),
+  ]
+  return candidates.find((candidate): candidate is string => typeof candidate === 'string' && candidate.trim().length > 0)?.trim() || ''
+}
+
 function explicitChineseText(value: unknown): string {
   if (typeof value === 'string') return ''
   if (!value || typeof value !== 'object' || Array.isArray(value)) return ''
