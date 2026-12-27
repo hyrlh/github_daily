@@ -54,6 +54,17 @@ class SummaryTests(unittest.TestCase):
         self.assertEqual(result["generatedBy"], "fallback")
         self.assertTrue(result["llmError"])
 
+    def test_llm_failure_is_not_repeated_within_one_run(self):
+        repo_a = RepositorySnapshot(full_name="a/a", url="u", description="A project")
+        repo_b = RepositorySnapshot(full_name="a/b", url="u", description="Another project")
+        provider = OpenAICompatibleSummaryProvider("secret", fallback=FallbackSummaryProvider())
+        with patch("collector.summaries.urlopen", side_effect=OSError("temporary outage")) as request_mock:
+            first = provider.summarize(repo_a)
+            second = provider.summarize(repo_b)
+        self.assertTrue(first["llmError"])
+        self.assertTrue(second["llmError"])
+        self.assertEqual(request_mock.call_count, 1)
+
     def test_google_translate_generates_chinese_summary(self):
         class FakeResponse:
             def __enter__(self):

@@ -5,7 +5,7 @@ import hashlib
 import html
 import json
 import re
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from typing import Any, Protocol
 from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
 from urllib.request import Request, urlopen
@@ -57,6 +57,7 @@ class OpenAICompatibleSummaryProvider:
     model: str = "gpt-4o-mini"
     timeout: float = 45.0
     fallback: SummaryProvider | None = None
+    _failed_for_run: bool = field(default=False, init=False, repr=False)
 
     @property
     def cache_namespace(self) -> str:
@@ -76,6 +77,10 @@ class OpenAICompatibleSummaryProvider:
         fallback = self.fallback or FallbackSummaryProvider()
         if not self.api_key:
             return fallback.summarize(repository)
+        if self._failed_for_run:
+            fallback_result = fallback.summarize(repository)
+            fallback_result["llmError"] = True
+            return fallback_result
         source = _excerpt(repository.description or repository.readme, 6000)
         chinese_source = _excerpt(repository.readme_zh, 6000)
         prompt = (
@@ -117,6 +122,7 @@ class OpenAICompatibleSummaryProvider:
                 "translationAvailable": True,
             }
         except Exception:
+            self._failed_for_run = True
             fallback_result = fallback.summarize(repository)
             fallback_result["llmError"] = True
             return fallback_result
@@ -138,6 +144,7 @@ class GoogleTranslateSummaryProvider:
     target_language: str = "zh-CN"
     timeout: float = 30.0
     fallback: SummaryProvider | None = None
+    _failed_for_run: bool = field(default=False, init=False, repr=False)
 
     def __post_init__(self) -> None:
         self.endpoint = self.endpoint.rstrip("?")
@@ -158,6 +165,9 @@ class GoogleTranslateSummaryProvider:
         # A repository-maintained Chinese README is more authoritative than an
         # automatic translation and should remain unchanged.
         if repository.readme_zh.strip() or not self.api_key:
+            return fallback_result
+        if self._failed_for_run:
+            fallback_result["translationError"] = True
             return fallback_result
 
         source = _excerpt(repository.description or repository.readme, 1200)
@@ -195,6 +205,7 @@ class GoogleTranslateSummaryProvider:
                 "sourceLanguage": str(translation.get("detectedSourceLanguage") or "source-text"),
             }
         except Exception:
+            self._failed_for_run = True
             fallback_result["translationError"] = True
             return fallback_result
 
