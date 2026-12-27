@@ -1,0 +1,21 @@
+{
+  "cacheKey": "82d0ad2ed403dc59d4ef3b65",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "Understand-Anything turns code into an interactive knowledge graph that users can explore, search, and ask questions about. It focuses on helping people understand code rather than merely displaying impressive graphs, and works with Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more.",
+  "generatedBy": "llm",
+  "highlights": [
+    "Converts code into an interactive knowledge graph",
+    "Supports exploration, search, and questions",
+    "Prioritizes understanding over visual complexity",
+    "Works with multiple AI coding tools"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "Explore codebases visually",
+    "Search relationships within code",
+    "Ask questions about code",
+    "Use with supported AI coding assistants"
+  ],
+  "zh": "Understand-Anything 可将代码转换为可交互的知识图谱，便于探索、搜索和提问。项目强调帮助用户理解代码，而不仅是展示复杂的图表，并支持 Claude Code、Codex、Cursor、Copilot、Gemini CLI 等工具。"
+}

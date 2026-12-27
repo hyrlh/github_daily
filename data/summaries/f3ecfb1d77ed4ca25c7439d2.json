@@ -1,0 +1,27 @@
+{
+  "cacheKey": "f3ecfb1d77ed4ca25c7439d2",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "VoiceStudio is an open-source, fully local alternative to ElevenLabs. It supports voice cloning, voice design, video dubbing, dictation, transcription, and audiobook creation in 646 languages.",
+  "generatedBy": "llm",
+  "highlights": [
+    "Open source",
+    "Fully local",
+    "Voice cloning",
+    "Voice design",
+    "Video dubbing",
+    "Dictation and transcription",
+    "Audiobook creation",
+    "646 languages"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "Cloning voices",
+    "Designing voices",
+    "Dubbing videos",
+    "Dictation",
+    "Transcription",
+    "Creating audiobooks"
+  ],
+  "zh": "VoiceStudio 是一个开源、完全本地运行的 ElevenLabs 替代方案。它支持语音克隆、声音设计、视频配音、听写、转录和有声书制作，涵盖 646 种语言。"
+}

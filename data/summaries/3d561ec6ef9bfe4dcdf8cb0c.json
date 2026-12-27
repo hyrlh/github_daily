@@ -1,0 +1,19 @@
+{
+  "cacheKey": "3d561ec6ef9bfe4dcdf8cb0c",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "Rove brings coding agents such as Claude Code, Codex, and Copilot together in one place. It lets users use them side by side in the terminal.",
+  "generatedBy": "llm",
+  "highlights": [
+    "集成多个编码代理",
+    "支持 Claude Code、Codex 和 Copilot",
+    "在终端中并排使用"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "在终端中使用多个编码代理",
+    "比较或切换不同的编码代理",
+    "集中管理编码代理工作流"
+  ],
+  "zh": "Rove 将 Claude Code、Codex、Copilot 等编码代理集中到一个地方。它支持在终端中并排使用这些编码代理。"
+}

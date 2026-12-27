@@ -1,0 +1,20 @@
+{
+  "cacheKey": "e9de06c20ab4effe2fccb262",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "A collection of entry-level jobs in the US for 2027 graduates. It covers roles across technology, finance, healthcare, software, business, operations, and other fields.",
+  "generatedBy": "llm",
+  "highlights": [
+    "2027 entry-level jobs",
+    "US-based roles",
+    "Technology, finance, and healthcare",
+    "Software, business, and operations positions"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "Find US jobs for 2027 graduates",
+    "Explore entry-level roles across industries",
+    "Search software, business, and operations opportunities"
+  ],
+  "zh": "收集面向2027届毕业生的美国应届生职位，涵盖科技、金融、医疗保健等行业。职位范围包括软件、商业、运营及其他领域。"
+}

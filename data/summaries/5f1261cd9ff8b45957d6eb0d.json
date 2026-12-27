@@ -1,0 +1,22 @@
+{
+  "cacheKey": "5f1261cd9ff8b45957d6eb0d",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "Orchestrator is designed to plan, run, and supervise fleets of agents from a task through to a merged pull request. It offers desktop apps for macOS, Windows, and Linux, plus iPhone and Android apps, and supports Claude Code, Codex, and 35+ coding agents.",
+  "generatedBy": "llm",
+  "highlights": [
+    "Plans, runs, and supervises agent fleets",
+    "Supports workflows from task to merged PR",
+    "Desktop apps for macOS, Windows, and Linux",
+    "Apps for iPhone and Android",
+    "Supports Claude Code, Codex, and 35+ coding agents"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "Managing fleets of coding agents",
+    "Supervising agent-driven development workflows",
+    "Coordinating tasks through pull request merging",
+    "Monitoring agents across desktop and mobile devices"
+  ],
+  "zh": "Orchestrator 用于规划、运行和监督代理团队，支持从任务开始直到合并 PR 的流程。它提供 macOS、Windows、Linux 桌面端以及 iPhone 和 Android 应用，并支持 Claude Code、Codex 及 35 多种编码代理。"
+}

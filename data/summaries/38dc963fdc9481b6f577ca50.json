@@ -1,0 +1,24 @@
+{
+  "cacheKey": "38dc963fdc9481b6f577ca50",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "Qwen Code is an open-source AI coding agent for terminal, IDE, desktop, browser, and chat environments. It provides MCP, subagents, skills, support for multiple models including OpenAI, Anthropic, Gemini, and Qwen, plus an SDK.",
+  "generatedBy": "llm",
+  "highlights": [
+    "Open-source AI coding agent",
+    "Supports terminal, IDE, desktop, browser, and chat",
+    "MCP integration",
+    "Subagents and skills",
+    "Multi-model support",
+    "SDK included"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "AI-assisted coding in terminal environments",
+    "AI coding support in IDEs",
+    "Coding assistance through desktop, browser, or chat interfaces",
+    "Building workflows with MCP, subagents, or skills",
+    "Integrating coding-agent capabilities through the SDK"
+  ],
+  "zh": "Qwen Code 是一个开源 AI 编程代理，支持终端、IDE、桌面端、浏览器和聊天场景。它提供 MCP、子代理、技能、多模型支持（OpenAI、Anthropic、Gemini、Qwen）以及 SDK。"
+}

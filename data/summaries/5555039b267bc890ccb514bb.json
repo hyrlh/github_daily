@@ -1,0 +1,26 @@
+{
+  "cacheKey": "5555039b267bc890ccb514bb",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "OpenCode is an open-source AI coding agent with a command-line interface and a beta desktop application. It includes build, plan, and general agents for development, read-only code analysis and exploration, and complex multi-step tasks.",
+  "generatedBy": "llm",
+  "highlights": [
+    "开源 AI Coding Agent",
+    "提供 CLI",
+    "提供 Beta 桌面应用",
+    "内置 build Agent",
+    "内置只读 plan Agent",
+    "支持 general 子 Agent",
+    "支持 macOS、Windows 和 Linux"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "开发和修改代码",
+    "只读分析代码库",
+    "探索未知代码库",
+    "规划代码改动",
+    "执行复杂搜索",
+    "处理多步任务"
+  ],
+  "zh": "OpenCode 是一个开源的 AI Coding Agent，提供命令行界面，并处于 Beta 阶段提供桌面应用。它内置 build、plan 和 general Agent，分别支持开发、只读代码分析与探索，以及复杂搜索和多步任务。"
+}

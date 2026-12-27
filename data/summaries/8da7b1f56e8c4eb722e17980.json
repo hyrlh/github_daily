@@ -1,0 +1,19 @@
+{
+  "cacheKey": "8da7b1f56e8c4eb722e17980",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "CVEProject/cvelistV5 is a cache of the official CVE List. The data is stored in CVE JSON 5 format.",
+  "generatedBy": "llm",
+  "highlights": [
+    "官方 CVE 列表缓存",
+    "CVE JSON 5 格式",
+    "开源 GitHub 项目"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "获取 CVE 列表缓存",
+    "读取 CVE JSON 5 数据",
+    "处理 CVE 信息"
+  ],
+  "zh": "CVEProject/cvelistV5 是官方 CVE 列表的缓存仓库。数据采用 CVE JSON 5 格式存储。"
+}

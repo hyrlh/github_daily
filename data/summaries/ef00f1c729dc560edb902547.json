@@ -1,0 +1,29 @@
+{
+  "cacheKey": "ef00f1c729dc560edb902547",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "Archify is an open-source Agent Skill that turns ideas, documents, or codebases into interactive, editable, and validated HTML diagrams, as well as one-page answers. It works with tools such as Claude Code, Codex, and Cursor, and includes architecture diagnosis, Story videos, and PR walkthroughs.",
+  "generatedBy": "llm",
+  "highlights": [
+    "10 native diagram types",
+    "Offline Shift+E Direct Edit",
+    "Architecture diagnosis in 8 languages",
+    "8 visual presets, including 4 hand-drawn styles",
+    "Excalidraw and CLI-only PPTX export",
+    "Local Mermaid editor with deterministic SVG conversion",
+    "archify-action drift-prevention gate",
+    "Apache-2.0 licensed"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "Visualizing software architecture",
+    "Turning repository structures into dependency diagrams",
+    "Explaining pull-request changes",
+    "Creating architecture diagnosis reports",
+    "Generating interactive technical diagrams from ideas or documents",
+    "Producing one-page technical deep dives",
+    "Planning travel itineraries",
+    "Building knowledge maps"
+  ],
+  "zh": "Archify 是一个开源 Agent Skill，可将想法、文档或代码仓库转换为可交互、可编辑且可校验的 HTML 图表，也能生成结论先行的一页式解答。它支持 Claude Code、Codex、Cursor 等工具，并提供架构诊断、Story 视频和 PR 演练等功能。"
+}

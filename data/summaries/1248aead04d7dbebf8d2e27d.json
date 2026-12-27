@@ -1,0 +1,17 @@
+{
+  "cacheKey": "1248aead04d7dbebf8d2e27d",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "This is the Solus package monorepo and issue tracker. It centralizes Solus packages and related issues.",
+  "generatedBy": "llm",
+  "highlights": [
+    "Solus package monorepo",
+    "Issue tracking"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "管理 Solus 软件包",
+    "跟踪相关问题"
+  ],
+  "zh": "这是 Solus 的软件包单体仓库和问题跟踪器。该项目用于集中管理 Solus 的软件包及相关问题。"
+}

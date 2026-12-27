@@ -1,0 +1,19 @@
+{
+  "cacheKey": "7938bc4fa2cfad8ca12b0a78",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "sleepytoken is an open-source GitHub project designed to use your leftover AI tokens while you sleep. It turns ideas from your notes into projects.",
+  "generatedBy": "llm",
+  "highlights": [
+    "利用睡眠期间的剩余 AI tokens",
+    "将笔记中的想法转化为项目",
+    "开源 GitHub 项目"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "自动处理笔记中的项目想法",
+    "在非工作时间利用剩余 AI tokens",
+    "将想法推进为项目"
+  ],
+  "zh": "sleepytoken 是一个开源 GitHub 项目，旨在利用你睡眠期间剩余的 AI tokens。它会将笔记中的想法转化为项目。"
+}

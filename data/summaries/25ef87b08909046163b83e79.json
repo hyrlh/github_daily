@@ -1,0 +1,32 @@
+{
+  "cacheKey": "25ef87b08909046163b83e79",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "Alima Travel is an operations app for a family travel agency in Wonogiri and Solo, Indonesia, managing flight, train, ferry, hotel, and airport-transfer orders received through WhatsApp. It provides guest and order management, payment and profit tracking, reminders, PDF/Excel documents, refunds, and nightly backups, using React, Cloudflare Workers, Supabase, and PostgreSQL.",
+  "generatedBy": "llm",
+  "highlights": [
+    "Four-menu, mobile-friendly interface with adjustable text size",
+    "Guest, contact, appointment, and duplicate-data management",
+    "Booking, ticket, hotel, invoice, and receipt tracking",
+    "Payment, refund, cancellation, and profit reporting",
+    "Issue-date, departure, check-in, and payment reminders",
+    "PDF and Excel report generation",
+    "Immutable change history with reversible transactions",
+    "Role-based access checks on every request",
+    "Nightly backups with restore verification",
+    "Progressive Web App with browser push notifications"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "Record and manage travel orders received through WhatsApp",
+    "Track booking deadlines, ticket details, departures, and check-ins",
+    "Collect deposits, monitor unpaid balances, and issue invoices",
+    "Send quotations, invoices, and receipts as PDFs through WhatsApp",
+    "Calculate profit by date range, service type, or order",
+    "Process refunds, hotel cancellation fees, and ticket schedule changes",
+    "Store hotel invoices and e-tickets for each service",
+    "Convert photographed documents into cleaned PDFs or editable Word files",
+    "Receive daily reminders and morning summaries on a phone"
+  ],
+  "zh": "Alima Travel 是为印度尼西亚 Wonogiri 和 Solo 的家庭旅行社开发的业务应用，用于记录通过 WhatsApp 接收的机票、火车、船票、酒店和机场接送订单。它支持客户与订单管理、付款与利润报告、提醒、PDF/Excel 文档、退款及数据备份，并采用 React、Cloudflare Workers、Supabase 和 PostgreSQL 构建。"
+}

@@ -1,0 +1,16 @@
+{
+  "cacheKey": "df60fa0b047b8f19a93ea32c",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "paperclipai/paperclip is an open-source app for managing agents at work. The provided README does not include further feature details.",
+  "generatedBy": "llm",
+  "highlights": [
+    "开源应用",
+    "用于管理工作中的代理"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "在工作场景中管理代理"
+  ],
+  "zh": "paperclipai/paperclip 是一个用于在工作中管理代理的开源应用。提供的 README 未包含更多功能细节。"
+}

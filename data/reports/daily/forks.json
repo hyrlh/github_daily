@@ -1,7 +1,7 @@
 {
   "board": "forks",
   "coverage": {
-    "candidateCount": 455,
+    "candidateCount": 457,
     "dataLimitations": "Period deltas are unavailable until a prior snapshot exists.",
     "historyAvailable": true,
     "limitations": "Candidate set is bounded by configured searches and GitHub Search result limits.",
@@ -73,7 +73,7 @@
         "updated"
       ]
     },
-    "rankedCount": 455,
+    "rankedCount": 457,
     "sorts": [
       "stars",
       "forks",
@@ -93,7 +93,7 @@
         "score": 0.0
       },
       "activityScore": null,
-      "capturedAt": "2026-12-27T10:35:56+08:00",
+      "capturedAt": "2026-12-27T11:13:25+08:00",
       "dataComplete": true,
       "description": "The Leek group guide to data sharing ",
       "forkDelta": 0,
@@ -146,11 +146,11 @@
         "score": 0.05600000000000001
       },
       "activityScore": null,
-      "capturedAt": "2026-12-27T10:35:56+08:00",
+      "capturedAt": "2026-12-27T11:13:25+08:00",
       "dataComplete": true,
       "description": "This repo is for demonstration purposes only.",
-      "forkDelta": 12,
-      "forks": 162641,
+      "forkDelta": 11,
+      "forks": 162640,
       "highlights": [
         "仅用于演示",
         "README 信息有限"
@@ -160,7 +160,7 @@
       "rank": 2,
       "readmeExcerpt": "### Well hello there! This repository is meant to provide an example for *forking* a repository on GitHub. Creating a *fork* is producing a personal copy of someone else's project. Forks act as a sort of bridge between the original repository and your personal copy. You can submit *Pull Requests* to help make other people's projects better by offering your changes up to the original project. Forking is at the core of social coding at GitHub. After forking this repository, you can make some chan…",
       "repository": "octocat/Spoon-Knife",
-      "score": 162641.0,
+      "score": 162640.0,
       "source": "GitHub description/README",
       "starDelta": 2,
       "stars": 14389,
@@ -182,7 +182,7 @@
       },
       "topics": [],
       "trendingScore": null,
-      "updatedAt": "2026-12-27T01:03:42Z",
+      "updatedAt": "2026-12-27T02:47:00Z",
       "url": "https://github.com/octocat/Spoon-Knife",
       "useCases": [
         "项目演示"
@@ -197,7 +197,7 @@
         "score": 0.010000000000000002
       },
       "activityScore": null,
-      "capturedAt": "2026-12-27T10:35:56+08:00",
+      "capturedAt": "2026-12-27T11:13:25+08:00",
       "dataComplete": true,
       "description": "Repository for Programming Assignment 2 for R Programming on Coursera",
       "forkDelta": 0,
@@ -243,32 +243,32 @@
     },
     {
       "activity": {
-        "issues": 27.0,
-        "prs": 38.0,
-        "pushes": 12.0,
+        "issues": 23.0,
+        "prs": 36.0,
+        "pushes": 9.0,
         "releases": 0.0,
-        "score": 0.5799991319444444
+        "score": 0.568
       },
       "activityScore": null,
-      "capturedAt": "2026-12-27T10:35:56+08:00",
+      "capturedAt": "2026-12-27T11:13:25+08:00",
       "dataComplete": true,
       "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
-      "forkDelta": 36,
-      "forks": 121547,
+      "forkDelta": 40,
+      "forks": 121551,
       "highlights": [
         "支持从应用行为到原生二进制文件的逆向分析",
         "强调重新构想分析对象",
         "提供 Discord 社区"
       ],
       "language": "TypeScript",
-      "pushedAt": "2026-12-27T02:35:51Z",
+      "pushedAt": "2026-12-27T03:13:26Z",
       "rank": 4,
       "readmeExcerpt": "<div align=\"center\"> <img src=\"docs/assets/rea-logo.png\" alt=\"REA: Reverse Engineer Anything logo\" width=\"200\"> # REA: Reverse Engineer Anything **See a feature you like. Understand how it works, down to the binary level.** Ask your coding agent about an app, a game or a website. REA lets it look inside,<br /> explain how a feature works, show the evidence, and build a version for your project. [![GitHub stars](https://img.shields.io/github/stars/morluto/rea?style=flat-square&logo=github)](http…",
       "repository": "morluto/rea",
-      "score": 121547.0,
+      "score": 121551.0,
       "source": "GitHub description/README",
-      "starDelta": 361,
-      "stars": 511793,
+      "starDelta": 383,
+      "stars": 511815,
       "summary": {
         "cacheKey": "4b6f71b8bb73fb9cc514297d",
         "cacheNamespace": "llm:gpt-6.3-astra",
@@ -311,7 +311,7 @@
         "typescript"
       ],
       "trendingScore": null,
-      "updatedAt": "2026-12-27T02:35:41Z",
+      "updatedAt": "2026-12-27T03:13:27Z",
       "url": "https://github.com/morluto/rea",
       "useCases": [
         "逆向分析应用行为",
@@ -321,14 +321,14 @@
     },
     {
       "activity": {
-        "issues": 24.0,
-        "prs": 43.0,
-        "pushes": 10.0,
+        "issues": 23.0,
+        "prs": 42.0,
+        "pushes": 12.0,
         "releases": 0.0,
-        "score": 0.5835670138888889
+        "score": 0.5796878472222222
       },
       "activityScore": null,
-      "capturedAt": "2026-12-27T10:35:56+08:00",
+      "capturedAt": "2026-12-27T11:13:25+08:00",
       "dataComplete": true,
       "description": "🚀✨ Help beginners to contribute to open source projects",
       "forkDelta": 22,
@@ -339,7 +339,7 @@
         "开源项目"
       ],
       "language": null,
-      "pushedAt": "2026-12-27T01:54:22Z",
+      "pushedAt": "2026-12-27T02:43:27Z",
       "rank": 5,
       "readmeExcerpt": "[![Open Source Love](https://firstcontributions.github.io/open-source-badges/badges/open-source-v1/open-source.svg)](https://github.com/firstcontributions/open-source-badges) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://opensource.org/licenses/MIT) [![Open Source Helpers](https://www.codetriage.com/roshanjossey/first-contributions/badges/users.svg)](https://www.codetriage.com/roshanjossey/first-contributions) #### _Read this in [other languages](docs/translation…",
       "repository": "firstcontributions/first-contributions",
@@ -389,14 +389,14 @@
     },
     {
       "activity": {
-        "issues": 1.0,
-        "prs": 45.0,
+        "issues": 0.0,
+        "prs": 43.0,
         "pushes": 13.0,
-        "releases": 10.0,
-        "score": 0.616721875
+        "releases": 11.0,
+        "score": 0.6184701388888889
       },
       "activityScore": null,
-      "capturedAt": "2026-12-27T10:35:56+08:00",
+      "capturedAt": "2026-12-27T11:13:25+08:00",
       "dataComplete": true,
       "description": "An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex — developed and maintained with no human intervention.",
       "forkDelta": 0,
@@ -410,14 +410,14 @@
         "ACP/Zed daemon and JSON-RPC support are not yet released"
       ],
       "language": "Rust",
-      "pushedAt": "2026-12-27T02:09:14Z",
+      "pushedAt": "2026-12-27T03:10:33Z",
       "rank": 6,
       "readmeExcerpt": "# Claw Code <p align=\"center\"> <a href=\"https://github.com/code-yeongyu/lazycodex\"> <img src=\"https://img.shields.io/badge/LazyCodex-codex%20for%20no--brainers-111111?style=for-the-badge&logo=github&logoColor=white\" alt=\"LazyCodex banner\" /> </a> <a href=\"https://github.com/Yeachan-Heo/gajae-code\"> <img src=\"https://img.shields.io/badge/Gajae--Code-red--claw%20agent%20harness-B22222?style=for-the-badge&logo=github&logoColor=white\" alt=\"Gajae-Code banner\" /> </a> </p> <p align=\"center\"> <a href=…",
       "repository": "ultraworkers/claw-code",
       "score": 106396.0,
       "source": "GitHub description/README",
       "starDelta": 0,
-      "stars": 194054,
+      "stars": 194053,
       "summary": {
         "cacheKey": "7d1797636d2ffc10e857ed8d",
         "cacheNamespace": "llm:gpt-6.3-astra",
@@ -445,7 +445,7 @@
       },
       "topics": [],
       "trendingScore": null,
-      "updatedAt": "2026-12-27T02:33:50Z",
+      "updatedAt": "2026-12-27T03:05:43Z",
       "url": "https://github.com/ultraworkers/claw-code",
       "useCases": [
         "Build and inspect the Rust implementation from source",
@@ -465,11 +465,11 @@
         "score": 0.0
       },
       "activityScore": null,
-      "capturedAt": "2026-12-27T10:35:56+08:00",
+      "capturedAt": "2026-12-27T11:13:25+08:00",
       "dataComplete": true,
       "description": "",
       "forkDelta": 0,
-      "forks": 94885,
+      "forks": 94884,
       "highlights": [
         "A series of CSS-related practice tasks",
         "Each exercise includes a README and self-check list",
@@ -484,7 +484,7 @@
       "rank": 7,
       "readmeExcerpt": "# CSS Exercises These exercises consist of a series of CSS-related tasks intended to complement the HTML and CSS content on The Odin Project (TOP). They should only be completed when instructed during the course of the curriculum. When doing these exercises, please use all documentation and resources you need to accomplish them. You are _not_ intended to have any of this stuff memorized at this point. Check the docs, use Google, and do what you need to do (besides checking the solutions) to get…",
       "repository": "TheOdinProject/css-exercises",
-      "score": 94885.0,
+      "score": 94884.0,
       "source": "GitHub description/README",
       "starDelta": 0,
       "stars": 2757,
@@ -534,7 +534,7 @@
         "score": 0.004
       },
       "activityScore": null,
-      "capturedAt": "2026-12-27T10:35:56+08:00",
+      "capturedAt": "2026-12-27T11:13:25+08:00",
       "dataComplete": true,
       "description": "Course Files for Complete Python 3 Bootcamp Course on Udemy",
       "forkDelta": 0,
@@ -591,7 +591,7 @@
         "score": 0.002
       },
       "activityScore": null,
-      "capturedAt": "2026-12-27T10:35:56+08:00",
+      "capturedAt": "2026-12-27T11:13:25+08:00",
       "dataComplete": true,
       "description": "SmartThings open-source DeviceType Handlers and SmartApps code",
       "forkDelta": 0,
@@ -657,7 +657,7 @@
         "score": 0.002
       },
       "activityScore": null,
-      "capturedAt": "2026-12-27T10:35:56+08:00",
+      "capturedAt": "2026-12-27T11:13:25+08:00",
       "dataComplete": true,
       "description": "A complete computer science study plan to become a software engineer.",
       "forkDelta": 3,
@@ -674,8 +674,8 @@
       "repository": "jwasham/coding-interview-university",
       "score": 85227.0,
       "source": "GitHub description/README",
-      "starDelta": 17,
-      "stars": 366180,
+      "starDelta": 18,
+      "stars": 366181,
       "summary": {
         "cacheKey": "2934ad5e34ef0f1a8a743d97",
         "cacheNamespace": "llm:gpt-6.3-astra",
@@ -710,7 +710,7 @@
         "study-plan"
       ],
       "trendingScore": null,
-      "updatedAt": "2026-12-27T02:16:55Z",
+      "updatedAt": "2026-12-27T02:45:52Z",
       "url": "https://github.com/jwasham/coding-interview-university",
       "useCases": [
         "规划计算机科学学习路径",
@@ -719,7 +719,7 @@
       ]
     }
   ],
-  "generatedAt": "2026-12-27T10:35:56+08:00",
+  "generatedAt": "2026-12-27T11:13:25+08:00",
   "period": "daily",
   "ranking": {
     "approximate": false,

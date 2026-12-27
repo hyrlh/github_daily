@@ -1,7 +1,7 @@
 {
   "board": "activity",
   "coverage": {
-    "candidateCount": 455,
+    "candidateCount": 457,
     "dataLimitations": "Period deltas are unavailable until a prior snapshot exists.",
     "historyAvailable": true,
     "limitations": "Candidate set is bounded by configured searches and GitHub Search result limits.",
@@ -73,7 +73,7 @@
         "updated"
       ]
     },
-    "rankedCount": 455,
+    "rankedCount": 457,
     "sorts": [
       "stars",
       "forks",
@@ -86,597 +86,18 @@
   "entries": [
     {
       "activity": {
-        "issues": 97.0,
-        "prs": 0.0,
-        "pushes": 0.0,
-        "releases": 2.0,
-        "score": 0.659
-      },
-      "activityScore": 0.659,
-      "capturedAt": "2026-12-27T10:35:56+08:00",
-      "dataComplete": false,
-      "description": "Native Zstandard (RFC 8878) compression and decompression in pure Crystal",
-      "forkDelta": null,
-      "forks": 1,
-      "highlights": [
-        "纯 Crystal 实现",
-        "支持 Zstandard 压缩",
-        "支持 Zstandard 解压缩",
-        "遵循 RFC 8878"
-      ],
-      "language": "Crystal",
-      "pushedAt": "2026-12-27T02:43:37Z",
-      "rank": 1,
-      "readmeExcerpt": "# zstd.cr Native Zstandard (RFC 8878) compression and decompression in pure Crystal. The implementation is written from the public format specification and has no C bindings or runtime dependency on libzstd. ## Highlights - Pure Crystal encoder and decoder for standard Zstandard frames. - Frame parsing and `frame_info` inspection, including skippable frames. - Raw, RLE, and compressed blocks. - Decoder supports raw, RLE, and Huffman-compressed literals, FSE sequence decoding (predefined, RLE, F…",
-      "repository": "weirdbricks/zstd.cr",
-      "score": 0.659,
-      "source": "GitHub description/README",
-      "starDelta": null,
-      "stars": 0,
-      "summary": {
-        "cacheKey": "8949ef4053141ed3e75be496",
-        "cacheNamespace": "llm:gpt-6.3-astra",
-        "en": "weirdbricks/zstd.cr is a pure Crystal implementation of native Zstandard compression and decompression. It follows RFC 8878.",
-        "generatedBy": "llm",
-        "highlights": [
-          "纯 Crystal 实现",
-          "支持 Zstandard 压缩",
-          "支持 Zstandard 解压缩",
-          "遵循 RFC 8878"
-        ],
-        "source": "GitHub description/README",
-        "translationAvailable": true,
-        "useCases": [
-          "在 Crystal 项目中压缩数据",
-          "在 Crystal 项目中解压缩 Zstandard 数据",
-          "处理符合 RFC 8878 的 Zstandard 数据"
-        ],
-        "zh": "weirdbricks/zstd.cr 是一个使用纯 Crystal 实现的原生 Zstandard 压缩与解压缩项目。它遵循 RFC 8878。"
-      },
-      "topics": [],
-      "trendingScore": null,
-      "updatedAt": "2026-12-27T02:16:22Z",
-      "url": "https://github.com/weirdbricks/zstd.cr",
-      "useCases": [
-        "在 Crystal 项目中压缩数据",
-        "在 Crystal 项目中解压缩 Zstandard 数据",
-        "处理符合 RFC 8878 的 Zstandard 数据"
-      ]
-    },
-    {
-      "activity": {
-        "issues": 0.0,
-        "prs": 43.0,
-        "pushes": 18.0,
-        "releases": 16.0,
-        "score": 0.656
-      },
-      "activityScore": 0.656,
-      "capturedAt": "2026-12-27T10:35:56+08:00",
-      "dataComplete": false,
-      "description": "Search 2.3M ML and AI papers (arXiv, OpenReview), benchmark leaderboards, linked GitHub code and Hugging Face datasets/models, research directions, authors, and conference schedules.",
-      "forkDelta": null,
-      "forks": 8,
-      "highlights": [
-        "Searches 2.3M+ ML and AI papers",
-        "Includes arXiv and OpenReview content",
-        "Provides benchmark leaderboards",
-        "Links GitHub code and Hugging Face resources",
-        "Covers research directions, authors, and conferences"
-      ],
-      "language": "Python",
-      "pushedAt": "2026-12-27T02:46:08Z",
-      "rank": 2,
-      "readmeExcerpt": "<!-- mcp-name: io.github.tiptreesystems/lacuna-research-mcp --> <p align=\"center\"> <img src=\"https://raw.githubusercontent.com/tiptreesystems/lacuna-research-mcp/main/assets/banner.svg\" alt=\"Lacuna Research MCP: 2.3M ML papers, benchmark leaderboards, code, datasets, and research directions\" width=\"100%\" /> </p> <p align=\"center\"> <a href=\"https://pypi.org/project/lacuna-research-mcp/\"><img src=\"https://img.shields.io/pypi/v/lacuna-research-mcp?color=0f766e&amp;label=PyPI\" alt=\"PyPI version\" />…",
-      "repository": "tiptreesystems/lacuna-research-mcp",
-      "score": 0.656,
-      "source": "GitHub description/README",
-      "starDelta": null,
-      "stars": 110,
-      "summary": {
-        "cacheKey": "853067fb6928baf005e01804",
-        "cacheNamespace": "llm:gpt-6.3-astra",
-        "en": "This project searches more than 2.3 million machine learning and AI papers from arXiv and OpenReview. It also covers benchmark leaderboards, linked GitHub code and Hugging Face datasets/models, research directions, authors, and conference schedules.",
-        "generatedBy": "llm",
-        "highlights": [
-          "Searches 2.3M+ ML and AI papers",
-          "Includes arXiv and OpenReview content",
-          "Provides benchmark leaderboards",
-          "Links GitHub code and Hugging Face resources",
-          "Covers research directions, authors, and conferences"
-        ],
-        "source": "GitHub description/README",
-        "translationAvailable": true,
-        "useCases": [
-          "Finding relevant ML and AI papers",
-          "Comparing benchmark results",
-          "Locating associated code and datasets/models",
-          "Exploring research directions and authors",
-          "Checking conference schedules"
-        ],
-        "zh": "该项目用于搜索超过230万篇机器学习与人工智能论文，涵盖 arXiv 和 OpenReview。它还提供基准排行榜、关联的 GitHub 代码与 Hugging Face 数据集/模型、研究方向、作者及会议日程信息。"
-      },
-      "topics": [
-        "agent-skills",
-        "ai-agents",
-        "arxiv",
-        "benchmarks",
-        "claude-code",
-        "cursor",
-        "deep-learning",
-        "huggingface",
-        "knowledge-graph",
-        "leaderboards",
-        "literature-search",
-        "machine-learning",
-        "mcp",
-        "mcp-server",
-        "model-context-protocol",
-        "openreview",
-        "python",
-        "research"
-      ],
-      "trendingScore": null,
-      "updatedAt": "2026-12-26T12:39:20Z",
-      "url": "https://github.com/tiptreesystems/lacuna-research-mcp",
-      "useCases": [
-        "Finding relevant ML and AI papers",
-        "Comparing benchmark results",
-        "Locating associated code and datasets/models",
-        "Exploring research directions and authors",
-        "Checking conference schedules"
-      ]
-    },
-    {
-      "activity": {
-        "issues": 45.0,
-        "prs": 54.0,
+        "issues": 46.0,
+        "prs": 53.0,
         "pushes": 0.0,
         "releases": 0.0,
         "score": 0.648
       },
       "activityScore": 0.648,
-      "capturedAt": "2026-12-27T10:35:56+08:00",
-      "dataComplete": false,
-      "description": "⌥ Terminal with the workspace wired in. Built by Stencil Labs.",
-      "forkDelta": null,
-      "forks": 374,
-      "highlights": [
-        "Terminal with workspace integration",
-        "Built by Stencil Labs"
-      ],
-      "language": "Rust",
-      "pushedAt": "2026-12-27T02:41:26Z",
-      "rank": 3,
-      "readmeExcerpt": "<p align=\"center\"> <img src=\"https://stencil.so/og/tern.jpg\" alt=\"Tern: a neoterminal for the Electron-weary. A Tern window shows omp drawing a Mermaid diagram, a diff, typeset math and a web page.\"> </p> <p align=\"center\"> <strong>A Rust native workspace that will go anywhere you do.</strong> <strong><a href=\"https://stencil.so/tern\">stencil.so/tern</a></strong> </p> <p align=\"center\"> <a href=\"https://build.stencil.so/tern\"><img src=\"https://img.shields.io/badge/download-build.stencil.so-34E4…",
-      "repository": "stencil-hq/tern",
-      "score": 0.648,
-      "source": "GitHub description/README",
-      "starDelta": null,
-      "stars": 3364,
-      "summary": {
-        "cacheKey": "72a22568ea7b18adc31a1463",
-        "cacheNamespace": "llm:gpt-6.3-astra",
-        "en": "Tern is a terminal with the workspace wired in. It is built by Stencil Labs.",
-        "generatedBy": "llm",
-        "highlights": [
-          "Terminal with workspace integration",
-          "Built by Stencil Labs"
-        ],
-        "source": "GitHub description/README",
-        "translationAvailable": true,
-        "useCases": [
-          "Working with a workspace through an integrated terminal"
-        ],
-        "zh": "Tern 是一款与工作区集成的终端工具。该项目由 Stencil Labs 构建。"
-      },
-      "topics": [
-        "ai-agents",
-        "cross-platform",
-        "developer-tools",
-        "gpu-rendering",
-        "remote-terminal",
-        "rust",
-        "terminal",
-        "terminal-emulator",
-        "terminal-multiplexer"
-      ],
-      "trendingScore": null,
-      "updatedAt": "2026-12-27T02:30:34Z",
-      "url": "https://github.com/stencil-hq/tern",
-      "useCases": [
-        "Working with a workspace through an integrated terminal"
-      ]
-    },
-    {
-      "activity": {
-        "issues": 76.0,
-        "prs": 20.0,
-        "pushes": 3.0,
-        "releases": 0.0,
-        "score": 0.6420000000000001
-      },
-      "activityScore": 0.642,
-      "capturedAt": "2026-12-27T10:35:56+08:00",
-      "dataComplete": false,
-      "description": "",
-      "forkDelta": null,
-      "forks": 0,
-      "highlights": [
-        "Isometric pixel-art virtual office TUI",
-        "Diorama, text-cell, and painted HD renderers",
-        "Configurable agents and pipeline stages",
-        "Built-in looping team demo",
-        "Event replay support",
-        "Homebrew and Cargo installation",
-        "CI checks for formatting, linting, tests, security, and dependencies"
-      ],
-      "language": "Rust",
-      "pushedAt": "2026-12-27T02:46:11Z",
-      "rank": 4,
-      "readmeExcerpt": "# Hakoniwa Isometric pixel-art virtual office TUI for AI coding agents. By default it draws a detailed pixel-art room (the `Diorama` mode) with the best image protocol your terminal has; `[p]` switches to the native text-cell renderer or the painted HD art. New here? The [cookbook](docs/cookbook.md) walks through setting up agents and running Hakoniwa, one short recipe at a time. ## Install With Homebrew (macOS on Apple Silicon, Linux on ARM or Intel/AMD): ```bash brew install planktonsoft/tap/…",
-      "repository": "planktonsoft/hakoniwa",
-      "score": 0.642,
-      "source": "GitHub description/README",
-      "starDelta": null,
-      "stars": 0,
-      "summary": {
-        "cacheKey": "04659bd1f73631bf1b7f26e2",
-        "cacheNamespace": "llm:gpt-6.3-astra",
-        "en": "Hakoniwa is an open-source isometric pixel-art virtual office TUI for AI coding agents, with Diorama, native text-cell, and painted HD rendering modes. It supports configuration of studios, pipeline stages, and agents through hakoniwa.toml, along with a safe demo mode, event replay, and ready-to-copy local configurations.",
-        "generatedBy": "llm",
-        "highlights": [
-          "Isometric pixel-art virtual office TUI",
-          "Diorama, text-cell, and painted HD renderers",
-          "Configurable agents and pipeline stages",
-          "Built-in looping team demo",
-          "Event replay support",
-          "Homebrew and Cargo installation",
-          "CI checks for formatting, linting, tests, security, and dependencies"
-        ],
-        "source": "GitHub description/README",
-        "translationAvailable": true,
-        "useCases": [
-          "Visualize AI coding-agent activity",
-          "Run a simulated multi-agent development workflow",
-          "Configure local single-agent or team setups",
-          "Replay existing agent events",
-          "Preview the interface safely with demo mode",
-          "Monitor pipeline stages and approval decisions"
-        ],
-        "zh": "Hakoniwa 是一个面向 AI 编程代理的开源等距像素艺术虚拟办公室 TUI，默认使用 Diorama 模式，并可切换到原生文本单元格或绘制的高清艺术渲染器。它支持通过 hakoniwa.toml 配置工作室、流水线和任意数量的代理，也提供演示模式、事件回放及可复制的本地配置示例。"
-      },
-      "topics": [],
-      "trendingScore": null,
-      "updatedAt": "2026-12-13T15:54:41Z",
-      "url": "https://github.com/planktonsoft/hakoniwa",
-      "useCases": [
-        "Visualize AI coding-agent activity",
-        "Run a simulated multi-agent development workflow",
-        "Configure local single-agent or team setups",
-        "Replay existing agent events",
-        "Preview the interface safely with demo mode",
-        "Monitor pipeline stages and approval decisions"
-      ]
-    },
-    {
-      "activity": {
-        "issues": 46.0,
-        "prs": 45.0,
-        "pushes": 3.0,
-        "releases": 1.0,
-        "score": 0.6395
-      },
-      "activityScore": 0.6395,
-      "capturedAt": "2026-12-27T10:35:56+08:00",
-      "dataComplete": false,
-      "description": "Custom component for retrieving weather information from the Bureau of Meteorology.",
-      "forkDelta": null,
-      "forks": 65,
-      "highlights": [
-        "Custom component",
-        "Retrieves weather information",
-        "Uses the Bureau of Meteorology"
-      ],
-      "language": "Python",
-      "pushedAt": "2026-12-27T02:39:40Z",
-      "rank": 5,
-      "readmeExcerpt": "# Bureau of Meteorology Custom Component [![hacs_badge](https://img.shields.io/badge/HACS-Default-orange.svg?style=for-the-badge)](https://github.com/hacs/integration) ![GitHub Release](https://img.shields.io/github/v/release/bremor/bureau_of_meteorology?style=for-the-badge) ![GitHub License](https://img.shields.io/github/license/bremor/bureau_of_meteorology?style=for-the-badge) ![Maintenance](https://img.shields.io/maintenance/yes/2026?style=for-the-badge) This Home Assistant custom component…",
-      "repository": "bremor/bureau_of_meteorology",
-      "score": 0.6395,
-      "source": "GitHub description/README",
-      "starDelta": null,
-      "stars": 330,
-      "summary": {
-        "cacheKey": "0f82d0ab0dd24336b68392f5",
-        "cacheNamespace": "llm:gpt-6.3-astra",
-        "en": "This is a custom component for retrieving weather information from the Bureau of Meteorology. The README provides no further feature details.",
-        "generatedBy": "llm",
-        "highlights": [
-          "Custom component",
-          "Retrieves weather information",
-          "Uses the Bureau of Meteorology"
-        ],
-        "source": "GitHub description/README",
-        "translationAvailable": true,
-        "useCases": [
-          "Access Bureau of Meteorology weather information"
-        ],
-        "zh": "这是一个用于从澳大利亚气象局获取天气信息的自定义组件。README 未提供更多功能细节。"
-      },
-      "topics": [
-        "bom",
-        "bureau",
-        "forecast",
-        "hacs",
-        "meteorology",
-        "observations",
-        "weather",
-        "weather-information"
-      ],
-      "trendingScore": null,
-      "updatedAt": "2026-12-24T09:40:59Z",
-      "url": "https://github.com/bremor/bureau_of_meteorology",
-      "useCases": [
-        "Access Bureau of Meteorology weather information"
-      ]
-    },
-    {
-      "activity": {
-        "issues": 52.0,
-        "prs": 41.0,
-        "pushes": 2.0,
-        "releases": 0.0,
-        "score": 0.636
-      },
-      "activityScore": 0.636,
-      "capturedAt": "2026-12-27T10:35:56+08:00",
-      "dataComplete": false,
-      "description": "微信开发 Java SDK ，支持包括微信支付，开放平台，小程序，企业微信，视频号，公众号等的后端开发",
-      "forkDelta": null,
-      "forks": 9035,
-      "highlights": [
-        "Java SDK",
-        "WeChat Pay support",
-        "Open Platform support",
-        "Mini Program support",
-        "Enterprise WeChat support",
-        "Channels support",
-        "Official Account support"
-      ],
-      "language": "Java",
-      "pushedAt": "2026-12-27T02:37:53Z",
-      "rank": 6,
-      "readmeExcerpt": "<div align=\"center\"> # WxJava - 微信开发 Java SDK 微信服务端 `Java` 开发工具包，覆盖微信支付、公众号、小程序、企业微信、开放平台、视频号、微信小店等全场景。 [![Github](https://img.shields.io/github/stars/binarywang/WxJava?logo=github&style=flat&label=Stars)](https://github.com/binarywang/WxJava) [![Gitee](https://gitee.com/binary/weixin-java-tools/badge/star.svg?theme=blue)](https://gitee.com/binary/weixin-java-tools) [![GitCode](https://gitcode.com/binary/WxJava/star/badge.svg)](https://gitcode.com/binary/WxJava) [![GitHub release](https://img.s…",
-      "repository": "binarywang/WxJava",
-      "score": 0.636,
-      "source": "GitHub description/README",
-      "starDelta": null,
-      "stars": 33249,
-      "summary": {
-        "cacheKey": "4762997a9cee1e04ff62eb5e",
-        "cacheNamespace": "llm:gpt-6.3-astra",
-        "en": "WxJava is a Java SDK for backend development in the WeChat ecosystem. It supports WeChat Pay, the Open Platform, Mini Programs, Enterprise WeChat, Channels, and Official Accounts.",
-        "generatedBy": "llm",
-        "highlights": [
-          "Java SDK",
-          "WeChat Pay support",
-          "Open Platform support",
-          "Mini Program support",
-          "Enterprise WeChat support",
-          "Channels support",
-          "Official Account support"
-        ],
-        "source": "GitHub description/README",
-        "translationAvailable": true,
-        "useCases": [
-          "WeChat backend development",
-          "WeChat payment integration",
-          "Mini Program backend development",
-          "Enterprise WeChat backend development",
-          "Official Account backend development"
-        ],
-        "zh": "WxJava 是一个用于微信生态后端开发的 Java SDK。它支持微信支付、开放平台、小程序、企业微信、视频号和公众号等场景。"
-      },
-      "topics": [
-        "cp",
-        "hacktoberfest",
-        "java",
-        "miniapp",
-        "miniprogram",
-        "mp",
-        "open",
-        "sdk",
-        "weapp",
-        "wechat",
-        "wechat-sdk",
-        "weixin",
-        "weixin-sdk",
-        "wxjava",
-        "wxpay"
-      ],
-      "trendingScore": null,
-      "updatedAt": "2026-12-26T23:41:20Z",
-      "url": "https://github.com/binarywang/WxJava",
-      "useCases": [
-        "WeChat backend development",
-        "WeChat payment integration",
-        "Mini Program backend development",
-        "Enterprise WeChat backend development",
-        "Official Account backend development"
-      ]
-    },
-    {
-      "activity": {
-        "issues": 26.0,
-        "prs": 65.0,
-        "pushes": 2.0,
-        "releases": 0.0,
-        "score": 0.632
-      },
-      "activityScore": 0.632,
-      "capturedAt": "2026-12-27T10:35:56+08:00",
-      "dataComplete": false,
-      "description": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
-      "forkDelta": null,
-      "forks": 802,
-      "highlights": [
-        "Open-source",
-        "End-to-end platform",
-        "LLM and AI agent evaluation",
-        "Tracing and observability",
-        "Simulations and datasets",
-        "Gateway and guardrails",
-        "Self-hostable",
-        "Apache 2.0 licensed"
-      ],
-      "language": "Python",
-      "pushedAt": "2026-12-27T02:40:17Z",
-      "rank": 7,
-      "readmeExcerpt": "<div align=\"center\"> <a href=\"https://futureagi.com?utm_source=github&utm_medium=readme&utm_campaign=oss_repo&utm_content=logo\"> <picture> <source media=\"(prefers-color-scheme: dark)\" srcset=\".github/assets/logo-dark.svg\"> <img alt=\"Future AGI\" src=\".github/assets/logo-light.svg\" width=\"300\"> </picture> </a> # The infrastructure for self-improving AI agents Future AGI turns an agent's traces, evaluations and simulations into improvements to the agent, and is open source and self-hostable. <p> <…",
-      "repository": "future-agi/future-agi",
-      "score": 0.632,
-      "source": "GitHub description/README",
-      "starDelta": null,
-      "stars": 6522,
-      "summary": {
-        "cacheKey": "f71c62e77a22234d97cee7c5",
-        "cacheNamespace": "llm:gpt-6.3-astra",
-        "en": "Future-AGI is an open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. It provides tracing, evaluations, simulations, datasets, a gateway, and guardrails, with self-hosting support under the Apache 2.0 license.",
-        "generatedBy": "llm",
-        "highlights": [
-          "Open-source",
-          "End-to-end platform",
-          "LLM and AI agent evaluation",
-          "Tracing and observability",
-          "Simulations and datasets",
-          "Gateway and guardrails",
-          "Self-hostable",
-          "Apache 2.0 licensed"
-        ],
-        "source": "GitHub description/README",
-        "translationAvailable": true,
-        "useCases": [
-          "Evaluate LLM applications",
-          "Evaluate AI agent applications",
-          "Observe application behavior through tracing",
-          "Improve LLM and AI agent applications",
-          "Run simulations",
-          "Manage datasets",
-          "Apply gateway and guardrail capabilities"
-        ],
-        "zh": "Future-AGI 是一个开源的端到端平台，用于评估、观测和改进 LLM 及 AI 智能体应用。平台提供追踪、评测、模拟、数据集、网关和护栏功能，支持自托管，并采用 Apache 2.0 许可证。"
-      },
-      "topics": [
-        "agent-evaluation",
-        "ai-agents",
-        "ai-evals",
-        "ai-gateway",
-        "ai-observability",
-        "evals",
-        "evaluation-framework",
-        "guardrails",
-        "hallucination-detection",
-        "llm-evaluation",
-        "llm-observability",
-        "llm-tracing",
-        "llmops",
-        "model-evaluation",
-        "observability",
-        "opentelemetry",
-        "rag-evaluation",
-        "simulation",
-        "telemetry",
-        "tracing"
-      ],
-      "trendingScore": null,
-      "updatedAt": "2026-12-27T02:38:34Z",
-      "url": "https://github.com/future-agi/future-agi",
-      "useCases": [
-        "Evaluate LLM applications",
-        "Evaluate AI agent applications",
-        "Observe application behavior through tracing",
-        "Improve LLM and AI agent applications",
-        "Run simulations",
-        "Manage datasets",
-        "Apply gateway and guardrail capabilities"
-      ]
-    },
-    {
-      "activity": {
-        "issues": 36.0,
-        "prs": 53.0,
-        "pushes": 1.0,
-        "releases": 0.0,
-        "score": 0.628
-      },
-      "activityScore": 0.628,
-      "capturedAt": "2026-12-27T10:35:56+08:00",
-      "dataComplete": false,
-      "description": "PhotoCraft: An open-source photo editor written from scratch in pure Rust",
-      "forkDelta": null,
-      "forks": 14876,
-      "highlights": [
-        "开源项目",
-        "纯 Rust 实现",
-        "从头编写"
-      ],
-      "language": "Rust",
-      "pushedAt": "2026-12-27T02:42:22Z",
-      "rank": 8,
-      "readmeExcerpt": "<p align=\"center\"> <a href=\"https://getartcraft.com/\"> <picture> <source media=\"(prefers-color-scheme: dark)\" srcset=\"docs/brand/artcraft-logo-white.svg\"> <img alt=\"ArtCraft\" src=\"docs/brand/artcraft-logo.svg\" width=\"200\"> </picture> </a> </p> <p align=\"center\"> <img src=\"assets/app-icon/hicolor/256x256/apps/ai.storyteller.photocraft.png\" width=\"128\" height=\"128\" alt=\"PhotoCraft icon: an engraved nine-tailed fox on a blue tile\"> </p> <h1 align=\"center\">PhotoCraft</h1> <p align=\"center\"> <b>Imag…",
-      "repository": "storytold/photocraft",
-      "score": 0.628,
-      "source": "GitHub description/README",
-      "starDelta": null,
-      "stars": 86170,
-      "summary": {
-        "cacheKey": "0b6b9dfa0d258366280de92e",
-        "cacheNamespace": "llm:gpt-6.3-astra",
-        "en": "PhotoCraft is an open-source photo editor. It is written from scratch entirely in Rust.",
-        "generatedBy": "llm",
-        "highlights": [
-          "开源项目",
-          "纯 Rust 实现",
-          "从头编写"
-        ],
-        "source": "GitHub description/README",
-        "translationAvailable": true,
-        "useCases": [
-          "照片编辑"
-        ],
-        "zh": "PhotoCraft 是一个开源照片编辑器。它完全使用 Rust 从头编写。"
-      },
-      "topics": [
-        "art",
-        "image-editing",
-        "image-editing-software",
-        "image-editor",
-        "images",
-        "photo-editing",
-        "rust"
-      ],
-      "trendingScore": null,
-      "updatedAt": "2026-12-27T02:36:49Z",
-      "url": "https://github.com/storytold/photocraft",
-      "useCases": [
-        "照片编辑"
-      ]
-    },
-    {
-      "activity": {
-        "issues": 44.0,
-        "prs": 45.0,
-        "pushes": 7.0,
-        "releases": 0.0,
-        "score": 0.6279968749999999
-      },
-      "activityScore": 0.627997,
-      "capturedAt": "2026-12-27T10:35:56+08:00",
+      "capturedAt": "2026-12-27T11:13:25+08:00",
       "dataComplete": false,
       "description": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
       "forkDelta": null,
-      "forks": 83309,
+      "forks": 83310,
       "highlights": [
         "AI focused on doing things",
         "Claims support for any OS",
@@ -684,14 +105,14 @@
         "Lobster-themed identity"
       ],
       "language": "TypeScript",
-      "pushedAt": "2026-12-27T02:35:38Z",
-      "rank": 9,
+      "pushedAt": "2026-12-27T03:13:33Z",
+      "rank": 1,
       "readmeExcerpt": "# OpenClaw 🦞 — Your assistant, on your devices, in your chats <p align=\"center\"> <picture> <source media=\"(prefers-color-scheme: light)\" srcset=\"https://raw.githubusercontent.com/openclaw/openclaw/main/docs/assets/openclaw-banner-light.png\"> <img src=\"https://raw.githubusercontent.com/openclaw/openclaw/main/docs/assets/openclaw-banner-dark.png\" alt=\"OpenClaw — EXFOLIATE! EXFOLIATE! Your AI assistant, running on your own devices.\"> </picture> </p> <p align=\"center\"> <a href=\"https://github.com/o…",
       "repository": "openclaw/openclaw",
-      "score": 0.627997,
+      "score": 0.648,
       "source": "GitHub description/README",
       "starDelta": null,
-      "stars": 396876,
+      "stars": 396877,
       "summary": {
         "cacheKey": "65c65c55957d1e54a0f7c72b",
         "cacheNamespace": "llm:gpt-6.3-astra",
@@ -721,7 +142,7 @@
         "personal"
       ],
       "trendingScore": null,
-      "updatedAt": "2026-12-27T02:25:29Z",
+      "updatedAt": "2026-12-27T02:40:55Z",
       "url": "https://github.com/openclaw/openclaw",
       "useCases": [
         "Using an AI intended to perform tasks",
@@ -730,92 +151,642 @@
     },
     {
       "activity": {
-        "issues": 36.0,
-        "prs": 52.0,
-        "pushes": 6.0,
+        "issues": 45.0,
+        "prs": 53.0,
+        "pushes": 0.0,
         "releases": 0.0,
-        "score": 0.626
+        "score": 0.646
       },
-      "activityScore": 0.626,
-      "capturedAt": "2026-12-27T10:35:56+08:00",
+      "activityScore": 0.646,
+      "capturedAt": "2026-12-27T11:13:25+08:00",
       "dataComplete": false,
-      "description": "A curated list of the best awesome AI plugins for AI assistants including Claude Code, OpenAI Codex / ChatGPT, Gemini, Antigravity, Pi / Oh My Pi, Grok, OpenCodek DSH, Kimi and More. https://hol.org/plugins",
+      "description": "A jq-style CLI for JSON and JSONL, written in 100% Native Rattle. Stream and summarize large AI agent traces and model context logs with low memory use.",
       "forkDelta": null,
-      "forks": 1656,
+      "forks": 21,
       "highlights": [
-        "Curated AI plugin list",
-        "Supports multiple AI assistants",
-        "Includes Claude Code and OpenAI Codex / ChatGPT",
-        "Includes Gemini, Grok, Kimi, and others",
-        "Project website: hol.org/plugins"
+        "JSON and JSONL command-line processing",
+        "jq-style filters",
+        "Streaming large log files",
+        "Low-memory summarization",
+        "Optional disk-backed group buffering",
+        "Compact one-line JSON output",
+        "Single executable for shell pipelines and CI",
+        "Linux x86-64 support",
+        "100% Native Rattle implementation"
       ],
       "language": "Python",
-      "pushedAt": "2026-12-27T02:39:45Z",
-      "rank": 10,
-      "readmeExcerpt": "<p align=\"center\"> <br> <img width=\"80\" src=\"https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg\" alt=\"Awesome\"> <br> </p> <h1 align=\"center\">Awesome AI Plugins</h1> <p align=\"center\">A curated, cross-platform list of plugins, skills, MCP servers, apps, and agent tools for AI assistants.</p> <p align=\"center\"> <a href=\"https://hol.org/registry/plugins\"> <img src=\"assets/awesome-ai-plugins-hol.png\" alt=\"Awesome AI Plugins by HOL\" width=\"960\" heigh…",
-      "repository": "hashgraph-online/awesome-ai-plugins",
-      "score": 0.626,
+      "pushedAt": "2026-12-27T03:25:09Z",
+      "rank": 2,
+      "readmeExcerpt": "# <img src=\"docs/rjaq-banner.svg\" width=\"100%\" alt=\"rjaq\"> English | [简体中文](README.zh-CN.md) **Keep the logs local. Give your agent just the answer.** rjaq is a JSON and JSONL command-line tool for AI agents. Use familiar [jq filters](docs/compatibility.md) to find a timeout, count tokens or summarize a run before sending anything to the model. [Install](#install) · [Benchmarks](#benchmarks) · [Examples](#agent-workflows) · [Guide](docs/guide.md) · [Script upgrades](docs/scripting.md) <picture>…",
+      "repository": "Constantine3/rjaq",
+      "score": 0.646,
       "source": "GitHub description/README",
       "starDelta": null,
-      "stars": 1356,
+      "stars": 41,
       "summary": {
-        "cacheKey": "de0aad7584794e4e2d169ea7",
+        "cacheKey": "224b44a6852af63f4ada29b9",
         "cacheNamespace": "llm:gpt-6.3-astra",
-        "en": "A curated open-source list of AI plugins for assistants such as Claude Code, OpenAI Codex / ChatGPT, Gemini, Antigravity, Pi / Oh My Pi, Grok, OpenCodek DSH, and Kimi. More information is available at https://hol.org/plugins.",
+        "en": "rjaq is a jq-style command-line tool for JSON and JSONL, written entirely in Native Rattle and designed for AI agent traces and model context logs. It provides streaming, low-memory processing with jq filters for finding failed or timed-out calls, counting token usage, and summarizing runs.",
         "generatedBy": "llm",
         "highlights": [
-          "Curated AI plugin list",
-          "Supports multiple AI assistants",
-          "Includes Claude Code and OpenAI Codex / ChatGPT",
-          "Includes Gemini, Grok, Kimi, and others",
-          "Project website: hol.org/plugins"
+          "JSON and JSONL command-line processing",
+          "jq-style filters",
+          "Streaming large log files",
+          "Low-memory summarization",
+          "Optional disk-backed group buffering",
+          "Compact one-line JSON output",
+          "Single executable for shell pipelines and CI",
+          "Linux x86-64 support",
+          "100% Native Rattle implementation"
         ],
         "source": "GitHub description/README",
         "translationAvailable": true,
         "useCases": [
-          "Discover AI assistant plugins",
-          "Browse plugins by supported assistant",
-          "Explore plugin options for Claude Code",
-          "Explore plugin options for OpenAI Codex / ChatGPT",
-          "Find plugins for other listed AI assistants"
+          "Extract failed or timed-out tool calls",
+          "Analyze retry outcomes",
+          "Summarize AI agent runs",
+          "Count model messages and tokens",
+          "Reduce model input to selected fields",
+          "Process large agent trace logs",
+          "Run JSON queries in shell pipelines",
+          "Use in CI tasks and agent tools"
         ],
-        "zh": "这是一个精选 AI 插件的开源列表，面向 Claude Code、OpenAI Codex / ChatGPT、Gemini、Antigravity、Pi / Oh My Pi、Grok、OpenCodek DSH 和 Kimi 等 AI 助手。更多信息可访问 https://hol.org/plugins。"
+        "zh": "rjaq 是一个使用 100% Native Rattle 编写的 jq 风格 JSON 和 JSONL 命令行工具，面向 AI 智能体轨迹与模型上下文日志。它支持流式处理、低内存汇总，并可用熟悉的 jq 过滤器提取超时调用、统计 token 用量和汇总运行结果。"
       },
       "topics": [
-        "ai-assistant",
-        "ai-plugin",
-        "awesome",
-        "awesome-list",
-        "best-ai-plugins",
-        "best-antigravity-plugins",
-        "best-claude-plugins",
-        "best-codex-plugins",
-        "best-dsh-plugins",
-        "best-grok-plugins",
-        "best-kimi-plugins",
-        "best-opencode-plugins",
-        "best-zcode-plugins",
-        "chatgpt",
-        "claude-code",
-        "codex",
-        "extensions",
-        "grok",
-        "mcp",
-        "skills"
+        "ai-agents",
+        "cli",
+        "jaq",
+        "jq",
+        "json",
+        "jsonl",
+        "rattle",
+        "streaming"
       ],
       "trendingScore": null,
-      "updatedAt": "2026-12-27T02:03:10Z",
-      "url": "https://github.com/hashgraph-online/awesome-ai-plugins",
+      "updatedAt": "2026-12-27T03:18:40Z",
+      "url": "https://github.com/Constantine3/rjaq",
       "useCases": [
-        "Discover AI assistant plugins",
-        "Browse plugins by supported assistant",
-        "Explore plugin options for Claude Code",
-        "Explore plugin options for OpenAI Codex / ChatGPT",
-        "Find plugins for other listed AI assistants"
+        "Extract failed or timed-out tool calls",
+        "Analyze retry outcomes",
+        "Summarize AI agent runs",
+        "Count model messages and tokens",
+        "Reduce model input to selected fields",
+        "Process large agent trace logs",
+        "Run JSON queries in shell pipelines",
+        "Use in CI tasks and agent tools"
+      ]
+    },
+    {
+      "activity": {
+        "issues": 9.0,
+        "prs": 84.0,
+        "pushes": 3.0,
+        "releases": 0.0,
+        "score": 0.636
+      },
+      "activityScore": 0.636,
+      "capturedAt": "2026-12-27T11:13:25+08:00",
+      "dataComplete": false,
+      "description": "Solus Package Monorepo & Issue Tracker",
+      "forkDelta": null,
+      "forks": 157,
+      "highlights": [
+        "Solus package monorepo",
+        "Issue tracking"
+      ],
+      "language": "Python",
+      "pushedAt": "2026-12-27T03:14:24Z",
+      "rank": 3,
+      "readmeExcerpt": "<img src=\"https://getsol.us/imgs/Solus_With_Text.svg\" alt=\"Solus logo with text\" width=\"250px\"> *Packages* contains all the packages definitions for [Solus](https://getsol.us). It also contains the main issue tracker. # Welcome - [Search the bug tracker](https://github.com/getsolus/packages/issues) to see if your bug / package request has an open issue already - [Report a bug or defect][Bug] - for problems with Solus or applications - [Report a packaging problem][Packaging Problem] - for issues…",
+      "repository": "getsolus/packages",
+      "score": 0.636,
+      "source": "GitHub description/README",
+      "starDelta": null,
+      "stars": 147,
+      "summary": {
+        "cacheKey": "1248aead04d7dbebf8d2e27d",
+        "cacheNamespace": "llm:gpt-6.3-astra",
+        "en": "This is the Solus package monorepo and issue tracker. It centralizes Solus packages and related issues.",
+        "generatedBy": "llm",
+        "highlights": [
+          "Solus package monorepo",
+          "Issue tracking"
+        ],
+        "source": "GitHub description/README",
+        "translationAvailable": true,
+        "useCases": [
+          "管理 Solus 软件包",
+          "跟踪相关问题"
+        ],
+        "zh": "这是 Solus 的软件包单体仓库和问题跟踪器。该项目用于集中管理 Solus 的软件包及相关问题。"
+      },
+      "topics": [
+        "solus"
+      ],
+      "trendingScore": null,
+      "updatedAt": "2026-12-25T20:27:15Z",
+      "url": "https://github.com/getsolus/packages",
+      "useCases": [
+        "管理 Solus 软件包",
+        "跟踪相关问题"
+      ]
+    },
+    {
+      "activity": {
+        "issues": 0.0,
+        "prs": 91.0,
+        "pushes": 6.0,
+        "releases": 0.0,
+        "score": 0.632
+      },
+      "activityScore": 0.632,
+      "capturedAt": "2026-12-27T11:13:25+08:00",
+      "dataComplete": false,
+      "description": "",
+      "forkDelta": null,
+      "forks": 0,
+      "highlights": [
+        "Four-menu, mobile-friendly interface with adjustable text size",
+        "Guest, contact, appointment, and duplicate-data management",
+        "Booking, ticket, hotel, invoice, and receipt tracking",
+        "Payment, refund, cancellation, and profit reporting",
+        "Issue-date, departure, check-in, and payment reminders",
+        "PDF and Excel report generation",
+        "Immutable change history with reversible transactions",
+        "Role-based access checks on every request",
+        "Nightly backups with restore verification",
+        "Progressive Web App with browser push notifications"
+      ],
+      "language": "TypeScript",
+      "pushedAt": "2026-12-27T03:25:06Z",
+      "rank": 4,
+      "readmeExcerpt": "# Alima Travel Aplikasi kantor untuk Alima Travel, agen perjalanan keluarga di Wonogiri dan Solo. Pesanan tiket pesawat, kereta, kapal, hotel, dan antar jemput bandara masuk lewat WhatsApp dan dikerjakan oleh satu orang. Aplikasi ini mencatat pesanan itu, mengingatkan batas issue dan check-in, serta menunjukkan siapa yang belum bayar dan berapa untung bulan ini. Penggunanya jarang memakai aplikasi selain WhatsApp, jadi layarnya hanya memuat empat menu, hurufnya bisa diperbesar, dan setiap statu…",
+      "repository": "EevnxyEgo/alima_travel",
+      "score": 0.632,
+      "source": "GitHub description/README",
+      "starDelta": null,
+      "stars": 0,
+      "summary": {
+        "cacheKey": "25ef87b08909046163b83e79",
+        "cacheNamespace": "llm:gpt-6.3-astra",
+        "en": "Alima Travel is an operations app for a family travel agency in Wonogiri and Solo, Indonesia, managing flight, train, ferry, hotel, and airport-transfer orders received through WhatsApp. It provides guest and order management, payment and profit tracking, reminders, PDF/Excel documents, refunds, and nightly backups, using React, Cloudflare Workers, Supabase, and PostgreSQL.",
+        "generatedBy": "llm",
+        "highlights": [
+          "Four-menu, mobile-friendly interface with adjustable text size",
+          "Guest, contact, appointment, and duplicate-data management",
+          "Booking, ticket, hotel, invoice, and receipt tracking",
+          "Payment, refund, cancellation, and profit reporting",
+          "Issue-date, departure, check-in, and payment reminders",
+          "PDF and Excel report generation",
+          "Immutable change history with reversible transactions",
+          "Role-based access checks on every request",
+          "Nightly backups with restore verification",
+          "Progressive Web App with browser push notifications"
+        ],
+        "source": "GitHub description/README",
+        "translationAvailable": true,
+        "useCases": [
+          "Record and manage travel orders received through WhatsApp",
+          "Track booking deadlines, ticket details, departures, and check-ins",
+          "Collect deposits, monitor unpaid balances, and issue invoices",
+          "Send quotations, invoices, and receipts as PDFs through WhatsApp",
+          "Calculate profit by date range, service type, or order",
+          "Process refunds, hotel cancellation fees, and ticket schedule changes",
+          "Store hotel invoices and e-tickets for each service",
+          "Convert photographed documents into cleaned PDFs or editable Word files",
+          "Receive daily reminders and morning summaries on a phone"
+        ],
+        "zh": "Alima Travel 是为印度尼西亚 Wonogiri 和 Solo 的家庭旅行社开发的业务应用，用于记录通过 WhatsApp 接收的机票、火车、船票、酒店和机场接送订单。它支持客户与订单管理、付款与利润报告、提醒、PDF/Excel 文档、退款及数据备份，并采用 React、Cloudflare Workers、Supabase 和 PostgreSQL 构建。"
+      },
+      "topics": [],
+      "trendingScore": null,
+      "updatedAt": "2026-12-26T11:43:55Z",
+      "url": "https://github.com/EevnxyEgo/alima_travel",
+      "useCases": [
+        "Record and manage travel orders received through WhatsApp",
+        "Track booking deadlines, ticket details, departures, and check-ins",
+        "Collect deposits, monitor unpaid balances, and issue invoices",
+        "Send quotations, invoices, and receipts as PDFs through WhatsApp",
+        "Calculate profit by date range, service type, or order",
+        "Process refunds, hotel cancellation fees, and ticket schedule changes",
+        "Store hotel invoices and e-tickets for each service",
+        "Convert photographed documents into cleaned PDFs or editable Word files",
+        "Receive daily reminders and morning summaries on a phone"
+      ]
+    },
+    {
+      "activity": {
+        "issues": 56.0,
+        "prs": 33.0,
+        "pushes": 1.0,
+        "releases": 0.0,
+        "score": 0.6280000000000001
+      },
+      "activityScore": 0.628,
+      "capturedAt": "2026-12-27T11:13:25+08:00",
+      "dataComplete": false,
+      "description": "Open-source AI coding agent for terminal, IDE, desktop, browser & chat — MCP, subagents, skills, multi-model (OpenAI/Anthropic/Gemini/Qwen) & SDK.",
+      "forkDelta": null,
+      "forks": 3670,
+      "highlights": [
+        "Open-source AI coding agent",
+        "Supports terminal, IDE, desktop, browser, and chat",
+        "MCP integration",
+        "Subagents and skills",
+        "Multi-model support",
+        "SDK included"
+      ],
+      "language": "TypeScript",
+      "pushedAt": "2026-12-27T03:18:16Z",
+      "rank": 5,
+      "readmeExcerpt": "<div align=\"center\"> [![npm version](https://img.shields.io/npm/v/@qwen-code/qwen-code.svg)](https://www.npmjs.com/package/@qwen-code/qwen-code) [![License](https://img.shields.io/github/license/QwenLM/qwen-code.svg)](./LICENSE) [![Node.js Version](https://img.shields.io/badge/node-%3E%3D22.0.0-brightgreen.svg)](https://nodejs.org/) [![Downloads](https://img.shields.io/npm/dm/@qwen-code/qwen-code.svg)](https://www.npmjs.com/package/@qwen-code/qwen-code) <a href=\"https://trendshift.io/repositori…",
+      "repository": "QwenLM/qwen-code",
+      "score": 0.628,
+      "source": "GitHub description/README",
+      "starDelta": null,
+      "stars": 31606,
+      "summary": {
+        "cacheKey": "38dc963fdc9481b6f577ca50",
+        "cacheNamespace": "llm:gpt-6.3-astra",
+        "en": "Qwen Code is an open-source AI coding agent for terminal, IDE, desktop, browser, and chat environments. It provides MCP, subagents, skills, support for multiple models including OpenAI, Anthropic, Gemini, and Qwen, plus an SDK.",
+        "generatedBy": "llm",
+        "highlights": [
+          "Open-source AI coding agent",
+          "Supports terminal, IDE, desktop, browser, and chat",
+          "MCP integration",
+          "Subagents and skills",
+          "Multi-model support",
+          "SDK included"
+        ],
+        "source": "GitHub description/README",
+        "translationAvailable": true,
+        "useCases": [
+          "AI-assisted coding in terminal environments",
+          "AI coding support in IDEs",
+          "Coding assistance through desktop, browser, or chat interfaces",
+          "Building workflows with MCP, subagents, or skills",
+          "Integrating coding-agent capabilities through the SDK"
+        ],
+        "zh": "Qwen Code 是一个开源 AI 编程代理，支持终端、IDE、桌面端、浏览器和聊天场景。它提供 MCP、子代理、技能、多模型支持（OpenAI、Anthropic、Gemini、Qwen）以及 SDK。"
+      },
+      "topics": [
+        "agentic",
+        "ai",
+        "ai-agent",
+        "ai-coding",
+        "cli",
+        "coding-agent",
+        "developer-tools",
+        "llm",
+        "mcp",
+        "qwen",
+        "terminal",
+        "typescript"
+      ],
+      "trendingScore": null,
+      "updatedAt": "2026-12-27T03:17:09Z",
+      "url": "https://github.com/QwenLM/qwen-code",
+      "useCases": [
+        "AI-assisted coding in terminal environments",
+        "AI coding support in IDEs",
+        "Coding assistance through desktop, browser, or chat interfaces",
+        "Building workflows with MCP, subagents, or skills",
+        "Integrating coding-agent capabilities through the SDK"
+      ]
+    },
+    {
+      "activity": {
+        "issues": 89.0,
+        "prs": 0.0,
+        "pushes": 9.0,
+        "releases": 0.0,
+        "score": 0.628
+      },
+      "activityScore": 0.628,
+      "capturedAt": "2026-12-27T11:13:25+08:00",
+      "dataComplete": false,
+      "description": "Play chess via GitHub",
+      "forkDelta": null,
+      "forks": 194,
+      "highlights": [
+        "通过 GitHub 下棋",
+        "开源项目"
+      ],
+      "language": null,
+      "pushedAt": "2026-12-27T03:21:10Z",
+      "rank": 6,
+      "readmeExcerpt": "## Tim's Community Chess Tournament **Game is in progress.** This is open to ANYONE to play the next move. That's the point. :wave: It's your turn! Move a black (solid) piece. | | A | B | C | D | E | F | G | H | | - | - | - | - | - | - | - | - | - | | 8 | ![](https://raw.githubusercontent.com/timburgan/timburgan/master/chess_images/r.png) | ![](https://raw.githubusercontent.com/timburgan/timburgan/master/chess_images/blank.png) | ![](https://raw.githubusercontent.com/timburgan/timburgan/master/…",
+      "repository": "timburgan/timburgan",
+      "score": 0.628,
+      "source": "GitHub description/README",
+      "starDelta": null,
+      "stars": 1203,
+      "summary": {
+        "cacheKey": "ec3a6b25419c6a919a006b67",
+        "cacheNamespace": "llm:gpt-6.3-astra",
+        "en": "This is an open-source project for playing chess via GitHub. No further implementation details are provided in the available description.",
+        "generatedBy": "llm",
+        "highlights": [
+          "通过 GitHub 下棋",
+          "开源项目"
+        ],
+        "source": "GitHub description/README",
+        "translationAvailable": true,
+        "useCases": [
+          "在 GitHub 上进行国际象棋对弈"
+        ],
+        "zh": "这是一个通过 GitHub 下棋的开源项目。除“通过 GitHub 进行国际象棋对弈”外，提供的信息有限。"
+      },
+      "topics": [],
+      "trendingScore": null,
+      "updatedAt": "2026-12-26T11:18:33Z",
+      "url": "https://github.com/timburgan/timburgan",
+      "useCases": [
+        "在 GitHub 上进行国际象棋对弈"
+      ]
+    },
+    {
+      "activity": {
+        "issues": 51.0,
+        "prs": 36.0,
+        "pushes": 2.0,
+        "releases": 0.0,
+        "score": 0.6239732638888889
+      },
+      "activityScore": 0.623973,
+      "capturedAt": "2026-12-27T11:13:25+08:00",
+      "dataComplete": false,
+      "description": "The open source coding agent.",
+      "forkDelta": null,
+      "forks": 32763,
+      "highlights": [
+        "开源 AI Coding Agent",
+        "提供 CLI",
+        "提供 Beta 桌面应用",
+        "内置 build Agent",
+        "内置只读 plan Agent",
+        "支持 general 子 Agent",
+        "支持 macOS、Windows 和 Linux"
+      ],
+      "language": "Rust",
+      "pushedAt": "2026-12-27T03:10:51Z",
+      "rank": 7,
+      "readmeExcerpt": "<p align=\"center\"> <a href=\"https://opencode.ai\"> <picture> <source srcset=\".github/assets/logo-ornate-dark.svg\" media=\"(prefers-color-scheme: dark)\"> <source srcset=\".github/assets/logo-ornate-light.svg\" media=\"(prefers-color-scheme: light)\"> <img src=\".github/assets/logo-ornate-light.svg\" alt=\"OpenCode logo\"> </picture> </a> </p> <p align=\"center\">The open source AI coding agent.</p> <p align=\"center\"> <a href=\"https://opencode.ai/discord\"><img alt=\"Discord\" src=\"https://img.shields.io/discor…",
+      "repository": "anomalyco/opencode",
+      "score": 0.623973,
+      "source": "GitHub description/README",
+      "starDelta": null,
+      "stars": 236644,
+      "summary": {
+        "cacheKey": "5555039b267bc890ccb514bb",
+        "cacheNamespace": "llm:gpt-6.3-astra",
+        "en": "OpenCode is an open-source AI coding agent with a command-line interface and a beta desktop application. It includes build, plan, and general agents for development, read-only code analysis and exploration, and complex multi-step tasks.",
+        "generatedBy": "llm",
+        "highlights": [
+          "开源 AI Coding Agent",
+          "提供 CLI",
+          "提供 Beta 桌面应用",
+          "内置 build Agent",
+          "内置只读 plan Agent",
+          "支持 general 子 Agent",
+          "支持 macOS、Windows 和 Linux"
+        ],
+        "source": "GitHub description/README",
+        "translationAvailable": true,
+        "useCases": [
+          "开发和修改代码",
+          "只读分析代码库",
+          "探索未知代码库",
+          "规划代码改动",
+          "执行复杂搜索",
+          "处理多步任务"
+        ],
+        "zh": "OpenCode 是一个开源的 AI Coding Agent，提供命令行界面，并处于 Beta 阶段提供桌面应用。它内置 build、plan 和 general Agent，分别支持开发、只读代码分析与探索，以及复杂搜索和多步任务。"
+      },
+      "topics": [],
+      "trendingScore": null,
+      "updatedAt": "2026-12-27T03:01:47Z",
+      "url": "https://github.com/anomalyco/opencode",
+      "useCases": [
+        "开发和修改代码",
+        "只读分析代码库",
+        "探索未知代码库",
+        "规划代码改动",
+        "执行复杂搜索",
+        "处理多步任务"
+      ]
+    },
+    {
+      "activity": {
+        "issues": 36.0,
+        "prs": 51.0,
+        "pushes": 0.0,
+        "releases": 0.0,
+        "score": 0.6239284722222221
+      },
+      "activityScore": 0.623928,
+      "capturedAt": "2026-12-27T11:13:25+08:00",
+      "dataComplete": false,
+      "description": "⌥ Terminal with the workspace wired in. Built by Stencil Labs.",
+      "forkDelta": null,
+      "forks": 374,
+      "highlights": [
+        "Terminal with workspace integration",
+        "Built by Stencil Labs"
+      ],
+      "language": "Rust",
+      "pushedAt": "2026-12-27T03:06:33Z",
+      "rank": 8,
+      "readmeExcerpt": "<p align=\"center\"> <img src=\"https://stencil.so/og/tern.jpg\" alt=\"Tern: a neoterminal for the Electron-weary. A Tern window shows omp drawing a Mermaid diagram, a diff, typeset math and a web page.\"> </p> <p align=\"center\"> <strong>A Rust native workspace that will go anywhere you do.</strong> <strong><a href=\"https://stencil.so/tern\">stencil.so/tern</a></strong> </p> <p align=\"center\"> <a href=\"https://build.stencil.so/tern\"><img src=\"https://img.shields.io/badge/download-build.stencil.so-34E4…",
+      "repository": "stencil-hq/tern",
+      "score": 0.623928,
+      "source": "GitHub description/README",
+      "starDelta": null,
+      "stars": 3365,
+      "summary": {
+        "cacheKey": "72a22568ea7b18adc31a1463",
+        "cacheNamespace": "llm:gpt-6.3-astra",
+        "en": "Tern is a terminal with the workspace wired in. It is built by Stencil Labs.",
+        "generatedBy": "llm",
+        "highlights": [
+          "Terminal with workspace integration",
+          "Built by Stencil Labs"
+        ],
+        "source": "GitHub description/README",
+        "translationAvailable": true,
+        "useCases": [
+          "Working with a workspace through an integrated terminal"
+        ],
+        "zh": "Tern 是一款与工作区集成的终端工具。该项目由 Stencil Labs 构建。"
+      },
+      "topics": [
+        "ai-agents",
+        "cross-platform",
+        "developer-tools",
+        "gpu-rendering",
+        "remote-terminal",
+        "rust",
+        "terminal",
+        "terminal-emulator",
+        "terminal-multiplexer"
+      ],
+      "trendingScore": null,
+      "updatedAt": "2026-12-27T03:10:17Z",
+      "url": "https://github.com/stencil-hq/tern",
+      "useCases": [
+        "Working with a workspace through an integrated terminal"
+      ]
+    },
+    {
+      "activity": {
+        "issues": 0.0,
+        "prs": 43.0,
+        "pushes": 13.0,
+        "releases": 11.0,
+        "score": 0.6184701388888889
+      },
+      "activityScore": 0.61847,
+      "capturedAt": "2026-12-27T11:13:25+08:00",
+      "dataComplete": false,
+      "description": "An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex — developed and maintained with no human intervention.",
+      "forkDelta": null,
+      "forks": 106396,
+      "highlights": [
+        "Rust workspace with a `claw` CLI binary",
+        "Agent-managed exhibit maintained with Gajae-Code and LazyCodex",
+        "Source builds are the supported installation method",
+        "`claw doctor` provides a post-build health check",
+        "Includes usage, parity, roadmap, security, and workspace documentation",
+        "ACP/Zed daemon and JSON-RPC support are not yet released"
+      ],
+      "language": "Rust",
+      "pushedAt": "2026-12-27T03:10:33Z",
+      "rank": 9,
+      "readmeExcerpt": "# Claw Code <p align=\"center\"> <a href=\"https://github.com/code-yeongyu/lazycodex\"> <img src=\"https://img.shields.io/badge/LazyCodex-codex%20for%20no--brainers-111111?style=for-the-badge&logo=github&logoColor=white\" alt=\"LazyCodex banner\" /> </a> <a href=\"https://github.com/Yeachan-Heo/gajae-code\"> <img src=\"https://img.shields.io/badge/Gajae--Code-red--claw%20agent%20harness-B22222?style=for-the-badge&logo=github&logoColor=white\" alt=\"Gajae-Code banner\" /> </a> </p> <p align=\"center\"> <a href=…",
+      "repository": "ultraworkers/claw-code",
+      "score": 0.61847,
+      "source": "GitHub description/README",
+      "starDelta": null,
+      "stars": 194053,
+      "summary": {
+        "cacheKey": "7d1797636d2ffc10e857ed8d",
+        "cacheNamespace": "llm:gpt-6.3-astra",
+        "en": "Claw Code is a public Rust implementation of the `claw` CLI agent tool, with the canonical implementation in the `rust/` workspace. It is presented as an agent-managed museum exhibit rather than a serious production project; the README recommends LazyCodex or Gajae-Code for practical work tasks.",
+        "generatedBy": "llm",
+        "highlights": [
+          "Rust workspace with a `claw` CLI binary",
+          "Agent-managed exhibit maintained with Gajae-Code and LazyCodex",
+          "Source builds are the supported installation method",
+          "`claw doctor` provides a post-build health check",
+          "Includes usage, parity, roadmap, security, and workspace documentation",
+          "ACP/Zed daemon and JSON-RPC support are not yet released"
+        ],
+        "source": "GitHub description/README",
+        "translationAvailable": true,
+        "useCases": [
+          "Build and inspect the Rust implementation from source",
+          "Run the `claw` CLI after configuring an Anthropic API key",
+          "Check local configuration with `claw doctor`",
+          "Study agent-managed software maintenance workflows",
+          "Review Rust migration parity and project roadmap",
+          "Explore documented container and local OpenAI-compatible provider workflows"
+        ],
+        "zh": "Claw Code 是 `claw` CLI 智能体工具的公开 Rust 实现，规范代码位于 `rust/` 工作区。项目定位为由智能体管理的博物馆展品，而非严肃的生产级产品；如需实际运行工作任务，README 建议使用 LazyCodex 或 Gajae-Code。"
+      },
+      "topics": [],
+      "trendingScore": null,
+      "updatedAt": "2026-12-27T03:05:43Z",
+      "url": "https://github.com/ultraworkers/claw-code",
+      "useCases": [
+        "Build and inspect the Rust implementation from source",
+        "Run the `claw` CLI after configuring an Anthropic API key",
+        "Check local configuration with `claw doctor`",
+        "Study agent-managed software maintenance workflows",
+        "Review Rust migration parity and project roadmap",
+        "Explore documented container and local OpenAI-compatible provider workflows"
+      ]
+    },
+    {
+      "activity": {
+        "issues": 1.0,
+        "prs": 34.0,
+        "pushes": 37.0,
+        "releases": 13.0,
+        "score": 0.6175
+      },
+      "activityScore": 0.6175,
+      "capturedAt": "2026-12-27T11:13:25+08:00",
+      "dataComplete": false,
+      "description": "All your coding agents, in one place. Claude Code, Codex, Copilot and more, side by side in your terminal.",
+      "forkDelta": null,
+      "forks": 15,
+      "highlights": [
+        "集成多个编码代理",
+        "支持 Claude Code、Codex 和 Copilot",
+        "在终端中并排使用"
+      ],
+      "language": "TypeScript",
+      "pushedAt": "2026-12-27T03:16:39Z",
+      "rank": 10,
+      "readmeExcerpt": "# Rove: one workspace for every coding agent <p align=\"center\"> <img src=\"docs/assets/brand/banner-hero.jpg\" alt=\"Rove: one workspace for every coding agent. One agent splits a job and hands the parts to Claude Code, Codex, Antigravity and others, all in your terminal. Works with Claude Code, Codex, Antigravity, Copilot, Amp, Cursor, Kimi and more.\" /> </p> Rove is an agentic development environment (ADE) for your terminal. [Claude Code](https://claude.com/claude-code), [Codex](https://github.c…",
+      "repository": "Sma1lboy/rove",
+      "score": 0.6175,
+      "source": "GitHub description/README",
+      "starDelta": null,
+      "stars": 204,
+      "summary": {
+        "cacheKey": "3d561ec6ef9bfe4dcdf8cb0c",
+        "cacheNamespace": "llm:gpt-6.3-astra",
+        "en": "Rove brings coding agents such as Claude Code, Codex, and Copilot together in one place. It lets users use them side by side in the terminal.",
+        "generatedBy": "llm",
+        "highlights": [
+          "集成多个编码代理",
+          "支持 Claude Code、Codex 和 Copilot",
+          "在终端中并排使用"
+        ],
+        "source": "GitHub description/README",
+        "translationAvailable": true,
+        "useCases": [
+          "在终端中使用多个编码代理",
+          "比较或切换不同的编码代理",
+          "集中管理编码代理工作流"
+        ],
+        "zh": "Rove 将 Claude Code、Codex、Copilot 等编码代理集中到一个地方。它支持在终端中并排使用这些编码代理。"
+      },
+      "topics": [
+        "agentic-ai",
+        "ai",
+        "ai-agents",
+        "ai-coding-assistant",
+        "anthropic",
+        "bun",
+        "claude-code",
+        "cli",
+        "coding-agent",
+        "desktop",
+        "desktop-app",
+        "developer-tools",
+        "git-worktree",
+        "gui",
+        "multiplexer",
+        "openai",
+        "parallel-agents",
+        "terminal",
+        "tui",
+        "typescript"
+      ],
+      "trendingScore": null,
+      "updatedAt": "2026-12-24T05:40:44Z",
+      "url": "https://github.com/Sma1lboy/rove",
+      "useCases": [
+        "在终端中使用多个编码代理",
+        "比较或切换不同的编码代理",
+        "集中管理编码代理工作流"
       ]
     }
   ],
-  "generatedAt": "2026-12-27T10:35:56+08:00",
+  "generatedAt": "2026-12-27T11:13:25+08:00",
   "period": "monthly",
   "ranking": {
     "approximate": false,

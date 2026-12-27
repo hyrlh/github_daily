@@ -1,7 +1,7 @@
 {
   "board": "heat",
   "coverage": {
-    "candidateCount": 455,
+    "candidateCount": 457,
     "dataLimitations": "Period deltas are unavailable until a prior snapshot exists.",
     "historyAvailable": true,
     "limitations": "Candidate set is bounded by configured searches and GitHub Search result limits.",
@@ -73,7 +73,7 @@
         "updated"
       ]
     },
-    "rankedCount": 455,
+    "rankedCount": 457,
     "sorts": [
       "stars",
       "forks",
@@ -90,14 +90,14 @@
         "prs": 0.0,
         "pushes": 0.0,
         "releases": 0.0,
-        "score": 0.3775171875
+        "score": 0.37712673611111114
       },
       "activityScore": null,
-      "capturedAt": "2026-12-27T10:35:56+08:00",
+      "capturedAt": "2026-12-27T11:13:25+08:00",
       "dataComplete": false,
       "description": "Master programming by recreating your favorite technologies from scratch.",
       "forkDelta": null,
-      "forks": 53226,
+      "forks": 53227,
       "highlights": [
         "从头复现技术",
         "以实践为导向",
@@ -108,10 +108,10 @@
       "rank": 1,
       "readmeExcerpt": "[![Banner](https://codecrafters.io/images/new-ccgithub-banner.png)](https://codecrafters.io/github-banner) ## Build your own &lt;insert-technology-here&gt; This repository is a compilation of well-written, step-by-step guides for re-creating our favorite technologies from scratch. > *What I cannot create, I do not understand — Richard Feynman.* It's a great way to learn. * [3D Renderer](#build-your-own-3d-renderer) * [AI Model](#build-your-own-ai-model) * [Augmented Reality](#build-your-own-aug…",
       "repository": "codecrafters-io/build-your-own-x",
-      "score": 571276.0,
+      "score": 571281.0,
       "source": "GitHub description/README",
       "starDelta": null,
-      "stars": 571276,
+      "stars": 571281,
       "summary": {
         "cacheKey": "950008c74b8184e2a79d4112",
         "cacheNamespace": "llm:gpt-6.3-astra",
@@ -140,7 +140,7 @@
         "tutorials"
       ],
       "trendingScore": null,
-      "updatedAt": "2026-12-27T02:29:17Z",
+      "updatedAt": "2026-12-27T03:11:19Z",
       "url": "https://github.com/codecrafters-io/build-your-own-x",
       "useCases": [
         "通过动手构建学习编程",
@@ -157,7 +157,7 @@
         "score": 0.0
       },
       "activityScore": null,
-      "capturedAt": "2026-12-27T10:35:56+08:00",
+      "capturedAt": "2026-12-27T11:13:25+08:00",
       "dataComplete": false,
       "description": "😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chance to catch up with the existing ones]",
       "forkDelta": null,
@@ -172,10 +172,10 @@
       "rank": 2,
       "readmeExcerpt": "<div align=\"center\"> <img width=\"500\" height=\"350\" src=\"media/logo.svg\" alt=\"Awesome\"> <br> <br> <br> <br> <div> <sub>Check out my macOS app</sub> <br> <h2> <a href=\"https://sindresorhus.com/supercharge\">Supercharge</a> <br> <sup>Elevate your Mac experience</sup> </h2> </div> <br> <br> <br> <br> <hr> <p> <sup> <a href=\"https://github.com/sponsors/sindresorhus\">My open source work is supported by the community</a> </sup> </p> <p> <sup>Special thanks to:</sup> <br> <br> <br> <a href=\"https://depo…",
       "repository": "sindresorhus/awesome",
-      "score": 559075.0,
+      "score": 559088.0,
       "source": "GitHub description/README",
       "starDelta": null,
-      "stars": 559075,
+      "stars": 559088,
       "summary": {
         "cacheKey": "f448ee6c38d1b2c7dcaa8232",
         "cacheNamespace": "llm:gpt-6.3-astra",
@@ -203,7 +203,7 @@
         "unicorns"
       ],
       "trendingScore": null,
-      "updatedAt": "2026-12-27T02:32:04Z",
+      "updatedAt": "2026-12-27T03:03:54Z",
       "url": "https://github.com/sindresorhus/awesome",
       "useCases": [
         "发现不同主题的精选资源",
@@ -213,32 +213,32 @@
     },
     {
       "activity": {
-        "issues": 27.0,
-        "prs": 38.0,
-        "pushes": 12.0,
+        "issues": 23.0,
+        "prs": 36.0,
+        "pushes": 9.0,
         "releases": 0.0,
-        "score": 0.5799991319444444
+        "score": 0.568
       },
       "activityScore": null,
-      "capturedAt": "2026-12-27T10:35:56+08:00",
+      "capturedAt": "2026-12-27T11:13:25+08:00",
       "dataComplete": false,
       "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
       "forkDelta": null,
-      "forks": 121547,
+      "forks": 121551,
       "highlights": [
         "支持从应用行为到原生二进制文件的逆向分析",
         "强调重新构想分析对象",
         "提供 Discord 社区"
       ],
       "language": "TypeScript",
-      "pushedAt": "2026-12-27T02:35:51Z",
+      "pushedAt": "2026-12-27T03:13:26Z",
       "rank": 3,
       "readmeExcerpt": "<div align=\"center\"> <img src=\"docs/assets/rea-logo.png\" alt=\"REA: Reverse Engineer Anything logo\" width=\"200\"> # REA: Reverse Engineer Anything **See a feature you like. Understand how it works, down to the binary level.** Ask your coding agent about an app, a game or a website. REA lets it look inside,<br /> explain how a feature works, show the evidence, and build a version for your project. [![GitHub stars](https://img.shields.io/github/stars/morluto/rea?style=flat-square&logo=github)](http…",
       "repository": "morluto/rea",
-      "score": 511793.0,
+      "score": 511815.0,
       "source": "GitHub description/README",
       "starDelta": null,
-      "stars": 511793,
+      "stars": 511815,
       "summary": {
         "cacheKey": "4b6f71b8bb73fb9cc514297d",
         "cacheNamespace": "llm:gpt-6.3-astra",
@@ -281,7 +281,7 @@
         "typescript"
       ],
       "trendingScore": null,
-      "updatedAt": "2026-12-27T02:35:41Z",
+      "updatedAt": "2026-12-27T03:13:27Z",
       "url": "https://github.com/morluto/rea",
       "useCases": [
         "逆向分析应用行为",
@@ -292,17 +292,17 @@
     {
       "activity": {
         "issues": 2.0,
-        "prs": 29.0,
+        "prs": 26.0,
         "pushes": 3.0,
         "releases": 0.0,
-        "score": 0.49310729166666667
+        "score": 0.4867168402777778
       },
       "activityScore": null,
-      "capturedAt": "2026-12-27T10:35:56+08:00",
+      "capturedAt": "2026-12-27T11:13:25+08:00",
       "dataComplete": false,
       "description": "A collective list of free APIs",
       "forkDelta": null,
-      "forks": 57803,
+      "forks": 57804,
       "highlights": [
         "Collective list of free APIs",
         "Centralized API directory",
@@ -313,10 +313,10 @@
       "rank": 4,
       "readmeExcerpt": "<h1 align=\"center\">Public APIs</h1> <div align=\"center\">Sponsored by</div> <br/> <div> <p align=\"center\"><a href=\"https://apilayer.com/products?utm_source=Github&utm_medium=Referral&utm_campaign=Public-apis-repo&utm_content=sponsored\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\".github/cs1586-APILayerLogoUpdate2022-LJ_v2-HighRes.png\" width=\"220px\"><source media=\"(prefers-color-scheme: light)\" srcset=\".github/cs1586-APILayerLogoUpdate2022-LJ_v2-HighRes.png\" width=\"220px\"><img a…",
       "repository": "public-apis/public-apis",
-      "score": 506488.0,
+      "score": 506490.0,
       "source": "GitHub description/README",
       "starDelta": null,
-      "stars": 506488,
+      "stars": 506490,
       "summary": {
         "cacheKey": "d31b829e8f533585a66a5c69",
         "cacheNamespace": "llm:gpt-6.3-astra",
@@ -352,7 +352,7 @@
         "software"
       ],
       "trendingScore": null,
-      "updatedAt": "2026-12-27T02:34:26Z",
+      "updatedAt": "2026-12-27T03:01:44Z",
       "url": "https://github.com/public-apis/public-apis",
       "useCases": [
         "Discover free APIs",
@@ -363,13 +363,13 @@
     {
       "activity": {
         "issues": 5.0,
-        "prs": 8.0,
+        "prs": 7.0,
         "pushes": 3.0,
         "releases": 0.0,
-        "score": 0.4598256944444445
+        "score": 0.4574352430555556
       },
       "activityScore": null,
-      "capturedAt": "2026-12-27T10:35:56+08:00",
+      "capturedAt": "2026-12-27T11:13:25+08:00",
       "dataComplete": false,
       "description": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
       "forkDelta": null,
@@ -385,10 +385,10 @@
       "rank": 5,
       "readmeExcerpt": "[![freeCodeCamp Social Banner](https://cdn.freecodecamp.org/platform/universal/fcc_banner_new.png)](https://www.freecodecamp.org/) [![first-timers-only Friendly](https://img.shields.io/badge/first--timers--only-friendly-blue.svg)](https://www.firsttimersonly.com/) [![Discord](https://img.shields.io/discord/692816967895220344?logo=discord&label=Discord&color=5865F2)](https://discord.gg/PRyKn3Vbay) [![LFX Active Contributors](https://insights.linuxfoundation.org/api/badge/active-contributors?proj…",
       "repository": "freeCodeCamp/freeCodeCamp",
-      "score": 460609.0,
+      "score": 460610.0,
       "source": "GitHub description/README",
       "starDelta": null,
-      "stars": 460609,
+      "stars": 460610,
       "summary": {
         "cacheKey": "2ac9708ae6b60d7f1cc55d01",
         "cacheNamespace": "llm:gpt-6.3-astra",
@@ -427,7 +427,7 @@
         "teachers"
       ],
       "trendingScore": null,
-      "updatedAt": "2026-12-27T01:23:12Z",
+      "updatedAt": "2026-12-27T02:55:05Z",
       "url": "https://github.com/freeCodeCamp/freeCodeCamp",
       "useCases": [
         "学习数学",
@@ -438,17 +438,17 @@
     {
       "activity": {
         "issues": 3.0,
-        "prs": 19.0,
+        "prs": 17.0,
         "pushes": 0.0,
         "releases": 0.0,
-        "score": 0.4168288194444445
+        "score": 0.41243836805555556
       },
       "activityScore": null,
-      "capturedAt": "2026-12-27T10:35:56+08:00",
+      "capturedAt": "2026-12-27T11:13:25+08:00",
       "dataComplete": false,
       "description": ":books: Freely available programming books",
       "forkDelta": null,
-      "forks": 67429,
+      "forks": 67431,
       "highlights": [
         "免费编程书籍",
         "开源 GitHub 项目"
@@ -458,10 +458,10 @@
       "rank": 6,
       "readmeExcerpt": "# List of Free Learning Resources In Many Languages <div align=\"center\" markdown=\"1\"> [![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome)&#160; [![License: CC BY 4.0](https://img.shields.io/github/license/EbookFoundation/free-programming-books)](https://creativecommons.org/licenses/by/4.0/)&#160; [![Hacktoberfest 2025 stats](https://img.shields.io/github/hacktoberfest/2025/EbookFoundation/fre…",
       "repository": "EbookFoundation/free-programming-books",
-      "score": 404398.0,
+      "score": 404402.0,
       "source": "GitHub description/README",
       "starDelta": null,
-      "stars": 404398,
+      "stars": 404402,
       "summary": {
         "cacheKey": "dea75c082dbcc8503e24e65c",
         "cacheNamespace": "llm:gpt-6.3-astra",
@@ -487,7 +487,7 @@
         "resource"
       ],
       "trendingScore": null,
-      "updatedAt": "2026-12-27T01:31:55Z",
+      "updatedAt": "2026-12-27T02:53:00Z",
       "url": "https://github.com/EbookFoundation/free-programming-books",
       "useCases": [
         "查找免费编程书籍",
@@ -496,18 +496,18 @@
     },
     {
       "activity": {
-        "issues": 44.0,
-        "prs": 45.0,
-        "pushes": 7.0,
+        "issues": 46.0,
+        "prs": 53.0,
+        "pushes": 0.0,
         "releases": 0.0,
-        "score": 0.6279968749999999
+        "score": 0.648
       },
       "activityScore": null,
-      "capturedAt": "2026-12-27T10:35:56+08:00",
+      "capturedAt": "2026-12-27T11:13:25+08:00",
       "dataComplete": false,
       "description": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
       "forkDelta": null,
-      "forks": 83309,
+      "forks": 83310,
       "highlights": [
         "AI focused on doing things",
         "Claims support for any OS",
@@ -515,14 +515,14 @@
         "Lobster-themed identity"
       ],
       "language": "TypeScript",
-      "pushedAt": "2026-12-27T02:35:38Z",
+      "pushedAt": "2026-12-27T03:13:33Z",
       "rank": 7,
       "readmeExcerpt": "# OpenClaw 🦞 — Your assistant, on your devices, in your chats <p align=\"center\"> <picture> <source media=\"(prefers-color-scheme: light)\" srcset=\"https://raw.githubusercontent.com/openclaw/openclaw/main/docs/assets/openclaw-banner-light.png\"> <img src=\"https://raw.githubusercontent.com/openclaw/openclaw/main/docs/assets/openclaw-banner-dark.png\" alt=\"OpenClaw — EXFOLIATE! EXFOLIATE! Your AI assistant, running on your own devices.\"> </picture> </p> <p align=\"center\"> <a href=\"https://github.com/o…",
       "repository": "openclaw/openclaw",
-      "score": 396876.0,
+      "score": 396877.0,
       "source": "GitHub description/README",
       "starDelta": null,
-      "stars": 396876,
+      "stars": 396877,
       "summary": {
         "cacheKey": "65c65c55957d1e54a0f7c72b",
         "cacheNamespace": "llm:gpt-6.3-astra",
@@ -552,7 +552,7 @@
         "personal"
       ],
       "trendingScore": null,
-      "updatedAt": "2026-12-27T02:25:29Z",
+      "updatedAt": "2026-12-27T02:40:55Z",
       "url": "https://github.com/openclaw/openclaw",
       "useCases": [
         "Using an AI intended to perform tasks",
@@ -568,7 +568,7 @@
         "score": 0.0
       },
       "activityScore": null,
-      "capturedAt": "2026-12-27T10:35:56+08:00",
+      "capturedAt": "2026-12-27T11:13:25+08:00",
       "dataComplete": false,
       "description": "Learn how to design large-scale systems. Prep for the system design interview.  Includes Anki flashcards.",
       "forkDelta": null,
@@ -587,10 +587,10 @@
       "rank": 8,
       "readmeExcerpt": "*[English](README.md) ∙ [日本語](README-ja.md) ∙ [简体中文](README-zh-Hans.md) ∙ [繁體中文](README-zh-TW.md) | [العَرَبِيَّة‎](https://github.com/donnemartin/system-design-primer/issues/170) ∙ [বাংলা](https://github.com/donnemartin/system-design-primer/issues/220) ∙ [Português do Brasil](https://github.com/donnemartin/system-design-primer/issues/40) ∙ [Deutsch](https://github.com/donnemartin/system-design-primer/issues/186) ∙ [ελληνικά](https://github.com/donnemartin/system-design-primer/issues/130) ∙ [עב…",
       "repository": "donnemartin/system-design-primer",
-      "score": 381566.0,
+      "score": 381567.0,
       "source": "GitHub description/README",
       "starDelta": null,
-      "stars": 381566,
+      "stars": 381567,
       "summary": {
         "cacheKey": "aba2216c3fcefd99f717bb3e",
         "cacheNamespace": "llm:gpt-6.3-astra",
@@ -632,7 +632,7 @@
         "webapp"
       ],
       "trendingScore": null,
-      "updatedAt": "2026-12-27T02:00:29Z",
+      "updatedAt": "2026-12-27T02:36:30Z",
       "url": "https://github.com/donnemartin/system-design-primer",
       "useCases": [
         "Prepare for system design interviews",
@@ -648,14 +648,14 @@
         "prs": 9.0,
         "pushes": 0.0,
         "releases": 0.0,
-        "score": 0.4478958333333334
+        "score": 0.4475053819444445
       },
       "activityScore": null,
-      "capturedAt": "2026-12-27T10:35:56+08:00",
+      "capturedAt": "2026-12-27T11:13:25+08:00",
       "dataComplete": false,
       "description": "Interactive roadmaps, guides and other educational content to help developers grow in their careers.",
       "forkDelta": null,
-      "forks": 45561,
+      "forks": 45562,
       "highlights": [
         "Interactive roadmaps",
         "Developer guides",
@@ -667,10 +667,10 @@
       "rank": 9,
       "readmeExcerpt": "<p align=\"center\"> <a href=\"https://roadmap.sh/\"><img src=\"https://roadmap.sh/img/brand.png\" height=\"70\"></a> <h2 align=\"center\"><a href=\"https://roadmap.sh\">roadmap.sh</a></h2> <p align=\"center\">Community-driven roadmaps, articles and resources for developers</p> <p align=\"center\"> <a href=\"https://roadmap.sh/roadmaps\"> <img src=\"https://img.shields.io/badge/%E2%9C%A8-Roadmaps%20-0a0a0a.svg?style=flat&colorA=0a0a0a\" alt=\"roadmaps\" /> </a> <a href=\"https://roadmap.sh/best-practices\"> <img src=\"…",
       "repository": "nilbuild/developer-roadmap",
-      "score": 374625.0,
+      "score": 374626.0,
       "source": "GitHub description/README",
       "starDelta": null,
-      "stars": 374625,
+      "stars": 374626,
       "summary": {
         "cacheKey": "3c882167a8efb8c33646aec9",
         "cacheNamespace": "llm:gpt-6.3-astra",
@@ -713,7 +713,7 @@
         "vue-roadmap"
       ],
       "trendingScore": null,
-      "updatedAt": "2026-12-27T02:32:59Z",
+      "updatedAt": "2026-12-27T02:46:19Z",
       "url": "https://github.com/nilbuild/developer-roadmap",
       "useCases": [
         "规划开发者成长路径",
@@ -731,7 +731,7 @@
         "score": 0.002
       },
       "activityScore": null,
-      "capturedAt": "2026-12-27T10:35:56+08:00",
+      "capturedAt": "2026-12-27T11:13:25+08:00",
       "dataComplete": false,
       "description": "A complete computer science study plan to become a software engineer.",
       "forkDelta": null,
@@ -746,10 +746,10 @@
       "rank": 10,
       "readmeExcerpt": "# Coding Interview University > I originally created this as a short to-do list of study topics for becoming a software engineer, > but it grew to the large list you see today. After going through this study plan, [I got hired > as a Software Development Engineer at Amazon](https://startupnextdoor.com/ive-been-acquired-by-amazon/?src=ciu)! > You probably won't have to study as much as I did. Anyway, everything you need is here. > > I studied about 8-12 hours a day, for several months. This is m…",
       "repository": "jwasham/coding-interview-university",
-      "score": 366180.0,
+      "score": 366181.0,
       "source": "GitHub description/README",
       "starDelta": null,
-      "stars": 366180,
+      "stars": 366181,
       "summary": {
         "cacheKey": "2934ad5e34ef0f1a8a743d97",
         "cacheNamespace": "llm:gpt-6.3-astra",
@@ -784,7 +784,7 @@
         "study-plan"
       ],
       "trendingScore": null,
-      "updatedAt": "2026-12-27T02:16:55Z",
+      "updatedAt": "2026-12-27T02:45:52Z",
       "url": "https://github.com/jwasham/coding-interview-university",
       "useCases": [
         "规划计算机科学学习路径",
@@ -793,7 +793,7 @@
       ]
     }
   ],
-  "generatedAt": "2026-12-27T10:35:56+08:00",
+  "generatedAt": "2026-12-27T11:13:25+08:00",
   "period": "yearly",
   "ranking": {
     "approximate": false,

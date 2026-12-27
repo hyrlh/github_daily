@@ -1,0 +1,18 @@
+{
+  "cacheKey": "63b5ec214d68e23cd27728bc",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "Sunbird is a plugin project for Discord’s native clients on Android, iOS, Windows, macOS, and Linux. It was formerly known as phoenix-unlocker.",
+  "generatedBy": "llm",
+  "highlights": [
+    "Discord native client plugins",
+    "Supports Android and iOS",
+    "Supports Windows, macOS, and Linux",
+    "Formerly named phoenix-unlocker"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "Extending Discord native clients with plugins across supported platforms"
+  ],
+  "zh": "Sunbird 是一个面向 Discord 原生客户端的插件项目，支持 Android、iOS、Windows、macOS 和 Linux。该项目原名为 phoenix-unlocker。"
+}

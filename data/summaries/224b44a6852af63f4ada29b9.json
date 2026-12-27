@@ -1,0 +1,30 @@
+{
+  "cacheKey": "224b44a6852af63f4ada29b9",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "rjaq is a jq-style command-line tool for JSON and JSONL, written entirely in Native Rattle and designed for AI agent traces and model context logs. It provides streaming, low-memory processing with jq filters for finding failed or timed-out calls, counting token usage, and summarizing runs.",
+  "generatedBy": "llm",
+  "highlights": [
+    "JSON and JSONL command-line processing",
+    "jq-style filters",
+    "Streaming large log files",
+    "Low-memory summarization",
+    "Optional disk-backed group buffering",
+    "Compact one-line JSON output",
+    "Single executable for shell pipelines and CI",
+    "Linux x86-64 support",
+    "100% Native Rattle implementation"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "Extract failed or timed-out tool calls",
+    "Analyze retry outcomes",
+    "Summarize AI agent runs",
+    "Count model messages and tokens",
+    "Reduce model input to selected fields",
+    "Process large agent trace logs",
+    "Run JSON queries in shell pipelines",
+    "Use in CI tasks and agent tools"
+  ],
+  "zh": "rjaq 是一个使用 100% Native Rattle 编写的 jq 风格 JSON 和 JSONL 命令行工具，面向 AI 智能体轨迹与模型上下文日志。它支持流式处理、低内存汇总，并可用熟悉的 jq 过滤器提取超时调用、统计 token 用量和汇总运行结果。"
+}

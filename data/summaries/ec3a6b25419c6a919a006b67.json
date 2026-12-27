@@ -1,0 +1,16 @@
+{
+  "cacheKey": "ec3a6b25419c6a919a006b67",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "This is an open-source project for playing chess via GitHub. No further implementation details are provided in the available description.",
+  "generatedBy": "llm",
+  "highlights": [
+    "通过 GitHub 下棋",
+    "开源项目"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "在 GitHub 上进行国际象棋对弈"
+  ],
+  "zh": "这是一个通过 GitHub 下棋的开源项目。除“通过 GitHub 进行国际象棋对弈”外，提供的信息有限。"
+}

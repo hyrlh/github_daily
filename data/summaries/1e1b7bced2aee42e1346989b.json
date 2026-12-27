@@ -1,0 +1,26 @@
+{
+  "cacheKey": "1e1b7bced2aee42e1346989b",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "AutoGPT is an AI expert-team platform for research, content, sales, and operations. It supports a managed platform or self-hosting, with natural-language task delegation, customizable experts, connected applications, workflows, and API/MCP access.",
+  "generatedBy": "llm",
+  "highlights": [
+    "AI experts for research, content, sales, and operations",
+    "Natural-language task delegation",
+    "Multi-expert coordination through Otto",
+    "Custom experts with instructions, context, skills, and apps",
+    "Managed platform or self-hosted deployment",
+    "Visual workflow builder and marketplace",
+    "Integrations plus API and MCP servers"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "SEO content briefs and article drafts",
+    "Prospect research and outreach drafts",
+    "Meeting preparation and email drafting",
+    "Coordinating multi-step team tasks",
+    "Creating repeatable workflows",
+    "Reviewing and refining generated work"
+  ],
+  "zh": "AutoGPT 是一个面向调研、内容、销售和运营工作的 AI 专家团队平台，可使用托管服务，也可在自有基础设施上自托管。用户可以通过自然语言协调多个专家、创建自定义专家、连接应用，并审阅和完善工作成果。"
+}

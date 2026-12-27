@@ -1,0 +1,23 @@
+{
+  "cacheKey": "9fdedcaf26b65117f3d9a296",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "A real-time context window inspector for Google Antigravity Desktop and CLI. It also provides 5H/7D model quota tracking, multi-account auto-switching, generation speed metrics, 52-week token analytics, and support for 21 UI languages.",
+  "generatedBy": "llm",
+  "highlights": [
+    "实时上下文窗口查看",
+    "5H/7D 模型配额追踪",
+    "多账户自动切换",
+    "生成速度统计",
+    "52 周令牌分析",
+    "支持 21 种界面语言"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "监控当前上下文窗口使用情况",
+    "跟踪模型配额",
+    "在多个账户之间自动切换",
+    "分析生成速度和令牌使用趋势"
+  ],
+  "zh": "这是一个用于 Google Antigravity Desktop 和 CLI 的实时上下文窗口查看器。它还提供 5 小时/7 天模型配额追踪、多账户自动切换、生成速度统计和 52 周令牌分析，并支持 21 种界面语言。"
+}

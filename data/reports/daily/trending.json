@@ -1,7 +1,7 @@
 {
   "board": "trending",
   "coverage": {
-    "candidateCount": 455,
+    "candidateCount": 457,
     "dataLimitations": "Period deltas are unavailable until a prior snapshot exists.",
     "historyAvailable": true,
     "limitations": "Candidate set is bounded by configured searches and GitHub Search result limits.",
@@ -73,7 +73,7 @@
         "updated"
       ]
     },
-    "rankedCount": 455,
+    "rankedCount": 457,
     "sorts": [
       "stars",
       "forks",
@@ -86,18 +86,18 @@
   "entries": [
     {
       "activity": {
-        "issues": 10.0,
-        "prs": 24.0,
+        "issues": 6.0,
+        "prs": 6.0,
         "pushes": 1.0,
         "releases": 0.0,
-        "score": 0.5136515625000001
+        "score": 0.46926111111111113
       },
       "activityScore": null,
-      "capturedAt": "2026-12-27T10:35:56+08:00",
+      "capturedAt": "2026-12-27T11:13:25+08:00",
       "dataComplete": true,
       "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
-      "forkDelta": 117,
-      "forks": 636,
+      "forkDelta": 124,
+      "forks": 643,
       "highlights": [
         "Written in Rust",
         "Designed for Windows 11",
@@ -110,10 +110,10 @@
       "rank": 1,
       "readmeExcerpt": "<p align=\"center\"><img src=\"docs/images/banner.webp\" width=\"100%\" alt=\"The bar over three wallpapers: its glass takes their colours while the pill shows music, a message and the volume\"></p> <h1 align=\"center\">Smooth</h1> <p align=\"center\">A shell for Windows 11: a floating bar of glass islands, and one pill that grows into whatever you need.</p> <p align=\"center\"><a href=\"https://github.com/fursonek/smooth/releases/latest\">Download</a> · <a href=\"https://discord.gg/ypYdthMUR6\">Discord</a> · <a…",
       "repository": "fursonek/smooth",
-      "score": 0.845567,
+      "score": 0.851227,
       "source": "GitHub description/README",
-      "starDelta": 1104,
-      "stars": 6422,
+      "starDelta": 1166,
+      "stars": 6484,
       "summary": {
         "cacheKey": "5a35a73a119b737b01794430",
         "cacheNamespace": "llm:gpt-6.3-astra",
@@ -137,8 +137,8 @@
         "zh": "smooth 是一个使用 Rust 编写的 Windows 11 工具。它提供任务栏、主页面板、开始菜单和窗口切换器。"
       },
       "topics": [],
-      "trendingScore": 0.845567,
-      "updatedAt": "2026-12-27T02:44:19Z",
+      "trendingScore": 0.851227,
+      "updatedAt": "2026-12-27T03:23:32Z",
       "url": "https://github.com/fursonek/smooth",
       "useCases": [
         "Windows 11 desktop navigation",
@@ -149,31 +149,31 @@
     },
     {
       "activity": {
-        "issues": 3.0,
-        "prs": 14.0,
-        "pushes": 7.0,
+        "issues": 2.0,
+        "prs": 11.0,
+        "pushes": 1.0,
         "releases": 0.0,
-        "score": 0.48400000000000004
+        "score": 0.47600000000000003
       },
       "activityScore": null,
-      "capturedAt": "2026-12-27T10:35:56+08:00",
+      "capturedAt": "2026-12-27T11:13:25+08:00",
       "dataComplete": true,
       "description": "A code-first film studio written in Blood",
-      "forkDelta": 55,
-      "forks": 130,
+      "forkDelta": 59,
+      "forks": 134,
       "highlights": [
         "Code-first film studio",
         "Written in Blood"
       ],
       "language": "C",
-      "pushedAt": "2026-12-27T02:38:43Z",
+      "pushedAt": "2026-12-27T03:21:50Z",
       "rank": 2,
       "readmeExcerpt": "<div align=\"center\"> <picture> <source media=\"(prefers-color-scheme: dark)\" srcset=\"docs/brand/bloodshot-dark.svg\"> <img alt=\"Bloodshot\" src=\"docs/brand/bloodshot-light.svg\" width=\"400\"> </picture> **A code-first film studio written in [Blood](https://github.com/anomalyco/blood).** [Install](#install) · [Example films](docs/films.md) · [Make a film](skills/bloodshot/references/first-film.md) · [Docs](docs/) </div> > [!WARNING] > **Bloodshot is early (`0.1.0`) and will change a lot, with no back…",
       "repository": "anomalyco/bloodshot",
-      "score": 0.779883,
+      "score": 0.799167,
       "source": "GitHub description/README",
-      "starDelta": 971,
-      "stars": 3076,
+      "starDelta": 1020,
+      "stars": 3125,
       "summary": {
         "cacheKey": "07c8d0787466a2741f737925",
         "cacheNamespace": "llm:gpt-6.3-astra",
@@ -192,8 +192,8 @@
         "zh": "anomalyco/bloodshot 是一个以代码为先的电影工作室项目。该项目使用 Blood 编写。"
       },
       "topics": [],
-      "trendingScore": 0.779883,
-      "updatedAt": "2026-12-27T02:40:03Z",
+      "trendingScore": 0.799167,
+      "updatedAt": "2026-12-27T03:22:35Z",
       "url": "https://github.com/anomalyco/bloodshot",
       "useCases": [
         "Code-first film creation",
@@ -202,18 +202,18 @@
     },
     {
       "activity": {
-        "issues": 12.0,
-        "prs": 26.0,
-        "pushes": 17.0,
+        "issues": 15.0,
+        "prs": 25.0,
+        "pushes": 14.0,
         "releases": 0.0,
-        "score": 0.526
+        "score": 0.53
       },
       "activityScore": null,
-      "capturedAt": "2026-12-27T10:35:56+08:00",
+      "capturedAt": "2026-12-27T11:13:25+08:00",
       "dataComplete": true,
       "description": "A stupidly fast language for building anything.",
-      "forkDelta": 55,
-      "forks": 548,
+      "forkDelta": 57,
+      "forks": 550,
       "highlights": [
         "Native code and WebAssembly compilation",
         "Incremental compiler checking",
@@ -226,14 +226,14 @@
         "Early pre-alpha status with possible breaking changes"
       ],
       "language": "C",
-      "pushedAt": "2026-12-27T02:43:45Z",
+      "pushedAt": "2026-12-27T03:16:00Z",
       "rank": 3,
       "readmeExcerpt": "<div align=\"center\"> <img src=\"docs/assets/blood.svg\" alt=\"Blood\" width=\"320\"> **A stupidly fast language for building anything.** [Website](https://blood-lang.org) · [Get started](#get-started) · [Guide](docs/guide/README.md) · [Examples](examples/README.md) </div> <p align=\"center\"> <a href=\"README.md\">English</a> | <a href=\"README.zh.md\">简体中文</a> | <a href=\"README.zht.md\">繁體中文</a> </p> https://github.com/user-attachments/assets/57507bdd-90f0-4909-9957-9301376fa681 > [!WARNING] > **Blood is e…",
       "repository": "anomalyco/blood",
-      "score": 0.723233,
+      "score": 0.75845,
       "source": "GitHub description/README",
-      "starDelta": 868,
-      "stars": 13888,
+      "starDelta": 929,
+      "stars": 13949,
       "summary": {
         "cacheKey": "2dd53639cdb2a183df47ea89",
         "cacheNamespace": "llm:gpt-6.3-astra",
@@ -270,8 +270,8 @@
         "programming-language",
         "refinement-types"
       ],
-      "trendingScore": 0.723233,
-      "updatedAt": "2026-12-27T02:44:47Z",
+      "trendingScore": 0.75845,
+      "updatedAt": "2026-12-27T03:17:38Z",
       "url": "https://github.com/anomalyco/blood",
       "useCases": [
         "Native desktop applications",
@@ -285,14 +285,14 @@
     },
     {
       "activity": {
-        "issues": 5.0,
+        "issues": 0.0,
         "prs": 0.0,
         "pushes": 0.0,
         "releases": 0.0,
-        "score": 0.40724878472222226
+        "score": 0.3968583333333333
       },
       "activityScore": null,
-      "capturedAt": "2026-12-27T10:35:56+08:00",
+      "capturedAt": "2026-12-27T11:13:25+08:00",
       "dataComplete": true,
       "description": "",
       "forkDelta": 1,
@@ -303,10 +303,10 @@
       "rank": 4,
       "readmeExcerpt": "",
       "repository": "jualatikah/rob",
-      "score": 0.649838,
+      "score": 0.694765,
       "source": "GitHub description/README",
-      "starDelta": 859,
-      "stars": 1469,
+      "starDelta": 941,
+      "stars": 1551,
       "summary": {
         "cacheKey": "a397dd1c7471255ff62a7eb8",
         "cacheNamespace": "llm:gpt-6.3-astra",
@@ -321,25 +321,25 @@
       "topics": [
         "rob-run-cheat-overlay"
       ],
-      "trendingScore": 0.649838,
-      "updatedAt": "2026-12-27T02:47:13Z",
+      "trendingScore": 0.694765,
+      "updatedAt": "2026-12-27T03:25:45Z",
       "url": "https://github.com/jualatikah/rob",
       "useCases": []
     },
     {
       "activity": {
-        "issues": 7.0,
+        "issues": 16.0,
         "prs": 5.0,
-        "pushes": 10.0,
+        "pushes": 15.0,
         "releases": 0.0,
-        "score": 0.47149861111111113
+        "score": 0.4891081597222222
       },
       "activityScore": null,
-      "capturedAt": "2026-12-27T10:35:56+08:00",
+      "capturedAt": "2026-12-27T11:13:25+08:00",
       "dataComplete": true,
       "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
-      "forkDelta": 50,
-      "forks": 141,
+      "forkDelta": 53,
+      "forks": 144,
       "highlights": [
         "Written from scratch in Blood",
         "Headless browser",
@@ -356,10 +356,10 @@
       "rank": 5,
       "readmeExcerpt": "# [![Blood Browser by Context.dev](docs/assets/banner.png)](https://link.context.dev/blood) <p align=\"center\"> <b>A whole browser in one 26 MB file.</b><br> Built for scraping and automation. Written from scratch in <a href=\"https://blood-lang.org\">Blood</a>. No Chromium inside. </p> <p align=\"center\"> <a href=\"LICENSE\"><img alt=\"MIT License\" src=\"https://shieldcn.dev/badge/license-MIT.svg?size=xs&amp;variant=secondary\"></a> <a href=\"#quickstart\"><img alt=\"Linux and macOS\" src=\"https://shieldcn…",
       "repository": "context-dot-dev/blood-browser",
-      "score": 0.625555,
+      "score": 0.644931,
       "source": "GitHub description/README",
-      "starDelta": 700,
-      "stars": 2172,
+      "starDelta": 731,
+      "stars": 2203,
       "summary": {
         "cacheKey": "a24cdf632d1b6c6c568b4f3a",
         "cacheNamespace": "llm:gpt-6.3-astra",
@@ -400,8 +400,8 @@
         "selenium",
         "web-scraping"
       ],
-      "trendingScore": 0.625555,
-      "updatedAt": "2026-12-27T02:46:41Z",
+      "trendingScore": 0.644931,
+      "updatedAt": "2026-12-27T03:25:40Z",
       "url": "https://github.com/context-dot-dev/blood-browser",
       "useCases": [
         "Headless browser automation",
@@ -418,14 +418,99 @@
         "prs": 0.0,
         "pushes": 0.0,
         "releases": 0.0,
-        "score": 0.41589687500000005
+        "score": 0.44945798611111115
       },
       "activityScore": null,
-      "capturedAt": "2026-12-27T10:35:56+08:00",
+      "capturedAt": "2026-12-27T11:13:25+08:00",
+      "dataComplete": true,
+      "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+      "forkDelta": 35,
+      "forks": 3347,
+      "highlights": [
+        "Multi-platform client",
+        "Support for multiple coding agents",
+        "SSH connection to agent hosts",
+        "Cross-device Agent Hive",
+        "Shared task boards",
+        "Centralized command approval",
+        "Local companion memory",
+        "AGPL-3.0 license"
+      ],
+      "language": "Dart",
+      "pushedAt": "2026-12-26T19:57:23Z",
+      "rank": 6,
+      "readmeExcerpt": "<p align=\"center\"> <b>English</b> · <a href=\"README.zh.md\">简体中文</a> · <a href=\"README.ja.md\">日本語</a> · <a href=\"README.ru.md\">Русский</a> · <a href=\"README.ko.md\">한국어</a> · <a href=\"README.es.md\">Español</a> </p> <p align=\"center\"> <picture> <source media=\"(prefers-color-scheme: dark)\" srcset=\"docs/assets/hero-en-dark.webp\"> <img src=\"docs/assets/hero-en-light.webp\" alt=\"DSH Go: Your AI agents, in your pocket\" width=\"100%\"> </picture> </p> <p align=\"center\"> A community client for DeepSeek Harn…",
+      "repository": "ccch1mneyyy/dsh-Go",
+      "score": 0.606098,
+      "source": "GitHub description/README",
+      "starDelta": 689,
+      "stars": 80179,
+      "summary": {
+        "cacheKey": "f79df4540fd49f35088e390e",
+        "cacheNamespace": "llm:gpt-6.3-astra",
+        "en": "DSH Go is a community client based on DeepSeek Harness that runs on Android, iOS, HarmonyOS, Windows, macOS, and Linux, with support for Claude Code, Codex, Antigravity, Gemini CLI, OpenCode, Qwen Code, Goose, Pi, and custom ACP agents. It can run agents locally on a phone or connect to computer-based agent hosts over SSH, while also providing cross-device multi-agent collaboration, task boards, and centralized approval.",
+        "generatedBy": "llm",
+        "highlights": [
+          "Multi-platform client",
+          "Support for multiple coding agents",
+          "SSH connection to agent hosts",
+          "Cross-device Agent Hive",
+          "Shared task boards",
+          "Centralized command approval",
+          "Local companion memory",
+          "AGPL-3.0 license"
+        ],
+        "source": "GitHub description/README",
+        "translationAvailable": true,
+        "useCases": [
+          "Run AI coding agents from a phone",
+          "Switch between local and computer-based agents",
+          "Coordinate agents across phones and computers",
+          "Divide work through shared task boards",
+          "Collect independent agent responses",
+          "Review commands requiring approval"
+        ],
+        "zh": "DSH Go 是一个基于 DeepSeek Harness 的社区客户端，支持在 Android、iOS、鸿蒙、Windows、macOS 和 Linux 上使用，并可接入 Claude Code、Codex、Antigravity、Gemini CLI、OpenCode、Qwen Code、Goose、Pi 及自定义 ACP。它支持手机本机运行或通过 SSH 连接电脑上的 Agent 主机，还提供跨设备多 Agent 协作、任务看板和集中审批功能。"
+      },
+      "topics": [
+        "ai-agent",
+        "android",
+        "android-app",
+        "coding-agent",
+        "deepseek",
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin",
+        "dsh-tui",
+        "flutter",
+        "llm"
+      ],
+      "trendingScore": 0.606098,
+      "updatedAt": "2026-12-27T03:20:38Z",
+      "url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "useCases": [
+        "Run AI coding agents from a phone",
+        "Switch between local and computer-based agents",
+        "Coordinate agents across phones and computers",
+        "Divide work through shared task boards",
+        "Collect independent agent responses",
+        "Review commands requiring approval"
+      ]
+    },
+    {
+      "activity": {
+        "issues": 2.0,
+        "prs": 0.0,
+        "pushes": 0.0,
+        "releases": 0.0,
+        "score": 0.4155064236111111
+      },
+      "activityScore": null,
+      "capturedAt": "2026-12-27T11:13:25+08:00",
       "dataComplete": true,
       "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
-      "forkDelta": 40,
-      "forks": 11367,
+      "forkDelta": 38,
+      "forks": 11365,
       "highlights": [
         "Single CLI",
         "Internet reading and search",
@@ -439,13 +524,13 @@
       ],
       "language": "Python",
       "pushedAt": "2026-12-24T13:38:02Z",
-      "rank": 6,
+      "rank": 7,
       "readmeExcerpt": "<h1 align=\"center\">👁️ Agent Reach</h1> <p align=\"center\"> <strong>让你的 AI 读懂小红书、B站、YouTube、Reddit —— 不只是搜个标题</strong> </p> <p align=\"center\"> 免费开源，本地一键装进 Claude Code、Codex、Cursor、OpenClaw、WorkBuddy 等常用 Agent<br> 用 ChatGPT、Claude App 等网页/手机端？也可以直接用 <a href=\"https://agent-reach.ai/?lang=zh&amp;utm_source=github&amp;utm_medium=readme&amp;utm_content=hero\">云端版</a>（免安装） </p> <p align=\"center\"> <a href=\"https://trendshift.io/repositories/24387\"><img src=\"https://trendshift.io/api/badge/repositories/24…",
       "repository": "Panniantong/Agent-Reach",
-      "score": 0.576099,
+      "score": 0.587458,
       "source": "GitHub description/README",
-      "starDelta": 654,
-      "stars": 125261,
+      "starDelta": 678,
+      "stars": 125285,
       "summary": {
         "cacheKey": "0ccd3cf8519be0a35b814351",
         "cacheNamespace": "llm:gpt-6.3-astra",
@@ -492,8 +577,8 @@
         "xiaohongshu",
         "youtube-transcript"
       ],
-      "trendingScore": 0.576099,
-      "updatedAt": "2026-12-27T02:42:24Z",
+      "trendingScore": 0.587458,
+      "updatedAt": "2026-12-27T03:19:04Z",
       "url": "https://github.com/Panniantong/Agent-Reach",
       "useCases": [
         "AI agent web search",
@@ -505,117 +590,32 @@
     },
     {
       "activity": {
-        "issues": 2.0,
-        "prs": 0.0,
-        "pushes": 0.0,
+        "issues": 22.0,
+        "prs": 33.0,
+        "pushes": 15.0,
         "releases": 0.0,
-        "score": 0.44984843750000003
+        "score": 0.56
       },
       "activityScore": null,
-      "capturedAt": "2026-12-27T10:35:56+08:00",
-      "dataComplete": true,
-      "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
-      "forkDelta": 32,
-      "forks": 3344,
-      "highlights": [
-        "Multi-platform client",
-        "Support for multiple coding agents",
-        "SSH connection to agent hosts",
-        "Cross-device Agent Hive",
-        "Shared task boards",
-        "Centralized command approval",
-        "Local companion memory",
-        "AGPL-3.0 license"
-      ],
-      "language": "Dart",
-      "pushedAt": "2026-12-26T19:57:23Z",
-      "rank": 7,
-      "readmeExcerpt": "<p align=\"center\"> <b>English</b> · <a href=\"README.zh.md\">简体中文</a> · <a href=\"README.ja.md\">日本語</a> · <a href=\"README.ru.md\">Русский</a> · <a href=\"README.ko.md\">한국어</a> · <a href=\"README.es.md\">Español</a> </p> <p align=\"center\"> <picture> <source media=\"(prefers-color-scheme: dark)\" srcset=\"docs/assets/hero-en-dark.webp\"> <img src=\"docs/assets/hero-en-light.webp\" alt=\"DSH Go: Your AI agents, in your pocket\" width=\"100%\"> </picture> </p> <p align=\"center\"> A community client for DeepSeek Harn…",
-      "repository": "ccch1mneyyy/dsh-Go",
-      "score": 0.573522,
-      "source": "GitHub description/README",
-      "starDelta": 634,
-      "stars": 80124,
-      "summary": {
-        "cacheKey": "f79df4540fd49f35088e390e",
-        "cacheNamespace": "llm:gpt-6.3-astra",
-        "en": "DSH Go is a community client based on DeepSeek Harness that runs on Android, iOS, HarmonyOS, Windows, macOS, and Linux, with support for Claude Code, Codex, Antigravity, Gemini CLI, OpenCode, Qwen Code, Goose, Pi, and custom ACP agents. It can run agents locally on a phone or connect to computer-based agent hosts over SSH, while also providing cross-device multi-agent collaboration, task boards, and centralized approval.",
-        "generatedBy": "llm",
-        "highlights": [
-          "Multi-platform client",
-          "Support for multiple coding agents",
-          "SSH connection to agent hosts",
-          "Cross-device Agent Hive",
-          "Shared task boards",
-          "Centralized command approval",
-          "Local companion memory",
-          "AGPL-3.0 license"
-        ],
-        "source": "GitHub description/README",
-        "translationAvailable": true,
-        "useCases": [
-          "Run AI coding agents from a phone",
-          "Switch between local and computer-based agents",
-          "Coordinate agents across phones and computers",
-          "Divide work through shared task boards",
-          "Collect independent agent responses",
-          "Review commands requiring approval"
-        ],
-        "zh": "DSH Go 是一个基于 DeepSeek Harness 的社区客户端，支持在 Android、iOS、鸿蒙、Windows、macOS 和 Linux 上使用，并可接入 Claude Code、Codex、Antigravity、Gemini CLI、OpenCode、Qwen Code、Goose、Pi 及自定义 ACP。它支持手机本机运行或通过 SSH 连接电脑上的 Agent 主机，还提供跨设备多 Agent 协作、任务看板和集中审批功能。"
-      },
-      "topics": [
-        "ai-agent",
-        "android",
-        "android-app",
-        "coding-agent",
-        "deepseek",
-        "deepseek-harness",
-        "dsh",
-        "dsh-plugin",
-        "dsh-tui",
-        "flutter",
-        "llm"
-      ],
-      "trendingScore": 0.573522,
-      "updatedAt": "2026-12-27T02:43:20Z",
-      "url": "https://github.com/ccch1mneyyy/dsh-Go",
-      "useCases": [
-        "Run AI coding agents from a phone",
-        "Switch between local and computer-based agents",
-        "Coordinate agents across phones and computers",
-        "Divide work through shared task boards",
-        "Collect independent agent responses",
-        "Review commands requiring approval"
-      ]
-    },
-    {
-      "activity": {
-        "issues": 24.0,
-        "prs": 40.0,
-        "pushes": 5.0,
-        "releases": 0.0,
-        "score": 0.5780000000000001
-      },
-      "activityScore": null,
-      "capturedAt": "2026-12-27T10:35:56+08:00",
+      "capturedAt": "2026-12-27T11:13:25+08:00",
       "dataComplete": true,
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-      "forkDelta": 45,
-      "forks": 14041,
+      "forkDelta": 49,
+      "forks": 14045,
       "highlights": [
         "运行一组 bots",
         "使用自己的订阅",
         "支持桌面端、移动端和远程运行环境"
       ],
       "language": "TypeScript",
-      "pushedAt": "2026-12-27T02:36:40Z",
+      "pushedAt": "2026-12-27T03:14:11Z",
       "rank": 8,
       "readmeExcerpt": "<h1 align=\"center\"> <a href=\"https://orca.dev\"><img src=\"resources/build/icon.png\" alt=\"Orca\" width=\"64\" valign=\"middle\" /></a> Orca </h1> <p align=\"center\"> <a href=\"https://github.com/stablyai/orca\"><img src=\"https://img.shields.io/github/stars/stablyai/orca?style=flat&amp;label=%E2%98%85&amp;color=08C\" alt=\"GitHub stars\" /></a> <a href=\"https://github.com/stablyai/orca/releases\"><img src=\"docs/assets/readme-downloads.svg\" alt=\"Total downloads across all releases\" /></a> <img src=\"https://img…",
       "repository": "stablyai/orca",
-      "score": 0.5257,
+      "score": 0.555433,
       "source": "GitHub description/README",
-      "starDelta": 524,
-      "stars": 215369,
+      "starDelta": 572,
+      "stars": 215417,
       "summary": {
         "cacheKey": "5995bfb3de5be4f7e400343f",
         "cacheNamespace": "llm:gpt-6.3-astra",
@@ -657,8 +657,8 @@
         "worktrees",
         "yc-backed"
       ],
-      "trendingScore": 0.5257,
-      "updatedAt": "2026-12-27T02:35:28Z",
+      "trendingScore": 0.555433,
+      "updatedAt": "2026-12-27T03:13:47Z",
       "url": "https://github.com/stablyai/orca",
       "useCases": [
         "运行 Claude Code bots",
@@ -672,10 +672,10 @@
         "prs": 0.0,
         "pushes": 0.0,
         "releases": 0.0,
-        "score": 0.40902934027777776
+        "score": 0.40863888888888894
       },
       "activityScore": null,
-      "capturedAt": "2026-12-27T10:35:56+08:00",
+      "capturedAt": "2026-12-27T11:13:25+08:00",
       "dataComplete": true,
       "description": "Compare AI image and video generators by quality, consistency and cost per result. Explore the tools and read full reviews at https://aicompanionexplorer.com",
       "forkDelta": 2,
@@ -693,10 +693,10 @@
       "rank": 9,
       "readmeExcerpt": "# AI Image and Video Generators | Comparison Guide [![AI Companion Explorer - Browse image and video tools](explorer-1800.png)](https://aicompanionexplorer.com/) Compare the cost of making a usable image or a five-second video across different generators. This repository provides a [downloadable comparison worksheet](comparison.csv) and a repeatable test. It does not host a generation model. **18+ directory** ? [Image generators](https://aicompanionexplorer.com/category/image-generator/) ? [Vid…",
       "repository": "arezoumarita2-spec/ai-image-video-generators-no-filter",
-      "score": 0.500257,
+      "score": 0.517134,
       "source": "GitHub description/README",
-      "starDelta": 576,
-      "stars": 2153,
+      "starDelta": 607,
+      "stars": 2184,
       "summary": {
         "cacheKey": "24021a92741b9f74db614f97",
         "cacheNamespace": "llm:gpt-6.3-astra",
@@ -724,8 +724,8 @@
       "topics": [
         "uncensored-ai-image-video-generator"
       ],
-      "trendingScore": 0.500257,
-      "updatedAt": "2026-12-27T02:47:10Z",
+      "trendingScore": 0.517134,
+      "updatedAt": "2026-12-27T03:26:22Z",
       "url": "https://github.com/arezoumarita2-spec/ai-image-video-generators-no-filter",
       "useCases": [
         "比较不同 AI 生成工具",
@@ -737,18 +737,18 @@
     },
     {
       "activity": {
-        "issues": 40.0,
+        "issues": 76.0,
         "prs": 0.0,
         "pushes": 0.0,
-        "releases": 1.0,
-        "score": 0.5375
+        "releases": 0.0,
+        "score": 0.6017236111111111
       },
       "activityScore": null,
-      "capturedAt": "2026-12-27T10:35:56+08:00",
+      "capturedAt": "2026-12-27T11:13:25+08:00",
       "dataComplete": true,
       "description": "FTLC is a C and C++ compiler",
-      "forkDelta": 29,
-      "forks": 63,
+      "forkDelta": 33,
+      "forks": 67,
       "highlights": [
         "C and C++ compiler",
         "Open-source GitHub project"
@@ -758,10 +758,10 @@
       "rank": 10,
       "readmeExcerpt": "# FTLC FTLC is a fast C23 and C++23 compiler with its own runtime and library. - Tested against GCC and Clang on tens of millions of programs and real-world projects. - Zero dependencies; static executables for x86-64 Linux (best support), arm64 Linux, macOS, Windows and WebAssembly (WASI). - Optimizes by default and compiles on all cores, direct to machine code. - Clear diagnostics with auto-fixes, built-in lints, and JSON form for tools. - Make it your own: [plugins](docs/plugins.md) fuse int…",
       "repository": "rysana-os/ftlc",
-      "score": 0.482117,
+      "score": 0.501827,
       "source": "GitHub description/README",
-      "starDelta": 469,
-      "stars": 974,
+      "starDelta": 499,
+      "stars": 1004,
       "summary": {
         "cacheKey": "e5b136a04a7c1d558c00f53e",
         "cacheNamespace": "llm:gpt-6.3-astra",
@@ -780,8 +780,8 @@
         "zh": "FTLC 是一个用 C 和 C++ 编写的编译器项目。仓库 README 未提供更多功能或使用方式说明。"
       },
       "topics": [],
-      "trendingScore": 0.482117,
-      "updatedAt": "2026-12-27T02:46:01Z",
+      "trendingScore": 0.501827,
+      "updatedAt": "2026-12-27T03:25:52Z",
       "url": "https://github.com/rysana-os/ftlc",
       "useCases": [
         "Compiling C programs",
@@ -789,7 +789,7 @@
       ]
     }
   ],
-  "generatedAt": "2026-12-27T10:35:56+08:00",
+  "generatedAt": "2026-12-27T11:13:25+08:00",
   "period": "daily",
   "ranking": {
     "approximate": true,

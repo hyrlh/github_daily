@@ -1,0 +1,19 @@
+{
+  "cacheKey": "d320bc528ffc0608e4dde81a",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "uView UI is a UI framework for the uni-app ecosystem. It provides a broad set of components and convenient tools for building application interfaces.",
+  "generatedBy": "llm",
+  "highlights": [
+    "面向 uni-app 生态",
+    "提供丰富的 UI 组件",
+    "包含便捷的工具"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "构建 uni-app 应用界面",
+    "使用 UI 组件开发页面",
+    "使用工具提升开发便利性"
+  ],
+  "zh": "uView UI 是面向 uni-app 生态的 UI 框架。它提供全面的组件和便捷的工具，帮助开发者构建应用界面。"
+}
