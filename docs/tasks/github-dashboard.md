@@ -19,6 +19,7 @@
 - GitHub Actions + GitHub Pages
 - LLM 摘要适配器可配置，失败回退原文
 - 没有中文 README 时可使用 Google Cloud Translation 生成中文速览，翻译失败不写入缓存
+- 当前部署使用 OpenAI 兼容的第三方中转 LLM，单轮失败会熔断并回退，下一轮重新尝试
 - 历史数据从上线当天积累
 - Trending 为基于已采集候选集的近似榜
 
@@ -31,6 +32,7 @@
 - [x] 创建本地 Git commit
 - [x] 发布历史扫描和中文速览增强
 - [x] 接入可选 Google Cloud Translation 中文翻译回退
+- [x] 配置第三方中转 LLM Secret 并验证线上中文简介
 
 ## 关键决策
 - 使用静态 JSON 作为前端数据接口
@@ -46,5 +48,7 @@
 - Vite preview 通过 HTTP 读取静态首页和报告 JSON
 - 17 项 Python 单测通过，覆盖历史扫描窗口和中文 README 回退
 - 21 项 Python 单测通过，覆盖 Google 翻译、中文 README 保留和缓存隔离
+- 22 项 Python 单测通过，覆盖 LLM 单轮失败熔断
 - 前端 typecheck/build 通过
 - GitHub Actions run `51970855301` 成功，Pages 返回 200，线上索引生成时间为 `2026-12-26T23:50:57+08:00`
+- GitHub Actions run `52045232186` 成功，线上报告中的项目简介 `generatedBy` 为 `llm`
