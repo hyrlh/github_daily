@@ -1,7 +1,7 @@
 {
   "board": "heat",
   "coverage": {
-    "candidateCount": 457,
+    "candidateCount": 459,
     "dataLimitations": "Period deltas are unavailable until a prior snapshot exists.",
     "historyAvailable": true,
     "limitations": "Candidate set is bounded by configured searches and GitHub Search result limits.",
@@ -73,7 +73,7 @@
         "updated"
       ]
     },
-    "rankedCount": 457,
+    "rankedCount": 459,
     "sorts": [
       "stars",
       "forks",
@@ -86,468 +86,520 @@
   "entries": [
     {
       "activity": {
-        "issues": 3.0,
-        "prs": 2.0,
-        "pushes": 2.0,
-        "releases": 0.0,
-        "score": 0.45907656250000006
-      },
-      "activityScore": null,
-      "capturedAt": "2026-12-27T11:13:25+08:00",
-      "dataComplete": false,
-      "description": "A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables.",
-      "forkDelta": null,
-      "forks": 29163,
-      "highlights": [
-        "Specialized AI agents",
-        "Distinct agent personalities",
-        "Defined processes",
-        "Proven deliverables",
-        "Broad expert coverage"
-      ],
-      "language": "Shell",
-      "pushedAt": "2026-12-27T01:44:46Z",
-      "rank": 1,
-      "readmeExcerpt": "# 🎭 The Agency: AI Specialists Ready to Transform Your Workflow > **A complete AI agency at your fingertips** - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables. [![GitHub stars](https://img.shields.io/github/stars/msitarzewski/agency-agents?style=social)](https://github.com/msitarzewski/agency-agents) [![License: MIT](https://img.shields.io/badge/License-MIT-yello…",
-      "repository": "msitarzewski/agency-agents",
-      "score": 178251.0,
-      "source": "GitHub description/README",
-      "starDelta": null,
-      "stars": 178251,
-      "summary": {
-        "cacheKey": "e0c6594eb6fe14e43226eb9d",
-        "cacheNamespace": "llm:gpt-6.3-astra",
-        "en": "A collection of specialized AI agents designed to function as a complete AI agency. Agents cover areas such as frontend development, Reddit communities, creative ideation, and reality checking, with defined personalities, processes, and proven deliverables.",
-        "generatedBy": "llm",
-        "highlights": [
-          "Specialized AI agents",
-          "Distinct agent personalities",
-          "Defined processes",
-          "Proven deliverables",
-          "Broad expert coverage"
-        ],
-        "source": "GitHub description/README",
-        "translationAvailable": true,
-        "useCases": [
-          "Frontend development assistance",
-          "Reddit community work",
-          "Creative idea generation",
-          "Reality checking"
-        ],
-        "zh": "这是一个完整的 AI 专家代理集合，涵盖前端开发、Reddit 社区运营、创意表达和现实检验等方向。每个代理都具备专门的角色设定、个性、工作流程和经过验证的交付成果。"
-      },
-      "topics": [],
-      "trendingScore": null,
-      "updatedAt": "2026-12-27T03:12:55Z",
-      "url": "https://github.com/msitarzewski/agency-agents",
-      "useCases": [
-        "Frontend development assistance",
-        "Reddit community work",
-        "Creative idea generation",
-        "Reality checking"
-      ]
-    },
-    {
-      "activity": {
-        "issues": 56.0,
-        "prs": 33.0,
-        "pushes": 1.0,
-        "releases": 0.0,
-        "score": 0.6280000000000001
-      },
-      "activityScore": null,
-      "capturedAt": "2026-12-27T11:13:25+08:00",
-      "dataComplete": false,
-      "description": "Open-source AI coding agent for terminal, IDE, desktop, browser & chat — MCP, subagents, skills, multi-model (OpenAI/Anthropic/Gemini/Qwen) & SDK.",
-      "forkDelta": null,
-      "forks": 3670,
-      "highlights": [
-        "Open-source AI coding agent",
-        "Supports terminal, IDE, desktop, browser, and chat",
-        "MCP integration",
-        "Subagents and skills",
-        "Multi-model support",
-        "SDK included"
-      ],
-      "language": "TypeScript",
-      "pushedAt": "2026-12-27T03:18:16Z",
-      "rank": 2,
-      "readmeExcerpt": "<div align=\"center\"> [![npm version](https://img.shields.io/npm/v/@qwen-code/qwen-code.svg)](https://www.npmjs.com/package/@qwen-code/qwen-code) [![License](https://img.shields.io/github/license/QwenLM/qwen-code.svg)](./LICENSE) [![Node.js Version](https://img.shields.io/badge/node-%3E%3D22.0.0-brightgreen.svg)](https://nodejs.org/) [![Downloads](https://img.shields.io/npm/dm/@qwen-code/qwen-code.svg)](https://www.npmjs.com/package/@qwen-code/qwen-code) <a href=\"https://trendshift.io/repositori…",
-      "repository": "QwenLM/qwen-code",
-      "score": 31606.0,
-      "source": "GitHub description/README",
-      "starDelta": null,
-      "stars": 31606,
-      "summary": {
-        "cacheKey": "38dc963fdc9481b6f577ca50",
-        "cacheNamespace": "llm:gpt-6.3-astra",
-        "en": "Qwen Code is an open-source AI coding agent for terminal, IDE, desktop, browser, and chat environments. It provides MCP, subagents, skills, support for multiple models including OpenAI, Anthropic, Gemini, and Qwen, plus an SDK.",
-        "generatedBy": "llm",
-        "highlights": [
-          "Open-source AI coding agent",
-          "Supports terminal, IDE, desktop, browser, and chat",
-          "MCP integration",
-          "Subagents and skills",
-          "Multi-model support",
-          "SDK included"
-        ],
-        "source": "GitHub description/README",
-        "translationAvailable": true,
-        "useCases": [
-          "AI-assisted coding in terminal environments",
-          "AI coding support in IDEs",
-          "Coding assistance through desktop, browser, or chat interfaces",
-          "Building workflows with MCP, subagents, or skills",
-          "Integrating coding-agent capabilities through the SDK"
-        ],
-        "zh": "Qwen Code 是一个开源 AI 编程代理，支持终端、IDE、桌面端、浏览器和聊天场景。它提供 MCP、子代理、技能、多模型支持（OpenAI、Anthropic、Gemini、Qwen）以及 SDK。"
-      },
-      "topics": [
-        "agentic",
-        "ai",
-        "ai-agent",
-        "ai-coding",
-        "cli",
-        "coding-agent",
-        "developer-tools",
-        "llm",
-        "mcp",
-        "qwen",
-        "terminal",
-        "typescript"
-      ],
-      "trendingScore": null,
-      "updatedAt": "2026-12-27T03:17:09Z",
-      "url": "https://github.com/QwenLM/qwen-code",
-      "useCases": [
-        "AI-assisted coding in terminal environments",
-        "AI coding support in IDEs",
-        "Coding assistance through desktop, browser, or chat interfaces",
-        "Building workflows with MCP, subagents, or skills",
-        "Integrating coding-agent capabilities through the SDK"
-      ]
-    },
-    {
-      "activity": {
-        "issues": 8.0,
-        "prs": 34.0,
-        "pushes": 20.0,
-        "releases": 0.0,
-        "score": 0.534
-      },
-      "activityScore": null,
-      "capturedAt": "2026-12-27T11:13:25+08:00",
-      "dataComplete": false,
-      "description": "Plan, run and supervise fleets of agents from task to merged PR. Desktop (macOS, Windows, Linux) + iPhone & Android apps.  Supports Claude Code, Codex & 35+ coding agents.",
-      "forkDelta": null,
-      "forks": 2212,
-      "highlights": [
-        "Plans, runs, and supervises agent fleets",
-        "Supports workflows from task to merged PR",
-        "Desktop apps for macOS, Windows, and Linux",
-        "Apps for iPhone and Android",
-        "Supports Claude Code, Codex, and 35+ coding agents"
-      ],
-      "language": "TypeScript",
-      "pushedAt": "2026-12-27T03:16:47Z",
-      "rank": 3,
-      "readmeExcerpt": "<div align=\"center\"> <img src=\"docs/assets/readme/logo.png\" alt=\"Orchestrator.inc logo\" width=\"96\" height=\"96\" /> ### Orchestrator.inc <h4>Stop babysitting agents. Start merging real work.</h4> <p> Run a fleet of coding agents while keeping branches, reviews, and CI failures manageable. </p> [![GitHub stars](https://img.shields.io/github/stars/OrchestratorInc/agent-orchestrator?style=flat&logo=github&color=1A9BF0)](https://github.com/OrchestratorInc/agent-orchestrator/stargazers) [![GitHub rele…",
-      "repository": "OrchestratorInc/agent-orchestrator",
-      "score": 16218.0,
-      "source": "GitHub description/README",
-      "starDelta": null,
-      "stars": 16218,
-      "summary": {
-        "cacheKey": "5f1261cd9ff8b45957d6eb0d",
-        "cacheNamespace": "llm:gpt-6.3-astra",
-        "en": "Orchestrator is designed to plan, run, and supervise fleets of agents from a task through to a merged pull request. It offers desktop apps for macOS, Windows, and Linux, plus iPhone and Android apps, and supports Claude Code, Codex, and 35+ coding agents.",
-        "generatedBy": "llm",
-        "highlights": [
-          "Plans, runs, and supervises agent fleets",
-          "Supports workflows from task to merged PR",
-          "Desktop apps for macOS, Windows, and Linux",
-          "Apps for iPhone and Android",
-          "Supports Claude Code, Codex, and 35+ coding agents"
-        ],
-        "source": "GitHub description/README",
-        "translationAvailable": true,
-        "useCases": [
-          "Managing fleets of coding agents",
-          "Supervising agent-driven development workflows",
-          "Coordinating tasks through pull request merging",
-          "Monitoring agents across desktop and mobile devices"
-        ],
-        "zh": "Orchestrator 用于规划、运行和监督代理团队，支持从任务开始直到合并 PR 的流程。它提供 macOS、Windows、Linux 桌面端以及 iPhone 和 Android 应用，并支持 Claude Code、Codex 及 35 多种编码代理。"
-      },
-      "topics": [
-        "agent-fleet",
-        "agent-ide",
-        "agent-orchestration",
-        "agent-swarm",
-        "agentic-coding",
-        "ai-agents",
-        "ai-coding",
-        "claude-code",
-        "codex",
-        "codex-cli",
-        "coding-agents",
-        "developer-tools",
-        "git-worktrees",
-        "mobile",
-        "multi-agent",
-        "orchestration",
-        "orchestrator",
-        "parallel-agents",
-        "parallel-coding",
-        "skills"
-      ],
-      "trendingScore": null,
-      "updatedAt": "2026-12-27T01:58:48Z",
-      "url": "https://github.com/OrchestratorInc/agent-orchestrator",
-      "useCases": [
-        "Managing fleets of coding agents",
-        "Supervising agent-driven development workflows",
-        "Coordinating tasks through pull request merging",
-        "Monitoring agents across desktop and mobile devices"
-      ]
-    },
-    {
-      "activity": {
-        "issues": 14.0,
-        "prs": 67.0,
-        "pushes": 1.0,
-        "releases": 0.0,
-        "score": 0.6120000000000001
-      },
-      "activityScore": null,
-      "capturedAt": "2026-12-27T11:13:25+08:00",
-      "dataComplete": false,
-      "description": "A collaborative list of public APIs for developers",
-      "forkDelta": null,
-      "forks": 2135,
-      "highlights": [
-        "协作维护",
-        "公共 API 列表",
-        "面向开发者"
-      ],
-      "language": "JavaScript",
-      "pushedAt": "2026-12-27T03:16:46Z",
-      "rank": 4,
-      "readmeExcerpt": "<!-- <div align=\"center\"> <div> <p align=\"center\"><a href=\"https://publicapis.dev?ref=dr-pa&utm_source=public-apis-repo-readme&utm_medium=referral\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"./assets/public-apis.png\" width=\"130px\"><source media=\"(prefers-color-scheme: light)\" srcset=\"./assets/scrapfly-light-mode.svg\" width=\"130px\"><img alt=\"Scrapfly logo\" src=\"./assets/public-apis.png\" width=\"130px\"></picture></a> </p> <p align=\"center\"><a href=\"https://publicapis.dev?ref=dr-…",
-      "repository": "marcelscruz/public-apis",
-      "score": 9881.0,
-      "source": "GitHub description/README",
-      "starDelta": null,
-      "stars": 9881,
-      "summary": {
-        "cacheKey": "8c9bfd486f639dd3ce21de1e",
-        "cacheNamespace": "llm:gpt-6.3-astra",
-        "en": "This is a collaboratively maintained list of public APIs for developers. The project collects public APIs that developers can use.",
-        "generatedBy": "llm",
-        "highlights": [
-          "协作维护",
-          "公共 API 列表",
-          "面向开发者"
-        ],
-        "source": "GitHub description/README",
-        "translationAvailable": true,
-        "useCases": [
-          "查找可用的公共 API",
-          "探索开发者可使用的 API 资源"
-        ],
-        "zh": "这是一个由社区协作维护的公共 API 列表，面向开发者。项目用于汇总可供开发者使用的公共 API。"
-      },
-      "topics": [
-        "apis",
-        "awesome",
-        "awesome-list",
-        "hacktoberfest",
-        "lists",
-        "open-source",
-        "public-api",
-        "public-apis",
-        "resources"
-      ],
-      "trendingScore": null,
-      "updatedAt": "2026-12-27T01:27:54Z",
-      "url": "https://github.com/marcelscruz/public-apis",
-      "useCases": [
-        "查找可用的公共 API",
-        "探索开发者可使用的 API 资源"
-      ]
-    },
-    {
-      "activity": {
-        "issues": 0.0,
-        "prs": 3.0,
+        "issues": 11.0,
+        "prs": 39.0,
         "pushes": 0.0,
         "releases": 0.0,
-        "score": 0.456
+        "score": 0.55
       },
       "activityScore": null,
-      "capturedAt": "2026-12-27T11:13:25+08:00",
+      "capturedAt": "2026-12-27T13:41:52+08:00",
       "dataComplete": false,
-      "description": "uView UI，是uni-app生态最优秀的UI框架，全面的组件和便捷的工具会让您信手拈来，如鱼得水",
+      "description": "Tensors and Dynamic neural networks in Python with strong GPU acceleration",
       "forkDelta": null,
-      "forks": 753,
+      "forks": 30384,
       "highlights": [
-        "面向 uni-app 生态",
-        "提供丰富的 UI 组件",
-        "包含便捷的工具"
+        "Python 张量",
+        "动态神经网络",
+        "GPU 加速"
       ],
-      "language": "Vue",
-      "pushedAt": "2026-12-27T03:14:34Z",
-      "rank": 5,
-      "readmeExcerpt": "<p align=\"center\"> <img alt=\"logo\" src=\"https://uviewui.com/common/logo.png\" width=\"120\" height=\"120\" style=\"margin-bottom: 10px;\"> </p> <h3 align=\"center\" style=\"margin: 30px 0 30px;font-weight: bold;font-size:40px;\">uView</h3> <h3 align=\"center\">多平台快速开发的UI框架</h3> [![star](https://gitee.com/umicro/uView/badge/star.svg?theme=gvp)](https://gitee.com/umicro/uView/stargazers) [![fork](https://gitee.com/umicro/uView/badge/fork.svg?theme=gvp)](https://gitee.com/umicro/uView/members) [![stars](https:…",
-      "repository": "umicro/uView",
-      "score": 4211.0,
+      "language": "Python",
+      "pushedAt": "2026-12-27T05:43:15Z",
+      "rank": 1,
+      "readmeExcerpt": "<picture> <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://github.com/pytorch/pytorch/raw/main/docs/source/_static/img/pytorch-logo-light.png\" /> <source media=\"(prefers-color-scheme: light)\" srcset=\"https://github.com/pytorch/pytorch/raw/main/docs/source/_static/img/pytorch-logo-dark.png\" /> <img src=\"https://github.com/pytorch/pytorch/raw/main/docs/source/_static/img/pytorch-logo-dark.png\" alt=\"PyTorch logo\" /> </picture> -----------------------------------------------------------…",
+      "repository": "pytorch/pytorch",
+      "score": 106436.0,
       "source": "GitHub description/README",
       "starDelta": null,
-      "stars": 4211,
+      "stars": 106436,
       "summary": {
-        "cacheKey": "d320bc528ffc0608e4dde81a",
+        "cacheKey": "14aeb23212a250cbeca982fc",
         "cacheNamespace": "llm:gpt-6.3-astra",
-        "en": "uView UI is a UI framework for the uni-app ecosystem. It provides a broad set of components and convenient tools for building application interfaces.",
+        "en": "PyTorch is a project for tensors and dynamic neural networks in Python. It provides strong GPU acceleration.",
         "generatedBy": "llm",
         "highlights": [
-          "面向 uni-app 生态",
-          "提供丰富的 UI 组件",
-          "包含便捷的工具"
+          "Python 张量",
+          "动态神经网络",
+          "GPU 加速"
         ],
         "source": "GitHub description/README",
         "translationAvailable": true,
         "useCases": [
-          "构建 uni-app 应用界面",
-          "使用 UI 组件开发页面",
-          "使用工具提升开发便利性"
+          "张量计算",
+          "动态神经网络开发",
+          "利用 GPU 加速计算"
         ],
-        "zh": "uView UI 是面向 uni-app 生态的 UI 框架。它提供全面的组件和便捷的工具，帮助开发者构建应用界面。"
+        "zh": "PyTorch 是一个用于 Python 的张量和动态神经网络项目。它支持强大的 GPU 加速。"
       },
       "topics": [
-        "uniapp",
-        "vue",
-        "weixin"
+        "autograd",
+        "deep-learning",
+        "gpu",
+        "machine-learning",
+        "neural-network",
+        "numpy",
+        "python",
+        "tensor"
       ],
       "trendingScore": null,
-      "updatedAt": "2026-12-25T09:05:48Z",
-      "url": "https://github.com/umicro/uView",
+      "updatedAt": "2026-12-27T05:44:57Z",
+      "url": "https://github.com/pytorch/pytorch",
       "useCases": [
-        "构建 uni-app 应用界面",
-        "使用 UI 组件开发页面",
-        "使用工具提升开发便利性"
+        "张量计算",
+        "动态神经网络开发",
+        "利用 GPU 加速计算"
+      ]
+    },
+    {
+      "activity": {
+        "issues": 17.0,
+        "prs": 34.0,
+        "pushes": 0.0,
+        "releases": 0.0,
+        "score": 0.5481845486111112
+      },
+      "activityScore": null,
+      "capturedAt": "2026-12-27T13:41:52+08:00",
+      "dataComplete": false,
+      "description": "Bitcoin Core integration/staging tree",
+      "forkDelta": null,
+      "forks": 39607,
+      "highlights": [
+        "Bitcoin Core integration tree",
+        "Bitcoin Core staging tree"
+      ],
+      "language": "C++",
+      "pushedAt": "2026-12-26T23:35:35Z",
+      "rank": 2,
+      "readmeExcerpt": "Bitcoin Core integration/staging tree ===================================== https://bitcoincore.org For an immediately usable, binary version of the Bitcoin Core software, see https://bitcoincore.org/en/download/. What is Bitcoin Core? --------------------- Bitcoin Core connects to the Bitcoin peer-to-peer network to download and fully validate blocks and transactions. It also includes a wallet and graphical user interface, which can be optionally built. Further information about Bitcoin Core i…",
+      "repository": "bitcoin/bitcoin",
+      "score": 92552.0,
+      "source": "GitHub description/README",
+      "starDelta": null,
+      "stars": 92552,
+      "summary": {
+        "cacheKey": "fe9c5f9460d4be0b11590fba",
+        "cacheNamespace": "llm:gpt-6.3-astra",
+        "en": "This is the integration and staging repository for Bitcoin Core. It is used to manage code related to the Bitcoin Core project.",
+        "generatedBy": "llm",
+        "highlights": [
+          "Bitcoin Core integration tree",
+          "Bitcoin Core staging tree"
+        ],
+        "source": "GitHub description/README",
+        "translationAvailable": true,
+        "useCases": [
+          "Integrating Bitcoin Core changes",
+          "Staging Bitcoin Core code"
+        ],
+        "zh": "这是 Bitcoin Core 的集成与暂存代码仓库。该仓库用于管理 Bitcoin Core 项目的相关代码。"
+      },
+      "topics": [
+        "bitcoin",
+        "c-plus-plus",
+        "cryptocurrency",
+        "cryptography",
+        "p2p"
+      ],
+      "trendingScore": null,
+      "updatedAt": "2026-12-27T04:13:13Z",
+      "url": "https://github.com/bitcoin/bitcoin",
+      "useCases": [
+        "Integrating Bitcoin Core changes",
+        "Staging Bitcoin Core code"
       ]
     },
     {
       "activity": {
         "issues": 7.0,
-        "prs": 34.0,
-        "pushes": 34.0,
-        "releases": 7.0,
-        "score": 0.5845
+        "prs": 2.0,
+        "pushes": 0.0,
+        "releases": 0.0,
+        "score": 0.23831892361111112
       },
       "activityScore": null,
-      "capturedAt": "2026-12-27T11:13:25+08:00",
+      "capturedAt": "2026-12-27T13:41:52+08:00",
       "dataComplete": false,
-      "description": "Real-time context window inspector, 5H/7D model quota tracker, multi-account auto-switcher, generation speed & 52-week token analytics for Google Antigravity Desktop & CLI (21 UI languages).",
+      "description": ":zap: Dynamically generated stats for your github readmes",
       "forkDelta": null,
-      "forks": 221,
+      "forks": 38325,
       "highlights": [
-        "实时上下文窗口查看",
-        "5H/7D 模型配额追踪",
-        "多账户自动切换",
-        "生成速度统计",
-        "52 周令牌分析",
-        "支持 21 种界面语言"
+        "动态生成统计信息",
+        "面向 GitHub README",
+        "开源项目"
       ],
       "language": "JavaScript",
-      "pushedAt": "2026-12-27T03:17:27Z",
-      "rank": 6,
-      "readmeExcerpt": "<h1 align=\"center\"> <picture> <source media=\"(prefers-color-scheme: dark)\" srcset=\"assets/icon-dark.png\" /> <source media=\"(prefers-color-scheme: light)\" srcset=\"assets/icon-light.png\" /> <img src=\"assets/icon-dark.png\" alt=\"Antigravity Context Viewer\" width=\"64\" valign=\"middle\" /> </picture> &nbsp;Antigravity Context Viewer </h1> <p align=\"center\"> <a href=\"https://github.com/elvisc06/antigravity-context-viewer/stargazers\"><img src=\"https://img.shields.io/github/stars/elvisc06/antigravity-cont…",
-      "repository": "elvisc06/antigravity-context-viewer",
-      "score": 4106.0,
+      "pushedAt": "2026-12-11T22:12:29Z",
+      "rank": 3,
+      "readmeExcerpt": "<div align=\"center\"> <img src=\"https://res.cloudinary.com/anuraghazra/image/upload/v1594908242/logo_ccswme.svg\" width=\"100px\" alt=\"GitHub Readme Stats\" /> <h1 style=\"font-size: 28px; margin: 10px 0;\">GitHub Readme Stats</h1> <p>Get dynamically generated GitHub stats on your READMEs!</p> </div> <p align=\"center\"> <a href=\"https://github.com/anuraghazra/github-readme-stats/actions\"> <img alt=\"Tests Passing\" src=\"https://github.com/anuraghazra/github-readme-stats/workflows/Test/badge.svg\" /> </a>…",
+      "repository": "anuraghazra/github-readme-stats",
+      "score": 79843.0,
       "source": "GitHub description/README",
       "starDelta": null,
-      "stars": 4106,
+      "stars": 79843,
       "summary": {
-        "cacheKey": "9fdedcaf26b65117f3d9a296",
+        "cacheKey": "e0cf74f4cbe9990bafbefae9",
         "cacheNamespace": "llm:gpt-6.3-astra",
-        "en": "A real-time context window inspector for Google Antigravity Desktop and CLI. It also provides 5H/7D model quota tracking, multi-account auto-switching, generation speed metrics, 52-week token analytics, and support for 21 UI languages.",
+        "en": "An open-source project for dynamically generating statistics for GitHub READMEs. It helps users display GitHub statistics in their README files.",
         "generatedBy": "llm",
         "highlights": [
-          "实时上下文窗口查看",
-          "5H/7D 模型配额追踪",
-          "多账户自动切换",
-          "生成速度统计",
-          "52 周令牌分析",
-          "支持 21 种界面语言"
+          "动态生成统计信息",
+          "面向 GitHub README",
+          "开源项目"
         ],
         "source": "GitHub description/README",
         "translationAvailable": true,
         "useCases": [
-          "监控当前上下文窗口使用情况",
-          "跟踪模型配额",
-          "在多个账户之间自动切换",
-          "分析生成速度和令牌使用趋势"
+          "在 GitHub README 中展示统计信息",
+          "为个人项目 README 添加动态数据"
         ],
-        "zh": "这是一个用于 Google Antigravity Desktop 和 CLI 的实时上下文窗口查看器。它还提供 5 小时/7 天模型配额追踪、多账户自动切换、生成速度统计和 52 周令牌分析，并支持 21 种界面语言。"
+        "zh": "一个用于在 GitHub README 中动态生成统计信息的开源项目。它帮助用户将 GitHub 统计数据展示在 README 中。"
       },
       "topics": [
-        "antigravity",
-        "antigravity-cli",
-        "antigravity-extension",
-        "antigravity-i18n",
-        "antigravity-ide",
-        "antigravity-plugin",
-        "antigravity-plugins",
-        "context-window",
-        "context-windows",
-        "gemini",
-        "google-antigravity",
-        "llm-monitoring",
-        "quota-monitor",
-        "quota-monitoring",
-        "token-usage",
-        "token-usage-analytics",
-        "token-usage-monitor"
+        "dynamic",
+        "profile-readme",
+        "readme-generator",
+        "readme-stats",
+        "serverless"
       ],
       "trendingScore": null,
-      "updatedAt": "2026-12-27T03:02:43Z",
-      "url": "https://github.com/elvisc06/antigravity-context-viewer",
+      "updatedAt": "2026-12-27T01:32:32Z",
+      "url": "https://github.com/anuraghazra/github-readme-stats",
       "useCases": [
-        "监控当前上下文窗口使用情况",
-        "跟踪模型配额",
-        "在多个账户之间自动切换",
-        "分析生成速度和令牌使用趋势"
+        "在 GitHub README 中展示统计信息",
+        "为个人项目 README 添加动态数据"
+      ]
+    },
+    {
+      "activity": {
+        "issues": 40.0,
+        "prs": 28.0,
+        "pushes": 7.0,
+        "releases": 0.0,
+        "score": 0.5475939236111111
+      },
+      "activityScore": null,
+      "capturedAt": "2026-12-27T13:41:52+08:00",
+      "dataComplete": false,
+      "description": "Spring Framework",
+      "forkDelta": null,
+      "forks": 39836,
+      "highlights": [
+        "Spring 生态基础框架",
+        "面向 Java 应用开发",
+        "开源 GitHub 项目"
+      ],
+      "language": "Java",
+      "pushedAt": "2026-12-24T16:14:53Z",
+      "rank": 4,
+      "readmeExcerpt": "# <img src=\"framework-docs/src/docs/spring-framework.png\" width=\"80\" height=\"80\"> Spring Framework [![Build Status](https://github.com/spring-projects/spring-framework/actions/workflows/build-and-deploy-snapshot.yml/badge.svg?branch=main)](https://github.com/spring-projects/spring-framework/actions/workflows/build-and-deploy-snapshot.yml?query=branch%3Amain) [![Revved up by Develocity](https://img.shields.io/badge/Revved%20up%20by-Develocity-06A0CE?logo=Gradle&labelColor=02303A)](https://ge.spr…",
+      "repository": "spring-projects/spring-framework",
+      "score": 60395.0,
+      "source": "GitHub description/README",
+      "starDelta": null,
+      "stars": 60395,
+      "summary": {
+        "cacheKey": "8ff6ee89102f5b1b0bdf7996",
+        "cacheNamespace": "llm:gpt-6.3-astra",
+        "en": "Spring Framework is an open-source project maintained under spring-projects, named Spring Framework. It is intended for Java application development and provides foundational capabilities for the Spring ecosystem.",
+        "generatedBy": "llm",
+        "highlights": [
+          "Spring 生态基础框架",
+          "面向 Java 应用开发",
+          "开源 GitHub 项目"
+        ],
+        "source": "GitHub description/README",
+        "translationAvailable": true,
+        "useCases": [
+          "构建 Java 应用",
+          "作为 Spring 生态项目的基础"
+        ],
+        "zh": "Spring Framework 是由 spring-projects 维护的开源项目，项目名称为 Spring Framework。它面向 Java 应用开发，提供 Spring 生态的基础框架能力。"
+      },
+      "topics": [
+        "spring",
+        "spring-framework",
+        "spring-mvc"
+      ],
+      "trendingScore": null,
+      "updatedAt": "2026-12-27T05:03:37Z",
+      "url": "https://github.com/spring-projects/spring-framework",
+      "useCases": [
+        "构建 Java 应用",
+        "作为 Spring 生态项目的基础"
+      ]
+    },
+    {
+      "activity": {
+        "issues": 23.0,
+        "prs": 47.0,
+        "pushes": 6.0,
+        "releases": 0.0,
+        "score": 0.59
+      },
+      "activityScore": null,
+      "capturedAt": "2026-12-27T13:41:52+08:00",
+      "dataComplete": false,
+      "description": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
+      "forkDelta": null,
+      "forks": 804,
+      "highlights": [
+        "Open-source",
+        "End-to-end platform",
+        "LLM and AI agent evaluation",
+        "Tracing and observability",
+        "Simulations and datasets",
+        "Gateway and guardrails",
+        "Self-hostable",
+        "Apache 2.0 licensed"
+      ],
+      "language": "Python",
+      "pushedAt": "2026-12-27T05:42:55Z",
+      "rank": 5,
+      "readmeExcerpt": "<div align=\"center\"> <a href=\"https://futureagi.com?utm_source=github&utm_medium=readme&utm_campaign=oss_repo&utm_content=logo\"> <picture> <source media=\"(prefers-color-scheme: dark)\" srcset=\".github/assets/logo-dark.svg\"> <img alt=\"Future AGI\" src=\".github/assets/logo-light.svg\" width=\"300\"> </picture> </a> # The infrastructure for self-improving AI agents Future AGI turns an agent's traces, evaluations and simulations into improvements to the agent, and is open source and self-hostable. <p> <…",
+      "repository": "future-agi/future-agi",
+      "score": 6601.0,
+      "source": "GitHub description/README",
+      "starDelta": null,
+      "stars": 6601,
+      "summary": {
+        "cacheKey": "f71c62e77a22234d97cee7c5",
+        "cacheNamespace": "llm:gpt-6.3-astra",
+        "en": "Future-AGI is an open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. It provides tracing, evaluations, simulations, datasets, a gateway, and guardrails, with self-hosting support under the Apache 2.0 license.",
+        "generatedBy": "llm",
+        "highlights": [
+          "Open-source",
+          "End-to-end platform",
+          "LLM and AI agent evaluation",
+          "Tracing and observability",
+          "Simulations and datasets",
+          "Gateway and guardrails",
+          "Self-hostable",
+          "Apache 2.0 licensed"
+        ],
+        "source": "GitHub description/README",
+        "translationAvailable": true,
+        "useCases": [
+          "Evaluate LLM applications",
+          "Evaluate AI agent applications",
+          "Observe application behavior through tracing",
+          "Improve LLM and AI agent applications",
+          "Run simulations",
+          "Manage datasets",
+          "Apply gateway and guardrail capabilities"
+        ],
+        "zh": "Future-AGI 是一个开源的端到端平台，用于评估、观测和改进 LLM 及 AI 智能体应用。平台提供追踪、评测、模拟、数据集、网关和护栏功能，支持自托管，并采用 Apache 2.0 许可证。"
+      },
+      "topics": [
+        "agent-evaluation",
+        "ai-agents",
+        "ai-evals",
+        "ai-gateway",
+        "ai-observability",
+        "evals",
+        "evaluation-framework",
+        "guardrails",
+        "hallucination-detection",
+        "llm-evaluation",
+        "llm-observability",
+        "llm-tracing",
+        "llmops",
+        "model-evaluation",
+        "observability",
+        "opentelemetry",
+        "rag-evaluation",
+        "simulation",
+        "telemetry",
+        "tracing"
+      ],
+      "trendingScore": null,
+      "updatedAt": "2026-12-27T05:45:18Z",
+      "url": "https://github.com/future-agi/future-agi",
+      "useCases": [
+        "Evaluate LLM applications",
+        "Evaluate AI agent applications",
+        "Observe application behavior through tracing",
+        "Improve LLM and AI agent applications",
+        "Run simulations",
+        "Manage datasets",
+        "Apply gateway and guardrail capabilities"
+      ]
+    },
+    {
+      "activity": {
+        "issues": 22.0,
+        "prs": 29.0,
+        "pushes": 9.0,
+        "releases": 2.0,
+        "score": 0.5670000000000001
+      },
+      "activityScore": null,
+      "capturedAt": "2026-12-27T13:41:52+08:00",
+      "dataComplete": false,
+      "description": "Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android.",
+      "forkDelta": null,
+      "forks": 763,
+      "highlights": [
+        "Free and open source",
+        "Chromium-based browser",
+        "Arc-style sidebar",
+        "Dia-inspired polish",
+        "uBlock Origin included",
+        "CLI for user-owned agents",
+        "Supports Mac, Windows, Linux, iOS, and Android"
+      ],
+      "language": "Rust",
+      "pushedAt": "2026-12-27T05:45:07Z",
+      "rank": 6,
+      "readmeExcerpt": "<p align=\"center\"> <img src=\"apps/site/src/assets/app-icon.png\" width=\"96\" height=\"96\" alt=\"\"> </p> <h1 align=\"center\">Ardia</h1> <p align=\"center\"> Room to browse.<br> An open-source Chromium browser with a collapsible sidebar, split views and built-in uBlock Origin. </p> <p align=\"center\"> <strong><a href=\"https://ardia.dev/downloads/\">Download Ardia</a></strong> · <a href=\"https://ardia.dev/arc/\">Move from Arc</a> · <a href=\"https://ardia.dev/cli/\">CLI</a> · <a href=\"https://ardia.dev/benchm…",
+      "repository": "ardia-browser/ardia",
+      "score": 6136.0,
+      "source": "GitHub description/README",
+      "starDelta": null,
+      "stars": 6136,
+      "summary": {
+        "cacheKey": "c0c1057a7e7aa34e7e28303c",
+        "cacheNamespace": "llm:gpt-6.3-astra",
+        "en": "Ardia is a free, open-source Chromium browser with an Arc-style sidebar and Dia-inspired polish. It includes uBlock Origin and a CLI for users’ own agents, with support for Mac, Windows, Linux, iOS, and Android.",
+        "generatedBy": "llm",
+        "highlights": [
+          "Free and open source",
+          "Chromium-based browser",
+          "Arc-style sidebar",
+          "Dia-inspired polish",
+          "uBlock Origin included",
+          "CLI for user-owned agents",
+          "Supports Mac, Windows, Linux, iOS, and Android"
+        ],
+        "source": "GitHub description/README",
+        "translationAvailable": true,
+        "useCases": [
+          "General web browsing",
+          "Browsing with a sidebar interface",
+          "Ad and tracker blocking with uBlock Origin",
+          "Using a CLI with personal agents",
+          "Cross-platform browsing"
+        ],
+        "zh": "Ardia 是一款免费开源的 Chromium 浏览器，提供类似 Arc 的侧边栏和 Dia 风格的界面打磨。它集成 uBlock Origin，并为用户自有的代理提供 CLI，支持 Mac、Windows、Linux、iOS 和 Android。"
+      },
+      "topics": [
+        "arc-alternative",
+        "browser",
+        "browser-automation",
+        "chromium",
+        "claude-code",
+        "codex",
+        "linux",
+        "macos",
+        "open-source",
+        "sidebar",
+        "ublock-origin",
+        "windows"
+      ],
+      "trendingScore": null,
+      "updatedAt": "2026-12-27T05:45:24Z",
+      "url": "https://github.com/ardia-browser/ardia",
+      "useCases": [
+        "General web browsing",
+        "Browsing with a sidebar interface",
+        "Ad and tracker blocking with uBlock Origin",
+        "Using a CLI with personal agents",
+        "Cross-platform browsing"
+      ]
+    },
+    {
+      "activity": {
+        "issues": 49.0,
+        "prs": 41.0,
+        "pushes": 7.0,
+        "releases": 0.0,
+        "score": 0.63
+      },
+      "activityScore": null,
+      "capturedAt": "2026-12-27T13:41:52+08:00",
+      "dataComplete": false,
+      "description": "A persistent workspace for development work that self-improves and continues beyond one session.",
+      "forkDelta": null,
+      "forks": 1283,
+      "highlights": [
+        "Persistent development workspace",
+        "Self-improving",
+        "Continues beyond one session"
+      ],
+      "language": "Python",
+      "pushedAt": "2026-12-27T05:42:56Z",
+      "rank": 7,
+      "readmeExcerpt": "<p align=\"center\"> <img src=\"assets/banner.svg\" alt=\"Kiro Crew. Keep work moving. Runs on your hardware, remembers across sessions, keeps working unattended.\"> </p> <h1 align=\"center\">Kiro Crew</h1> <p align=\"center\"> <strong>A persistent workspace for development work that self-improves and continues beyond one session.</strong> </p> <p align=\"center\"> <a href=\"https://trendshift.io/repositories/103032\" target=\"_blank\" rel=\"noopener noreferrer\"><img src=\"https://trendshift.io/api/badge/trendsh…",
+      "repository": "kirodotdev/KiroCrew",
+      "score": 5554.0,
+      "source": "GitHub description/README",
+      "starDelta": null,
+      "stars": 5554,
+      "summary": {
+        "cacheKey": "5d66f22558e740d26762d8a6",
+        "cacheNamespace": "llm:gpt-6.3-astra",
+        "en": "KiroCrew is a persistent workspace for development work. It self-improves and continues working beyond a single session.",
+        "generatedBy": "llm",
+        "highlights": [
+          "Persistent development workspace",
+          "Self-improving",
+          "Continues beyond one session"
+        ],
+        "source": "GitHub description/README",
+        "translationAvailable": true,
+        "useCases": [
+          "Managing ongoing development work",
+          "Continuing work across sessions"
+        ],
+        "zh": "KiroCrew 是一个用于开发工作的持久化工作空间。它能够自我改进，并在多个会话之间持续推进工作。"
+      },
+      "topics": [
+        "agent",
+        "agentic-ai",
+        "agents",
+        "ai-agent",
+        "ai-agents",
+        "automation",
+        "devtools",
+        "kiro",
+        "llm"
+      ],
+      "trendingScore": null,
+      "updatedAt": "2026-12-27T05:43:33Z",
+      "url": "https://github.com/kirodotdev/KiroCrew",
+      "useCases": [
+        "Managing ongoing development work",
+        "Continuing work across sessions"
       ]
     },
     {
       "activity": {
         "issues": 0.0,
         "prs": 0.0,
-        "pushes": 66.0,
-        "releases": 31.0,
+        "pushes": 64.0,
+        "releases": 32.0,
         "score": 0.6
       },
       "activityScore": null,
-      "capturedAt": "2026-12-27T11:13:25+08:00",
+      "capturedAt": "2026-12-27T13:41:52+08:00",
       "dataComplete": false,
       "description": "CVE cache of the official CVE List in CVE JSON 5 format",
       "forkDelta": null,
-      "forks": 688,
+      "forks": 689,
       "highlights": [
         "官方 CVE 列表缓存",
         "CVE JSON 5 格式",
         "开源 GitHub 项目"
       ],
       "language": null,
-      "pushedAt": "2026-12-27T03:15:37Z",
-      "rank": 7,
+      "pushedAt": "2026-12-27T05:44:01Z",
+      "rank": 8,
       "readmeExcerpt": ">**Note 2026-2-17 Adding Additional day of processing for date normalization to addreess potential inconsistencies** > New Date Normalization schedule: (2/16/26 - 2/28/26) > >**Note 2026-2-10 Record Date Normalization `deltaLog.json` file change** >The deltaLog.json file normally retains a rolling 30 days worth of CVE record modification history. However, for the duration of the **Date Normalization process (2/16/26 - 2/28/26)**, the deltaLog.json file will temporarily only retain 15 days worth…",
       "repository": "CVEProject/cvelistV5",
-      "score": 3455.0,
+      "score": 3454.0,
       "source": "GitHub description/README",
       "starDelta": null,
-      "stars": 3455,
+      "stars": 3454,
       "summary": {
         "cacheKey": "8da7b1f56e8c4eb722e17980",
         "cacheNamespace": "llm:gpt-6.3-astra",
@@ -569,7 +621,7 @@
       },
       "topics": [],
       "trendingScore": null,
-      "updatedAt": "2026-12-27T03:02:37Z",
+      "updatedAt": "2026-12-27T05:38:45Z",
       "url": "https://github.com/CVEProject/cvelistV5",
       "useCases": [
         "获取 CVE 列表缓存",
@@ -583,10 +635,10 @@
         "prs": 26.0,
         "pushes": 0.0,
         "releases": 0.0,
-        "score": 0.5394918402777777
+        "score": 0.5379454861111111
       },
       "activityScore": null,
-      "capturedAt": "2026-12-27T11:13:25+08:00",
+      "capturedAt": "2026-12-27T13:41:52+08:00",
       "dataComplete": false,
       "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
       "forkDelta": null,
@@ -598,13 +650,13 @@
       ],
       "language": "Rust",
       "pushedAt": "2026-12-26T16:48:38Z",
-      "rank": 8,
+      "rank": 9,
       "readmeExcerpt": "<p align=\"center\"> <img src=\"docs/assets/logo.png\" width=\"300\" alt=\"The sleepy token: an orange coin asleep in a nightcap\"> </p> <h1 align=\"center\">sleepytoken</h1> <p align=\"center\"><b>You sleep. Your agents don't.</b><br> Your AI usage resets at 3am with 40% still unused. sleepytoken spends it. It reads your notes and agent sessions, picks the ideas you never got to, and your coding agents build them overnight. No questions asked.</p> <p align=\"center\"> <img src=\"https://img.shields.io/badge/…",
       "repository": "erkamyaman/sleepytoken",
-      "score": 2819.0,
+      "score": 2824.0,
       "source": "GitHub description/README",
       "starDelta": null,
-      "stars": 2819,
+      "stars": 2824,
       "summary": {
         "cacheKey": "7938bc4fa2cfad8ca12b0a78",
         "cacheNamespace": "llm:gpt-6.3-astra",
@@ -641,7 +693,7 @@
         "tokens"
       ],
       "trendingScore": null,
-      "updatedAt": "2026-12-27T02:11:05Z",
+      "updatedAt": "2026-12-27T05:43:56Z",
       "url": "https://github.com/erkamyaman/sleepytoken",
       "useCases": [
         "自动处理笔记中的项目想法",
@@ -651,155 +703,79 @@
     },
     {
       "activity": {
-        "issues": 28.0,
-        "prs": 51.0,
-        "pushes": 1.0,
+        "issues": 12.0,
+        "prs": 27.0,
+        "pushes": 3.0,
         "releases": 0.0,
-        "score": 0.608
+        "score": 0.528
       },
       "activityScore": null,
-      "capturedAt": "2026-12-27T11:13:25+08:00",
+      "capturedAt": "2026-12-27T13:41:52+08:00",
       "dataComplete": false,
-      "description": "Plugins for Discord's native client on Android, iOS, Windows, macOS and Linux (formerly phoenix-unlocker)",
+      "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
       "forkDelta": null,
-      "forks": 300,
+      "forks": 823,
       "highlights": [
-        "Discord native client plugins",
-        "Supports Android and iOS",
-        "Supports Windows, macOS, and Linux",
-        "Formerly named phoenix-unlocker"
+        "Desktop client, CLI, HTTP API, and WebSocket API",
+        "OpenClaw AI agent plugin",
+        "Private and group messaging with rich media",
+        "Voice and video calls",
+        "Moments and Favorites management",
+        "Official Linux Profile compatibility",
+        "Rust and WebAssembly protocol libraries",
+        "MIT-licensed open-source project"
       ],
       "language": "Rust",
-      "pushedAt": "2026-12-27T03:15:37Z",
-      "rank": 9,
-      "readmeExcerpt": "<div align=\"center\"> <picture> <source media=\"(prefers-color-scheme: dark)\" srcset=\".github/assets/sunbird-dark.svg\"> <img src=\".github/assets/sunbird-light.svg\" width=\"88\" alt=\"\"> </picture> # Sunbird A client modification and plugin platform for Discord Phoenix. [sunbird.tools](https://sunbird.tools/) · [Discord](https://discord.gg/HuJbSbZctZ) · [Plugin API](crates/runtime/phoenix.d.ts) · [License](LICENSE) </div> Sunbird is a client modification for Discord Phoenix, Discord's native Rust cli…",
-      "repository": "sunbird-tools/sunbird",
-      "score": 1864.0,
-      "source": "GitHub description/README",
-      "starDelta": null,
-      "stars": 1864,
-      "summary": {
-        "cacheKey": "63b5ec214d68e23cd27728bc",
-        "cacheNamespace": "llm:gpt-6.3-astra",
-        "en": "Sunbird is a plugin project for Discord’s native clients on Android, iOS, Windows, macOS, and Linux. It was formerly known as phoenix-unlocker.",
-        "generatedBy": "llm",
-        "highlights": [
-          "Discord native client plugins",
-          "Supports Android and iOS",
-          "Supports Windows, macOS, and Linux",
-          "Formerly named phoenix-unlocker"
-        ],
-        "source": "GitHub description/README",
-        "translationAvailable": true,
-        "useCases": [
-          "Extending Discord native clients with plugins across supported platforms"
-        ],
-        "zh": "Sunbird 是一个面向 Discord 原生客户端的插件项目，支持 Android、iOS、Windows、macOS 和 Linux。该项目原名为 phoenix-unlocker。"
-      },
-      "topics": [
-        "android",
-        "client-mod",
-        "discord",
-        "discord-client-mod",
-        "discord-mod",
-        "discord-plugins",
-        "ios",
-        "linux",
-        "macos",
-        "plugins",
-        "rust",
-        "webassembly",
-        "windows"
-      ],
-      "trendingScore": null,
-      "updatedAt": "2026-12-26T22:29:20Z",
-      "url": "https://github.com/sunbird-tools/sunbird",
-      "useCases": [
-        "Extending Discord native clients with plugins across supported platforms"
-      ]
-    },
-    {
-      "activity": {
-        "issues": 0.0,
-        "prs": 0.0,
-        "pushes": 100.0,
-        "releases": 0.0,
-        "score": 0.45
-      },
-      "activityScore": null,
-      "capturedAt": "2026-12-27T11:13:25+08:00",
-      "dataComplete": false,
-      "description": "2027 entry-level jobs in tech, finance, healthcare & more — new grad US roles across software, business, operations & beyond",
-      "forkDelta": null,
-      "forks": 74,
-      "highlights": [
-        "2027 entry-level jobs",
-        "US-based roles",
-        "Technology, finance, and healthcare",
-        "Software, business, and operations positions"
-      ],
-      "language": "HTML",
-      "pushedAt": "2026-12-27T03:21:11Z",
+      "pushedAt": "2026-12-27T05:44:00Z",
       "rank": 10,
-      "readmeExcerpt": "<div align=\"center\"> <!-- Cover --> <img src=\"images/covers/cover.png\" alt=\"New Grad Jobs 2027\"> # New Grad Jobs 2027 </div> <p align=\"center\">🚀 New grad and adjacent early-career roles across tech, finance, healthcare, and more, updated every 10 minutes.</p> <p align=\"center\"> <img src=\"https://img.shields.io/badge/New%20Grad%20Jobs-8811-3FB950?style=flat&logo=briefcase\" height=\"30\" alt=\"New Grad Jobs\"> <img src=\"https://img.shields.io/badge/Business%20%26%20Operations-1659-2F81F7?style=flat&l…",
-      "repository": "zapplyjobs/New-Grad-Jobs-2027",
-      "score": 1598.0,
+      "readmeExcerpt": "# Agent WeChat English | [简体中文](README.zh-CN.md) <a href=\"https://trendshift.io/repositories/202471\"><img src=\"https://trendshift.io/api/badge/repositories/202471\" alt=\"thisnick/agent-wechat on Trendshift\" width=\"250\" height=\"55\"></a> **Open source WeChat client alternative for desktop, AI agents, and automation.** 开源微信客户端：支持桌面端、命令行（CLI）、HTTP API 与 OpenClaw AI 智能体，无需运行官方微信。 Use WeChat as a native desktop app, from the terminal or HTTP API, or through an AI agent — without running the official W…",
+      "repository": "thisnick/agent-wechat",
+      "score": 1703.0,
       "source": "GitHub description/README",
       "starDelta": null,
-      "stars": 1598,
+      "stars": 1703,
       "summary": {
-        "cacheKey": "e9de06c20ab4effe2fccb262",
+        "cacheKey": "6338932103524280ee033b77",
         "cacheNamespace": "llm:gpt-6.3-astra",
-        "en": "A collection of entry-level jobs in the US for 2027 graduates. It covers roles across technology, finance, healthcare, software, business, operations, and other fields.",
+        "en": "Agent WeChat is an open-source alternative WeChat client for desktop, CLI, HTTP/WebSocket APIs, and AI agents, without requiring the official WeChat client to run. Based on the official Linux WeChat implementation, it supports messaging, media, calls, Moments, Favorites, contacts, automation, OpenClaw integration, and Rust/WebAssembly/Node.js embedding.",
         "generatedBy": "llm",
         "highlights": [
-          "2027 entry-level jobs",
-          "US-based roles",
-          "Technology, finance, and healthcare",
-          "Software, business, and operations positions"
+          "Desktop client, CLI, HTTP API, and WebSocket API",
+          "OpenClaw AI agent plugin",
+          "Private and group messaging with rich media",
+          "Voice and video calls",
+          "Moments and Favorites management",
+          "Official Linux Profile compatibility",
+          "Rust and WebAssembly protocol libraries",
+          "MIT-licensed open-source project"
         ],
         "source": "GitHub description/README",
         "translationAvailable": true,
         "useCases": [
-          "Find US jobs for 2027 graduates",
-          "Explore entry-level roles across industries",
-          "Search software, business, and operations opportunities"
+          "Use WeChat from a desktop application",
+          "Automate WeChat through the wx CLI",
+          "Build integrations with HTTP or WebSocket APIs",
+          "Connect AI agents to WeChat via OpenClaw",
+          "Embed WeChat protocol support in Rust, Node.js, or WebAssembly applications",
+          "Read supported Linux WeChat Profiles offline"
         ],
-        "zh": "收集面向2027届毕业生的美国应届生职位，涵盖科技、金融、医疗保健等行业。职位范围包括软件、商业、运营及其他领域。"
+        "zh": "Agent WeChat 是一个开源微信替代客户端，支持桌面应用、CLI、HTTP/WebSocket API 和 AI 智能体，无需运行官方微信客户端。项目基于官方 Linux 版微信实现，提供消息、媒体、通话、朋友圈、收藏、联系人及自动化能力，并支持 OpenClaw 与 Rust/WebAssembly/Node.js 集成。"
       },
-      "topics": [
-        "2027",
-        "applications",
-        "college",
-        "early-career",
-        "fulltime",
-        "hiring",
-        "intern",
-        "interviews",
-        "job-search",
-        "jobboard",
-        "jobs",
-        "jobs-2027",
-        "junior",
-        "new-grad",
-        "new-grad-jobs",
-        "newgrad",
-        "remote-job",
-        "software-engineering",
-        "tech-jobs",
-        "university"
-      ],
+      "topics": [],
       "trendingScore": null,
-      "updatedAt": "2026-12-24T07:26:52Z",
-      "url": "https://github.com/zapplyjobs/New-Grad-Jobs-2027",
+      "updatedAt": "2026-12-27T05:45:05Z",
+      "url": "https://github.com/thisnick/agent-wechat",
       "useCases": [
-        "Find US jobs for 2027 graduates",
-        "Explore entry-level roles across industries",
-        "Search software, business, and operations opportunities"
+        "Use WeChat from a desktop application",
+        "Automate WeChat through the wx CLI",
+        "Build integrations with HTTP or WebSocket APIs",
+        "Connect AI agents to WeChat via OpenClaw",
+        "Embed WeChat protocol support in Rust, Node.js, or WebAssembly applications",
+        "Read supported Linux WeChat Profiles offline"
       ]
     }
   ],
-  "generatedAt": "2026-12-27T11:13:25+08:00",
+  "generatedAt": "2026-12-27T13:41:52+08:00",
   "period": "daily",
   "ranking": {
     "approximate": false,

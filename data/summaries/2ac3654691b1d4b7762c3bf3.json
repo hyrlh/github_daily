@@ -1,0 +1,22 @@
+{
+  "cacheKey": "2ac3654691b1d4b7762c3bf3",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "Lucid is a web browser written from scratch. Its platform-agnostic core engine is implemented in Rust and includes networking, HTML/CSS parsing, the DOM, styling, layout, and painting, with a thin native app shell for each operating system.",
+  "generatedBy": "llm",
+  "highlights": [
+    "Written from scratch",
+    "Platform-agnostic Rust engine",
+    "Networking support",
+    "HTML/CSS parsing",
+    "DOM, style, layout, and paint pipeline",
+    "Thin native shell per OS"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "Browser engine development",
+    "HTML/CSS rendering research",
+    "Cross-platform browser experimentation"
+  ],
+  "zh": "Lucid 是一个从零开始编写的 Web 浏览器项目。它使用 Rust 实现平台无关的核心引擎，涵盖网络、HTML/CSS 解析、DOM、样式、布局和绘制，并为各操作系统提供轻量原生应用外壳。"
+}

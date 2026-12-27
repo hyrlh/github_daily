@@ -1,7 +1,7 @@
 {
   "board": "activity",
   "coverage": {
-    "candidateCount": 457,
+    "candidateCount": 459,
     "dataLimitations": "Period deltas are unavailable until a prior snapshot exists.",
     "historyAvailable": true,
     "limitations": "Candidate set is bounded by configured searches and GitHub Search result limits.",
@@ -73,7 +73,7 @@
         "updated"
       ]
     },
-    "rankedCount": 457,
+    "rankedCount": 459,
     "sorts": [
       "stars",
       "forks",
@@ -86,707 +86,670 @@
   "entries": [
     {
       "activity": {
-        "issues": 46.0,
-        "prs": 53.0,
-        "pushes": 0.0,
+        "issues": 58.0,
+        "prs": 0.0,
+        "pushes": 18.0,
+        "releases": 13.0,
+        "score": 0.6635000000000001
+      },
+      "activityScore": 0.6635,
+      "capturedAt": "2026-12-27T13:41:52+08:00",
+      "dataComplete": false,
+      "description": "Claude Code / Codex 免费额度导航：收录 AI Coding 公益站 / 中转站，自动巡检可用性、签到额度、邀请返利，每 6 小时更新",
+      "forkDelta": null,
+      "forks": 9,
+      "highlights": [
+        "Claude Code / Codex 免费额度导航",
+        "收录 AI Coding 公益站和中转站",
+        "自动巡检可用性",
+        "自动检查签到额度和邀请返利",
+        "每 6 小时更新"
+      ],
+      "language": "JavaScript",
+      "pushedAt": "2026-12-27T05:44:47Z",
+      "rank": 1,
+      "readmeExcerpt": "<p align=\"center\"><kbd> 中文 </kbd> <a href=\"README.en.md\"><kbd> English </kbd></a></p> <h1 align=\"center\">AI 福利站 · Claude Code / Codex 免费额度白嫖导航</h1> <p align=\"center\">免费额度 · 白嫖 Claude Code / Codex / Cursor 的中转与公益站合集 · 每日签到领福利</p> <p align=\"center\"> <img src=\"https://img.shields.io/badge/%E6%94%B6%E5%BD%95%E7%A6%8F%E5%88%A9%E7%AB%99-14%20%E4%B8%AA-blue\" alt=\"收录福利站\"> <img src=\"https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF-14%2F14-brightgreen\" alt=\"在线\"> <img src=\"https://img.shields.io/badge/%E9%…",
+      "repository": "Q-shuang-dot/ai-coding-welfare",
+      "score": 0.6635,
+      "source": "GitHub description/README",
+      "starDelta": null,
+      "stars": 129,
+      "summary": {
+        "cacheKey": "5b81d49c86bba9683e83aff5",
+        "cacheNamespace": "llm:gpt-6.3-astra",
+        "en": "This project is a directory of free-quota resources for Claude Code and Codex, covering AI Coding public-benefit sites and relay services. It automatically checks availability, check-in quotas, and referral rewards every six hours.",
+        "generatedBy": "llm",
+        "highlights": [
+          "Claude Code / Codex 免费额度导航",
+          "收录 AI Coding 公益站和中转站",
+          "自动巡检可用性",
+          "自动检查签到额度和邀请返利",
+          "每 6 小时更新"
+        ],
+        "source": "GitHub description/README",
+        "translationAvailable": true,
+        "useCases": [
+          "查找 Claude Code 免费额度资源",
+          "查找 Codex 免费额度资源",
+          "查看 AI Coding 公益站和中转站状态",
+          "了解签到额度和邀请返利信息"
+        ],
+        "zh": "这是一个 Claude Code / Codex 免费额度导航项目，收录 AI Coding 公益站和中转站。项目每 6 小时自动巡检可用性、签到额度和邀请返利信息。"
+      },
+      "topics": [
+        "ai-coding",
+        "anthropic",
+        "api-relay",
+        "awesome-list",
+        "china",
+        "claude-code",
+        "codex",
+        "devtools",
+        "free-api",
+        "free-tier",
+        "llm",
+        "new-api",
+        "one-api",
+        "openai"
+      ],
+      "trendingScore": null,
+      "updatedAt": "2026-12-26T12:25:21Z",
+      "url": "https://github.com/Q-shuang-dot/ai-coding-welfare",
+      "useCases": [
+        "查找 Claude Code 免费额度资源",
+        "查找 Codex 免费额度资源",
+        "查看 AI Coding 公益站和中转站状态",
+        "了解签到额度和邀请返利信息"
+      ]
+    },
+    {
+      "activity": {
+        "issues": 62.0,
+        "prs": 37.0,
+        "pushes": 1.0,
         "releases": 0.0,
         "score": 0.648
       },
       "activityScore": 0.648,
-      "capturedAt": "2026-12-27T11:13:25+08:00",
-      "dataComplete": true,
-      "description": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
-      "forkDelta": 2,
-      "forks": 83310,
-      "highlights": [
-        "AI focused on doing things",
-        "Claims support for any OS",
-        "Claims support for any platform",
-        "Lobster-themed identity"
-      ],
-      "language": "TypeScript",
-      "pushedAt": "2026-12-27T03:13:33Z",
-      "rank": 1,
-      "readmeExcerpt": "# OpenClaw 🦞 — Your assistant, on your devices, in your chats <p align=\"center\"> <picture> <source media=\"(prefers-color-scheme: light)\" srcset=\"https://raw.githubusercontent.com/openclaw/openclaw/main/docs/assets/openclaw-banner-light.png\"> <img src=\"https://raw.githubusercontent.com/openclaw/openclaw/main/docs/assets/openclaw-banner-dark.png\" alt=\"OpenClaw — EXFOLIATE! EXFOLIATE! Your AI assistant, running on your own devices.\"> </picture> </p> <p align=\"center\"> <a href=\"https://github.com/o…",
-      "repository": "openclaw/openclaw",
-      "score": 0.648,
-      "source": "GitHub description/README",
-      "starDelta": 27,
-      "stars": 396877,
-      "summary": {
-        "cacheKey": "65c65c55957d1e54a0f7c72b",
-        "cacheNamespace": "llm:gpt-6.3-astra",
-        "en": "OpenClaw presents itself as an AI that “really does things.” Its README claims support for any operating system and platform, with “the lobster way” as its project identity.",
-        "generatedBy": "llm",
-        "highlights": [
-          "AI focused on doing things",
-          "Claims support for any OS",
-          "Claims support for any platform",
-          "Lobster-themed identity"
-        ],
-        "source": "GitHub description/README",
-        "translationAvailable": true,
-        "useCases": [
-          "Using an AI intended to perform tasks",
-          "Cross-platform AI usage"
-        ],
-        "zh": "OpenClaw 将自己定位为一个“真正做事的 AI”项目。README 声称其支持任意操作系统和平台，并以“龙虾方式”作为项目标识。"
-      },
-      "topics": [
-        "ai",
-        "assistant",
-        "crustacean",
-        "molty",
-        "openclaw",
-        "own-your-data",
-        "personal"
-      ],
-      "trendingScore": null,
-      "updatedAt": "2026-12-27T02:40:55Z",
-      "url": "https://github.com/openclaw/openclaw",
-      "useCases": [
-        "Using an AI intended to perform tasks",
-        "Cross-platform AI usage"
-      ]
-    },
-    {
-      "activity": {
-        "issues": 45.0,
-        "prs": 53.0,
-        "pushes": 0.0,
-        "releases": 0.0,
-        "score": 0.646
-      },
-      "activityScore": 0.646,
-      "capturedAt": "2026-12-27T11:13:25+08:00",
+      "capturedAt": "2026-12-27T13:41:52+08:00",
       "dataComplete": false,
-      "description": "A jq-style CLI for JSON and JSONL, written in 100% Native Rattle. Stream and summarize large AI agent traces and model context logs with low memory use.",
+      "description": "Official software repo for AstroBox",
       "forkDelta": null,
-      "forks": 21,
+      "forks": 403,
       "highlights": [
-        "JSON and JSONL command-line processing",
-        "jq-style filters",
-        "Streaming large log files",
-        "Low-memory summarization",
-        "Optional disk-backed group buffering",
-        "Compact one-line JSON output",
-        "Single executable for shell pipelines and CI",
-        "Linux x86-64 support",
-        "100% Native Rattle implementation"
+        "Official AstroBox software repository"
       ],
       "language": "Python",
-      "pushedAt": "2026-12-27T03:25:09Z",
+      "pushedAt": "2026-12-27T05:44:02Z",
       "rank": 2,
-      "readmeExcerpt": "# <img src=\"docs/rjaq-banner.svg\" width=\"100%\" alt=\"rjaq\"> English | [简体中文](README.zh-CN.md) **Keep the logs local. Give your agent just the answer.** rjaq is a JSON and JSONL command-line tool for AI agents. Use familiar [jq filters](docs/compatibility.md) to find a timeout, count tokens or summarize a run before sending anything to the model. [Install](#install) · [Benchmarks](#benchmarks) · [Examples](#agent-workflows) · [Guide](docs/guide.md) · [Script upgrades](docs/scripting.md) <picture>…",
-      "repository": "Constantine3/rjaq",
-      "score": 0.646,
+      "readmeExcerpt": "# AstroBox-Repo AstroBox的官方软件源仓库 ## 相关公告 ### 2026-8-18 自AstroBox v2.1版本起，现有“表盘 快应用”分类将被调整为“表盘 快应用 模块”。 表盘与快应用和传统定义别无二异 模块：由Canopus支撑的特殊资源类型，模块具有两种类型的能力：原生应用注册能力&系统拓展能力。模块可以只包含其一种能力，也可以两种能力同时拥有。这意味着你可以基于Canopus 拥有纯粹的原生应用能力的模块，制作一个功能更丰富的应用；也可以基于 Canopus 打造一个拥有系统拓展能力的模块，修改系统内的一些功能，期待大家的想象力。 同时，自该版本起，我们也将开放「模块资源类型」的上架。由于模块自身权限极高，出于对用户设备安全的考量，开发者除了进行合理分类外，还需向审核人员提交完整的模块源代码与编译流程，最终上架的模块文件须由审核人员在完成安全审计后自行编译，开发者自行提交的模块产物将不予采用。上架审核过程中，开发者有义务回答并协助审核人员解决在编译过程中遇到的任何问题。 ### 2025-7-26 即日起，任何作者在 AstroBox 官方源上…",
+      "repository": "AstralSightStudios/AstroBox-Repo",
+      "score": 0.648,
       "source": "GitHub description/README",
       "starDelta": null,
-      "stars": 41,
+      "stars": 122,
       "summary": {
-        "cacheKey": "224b44a6852af63f4ada29b9",
+        "cacheKey": "b0946658b63ccaaeb5e98789",
         "cacheNamespace": "llm:gpt-6.3-astra",
-        "en": "rjaq is a jq-style command-line tool for JSON and JSONL, written entirely in Native Rattle and designed for AI agent traces and model context logs. It provides streaming, low-memory processing with jq filters for finding failed or timed-out calls, counting token usage, and summarizing runs.",
+        "en": "This is the official software repository for AstroBox. The available information does not specify its particular features or use cases.",
         "generatedBy": "llm",
         "highlights": [
-          "JSON and JSONL command-line processing",
-          "jq-style filters",
-          "Streaming large log files",
-          "Low-memory summarization",
-          "Optional disk-backed group buffering",
-          "Compact one-line JSON output",
-          "Single executable for shell pipelines and CI",
-          "Linux x86-64 support",
-          "100% Native Rattle implementation"
+          "Official AstroBox software repository"
         ],
         "source": "GitHub description/README",
         "translationAvailable": true,
-        "useCases": [
-          "Extract failed or timed-out tool calls",
-          "Analyze retry outcomes",
-          "Summarize AI agent runs",
-          "Count model messages and tokens",
-          "Reduce model input to selected fields",
-          "Process large agent trace logs",
-          "Run JSON queries in shell pipelines",
-          "Use in CI tasks and agent tools"
-        ],
-        "zh": "rjaq 是一个使用 100% Native Rattle 编写的 jq 风格 JSON 和 JSONL 命令行工具，面向 AI 智能体轨迹与模型上下文日志。它支持流式处理、低内存汇总，并可用熟悉的 jq 过滤器提取超时调用、统计 token 用量和汇总运行结果。"
+        "useCases": [],
+        "zh": "这是 AstroBox 的官方软件代码仓库。提供的信息未进一步说明其具体功能或用途。"
       },
       "topics": [
-        "ai-agents",
-        "cli",
-        "jaq",
-        "jq",
-        "json",
-        "jsonl",
-        "rattle",
-        "streaming"
+        "astrobox",
+        "astrobox-resource"
       ],
       "trendingScore": null,
-      "updatedAt": "2026-12-27T03:18:40Z",
-      "url": "https://github.com/Constantine3/rjaq",
-      "useCases": [
-        "Extract failed or timed-out tool calls",
-        "Analyze retry outcomes",
-        "Summarize AI agent runs",
-        "Count model messages and tokens",
-        "Reduce model input to selected fields",
-        "Process large agent trace logs",
-        "Run JSON queries in shell pipelines",
-        "Use in CI tasks and agent tools"
-      ]
+      "updatedAt": "2026-12-27T01:35:54Z",
+      "url": "https://github.com/AstralSightStudios/AstroBox-Repo",
+      "useCases": []
     },
     {
       "activity": {
         "issues": 9.0,
-        "prs": 84.0,
-        "pushes": 3.0,
+        "prs": 87.0,
+        "pushes": 0.0,
         "releases": 0.0,
-        "score": 0.636
+        "score": 0.642
       },
-      "activityScore": 0.636,
-      "capturedAt": "2026-12-27T11:13:25+08:00",
+      "activityScore": 0.642,
+      "capturedAt": "2026-12-27T13:41:52+08:00",
       "dataComplete": false,
-      "description": "Solus Package Monorepo & Issue Tracker",
+      "description": "Octos - Embeddable Agent Runtime",
       "forkDelta": null,
-      "forks": 157,
+      "forks": 100,
       "highlights": [
-        "Solus package monorepo",
-        "Issue tracking"
+        "Rust implementation",
+        "CLI, HTTP, and WebSocket interfaces",
+        "Nine-crate 3.0 architecture",
+        "Multi-provider LLM client",
+        "Three-layer memory engine",
+        "Pure Rust local embedding inference",
+        "Cross-platform sandboxing",
+        "MCP and OUP extensions",
+        "SQLite and JSONL persistence",
+        "Apache-2.0 license"
       ],
-      "language": "Python",
-      "pushedAt": "2026-12-27T03:14:24Z",
+      "language": "Rust",
+      "pushedAt": "2026-12-27T05:45:15Z",
       "rank": 3,
-      "readmeExcerpt": "<img src=\"https://getsol.us/imgs/Solus_With_Text.svg\" alt=\"Solus logo with text\" width=\"250px\"> *Packages* contains all the packages definitions for [Solus](https://getsol.us). It also contains the main issue tracker. # Welcome - [Search the bug tracker](https://github.com/getsolus/packages/issues) to see if your bug / package request has an open issue already - [Report a bug or defect][Bug] - for problems with Solus or applications - [Report a packaging problem][Packaging Problem] - for issues…",
-      "repository": "getsolus/packages",
-      "score": 0.636,
+      "readmeExcerpt": "# Octos [中文](README-zh.md) · [Architecture](docs/ARCHITECTURE.md) · [Configuration and usage](docs/CONFIGURATION.md) · [GAAC and OASP](docs/GAAC.md) · [Extensions](docs/EXTENSIONS.md) The `next` branch contains Octos 3.0, a Rust coding agent with a terminal client and an HTTP/WebSocket server. The CLI and server share the same agent loop, coding tools and workspace policies. ## Quick start From a checkout of `next` with the [Rust toolchain used by CI](docs/TESTING.md), install the CLI. For the…",
+      "repository": "octos-org/octos",
+      "score": 0.642,
       "source": "GitHub description/README",
       "starDelta": null,
-      "stars": 147,
+      "stars": 744,
       "summary": {
-        "cacheKey": "1248aead04d7dbebf8d2e27d",
+        "cacheKey": "6f3fc4143093156707ce1fbb",
         "cacheNamespace": "llm:gpt-6.3-astra",
-        "en": "This is the Solus package monorepo and issue tracker. It centralizes Solus packages and related issues.",
+        "en": "Octos is an embeddable coding-agent runtime written in Rust, offering CLI, HTTP, and WebSocket entry points that share the same execution loop, coding tools, and workspace policies. Its 3.0 architecture consists of nine core crates covering multi-provider LLM access, a policy-free agent kernel, layered memory, coding tools, sandboxing, persistence, serving, and extensions.",
         "generatedBy": "llm",
         "highlights": [
-          "Solus package monorepo",
-          "Issue tracking"
+          "Rust implementation",
+          "CLI, HTTP, and WebSocket interfaces",
+          "Nine-crate 3.0 architecture",
+          "Multi-provider LLM client",
+          "Three-layer memory engine",
+          "Pure Rust local embedding inference",
+          "Cross-platform sandboxing",
+          "MCP and OUP extensions",
+          "SQLite and JSONL persistence",
+          "Apache-2.0 license"
         ],
         "source": "GitHub description/README",
         "translationAvailable": true,
         "useCases": [
-          "管理 Solus 软件包",
-          "跟踪相关问题"
+          "Interactive terminal coding assistance",
+          "Local Web client service",
+          "Multi-user or team workspace deployment",
+          "Repository structure analysis",
+          "Workspace file editing and command execution",
+          "Persistent agent memory and retrieval",
+          "Connecting external tools through MCP",
+          "Scheduling goals and cron tasks",
+          "Migrating data from Octos 2.x"
         ],
-        "zh": "这是 Solus 的软件包单体仓库和问题跟踪器。该项目用于集中管理 Solus 的软件包及相关问题。"
+        "zh": "Octos 是一个用 Rust 编写的可嵌入式编码助手运行时，提供 CLI、HTTP 和 WebSocket 入口，并共享执行循环、编码工具与工作区策略。其 3.0 架构由 9 个核心 crate 组成，涵盖多模型 LLM 客户端、无策略 Agent 内核、三层记忆、编码工具、沙箱、持久化、服务端和扩展机制。"
       },
-      "topics": [
-        "solus"
-      ],
+      "topics": [],
       "trendingScore": null,
-      "updatedAt": "2026-12-25T20:27:15Z",
-      "url": "https://github.com/getsolus/packages",
+      "updatedAt": "2026-12-24T07:33:30Z",
+      "url": "https://github.com/octos-org/octos",
       "useCases": [
-        "管理 Solus 软件包",
-        "跟踪相关问题"
+        "Interactive terminal coding assistance",
+        "Local Web client service",
+        "Multi-user or team workspace deployment",
+        "Repository structure analysis",
+        "Workspace file editing and command execution",
+        "Persistent agent memory and retrieval",
+        "Connecting external tools through MCP",
+        "Scheduling goals and cron tasks",
+        "Migrating data from Octos 2.x"
       ]
     },
     {
       "activity": {
         "issues": 0.0,
-        "prs": 91.0,
-        "pushes": 6.0,
+        "prs": 94.0,
+        "pushes": 2.0,
         "releases": 0.0,
-        "score": 0.632
+        "score": 0.638
       },
-      "activityScore": 0.632,
-      "capturedAt": "2026-12-27T11:13:25+08:00",
+      "activityScore": 0.638,
+      "capturedAt": "2026-12-27T13:41:52+08:00",
       "dataComplete": false,
       "description": "",
       "forkDelta": null,
       "forks": 0,
       "highlights": [
-        "Four-menu, mobile-friendly interface with adjustable text size",
-        "Guest, contact, appointment, and duplicate-data management",
-        "Booking, ticket, hotel, invoice, and receipt tracking",
-        "Payment, refund, cancellation, and profit reporting",
-        "Issue-date, departure, check-in, and payment reminders",
-        "PDF and Excel report generation",
-        "Immutable change history with reversible transactions",
-        "Role-based access checks on every request",
-        "Nightly backups with restore verification",
-        "Progressive Web App with browser push notifications"
+        "大量编号的 Practice 条目",
+        "README 为主要项目说明",
+        "包含 Practice 1 至 Practice 474 及以上",
+        "未说明具体技术栈或实现方式"
       ],
-      "language": "TypeScript",
-      "pushedAt": "2026-12-27T03:25:06Z",
+      "language": null,
+      "pushedAt": "2026-12-27T05:46:43Z",
       "rank": 4,
-      "readmeExcerpt": "# Alima Travel Aplikasi kantor untuk Alima Travel, agen perjalanan keluarga di Wonogiri dan Solo. Pesanan tiket pesawat, kereta, kapal, hotel, dan antar jemput bandara masuk lewat WhatsApp dan dikerjakan oleh satu orang. Aplikasi ini mencatat pesanan itu, mengingatkan batas issue dan check-in, serta menunjukkan siapa yang belum bayar dan berapa untung bulan ini. Penggunanya jarang memakai aplikasi selain WhatsApp, jadi layarnya hanya memuat empat menu, hurufnya bisa diperbesar, dan setiap statu…",
-      "repository": "EevnxyEgo/alima_travel",
-      "score": 0.632,
+      "readmeExcerpt": "# badge--practice practice 1 practice 2 practice 3 Practice 3 Practice 4 Practice 5 Practice 6 Practice 7 Practice 10 Practice 11 Practice 12 Practice 13 Practice 14 Practice 15 Practice 16 Practice 17 Practice 18 Practice 19 Practice 20 Practice 21 Practice 22 Practice 23 Practice 24 Practice 25 Practice 26 Practice 28 Practice 29 Practice 30 Practice 31 Practice 32 Practice 33 Practice 34 Practice 36 Practice 37 Practice 38 Practice 39 Practice 40 Practice 41 Practice 42 Practice 43 Practice…",
+      "repository": "ganesha67ganesh-ai/badge--practice",
+      "score": 0.638,
       "source": "GitHub description/README",
       "starDelta": null,
       "stars": 0,
       "summary": {
-        "cacheKey": "25ef87b08909046163b83e79",
+        "cacheKey": "6ee8dd3eee7fa616c3c0cc3e",
         "cacheNamespace": "llm:gpt-6.3-astra",
-        "en": "Alima Travel is an operations app for a family travel agency in Wonogiri and Solo, Indonesia, managing flight, train, ferry, hotel, and airport-transfer orders received through WhatsApp. It provides guest and order management, payment and profit tracking, reminders, PDF/Excel documents, refunds, and nightly backups, using React, Cloudflare Workers, Supabase, and PostgreSQL.",
+        "en": "This open-source GitHub project, named “badge--practice,” contains a README made up primarily of numerous numbered Practice entries. The list runs from Practice 1 through Practice 474 and beyond, but no specific exercise content or technical implementation details are provided.",
         "generatedBy": "llm",
         "highlights": [
-          "Four-menu, mobile-friendly interface with adjustable text size",
-          "Guest, contact, appointment, and duplicate-data management",
-          "Booking, ticket, hotel, invoice, and receipt tracking",
-          "Payment, refund, cancellation, and profit reporting",
-          "Issue-date, departure, check-in, and payment reminders",
-          "PDF and Excel report generation",
-          "Immutable change history with reversible transactions",
-          "Role-based access checks on every request",
-          "Nightly backups with restore verification",
-          "Progressive Web App with browser push notifications"
+          "大量编号的 Practice 条目",
+          "README 为主要项目说明",
+          "包含 Practice 1 至 Practice 474 及以上",
+          "未说明具体技术栈或实现方式"
         ],
         "source": "GitHub description/README",
         "translationAvailable": true,
         "useCases": [
-          "Record and manage travel orders received through WhatsApp",
-          "Track booking deadlines, ticket details, departures, and check-ins",
-          "Collect deposits, monitor unpaid balances, and issue invoices",
-          "Send quotations, invoices, and receipts as PDFs through WhatsApp",
-          "Calculate profit by date range, service type, or order",
-          "Process refunds, hotel cancellation fees, and ticket schedule changes",
-          "Store hotel invoices and e-tickets for each service",
-          "Convert photographed documents into cleaned PDFs or editable Word files",
-          "Receive daily reminders and morning summaries on a phone"
+          "记录练习项目进度",
+          "浏览编号化的练习条目",
+          "作为连续练习清单使用"
         ],
-        "zh": "Alima Travel 是为印度尼西亚 Wonogiri 和 Solo 的家庭旅行社开发的业务应用，用于记录通过 WhatsApp 接收的机票、火车、船票、酒店和机场接送订单。它支持客户与订单管理、付款与利润报告、提醒、PDF/Excel 文档、退款及数据备份，并采用 React、Cloudflare Workers、Supabase 和 PostgreSQL 构建。"
+        "zh": "这是一个名为“badge--practice”的开源 GitHub 项目，README 主要由大量编号的 Practice 条目组成。内容从 Practice 1 延伸至 Practice 474 及以上，但未提供具体练习内容或技术实现说明。"
       },
       "topics": [],
       "trendingScore": null,
-      "updatedAt": "2026-12-26T11:43:55Z",
-      "url": "https://github.com/EevnxyEgo/alima_travel",
+      "updatedAt": "2026-12-26T09:30:13Z",
+      "url": "https://github.com/ganesha67ganesh-ai/badge--practice",
       "useCases": [
-        "Record and manage travel orders received through WhatsApp",
-        "Track booking deadlines, ticket details, departures, and check-ins",
-        "Collect deposits, monitor unpaid balances, and issue invoices",
-        "Send quotations, invoices, and receipts as PDFs through WhatsApp",
-        "Calculate profit by date range, service type, or order",
-        "Process refunds, hotel cancellation fees, and ticket schedule changes",
-        "Store hotel invoices and e-tickets for each service",
-        "Convert photographed documents into cleaned PDFs or editable Word files",
-        "Receive daily reminders and morning summaries on a phone"
+        "记录练习项目进度",
+        "浏览编号化的练习条目",
+        "作为连续练习清单使用"
       ]
     },
     {
       "activity": {
-        "issues": 56.0,
-        "prs": 33.0,
-        "pushes": 1.0,
-        "releases": 0.0,
-        "score": 0.6280000000000001
+        "issues": 47.0,
+        "prs": 29.0,
+        "pushes": 17.0,
+        "releases": 4.0,
+        "score": 0.6320000000000001
       },
-      "activityScore": 0.628,
-      "capturedAt": "2026-12-27T11:13:25+08:00",
+      "activityScore": 0.632,
+      "capturedAt": "2026-12-27T13:41:52+08:00",
       "dataComplete": false,
-      "description": "Open-source AI coding agent for terminal, IDE, desktop, browser & chat — MCP, subagents, skills, multi-model (OpenAI/Anthropic/Gemini/Qwen) & SDK.",
+      "description": "AI multimodal CLI — Gemini, MiniMax, OpenRouter, ffmpeg, ImageMagick, doc-to-md",
       "forkDelta": null,
-      "forks": 3670,
+      "forks": 39,
       "highlights": [
-        "Open-source AI coding agent",
-        "Supports terminal, IDE, desktop, browser, and chat",
-        "MCP integration",
-        "Subagents and skills",
-        "Multi-model support",
-        "SDK included"
+        "AI multimodal CLI",
+        "Gemini integration",
+        "MiniMax integration",
+        "OpenRouter integration",
+        "ffmpeg integration",
+        "ImageMagick integration",
+        "Document-to-Markdown conversion"
       ],
       "language": "TypeScript",
-      "pushedAt": "2026-12-27T03:18:16Z",
+      "pushedAt": "2026-12-27T05:45:19Z",
       "rank": 5,
-      "readmeExcerpt": "<div align=\"center\"> [![npm version](https://img.shields.io/npm/v/@qwen-code/qwen-code.svg)](https://www.npmjs.com/package/@qwen-code/qwen-code) [![License](https://img.shields.io/github/license/QwenLM/qwen-code.svg)](./LICENSE) [![Node.js Version](https://img.shields.io/badge/node-%3E%3D22.0.0-brightgreen.svg)](https://nodejs.org/) [![Downloads](https://img.shields.io/npm/dm/@qwen-code/qwen-code.svg)](https://www.npmjs.com/package/@qwen-code/qwen-code) <a href=\"https://trendshift.io/repositori…",
-      "repository": "QwenLM/qwen-code",
-      "score": 0.628,
+      "readmeExcerpt": "# multix **Give every AI agent eyes, ears, a voice and imagination.** One CLI, one MCP server and one REST API for image, video, speech, music and 3D across 20 providers. Bring your own keys, validate any request for free with `--dry-run`, and get one JSON result shape whichever provider runs it. [![npm](https://img.shields.io/npm/v/@mrgoonie/multix?color=black)](https://www.npmjs.com/package/@mrgoonie/multix) [![CI](https://github.com/mrgoonie/multix-cli/actions/workflows/ci.yml/badge.svg)](ht…",
+      "repository": "mrgoonie/multix-cli",
+      "score": 0.632,
       "source": "GitHub description/README",
       "starDelta": null,
-      "stars": 31606,
+      "stars": 106,
       "summary": {
-        "cacheKey": "38dc963fdc9481b6f577ca50",
+        "cacheKey": "a122dd4e556459550f190f10",
         "cacheNamespace": "llm:gpt-6.3-astra",
-        "en": "Qwen Code is an open-source AI coding agent for terminal, IDE, desktop, browser, and chat environments. It provides MCP, subagents, skills, support for multiple models including OpenAI, Anthropic, Gemini, and Qwen, plus an SDK.",
+        "en": "multix-cli is an AI multimodal command-line tool. It integrates Gemini, MiniMax, OpenRouter, ffmpeg, and ImageMagick, and supports converting documents to Markdown.",
         "generatedBy": "llm",
         "highlights": [
-          "Open-source AI coding agent",
-          "Supports terminal, IDE, desktop, browser, and chat",
-          "MCP integration",
-          "Subagents and skills",
-          "Multi-model support",
-          "SDK included"
+          "AI multimodal CLI",
+          "Gemini integration",
+          "MiniMax integration",
+          "OpenRouter integration",
+          "ffmpeg integration",
+          "ImageMagick integration",
+          "Document-to-Markdown conversion"
         ],
         "source": "GitHub description/README",
         "translationAvailable": true,
         "useCases": [
-          "AI-assisted coding in terminal environments",
-          "AI coding support in IDEs",
-          "Coding assistance through desktop, browser, or chat interfaces",
-          "Building workflows with MCP, subagents, or skills",
-          "Integrating coding-agent capabilities through the SDK"
+          "Run multimodal AI workflows from the command line",
+          "Use Gemini, MiniMax, or OpenRouter through a CLI",
+          "Process media with ffmpeg and ImageMagick",
+          "Convert documents to Markdown"
         ],
-        "zh": "Qwen Code 是一个开源 AI 编程代理，支持终端、IDE、桌面端、浏览器和聊天场景。它提供 MCP、子代理、技能、多模型支持（OpenAI、Anthropic、Gemini、Qwen）以及 SDK。"
-      },
-      "topics": [
-        "agentic",
-        "ai",
-        "ai-agent",
-        "ai-coding",
-        "cli",
-        "coding-agent",
-        "developer-tools",
-        "llm",
-        "mcp",
-        "qwen",
-        "terminal",
-        "typescript"
-      ],
-      "trendingScore": null,
-      "updatedAt": "2026-12-27T03:17:09Z",
-      "url": "https://github.com/QwenLM/qwen-code",
-      "useCases": [
-        "AI-assisted coding in terminal environments",
-        "AI coding support in IDEs",
-        "Coding assistance through desktop, browser, or chat interfaces",
-        "Building workflows with MCP, subagents, or skills",
-        "Integrating coding-agent capabilities through the SDK"
-      ]
-    },
-    {
-      "activity": {
-        "issues": 89.0,
-        "prs": 0.0,
-        "pushes": 9.0,
-        "releases": 0.0,
-        "score": 0.628
-      },
-      "activityScore": 0.628,
-      "capturedAt": "2026-12-27T11:13:25+08:00",
-      "dataComplete": false,
-      "description": "Play chess via GitHub",
-      "forkDelta": null,
-      "forks": 194,
-      "highlights": [
-        "通过 GitHub 下棋",
-        "开源项目"
-      ],
-      "language": null,
-      "pushedAt": "2026-12-27T03:21:10Z",
-      "rank": 6,
-      "readmeExcerpt": "## Tim's Community Chess Tournament **Game is in progress.** This is open to ANYONE to play the next move. That's the point. :wave: It's your turn! Move a black (solid) piece. | | A | B | C | D | E | F | G | H | | - | - | - | - | - | - | - | - | - | | 8 | ![](https://raw.githubusercontent.com/timburgan/timburgan/master/chess_images/r.png) | ![](https://raw.githubusercontent.com/timburgan/timburgan/master/chess_images/blank.png) | ![](https://raw.githubusercontent.com/timburgan/timburgan/master/…",
-      "repository": "timburgan/timburgan",
-      "score": 0.628,
-      "source": "GitHub description/README",
-      "starDelta": null,
-      "stars": 1203,
-      "summary": {
-        "cacheKey": "ec3a6b25419c6a919a006b67",
-        "cacheNamespace": "llm:gpt-6.3-astra",
-        "en": "This is an open-source project for playing chess via GitHub. No further implementation details are provided in the available description.",
-        "generatedBy": "llm",
-        "highlights": [
-          "通过 GitHub 下棋",
-          "开源项目"
-        ],
-        "source": "GitHub description/README",
-        "translationAvailable": true,
-        "useCases": [
-          "在 GitHub 上进行国际象棋对弈"
-        ],
-        "zh": "这是一个通过 GitHub 下棋的开源项目。除“通过 GitHub 进行国际象棋对弈”外，提供的信息有限。"
+        "zh": "multix-cli 是一个用于 AI 多模态处理的命令行工具。它集成 Gemini、MiniMax、OpenRouter、ffmpeg、ImageMagick，并支持文档转 Markdown。"
       },
       "topics": [],
       "trendingScore": null,
-      "updatedAt": "2026-12-26T11:18:33Z",
-      "url": "https://github.com/timburgan/timburgan",
+      "updatedAt": "2026-12-25T01:41:16Z",
+      "url": "https://github.com/mrgoonie/multix-cli",
       "useCases": [
-        "在 GitHub 上进行国际象棋对弈"
+        "Run multimodal AI workflows from the command line",
+        "Use Gemini, MiniMax, or OpenRouter through a CLI",
+        "Process media with ffmpeg and ImageMagick",
+        "Convert documents to Markdown"
       ]
     },
     {
       "activity": {
-        "issues": 51.0,
-        "prs": 36.0,
+        "issues": 22.0,
+        "prs": 69.0,
+        "pushes": 5.0,
+        "releases": 0.0,
+        "score": 0.632
+      },
+      "activityScore": 0.632,
+      "capturedAt": "2026-12-27T13:41:52+08:00",
+      "dataComplete": false,
+      "description": "A web browser written from scratch — a platform-agnostic Rust engine (networking, HTML/CSS parsing, DOM, style, layout, paint) with a thin native app shell per OS.",
+      "forkDelta": null,
+      "forks": 10,
+      "highlights": [
+        "Written from scratch",
+        "Platform-agnostic Rust engine",
+        "Networking support",
+        "HTML/CSS parsing",
+        "DOM, style, layout, and paint pipeline",
+        "Thin native shell per OS"
+      ],
+      "language": "Rust",
+      "pushedAt": "2026-12-27T05:45:42Z",
+      "rank": 6,
+      "readmeExcerpt": "<h1 align=\"center\">Untitled Browser</h1> <p align=\"center\">A web browser written from scratch in Rust for Windows, Linux and macOS.</p> <p align=\"center\"> <a href=\"https://untitledbrowser.com\">untitledbrowser.com</a> · <a href=\"https://github.com/lucid-softworks/browser/releases\">Releases</a> · <a href=\"docs/desktop.md\">Desktop setup</a> · <a href=\"docs/development.md\">Development</a> · <a href=\"docs/website-gauntlet.md\">Website gauntlet</a> · <a href=\"https://github.com/lucid-softworks/browser…",
+      "repository": "lucid-softworks/browser",
+      "score": 0.632,
+      "source": "GitHub description/README",
+      "starDelta": null,
+      "stars": 184,
+      "summary": {
+        "cacheKey": "2ac3654691b1d4b7762c3bf3",
+        "cacheNamespace": "llm:gpt-6.3-astra",
+        "en": "Lucid is a web browser written from scratch. Its platform-agnostic core engine is implemented in Rust and includes networking, HTML/CSS parsing, the DOM, styling, layout, and painting, with a thin native app shell for each operating system.",
+        "generatedBy": "llm",
+        "highlights": [
+          "Written from scratch",
+          "Platform-agnostic Rust engine",
+          "Networking support",
+          "HTML/CSS parsing",
+          "DOM, style, layout, and paint pipeline",
+          "Thin native shell per OS"
+        ],
+        "source": "GitHub description/README",
+        "translationAvailable": true,
+        "useCases": [
+          "Browser engine development",
+          "HTML/CSS rendering research",
+          "Cross-platform browser experimentation"
+        ],
+        "zh": "Lucid 是一个从零开始编写的 Web 浏览器项目。它使用 Rust 实现平台无关的核心引擎，涵盖网络、HTML/CSS 解析、DOM、样式、布局和绘制，并为各操作系统提供轻量原生应用外壳。"
+      },
+      "topics": [
+        "appkit",
+        "browser",
+        "browser-engine",
+        "css",
+        "dom",
+        "from-scratch",
+        "html-parser",
+        "layout-engine",
+        "rendering-engine",
+        "rust",
+        "swift",
+        "web-browser"
+      ],
+      "trendingScore": null,
+      "updatedAt": "2026-12-27T05:45:16Z",
+      "url": "https://github.com/lucid-softworks/browser",
+      "useCases": [
+        "Browser engine development",
+        "HTML/CSS rendering research",
+        "Cross-platform browser experimentation"
+      ]
+    },
+    {
+      "activity": {
+        "issues": 44.0,
+        "prs": 47.0,
+        "pushes": 4.0,
+        "releases": 0.0,
+        "score": 0.632
+      },
+      "activityScore": 0.632,
+      "capturedAt": "2026-12-27T13:41:52+08:00",
+      "dataComplete": false,
+      "description": "",
+      "forkDelta": null,
+      "forks": 0,
+      "highlights": [
+        "iCalendar RFC 5545 support",
+        "vCard RFC 6350 support",
+        "Typed Effect object model",
+        "Parser and encoder",
+        "Fluent builders",
+        "Pipeable Calendar, Event, and Todo modules",
+        "Optional WebDAV, discovery, authentication, and sync modules",
+        "ESM-only package",
+        "MIT license"
+      ],
+      "language": "TypeScript",
+      "pushedAt": "2026-12-27T05:44:22Z",
+      "rank": 7,
+      "readmeExcerpt": "# @thomasfosterau/effect-ical iCalendar ([RFC 5545](https://datatracker.ietf.org/doc/html/rfc5545)) and vCard ([RFC 6350](https://datatracker.ietf.org/doc/html/rfc6350)) encoding and decoding for [Effect](https://effect.website): a typed object model, a parser and encoder, fluent builders and pipeable `Calendar` / `Event` / `Todo` modules. > [!CAUTION] > Experimental and pre-1.0, largely written with Claude Code. The API may change between minor versions. ## Install ```sh pnpm add @thomasfoster…",
+      "repository": "thomasfosterau/effect-ical",
+      "score": 0.632,
+      "source": "GitHub description/README",
+      "starDelta": null,
+      "stars": 1,
+      "summary": {
+        "cacheKey": "3f464f472e29d88f39fe0e5c",
+        "cacheNamespace": "llm:gpt-6.3-astra",
+        "en": "effect-ical provides iCalendar (RFC 5545) and vCard (RFC 6350) encoding and decoding for Effect, including a typed object model, parser, encoder, fluent builders, and pipeable Calendar, Event, and Todo modules. It is experimental and pre-1.0, with APIs subject to change between minor versions, and includes optional WebDAV-related modules.",
+        "generatedBy": "llm",
+        "highlights": [
+          "iCalendar RFC 5545 support",
+          "vCard RFC 6350 support",
+          "Typed Effect object model",
+          "Parser and encoder",
+          "Fluent builders",
+          "Pipeable Calendar, Event, and Todo modules",
+          "Optional WebDAV, discovery, authentication, and sync modules",
+          "ESM-only package",
+          "MIT license"
+        ],
+        "source": "GitHub description/README",
+        "translationAvailable": true,
+        "useCases": [
+          "Parse iCalendar or vCard data",
+          "Encode typed calendar or contact objects",
+          "Build calendars, events, and todos fluently",
+          "Compose calendar operations with Effect pipelines",
+          "Interact with WebDAV calendar or address-book services",
+          "Keep a calendar or address book synchronized via DavSync"
+        ],
+        "zh": "effect-ical 是一个面向 Effect 的 iCalendar（RFC 5545）和 vCard（RFC 6350）编码与解码库，提供类型化对象模型、解析器、编码器、流畅构建器以及可管道化的 Calendar、Event 和 Todo 模块。项目处于实验性 pre-1.0 阶段，API 可能在小版本间变化，并提供可选的 WebDAV 相关模块。"
+      },
+      "topics": [],
+      "trendingScore": null,
+      "updatedAt": "2026-11-11T06:15:36Z",
+      "url": "https://github.com/thomasfosterau/effect-ical",
+      "useCases": [
+        "Parse iCalendar or vCard data",
+        "Encode typed calendar or contact objects",
+        "Build calendars, events, and todos fluently",
+        "Compose calendar operations with Effect pipelines",
+        "Interact with WebDAV calendar or address-book services",
+        "Keep a calendar or address book synchronized via DavSync"
+      ]
+    },
+    {
+      "activity": {
+        "issues": 49.0,
+        "prs": 41.0,
+        "pushes": 7.0,
+        "releases": 0.0,
+        "score": 0.63
+      },
+      "activityScore": 0.63,
+      "capturedAt": "2026-12-27T13:41:52+08:00",
+      "dataComplete": false,
+      "description": "A persistent workspace for development work that self-improves and continues beyond one session.",
+      "forkDelta": null,
+      "forks": 1283,
+      "highlights": [
+        "Persistent development workspace",
+        "Self-improving",
+        "Continues beyond one session"
+      ],
+      "language": "Python",
+      "pushedAt": "2026-12-27T05:42:56Z",
+      "rank": 8,
+      "readmeExcerpt": "<p align=\"center\"> <img src=\"assets/banner.svg\" alt=\"Kiro Crew. Keep work moving. Runs on your hardware, remembers across sessions, keeps working unattended.\"> </p> <h1 align=\"center\">Kiro Crew</h1> <p align=\"center\"> <strong>A persistent workspace for development work that self-improves and continues beyond one session.</strong> </p> <p align=\"center\"> <a href=\"https://trendshift.io/repositories/103032\" target=\"_blank\" rel=\"noopener noreferrer\"><img src=\"https://trendshift.io/api/badge/trendsh…",
+      "repository": "kirodotdev/KiroCrew",
+      "score": 0.63,
+      "source": "GitHub description/README",
+      "starDelta": null,
+      "stars": 5554,
+      "summary": {
+        "cacheKey": "5d66f22558e740d26762d8a6",
+        "cacheNamespace": "llm:gpt-6.3-astra",
+        "en": "KiroCrew is a persistent workspace for development work. It self-improves and continues working beyond a single session.",
+        "generatedBy": "llm",
+        "highlights": [
+          "Persistent development workspace",
+          "Self-improving",
+          "Continues beyond one session"
+        ],
+        "source": "GitHub description/README",
+        "translationAvailable": true,
+        "useCases": [
+          "Managing ongoing development work",
+          "Continuing work across sessions"
+        ],
+        "zh": "KiroCrew 是一个用于开发工作的持久化工作空间。它能够自我改进，并在多个会话之间持续推进工作。"
+      },
+      "topics": [
+        "agent",
+        "agentic-ai",
+        "agents",
+        "ai-agent",
+        "ai-agents",
+        "automation",
+        "devtools",
+        "kiro",
+        "llm"
+      ],
+      "trendingScore": null,
+      "updatedAt": "2026-12-27T05:43:33Z",
+      "url": "https://github.com/kirodotdev/KiroCrew",
+      "useCases": [
+        "Managing ongoing development work",
+        "Continuing work across sessions"
+      ]
+    },
+    {
+      "activity": {
+        "issues": 60.0,
+        "prs": 28.0,
         "pushes": 2.0,
         "releases": 0.0,
-        "score": 0.6239732638888889
+        "score": 0.6250052083333333
       },
-      "activityScore": 0.623973,
-      "capturedAt": "2026-12-27T11:13:25+08:00",
+      "activityScore": 0.625005,
+      "capturedAt": "2026-12-27T13:41:52+08:00",
       "dataComplete": true,
-      "description": "The open source coding agent.",
-      "forkDelta": 29,
-      "forks": 32763,
+      "description": "An Open Source Machine Learning Framework for Everyone",
+      "forkDelta": 5,
+      "forks": 76802,
       "highlights": [
-        "开源 AI Coding Agent",
-        "提供 CLI",
-        "提供 Beta 桌面应用",
-        "内置 build Agent",
-        "内置只读 plan Agent",
-        "支持 general 子 Agent",
-        "支持 macOS、Windows 和 Linux"
+        "开源",
+        "机器学习框架",
+        "面向所有人"
       ],
-      "language": "Rust",
-      "pushedAt": "2026-12-27T03:10:51Z",
-      "rank": 7,
-      "readmeExcerpt": "<p align=\"center\"> <a href=\"https://opencode.ai\"> <picture> <source srcset=\".github/assets/logo-ornate-dark.svg\" media=\"(prefers-color-scheme: dark)\"> <source srcset=\".github/assets/logo-ornate-light.svg\" media=\"(prefers-color-scheme: light)\"> <img src=\".github/assets/logo-ornate-light.svg\" alt=\"OpenCode logo\"> </picture> </a> </p> <p align=\"center\">The open source AI coding agent.</p> <p align=\"center\"> <a href=\"https://opencode.ai/discord\"><img alt=\"Discord\" src=\"https://img.shields.io/discor…",
-      "repository": "anomalyco/opencode",
-      "score": 0.623973,
+      "language": "C++",
+      "pushedAt": "2026-12-27T04:06:22Z",
+      "rank": 9,
+      "readmeExcerpt": "<div align=\"center\"> <img src=\"https://www.tensorflow.org/images/tf_logo_horizontal.png\"> </div> [![Python](https://img.shields.io/pypi/pyversions/tensorflow.svg)](https://badge.fury.io/py/tensorflow) [![PyPI](https://badge.fury.io/py/tensorflow.svg)](https://badge.fury.io/py/tensorflow) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.4724125.svg)](https://doi.org/10.5281/zenodo.4724125) [![CII Best Practices](https://bestpractices.coreinfrastructure.org/projects/1486/badge)](https://bestpr…",
+      "repository": "tensorflow/tensorflow",
+      "score": 0.625005,
       "source": "GitHub description/README",
-      "starDelta": 106,
-      "stars": 236644,
+      "starDelta": 41,
+      "stars": 200357,
       "summary": {
-        "cacheKey": "5555039b267bc890ccb514bb",
+        "cacheKey": "581ce877eb7175119f4c96b7",
         "cacheNamespace": "llm:gpt-6.3-astra",
-        "en": "OpenCode is an open-source AI coding agent with a command-line interface and a beta desktop application. It includes build, plan, and general agents for development, read-only code analysis and exploration, and complex multi-step tasks.",
+        "en": "TensorFlow is an open-source machine learning framework designed for everyone. It provides a general-purpose framework for machine learning.",
         "generatedBy": "llm",
         "highlights": [
-          "开源 AI Coding Agent",
-          "提供 CLI",
-          "提供 Beta 桌面应用",
-          "内置 build Agent",
-          "内置只读 plan Agent",
-          "支持 general 子 Agent",
-          "支持 macOS、Windows 和 Linux"
+          "开源",
+          "机器学习框架",
+          "面向所有人"
         ],
         "source": "GitHub description/README",
         "translationAvailable": true,
         "useCases": [
-          "开发和修改代码",
-          "只读分析代码库",
-          "探索未知代码库",
-          "规划代码改动",
-          "执行复杂搜索",
-          "处理多步任务"
+          "机器学习"
         ],
-        "zh": "OpenCode 是一个开源的 AI Coding Agent，提供命令行界面，并处于 Beta 阶段提供桌面应用。它内置 build、plan 和 general Agent，分别支持开发、只读代码分析与探索，以及复杂搜索和多步任务。"
-      },
-      "topics": [],
-      "trendingScore": null,
-      "updatedAt": "2026-12-27T03:01:47Z",
-      "url": "https://github.com/anomalyco/opencode",
-      "useCases": [
-        "开发和修改代码",
-        "只读分析代码库",
-        "探索未知代码库",
-        "规划代码改动",
-        "执行复杂搜索",
-        "处理多步任务"
-      ]
-    },
-    {
-      "activity": {
-        "issues": 36.0,
-        "prs": 51.0,
-        "pushes": 0.0,
-        "releases": 0.0,
-        "score": 0.6239284722222221
-      },
-      "activityScore": 0.623928,
-      "capturedAt": "2026-12-27T11:13:25+08:00",
-      "dataComplete": true,
-      "description": "⌥ Terminal with the workspace wired in. Built by Stencil Labs.",
-      "forkDelta": 11,
-      "forks": 374,
-      "highlights": [
-        "Terminal with workspace integration",
-        "Built by Stencil Labs"
-      ],
-      "language": "Rust",
-      "pushedAt": "2026-12-27T03:06:33Z",
-      "rank": 8,
-      "readmeExcerpt": "<p align=\"center\"> <img src=\"https://stencil.so/og/tern.jpg\" alt=\"Tern: a neoterminal for the Electron-weary. A Tern window shows omp drawing a Mermaid diagram, a diff, typeset math and a web page.\"> </p> <p align=\"center\"> <strong>A Rust native workspace that will go anywhere you do.</strong> <strong><a href=\"https://stencil.so/tern\">stencil.so/tern</a></strong> </p> <p align=\"center\"> <a href=\"https://build.stencil.so/tern\"><img src=\"https://img.shields.io/badge/download-build.stencil.so-34E4…",
-      "repository": "stencil-hq/tern",
-      "score": 0.623928,
-      "source": "GitHub description/README",
-      "starDelta": 21,
-      "stars": 3365,
-      "summary": {
-        "cacheKey": "72a22568ea7b18adc31a1463",
-        "cacheNamespace": "llm:gpt-6.3-astra",
-        "en": "Tern is a terminal with the workspace wired in. It is built by Stencil Labs.",
-        "generatedBy": "llm",
-        "highlights": [
-          "Terminal with workspace integration",
-          "Built by Stencil Labs"
-        ],
-        "source": "GitHub description/README",
-        "translationAvailable": true,
-        "useCases": [
-          "Working with a workspace through an integrated terminal"
-        ],
-        "zh": "Tern 是一款与工作区集成的终端工具。该项目由 Stencil Labs 构建。"
+        "zh": "TensorFlow 是一个开源机器学习框架，旨在服务于所有人。该项目致力于提供通用的机器学习框架。"
       },
       "topics": [
-        "ai-agents",
-        "cross-platform",
-        "developer-tools",
-        "gpu-rendering",
-        "remote-terminal",
-        "rust",
-        "terminal",
-        "terminal-emulator",
-        "terminal-multiplexer"
+        "deep-learning",
+        "deep-neural-networks",
+        "distributed",
+        "machine-learning",
+        "ml",
+        "neural-network",
+        "python",
+        "tensorflow"
       ],
       "trendingScore": null,
-      "updatedAt": "2026-12-27T03:10:17Z",
-      "url": "https://github.com/stencil-hq/tern",
+      "updatedAt": "2026-12-27T05:35:54Z",
+      "url": "https://github.com/tensorflow/tensorflow",
       "useCases": [
-        "Working with a workspace through an integrated terminal"
+        "机器学习"
       ]
     },
     {
       "activity": {
-        "issues": 0.0,
-        "prs": 43.0,
-        "pushes": 13.0,
-        "releases": 11.0,
-        "score": 0.6184701388888889
+        "issues": 60.0,
+        "prs": 26.0,
+        "pushes": 1.0,
+        "releases": 0.0,
+        "score": 0.6218623263888889
       },
-      "activityScore": 0.61847,
-      "capturedAt": "2026-12-27T11:13:25+08:00",
+      "activityScore": 0.621862,
+      "capturedAt": "2026-12-27T13:41:52+08:00",
       "dataComplete": true,
-      "description": "An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex — developed and maintained with no human intervention.",
-      "forkDelta": 0,
-      "forks": 106396,
+      "description": "Visual Studio Code",
+      "forkDelta": 7,
+      "forks": 43512,
       "highlights": [
-        "Rust workspace with a `claw` CLI binary",
-        "Agent-managed exhibit maintained with Gajae-Code and LazyCodex",
-        "Source builds are the supported installation method",
-        "`claw doctor` provides a post-build health check",
-        "Includes usage, parity, roadmap, security, and workspace documentation",
-        "ACP/Zed daemon and JSON-RPC support are not yet released"
-      ],
-      "language": "Rust",
-      "pushedAt": "2026-12-27T03:10:33Z",
-      "rank": 9,
-      "readmeExcerpt": "# Claw Code <p align=\"center\"> <a href=\"https://github.com/code-yeongyu/lazycodex\"> <img src=\"https://img.shields.io/badge/LazyCodex-codex%20for%20no--brainers-111111?style=for-the-badge&logo=github&logoColor=white\" alt=\"LazyCodex banner\" /> </a> <a href=\"https://github.com/Yeachan-Heo/gajae-code\"> <img src=\"https://img.shields.io/badge/Gajae--Code-red--claw%20agent%20harness-B22222?style=for-the-badge&logo=github&logoColor=white\" alt=\"Gajae-Code banner\" /> </a> </p> <p align=\"center\"> <a href=…",
-      "repository": "ultraworkers/claw-code",
-      "score": 0.61847,
-      "source": "GitHub description/README",
-      "starDelta": 0,
-      "stars": 194053,
-      "summary": {
-        "cacheKey": "7d1797636d2ffc10e857ed8d",
-        "cacheNamespace": "llm:gpt-6.3-astra",
-        "en": "Claw Code is a public Rust implementation of the `claw` CLI agent tool, with the canonical implementation in the `rust/` workspace. It is presented as an agent-managed museum exhibit rather than a serious production project; the README recommends LazyCodex or Gajae-Code for practical work tasks.",
-        "generatedBy": "llm",
-        "highlights": [
-          "Rust workspace with a `claw` CLI binary",
-          "Agent-managed exhibit maintained with Gajae-Code and LazyCodex",
-          "Source builds are the supported installation method",
-          "`claw doctor` provides a post-build health check",
-          "Includes usage, parity, roadmap, security, and workspace documentation",
-          "ACP/Zed daemon and JSON-RPC support are not yet released"
-        ],
-        "source": "GitHub description/README",
-        "translationAvailable": true,
-        "useCases": [
-          "Build and inspect the Rust implementation from source",
-          "Run the `claw` CLI after configuring an Anthropic API key",
-          "Check local configuration with `claw doctor`",
-          "Study agent-managed software maintenance workflows",
-          "Review Rust migration parity and project roadmap",
-          "Explore documented container and local OpenAI-compatible provider workflows"
-        ],
-        "zh": "Claw Code 是 `claw` CLI 智能体工具的公开 Rust 实现，规范代码位于 `rust/` 工作区。项目定位为由智能体管理的博物馆展品，而非严肃的生产级产品；如需实际运行工作任务，README 建议使用 LazyCodex 或 Gajae-Code。"
-      },
-      "topics": [],
-      "trendingScore": null,
-      "updatedAt": "2026-12-27T03:05:43Z",
-      "url": "https://github.com/ultraworkers/claw-code",
-      "useCases": [
-        "Build and inspect the Rust implementation from source",
-        "Run the `claw` CLI after configuring an Anthropic API key",
-        "Check local configuration with `claw doctor`",
-        "Study agent-managed software maintenance workflows",
-        "Review Rust migration parity and project roadmap",
-        "Explore documented container and local OpenAI-compatible provider workflows"
-      ]
-    },
-    {
-      "activity": {
-        "issues": 1.0,
-        "prs": 34.0,
-        "pushes": 37.0,
-        "releases": 13.0,
-        "score": 0.6175
-      },
-      "activityScore": 0.6175,
-      "capturedAt": "2026-12-27T11:13:25+08:00",
-      "dataComplete": false,
-      "description": "All your coding agents, in one place. Claude Code, Codex, Copilot and more, side by side in your terminal.",
-      "forkDelta": null,
-      "forks": 15,
-      "highlights": [
-        "集成多个编码代理",
-        "支持 Claude Code、Codex 和 Copilot",
-        "在终端中并排使用"
+        "Project name: Visual Studio Code"
       ],
       "language": "TypeScript",
-      "pushedAt": "2026-12-27T03:16:39Z",
+      "pushedAt": "2026-12-27T05:28:39Z",
       "rank": 10,
-      "readmeExcerpt": "# Rove: one workspace for every coding agent <p align=\"center\"> <img src=\"docs/assets/brand/banner-hero.jpg\" alt=\"Rove: one workspace for every coding agent. One agent splits a job and hands the parts to Claude Code, Codex, Antigravity and others, all in your terminal. Works with Claude Code, Codex, Antigravity, Copilot, Amp, Cursor, Kimi and more.\" /> </p> Rove is an agentic development environment (ADE) for your terminal. [Claude Code](https://claude.com/claude-code), [Codex](https://github.c…",
-      "repository": "Sma1lboy/rove",
-      "score": 0.6175,
+      "readmeExcerpt": "# Visual Studio Code - Open Source (\"Code - OSS\") [![Feature Requests](https://img.shields.io/github/issues/microsoft/vscode/feature-request.svg)](https://github.com/microsoft/vscode/issues?q=is%3Aopen+is%3Aissue+label%3Afeature-request+sort%3Areactions-%2B1-desc) [![Bugs](https://img.shields.io/github/issues/microsoft/vscode/bug.svg)](https://github.com/microsoft/vscode/issues?utf8=✓&q=is%3Aissue+is%3Aopen+label%3Abug) ## The Repository This repository (\"`Code - OSS`\") is where we (Microsoft)…",
+      "repository": "microsoft/vscode",
+      "score": 0.621862,
       "source": "GitHub description/README",
-      "starDelta": null,
-      "stars": 204,
+      "starDelta": 32,
+      "stars": 194755,
       "summary": {
-        "cacheKey": "3d561ec6ef9bfe4dcdf8cb0c",
+        "cacheKey": "d00de34fe0bfb7548d706900",
         "cacheNamespace": "llm:gpt-6.3-astra",
-        "en": "Rove brings coding agents such as Claude Code, Codex, and Copilot together in one place. It lets users use them side by side in the terminal.",
+        "en": "This project is named Visual Studio Code. The provided information does not include further details about its features or usage.",
         "generatedBy": "llm",
         "highlights": [
-          "集成多个编码代理",
-          "支持 Claude Code、Codex 和 Copilot",
-          "在终端中并排使用"
+          "Project name: Visual Studio Code"
         ],
         "source": "GitHub description/README",
         "translationAvailable": true,
-        "useCases": [
-          "在终端中使用多个编码代理",
-          "比较或切换不同的编码代理",
-          "集中管理编码代理工作流"
-        ],
-        "zh": "Rove 将 Claude Code、Codex、Copilot 等编码代理集中到一个地方。它支持在终端中并排使用这些编码代理。"
+        "useCases": [],
+        "zh": "该项目名为 Visual Studio Code。提供的信息未包含更多功能、特性或使用方式说明。"
       },
       "topics": [
-        "agentic-ai",
-        "ai",
-        "ai-agents",
-        "ai-coding-assistant",
-        "anthropic",
-        "bun",
-        "claude-code",
-        "cli",
-        "coding-agent",
-        "desktop",
-        "desktop-app",
-        "developer-tools",
-        "git-worktree",
-        "gui",
-        "multiplexer",
-        "openai",
-        "parallel-agents",
-        "terminal",
-        "tui",
-        "typescript"
+        "editor",
+        "electron",
+        "microsoft",
+        "typescript",
+        "visual-studio-code"
       ],
       "trendingScore": null,
-      "updatedAt": "2026-12-24T05:40:44Z",
-      "url": "https://github.com/Sma1lboy/rove",
-      "useCases": [
-        "在终端中使用多个编码代理",
-        "比较或切换不同的编码代理",
-        "集中管理编码代理工作流"
-      ]
+      "updatedAt": "2026-12-27T05:39:22Z",
+      "url": "https://github.com/microsoft/vscode",
+      "useCases": []
     }
   ],
-  "generatedAt": "2026-12-27T11:13:25+08:00",
+  "generatedAt": "2026-12-27T13:41:52+08:00",
   "period": "daily",
   "ranking": {
     "approximate": false,

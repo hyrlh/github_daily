@@ -1,0 +1,25 @@
+{
+  "cacheKey": "b1a283e9ec33e2be5445412f",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "blood-browser is a headless browser written from scratch in Blood. It brings together HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium, and MCP in a single file.",
+  "generatedBy": "llm",
+  "highlights": [
+    "Written from scratch in Blood",
+    "Headless browser",
+    "HTML and Markdown support",
+    "Screenshot support",
+    "Playwright, Puppeteer, and Selenium integration",
+    "MCP integration",
+    "Single-file project"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "Headless browser automation",
+    "HTML and Markdown processing",
+    "Taking screenshots",
+    "Using Playwright, Puppeteer, or Selenium",
+    "Integrating with MCP"
+  ],
+  "zh": "blood-browser 是一个使用 Blood 从头编写的无头浏览器项目。它将 HTML、Markdown、截图、Playwright、Puppeteer、Selenium 和 MCP 集成在一个文件中。"
+}

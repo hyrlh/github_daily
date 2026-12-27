@@ -1,0 +1,27 @@
+{
+  "cacheKey": "6338932103524280ee033b77",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "Agent WeChat is an open-source alternative WeChat client for desktop, CLI, HTTP/WebSocket APIs, and AI agents, without requiring the official WeChat client to run. Based on the official Linux WeChat implementation, it supports messaging, media, calls, Moments, Favorites, contacts, automation, OpenClaw integration, and Rust/WebAssembly/Node.js embedding.",
+  "generatedBy": "llm",
+  "highlights": [
+    "Desktop client, CLI, HTTP API, and WebSocket API",
+    "OpenClaw AI agent plugin",
+    "Private and group messaging with rich media",
+    "Voice and video calls",
+    "Moments and Favorites management",
+    "Official Linux Profile compatibility",
+    "Rust and WebAssembly protocol libraries",
+    "MIT-licensed open-source project"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "Use WeChat from a desktop application",
+    "Automate WeChat through the wx CLI",
+    "Build integrations with HTTP or WebSocket APIs",
+    "Connect AI agents to WeChat via OpenClaw",
+    "Embed WeChat protocol support in Rust, Node.js, or WebAssembly applications",
+    "Read supported Linux WeChat Profiles offline"
+  ],
+  "zh": "Agent WeChat 是一个开源微信替代客户端，支持桌面应用、CLI、HTTP/WebSocket API 和 AI 智能体，无需运行官方微信客户端。项目基于官方 Linux 版微信实现，提供消息、媒体、通话、朋友圈、收藏、联系人及自动化能力，并支持 OpenClaw 与 Rust/WebAssembly/Node.js 集成。"
+}

@@ -1,7 +1,7 @@
 {
   "board": "trending",
   "coverage": {
-    "candidateCount": 457,
+    "candidateCount": 459,
     "dataLimitations": "Period deltas are unavailable until a prior snapshot exists.",
     "historyAvailable": true,
     "limitations": "Candidate set is bounded by configured searches and GitHub Search result limits.",
@@ -73,7 +73,7 @@
         "updated"
       ]
     },
-    "rankedCount": 457,
+    "rankedCount": 459,
     "sorts": [
       "stars",
       "forks",
@@ -86,18 +86,18 @@
   "entries": [
     {
       "activity": {
-        "issues": 6.0,
-        "prs": 6.0,
-        "pushes": 1.0,
+        "issues": 7.0,
+        "prs": 3.0,
+        "pushes": 0.0,
         "releases": 0.0,
-        "score": 0.46926111111111113
+        "score": 0.4637147569444445
       },
       "activityScore": null,
-      "capturedAt": "2026-12-27T11:13:25+08:00",
+      "capturedAt": "2026-12-27T13:41:52+08:00",
       "dataComplete": true,
       "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
-      "forkDelta": 124,
-      "forks": 643,
+      "forkDelta": 154,
+      "forks": 673,
       "highlights": [
         "Written in Rust",
         "Designed for Windows 11",
@@ -110,10 +110,10 @@
       "rank": 1,
       "readmeExcerpt": "<p align=\"center\"><img src=\"docs/images/banner.webp\" width=\"100%\" alt=\"The bar over three wallpapers: its glass takes their colours while the pill shows music, a message and the volume\"></p> <h1 align=\"center\">Smooth</h1> <p align=\"center\">A shell for Windows 11: a floating bar of glass islands, and one pill that grows into whatever you need.</p> <p align=\"center\"><a href=\"https://github.com/fursonek/smooth/releases/latest\">Download</a> · <a href=\"https://discord.gg/ypYdthMUR6\">Discord</a> · <a…",
       "repository": "fursonek/smooth",
-      "score": 0.851227,
+      "score": 0.87554,
       "source": "GitHub description/README",
-      "starDelta": 1166,
-      "stars": 6484,
+      "starDelta": 1390,
+      "stars": 6708,
       "summary": {
         "cacheKey": "5a35a73a119b737b01794430",
         "cacheNamespace": "llm:gpt-6.3-astra",
@@ -137,8 +137,8 @@
         "zh": "smooth 是一个使用 Rust 编写的 Windows 11 工具。它提供任务栏、主页面板、开始菜单和窗口切换器。"
       },
       "topics": [],
-      "trendingScore": 0.851227,
-      "updatedAt": "2026-12-27T03:23:32Z",
+      "trendingScore": 0.87554,
+      "updatedAt": "2026-12-27T05:49:45Z",
       "url": "https://github.com/fursonek/smooth",
       "useCases": [
         "Windows 11 desktop navigation",
@@ -149,31 +149,31 @@
     },
     {
       "activity": {
-        "issues": 2.0,
-        "prs": 11.0,
+        "issues": 21.0,
+        "prs": 12.0,
         "pushes": 1.0,
         "releases": 0.0,
-        "score": 0.47600000000000003
+        "score": 0.516
       },
       "activityScore": null,
-      "capturedAt": "2026-12-27T11:13:25+08:00",
+      "capturedAt": "2026-12-27T13:41:52+08:00",
       "dataComplete": true,
       "description": "A code-first film studio written in Blood",
-      "forkDelta": 59,
-      "forks": 134,
+      "forkDelta": 71,
+      "forks": 146,
       "highlights": [
         "Code-first film studio",
         "Written in Blood"
       ],
       "language": "C",
-      "pushedAt": "2026-12-27T03:21:50Z",
+      "pushedAt": "2026-12-27T05:43:39Z",
       "rank": 2,
       "readmeExcerpt": "<div align=\"center\"> <picture> <source media=\"(prefers-color-scheme: dark)\" srcset=\"docs/brand/bloodshot-dark.svg\"> <img alt=\"Bloodshot\" src=\"docs/brand/bloodshot-light.svg\" width=\"400\"> </picture> **A code-first film studio written in [Blood](https://github.com/anomalyco/blood).** [Install](#install) · [Example films](docs/films.md) · [Make a film](skills/bloodshot/references/first-film.md) · [Docs](docs/) </div> > [!WARNING] > **Bloodshot is early (`0.1.0`) and will change a lot, with no back…",
       "repository": "anomalyco/bloodshot",
-      "score": 0.799167,
+      "score": 0.809167,
       "source": "GitHub description/README",
-      "starDelta": 1020,
-      "stars": 3125,
+      "starDelta": 1168,
+      "stars": 3273,
       "summary": {
         "cacheKey": "07c8d0787466a2741f737925",
         "cacheNamespace": "llm:gpt-6.3-astra",
@@ -192,8 +192,8 @@
         "zh": "anomalyco/bloodshot 是一个以代码为先的电影工作室项目。该项目使用 Blood 编写。"
       },
       "topics": [],
-      "trendingScore": 0.799167,
-      "updatedAt": "2026-12-27T03:22:35Z",
+      "trendingScore": 0.809167,
+      "updatedAt": "2026-12-27T05:45:46Z",
       "url": "https://github.com/anomalyco/bloodshot",
       "useCases": [
         "Code-first film creation",
@@ -202,66 +202,67 @@
     },
     {
       "activity": {
-        "issues": 15.0,
-        "prs": 25.0,
-        "pushes": 14.0,
+        "issues": 11.0,
+        "prs": 32.0,
+        "pushes": 9.0,
         "releases": 0.0,
-        "score": 0.53
+        "score": 0.536
       },
       "activityScore": null,
-      "capturedAt": "2026-12-27T11:13:25+08:00",
+      "capturedAt": "2026-12-27T13:41:52+08:00",
       "dataComplete": true,
       "description": "A stupidly fast language for building anything.",
-      "forkDelta": 57,
-      "forks": 550,
+      "forkDelta": 66,
+      "forks": 559,
       "highlights": [
-        "Native code and WebAssembly compilation",
-        "Incremental compiler checking",
+        "Compiles to native code and WebAssembly",
+        "Incremental checking and test skipping",
         "Compile-time ownership checking without garbage collection",
-        "Structured concurrency",
-        "Property-based testing with input shrinking",
-        "Finite-model checking",
+        "Structured concurrency with racing, parallelism, and time limits",
+        "Property-based testing with failure shrinking",
+        "Model checking for finite models",
         "Compile-time code generation with @derive",
-        "Built-in UI, SQL, HTTP, and networking libraries",
-        "Early pre-alpha status with possible breaking changes"
+        "Built-in UI, SQL, HTTP, and other libraries",
+        "Early pre-alpha with known limitations"
       ],
       "language": "C",
-      "pushedAt": "2026-12-27T03:16:00Z",
+      "pushedAt": "2026-12-27T05:45:10Z",
       "rank": 3,
       "readmeExcerpt": "<div align=\"center\"> <img src=\"docs/assets/blood.svg\" alt=\"Blood\" width=\"320\"> **A stupidly fast language for building anything.** [Website](https://blood-lang.org) · [Get started](#get-started) · [Guide](docs/guide/README.md) · [Examples](examples/README.md) </div> <p align=\"center\"> <a href=\"README.md\">English</a> | <a href=\"README.zh.md\">简体中文</a> | <a href=\"README.zht.md\">繁體中文</a> </p> https://github.com/user-attachments/assets/57507bdd-90f0-4909-9957-9301376fa681 > [!WARNING] > **Blood is e…",
       "repository": "anomalyco/blood",
-      "score": 0.75845,
+      "score": 0.805,
       "source": "GitHub description/README",
-      "starDelta": 929,
-      "stars": 13949,
+      "starDelta": 1127,
+      "stars": 14147,
       "summary": {
-        "cacheKey": "2dd53639cdb2a183df47ea89",
+        "cacheKey": "54acce8ba3484be568b797fb",
         "cacheNamespace": "llm:gpt-6.3-astra",
-        "en": "Blood is a general-purpose programming language that compiles to native code and WebAssembly, with a focus on speed, memory safety, and structured concurrency. It provides incremental checking, replaceable services for testing, property-based testing, model checking, compile-time code generation, and built-in libraries for native UI, SQL, HTTP, and more; it is currently in early pre-alpha and not recommended for production use.",
+        "en": "Blood is a general-purpose language that compiles to native code and WebAssembly, focusing on speed, memory safety, structured concurrency, and incremental checking. It includes service-replacement testing, property-based testing, model checking, compile-time code generation, and built-in libraries for areas such as native UI, SQL, and HTTP; it is currently early pre-alpha and not intended for production use.",
         "generatedBy": "llm",
         "highlights": [
-          "Native code and WebAssembly compilation",
-          "Incremental compiler checking",
+          "Compiles to native code and WebAssembly",
+          "Incremental checking and test skipping",
           "Compile-time ownership checking without garbage collection",
-          "Structured concurrency",
-          "Property-based testing with input shrinking",
-          "Finite-model checking",
+          "Structured concurrency with racing, parallelism, and time limits",
+          "Property-based testing with failure shrinking",
+          "Model checking for finite models",
           "Compile-time code generation with @derive",
-          "Built-in UI, SQL, HTTP, and networking libraries",
-          "Early pre-alpha status with possible breaking changes"
+          "Built-in UI, SQL, HTTP, and other libraries",
+          "Early pre-alpha with known limitations"
         ],
         "source": "GitHub description/README",
         "translationAvailable": true,
         "useCases": [
-          "Native desktop applications",
-          "WebAssembly applications",
-          "HTTP APIs and clients",
+          "Native application development",
+          "WebAssembly modules",
+          "HTTP and JSON APIs",
           "SQL-backed applications",
-          "Concurrent programs",
-          "Testable systems with replaceable services",
-          "Command-line applications"
+          "Command-line and terminal applications",
+          "Testing with replaceable services",
+          "Property-based testing",
+          "Finite-model verification"
         ],
-        "zh": "Blood 是一门面向通用开发、可编译为原生代码和 WebAssembly 的编程语言，强调速度、内存安全和结构化并发。它提供增量检查、服务替换测试、基于属性的测试、模型检查、编译期代码生成，以及原生 UI、SQL、HTTP 等内置库；目前处于早期 pre-alpha 阶段，不建议用于生产环境。"
+        "zh": "Blood 是一门可编译为原生代码和 WebAssembly 的通用编程语言，强调速度、内存安全、结构化并发和增量检查。它提供服务替换测试、基于属性的测试、模型检查、编译期代码生成，以及原生 UI、SQL 和 HTTP 等内置库；目前处于早期 pre-alpha 阶段，不应用于生产环境。"
       },
       "topics": [
         "blood",
@@ -270,162 +271,34 @@
         "programming-language",
         "refinement-types"
       ],
-      "trendingScore": 0.75845,
-      "updatedAt": "2026-12-27T03:17:38Z",
+      "trendingScore": 0.805,
+      "updatedAt": "2026-12-27T05:45:09Z",
       "url": "https://github.com/anomalyco/blood",
       "useCases": [
-        "Native desktop applications",
-        "WebAssembly applications",
-        "HTTP APIs and clients",
+        "Native application development",
+        "WebAssembly modules",
+        "HTTP and JSON APIs",
         "SQL-backed applications",
-        "Concurrent programs",
-        "Testable systems with replaceable services",
-        "Command-line applications"
+        "Command-line and terminal applications",
+        "Testing with replaceable services",
+        "Property-based testing",
+        "Finite-model verification"
       ]
     },
     {
       "activity": {
-        "issues": 0.0,
+        "issues": 1.0,
         "prs": 0.0,
         "pushes": 0.0,
         "releases": 0.0,
-        "score": 0.3968583333333333
+        "score": 0.44591163194444444
       },
       "activityScore": null,
-      "capturedAt": "2026-12-27T11:13:25+08:00",
-      "dataComplete": true,
-      "description": "",
-      "forkDelta": 1,
-      "forks": 1,
-      "highlights": [],
-      "language": "CSS",
-      "pushedAt": "2026-12-23T14:11:49Z",
-      "rank": 4,
-      "readmeExcerpt": "",
-      "repository": "jualatikah/rob",
-      "score": 0.694765,
-      "source": "GitHub description/README",
-      "starDelta": 941,
-      "stars": 1551,
-      "summary": {
-        "cacheKey": "a397dd1c7471255ff62a7eb8",
-        "cacheNamespace": "llm:gpt-6.3-astra",
-        "en": "The provided information only identifies the GitHub repository as jualatikah/rob and includes no project description or README content. Its functionality, implementation, and usage cannot be summarized accurately.",
-        "generatedBy": "llm",
-        "highlights": [],
-        "source": "GitHub description/README",
-        "translationAvailable": true,
-        "useCases": [],
-        "zh": "提供的信息仅包含 GitHub 仓库名称 jualatikah/rob，未提供项目描述或 README 内容。因此无法准确概括其功能、实现或使用方式。"
-      },
-      "topics": [
-        "rob-run-cheat-overlay"
-      ],
-      "trendingScore": 0.694765,
-      "updatedAt": "2026-12-27T03:25:45Z",
-      "url": "https://github.com/jualatikah/rob",
-      "useCases": []
-    },
-    {
-      "activity": {
-        "issues": 16.0,
-        "prs": 5.0,
-        "pushes": 15.0,
-        "releases": 0.0,
-        "score": 0.4891081597222222
-      },
-      "activityScore": null,
-      "capturedAt": "2026-12-27T11:13:25+08:00",
-      "dataComplete": true,
-      "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
-      "forkDelta": 53,
-      "forks": 144,
-      "highlights": [
-        "Written from scratch in Blood",
-        "Headless browser",
-        "HTML and Markdown support",
-        "Screenshot support",
-        "Playwright integration",
-        "Puppeteer integration",
-        "Selenium integration",
-        "MCP integration",
-        "Single-file implementation"
-      ],
-      "language": "JavaScript",
-      "pushedAt": "2026-12-26T22:35:48Z",
-      "rank": 5,
-      "readmeExcerpt": "# [![Blood Browser by Context.dev](docs/assets/banner.png)](https://link.context.dev/blood) <p align=\"center\"> <b>A whole browser in one 26 MB file.</b><br> Built for scraping and automation. Written from scratch in <a href=\"https://blood-lang.org\">Blood</a>. No Chromium inside. </p> <p align=\"center\"> <a href=\"LICENSE\"><img alt=\"MIT License\" src=\"https://shieldcn.dev/badge/license-MIT.svg?size=xs&amp;variant=secondary\"></a> <a href=\"#quickstart\"><img alt=\"Linux and macOS\" src=\"https://shieldcn…",
-      "repository": "context-dot-dev/blood-browser",
-      "score": 0.644931,
-      "source": "GitHub description/README",
-      "starDelta": 731,
-      "stars": 2203,
-      "summary": {
-        "cacheKey": "a24cdf632d1b6c6c568b4f3a",
-        "cacheNamespace": "llm:gpt-6.3-astra",
-        "en": "blood-browser is a headless browser written from scratch in Blood. It combines HTML, Markdown, screenshots, and Playwright, Puppeteer, Selenium, and MCP in a single file.",
-        "generatedBy": "llm",
-        "highlights": [
-          "Written from scratch in Blood",
-          "Headless browser",
-          "HTML and Markdown support",
-          "Screenshot support",
-          "Playwright integration",
-          "Puppeteer integration",
-          "Selenium integration",
-          "MCP integration",
-          "Single-file implementation"
-        ],
-        "source": "GitHub description/README",
-        "translationAvailable": true,
-        "useCases": [
-          "Headless browser automation",
-          "HTML processing",
-          "Markdown processing",
-          "Taking screenshots",
-          "Using Playwright, Puppeteer, or Selenium workflows",
-          "MCP-based browser interactions"
-        ],
-        "zh": "blood-browser 是一个使用 Blood 从零编写的无头浏览器。项目将 HTML、Markdown、截图以及 Playwright、Puppeteer、Selenium 和 MCP 集成在一个文件中。"
-      },
-      "topics": [
-        "automation",
-        "blood",
-        "browser",
-        "cdp",
-        "headless-browser",
-        "mcp",
-        "playwright",
-        "puppeteer",
-        "selenium",
-        "web-scraping"
-      ],
-      "trendingScore": 0.644931,
-      "updatedAt": "2026-12-27T03:25:40Z",
-      "url": "https://github.com/context-dot-dev/blood-browser",
-      "useCases": [
-        "Headless browser automation",
-        "HTML processing",
-        "Markdown processing",
-        "Taking screenshots",
-        "Using Playwright, Puppeteer, or Selenium workflows",
-        "MCP-based browser interactions"
-      ]
-    },
-    {
-      "activity": {
-        "issues": 2.0,
-        "prs": 0.0,
-        "pushes": 0.0,
-        "releases": 0.0,
-        "score": 0.44945798611111115
-      },
-      "activityScore": null,
-      "capturedAt": "2026-12-27T11:13:25+08:00",
+      "capturedAt": "2026-12-27T13:41:52+08:00",
       "dataComplete": true,
       "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
-      "forkDelta": 35,
-      "forks": 3347,
+      "forkDelta": 47,
+      "forks": 3359,
       "highlights": [
         "Multi-platform client",
         "Support for multiple coding agents",
@@ -438,13 +311,13 @@
       ],
       "language": "Dart",
       "pushedAt": "2026-12-26T19:57:23Z",
-      "rank": 6,
+      "rank": 4,
       "readmeExcerpt": "<p align=\"center\"> <b>English</b> · <a href=\"README.zh.md\">简体中文</a> · <a href=\"README.ja.md\">日本語</a> · <a href=\"README.ru.md\">Русский</a> · <a href=\"README.ko.md\">한국어</a> · <a href=\"README.es.md\">Español</a> </p> <p align=\"center\"> <picture> <source media=\"(prefers-color-scheme: dark)\" srcset=\"docs/assets/hero-en-dark.webp\"> <img src=\"docs/assets/hero-en-light.webp\" alt=\"DSH Go: Your AI agents, in your pocket\" width=\"100%\"> </picture> </p> <p align=\"center\"> A community client for DeepSeek Harn…",
       "repository": "ccch1mneyyy/dsh-Go",
-      "score": 0.606098,
+      "score": 0.752361,
       "source": "GitHub description/README",
-      "starDelta": 689,
-      "stars": 80179,
+      "starDelta": 938,
+      "stars": 80428,
       "summary": {
         "cacheKey": "f79df4540fd49f35088e390e",
         "cacheNamespace": "llm:gpt-6.3-astra",
@@ -485,8 +358,8 @@
         "flutter",
         "llm"
       ],
-      "trendingScore": 0.606098,
-      "updatedAt": "2026-12-27T03:20:38Z",
+      "trendingScore": 0.752361,
+      "updatedAt": "2026-12-27T05:47:52Z",
       "url": "https://github.com/ccch1mneyyy/dsh-Go",
       "useCases": [
         "Run AI coding agents from a phone",
@@ -499,18 +372,219 @@
     },
     {
       "activity": {
-        "issues": 2.0,
+        "issues": 0.0,
         "prs": 0.0,
         "pushes": 0.0,
         "releases": 0.0,
-        "score": 0.4155064236111111
+        "score": 0.3953119791666667
       },
       "activityScore": null,
-      "capturedAt": "2026-12-27T11:13:25+08:00",
+      "capturedAt": "2026-12-27T13:41:52+08:00",
+      "dataComplete": true,
+      "description": "",
+      "forkDelta": 1,
+      "forks": 1,
+      "highlights": [],
+      "language": "CSS",
+      "pushedAt": "2026-12-23T14:11:49Z",
+      "rank": 5,
+      "readmeExcerpt": "",
+      "repository": "jualatikah/rob",
+      "score": 0.726528,
+      "source": "GitHub description/README",
+      "starDelta": 1008,
+      "stars": 1618,
+      "summary": {
+        "cacheKey": "a397dd1c7471255ff62a7eb8",
+        "cacheNamespace": "llm:gpt-6.3-astra",
+        "en": "The provided information only identifies the GitHub repository as jualatikah/rob and includes no project description or README content. Its functionality, implementation, and usage cannot be summarized accurately.",
+        "generatedBy": "llm",
+        "highlights": [],
+        "source": "GitHub description/README",
+        "translationAvailable": true,
+        "useCases": [],
+        "zh": "提供的信息仅包含 GitHub 仓库名称 jualatikah/rob，未提供项目描述或 README 内容。因此无法准确概括其功能、实现或使用方式。"
+      },
+      "topics": [
+        "rob-run-cheat-overlay"
+      ],
+      "trendingScore": 0.726528,
+      "updatedAt": "2026-12-27T04:25:19Z",
+      "url": "https://github.com/jualatikah/rob",
+      "useCases": []
+    },
+    {
+      "activity": {
+        "issues": 11.0,
+        "prs": 34.0,
+        "pushes": 1.0,
+        "releases": 1.0,
+        "score": 0.5475
+      },
+      "activityScore": null,
+      "capturedAt": "2026-12-27T13:41:52+08:00",
+      "dataComplete": true,
+      "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
+      "forkDelta": 61,
+      "forks": 152,
+      "highlights": [
+        "Written from scratch in Blood",
+        "Headless browser",
+        "HTML and Markdown support",
+        "Screenshot support",
+        "Playwright, Puppeteer, and Selenium integration",
+        "MCP integration",
+        "Single-file project"
+      ],
+      "language": "JavaScript",
+      "pushedAt": "2026-12-27T05:43:30Z",
+      "rank": 6,
+      "readmeExcerpt": "# [![Blood Browser by Context.dev](docs/assets/banner.png)](https://link.context.dev/blood) <p align=\"center\"> <b>A whole browser in one 26 MB file.</b><br> Built for scraping and automation. Written from scratch in <a href=\"https://blood-lang.org\">Blood</a>. No Chromium inside. </p> <p align=\"center\"> <a href=\"LICENSE\"><img alt=\"MIT License\" src=\"https://shieldcn.dev/badge/license-MIT.svg?size=xs&amp;variant=secondary\"></a> <a href=\"#quickstart\"><img alt=\"Linux and macOS\" src=\"https://shieldcn…",
+      "repository": "context-dot-dev/blood-browser",
+      "score": 0.724933,
+      "source": "GitHub description/README",
+      "starDelta": 862,
+      "stars": 2334,
+      "summary": {
+        "cacheKey": "b1a283e9ec33e2be5445412f",
+        "cacheNamespace": "llm:gpt-6.3-astra",
+        "en": "blood-browser is a headless browser written from scratch in Blood. It brings together HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium, and MCP in a single file.",
+        "generatedBy": "llm",
+        "highlights": [
+          "Written from scratch in Blood",
+          "Headless browser",
+          "HTML and Markdown support",
+          "Screenshot support",
+          "Playwright, Puppeteer, and Selenium integration",
+          "MCP integration",
+          "Single-file project"
+        ],
+        "source": "GitHub description/README",
+        "translationAvailable": true,
+        "useCases": [
+          "Headless browser automation",
+          "HTML and Markdown processing",
+          "Taking screenshots",
+          "Using Playwright, Puppeteer, or Selenium",
+          "Integrating with MCP"
+        ],
+        "zh": "blood-browser 是一个使用 Blood 从头编写的无头浏览器项目。它将 HTML、Markdown、截图、Playwright、Puppeteer、Selenium 和 MCP 集成在一个文件中。"
+      },
+      "topics": [
+        "automation",
+        "blood",
+        "browser",
+        "cdp",
+        "headless-browser",
+        "mcp",
+        "playwright",
+        "puppeteer",
+        "selenium",
+        "web-scraping"
+      ],
+      "trendingScore": 0.724933,
+      "updatedAt": "2026-12-27T05:45:06Z",
+      "url": "https://github.com/context-dot-dev/blood-browser",
+      "useCases": [
+        "Headless browser automation",
+        "HTML and Markdown processing",
+        "Taking screenshots",
+        "Using Playwright, Puppeteer, or Selenium",
+        "Integrating with MCP"
+      ]
+    },
+    {
+      "activity": {
+        "issues": 17.0,
+        "prs": 33.0,
+        "pushes": 16.0,
+        "releases": 0.0,
+        "score": 0.55
+      },
+      "activityScore": null,
+      "capturedAt": "2026-12-27T13:41:52+08:00",
+      "dataComplete": true,
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "forkDelta": 74,
+      "forks": 14070,
+      "highlights": [
+        "运行一组 bots",
+        "使用自己的订阅",
+        "支持桌面端、移动端和远程运行环境"
+      ],
+      "language": "TypeScript",
+      "pushedAt": "2026-12-27T05:42:12Z",
+      "rank": 7,
+      "readmeExcerpt": "<h1 align=\"center\"> <a href=\"https://orca.dev\"><img src=\"resources/build/icon.png\" alt=\"Orca\" width=\"64\" valign=\"middle\" /></a> Orca </h1> <p align=\"center\"> <a href=\"https://github.com/stablyai/orca\"><img src=\"https://img.shields.io/github/stars/stablyai/orca?style=flat&amp;label=%E2%98%85&amp;color=08C\" alt=\"GitHub stars\" /></a> <a href=\"https://github.com/stablyai/orca/releases\"><img src=\"docs/assets/readme-downloads.svg\" alt=\"Total downloads across all releases\" /></a> <img src=\"https://img…",
+      "repository": "stablyai/orca",
+      "score": 0.685167,
+      "source": "GitHub description/README",
+      "starDelta": 770,
+      "stars": 215615,
+      "summary": {
+        "cacheKey": "5995bfb3de5be4f7e400343f",
+        "cacheNamespace": "llm:gpt-6.3-astra",
+        "en": "Orca lets you run a fleet of bots using your own subscriptions, such as Claude Code, Grok, Agy, and Codex. It is available on desktop, mobile, and remote runtimes.",
+        "generatedBy": "llm",
+        "highlights": [
+          "运行一组 bots",
+          "使用自己的订阅",
+          "支持桌面端、移动端和远程运行环境"
+        ],
+        "source": "GitHub description/README",
+        "translationAvailable": true,
+        "useCases": [
+          "运行 Claude Code bots",
+          "运行 Grok、Agy 或 Codex bots",
+          "在桌面端、移动端或远程环境中运行 bots"
+        ],
+        "zh": "Orca 让你使用自己的订阅来运行一组 bots，例如 Claude Code、Grok、Agy 和 Codex。它支持桌面端、移动端和远程运行环境。"
+      },
+      "topics": [
+        "ade",
+        "agent-ide",
+        "ai-agents",
+        "automation",
+        "bot",
+        "claude-code",
+        "codex",
+        "ghostty",
+        "grok-bot",
+        "hermes-agent",
+        "mobile-app",
+        "openclaw",
+        "opencode",
+        "orchestration",
+        "pi",
+        "runtime",
+        "swarm",
+        "terminal",
+        "worktrees",
+        "yc-backed"
+      ],
+      "trendingScore": 0.685167,
+      "updatedAt": "2026-12-27T05:41:59Z",
+      "url": "https://github.com/stablyai/orca",
+      "useCases": [
+        "运行 Claude Code bots",
+        "运行 Grok、Agy 或 Codex bots",
+        "在桌面端、移动端或远程环境中运行 bots"
+      ]
+    },
+    {
+      "activity": {
+        "issues": 0.0,
+        "prs": 0.0,
+        "pushes": 0.0,
+        "releases": 0.0,
+        "score": 0.4099600694444444
+      },
+      "activityScore": null,
+      "capturedAt": "2026-12-27T13:41:52+08:00",
       "dataComplete": true,
       "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
-      "forkDelta": 38,
-      "forks": 11365,
+      "forkDelta": 48,
+      "forks": 11375,
       "highlights": [
         "Single CLI",
         "Internet reading and search",
@@ -524,13 +598,13 @@
       ],
       "language": "Python",
       "pushedAt": "2026-12-24T13:38:02Z",
-      "rank": 7,
+      "rank": 8,
       "readmeExcerpt": "<h1 align=\"center\">👁️ Agent Reach</h1> <p align=\"center\"> <strong>让你的 AI 读懂小红书、B站、YouTube、Reddit —— 不只是搜个标题</strong> </p> <p align=\"center\"> 免费开源，本地一键装进 Claude Code、Codex、Cursor、OpenClaw、WorkBuddy 等常用 Agent<br> 用 ChatGPT、Claude App 等网页/手机端？也可以直接用 <a href=\"https://agent-reach.ai/?lang=zh&amp;utm_source=github&amp;utm_medium=readme&amp;utm_content=hero\">云端版</a>（免安装） </p> <p align=\"center\"> <a href=\"https://trendshift.io/repositories/24387\"><img src=\"https://trendshift.io/api/badge/repositories/24…",
       "repository": "Panniantong/Agent-Reach",
-      "score": 0.587458,
+      "score": 0.659454,
       "source": "GitHub description/README",
-      "starDelta": 678,
-      "stars": 125285,
+      "starDelta": 795,
+      "stars": 125402,
       "summary": {
         "cacheKey": "0ccd3cf8519be0a35b814351",
         "cacheNamespace": "llm:gpt-6.3-astra",
@@ -577,8 +651,8 @@
         "xiaohongshu",
         "youtube-transcript"
       ],
-      "trendingScore": 0.587458,
-      "updatedAt": "2026-12-27T03:19:04Z",
+      "trendingScore": 0.659454,
+      "updatedAt": "2026-12-27T05:47:32Z",
       "url": "https://github.com/Panniantong/Agent-Reach",
       "useCases": [
         "AI agent web search",
@@ -590,80 +664,67 @@
     },
     {
       "activity": {
-        "issues": 22.0,
-        "prs": 33.0,
-        "pushes": 15.0,
+        "issues": 1.0,
+        "prs": 10.0,
+        "pushes": 2.0,
         "releases": 0.0,
-        "score": 0.56
+        "score": 0.47200000000000003
       },
       "activityScore": null,
-      "capturedAt": "2026-12-27T11:13:25+08:00",
+      "capturedAt": "2026-12-27T13:41:52+08:00",
       "dataComplete": true,
-      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-      "forkDelta": 49,
-      "forks": 14045,
+      "description": "Autonomous Hacking Agent for Red Team",
+      "forkDelta": 110,
+      "forks": 4256,
       "highlights": [
-        "运行一组 bots",
-        "使用自己的订阅",
-        "支持桌面端、移动端和远程运行环境"
+        "Autonomous hacking agent",
+        "Designed for red team operations"
       ],
-      "language": "TypeScript",
-      "pushedAt": "2026-12-27T03:14:11Z",
-      "rank": 8,
-      "readmeExcerpt": "<h1 align=\"center\"> <a href=\"https://orca.dev\"><img src=\"resources/build/icon.png\" alt=\"Orca\" width=\"64\" valign=\"middle\" /></a> Orca </h1> <p align=\"center\"> <a href=\"https://github.com/stablyai/orca\"><img src=\"https://img.shields.io/github/stars/stablyai/orca?style=flat&amp;label=%E2%98%85&amp;color=08C\" alt=\"GitHub stars\" /></a> <a href=\"https://github.com/stablyai/orca/releases\"><img src=\"docs/assets/readme-downloads.svg\" alt=\"Total downloads across all releases\" /></a> <img src=\"https://img…",
-      "repository": "stablyai/orca",
-      "score": 0.555433,
+      "language": "Python",
+      "pushedAt": "2026-12-27T05:43:14Z",
+      "rank": 9,
+      "readmeExcerpt": "<a href=\"README.md\"> <picture> <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://img.shields.io/badge/Language-English-blue?style=for-the-badge&amp;labelColor=30363d\"/> <img src=\"https://img.shields.io/badge/Language-English-blue?style=for-the-badge\" alt=\"English\"/> </picture> </a> <a href=\"README_KO.md\"> <picture> <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://img.shields.io/badge/Language-한국어-red?style=for-the-badge&amp;labelColor=30363d\"/> <img src=\"https://img.shiel…",
+      "repository": "BitterSecurity/Decepticon",
+      "score": 0.579317,
       "source": "GitHub description/README",
-      "starDelta": 572,
-      "stars": 215417,
+      "starDelta": 523,
+      "stars": 24754,
       "summary": {
-        "cacheKey": "5995bfb3de5be4f7e400343f",
+        "cacheKey": "640a0fd9a80729095f2fc1b0",
         "cacheNamespace": "llm:gpt-6.3-astra",
-        "en": "Orca lets you run a fleet of bots using your own subscriptions, such as Claude Code, Grok, Agy, and Codex. It is available on desktop, mobile, and remote runtimes.",
+        "en": "Decepticon is an autonomous hacking agent for red team operations. No additional features or implementation details are provided in the available materials.",
         "generatedBy": "llm",
         "highlights": [
-          "运行一组 bots",
-          "使用自己的订阅",
-          "支持桌面端、移动端和远程运行环境"
+          "Autonomous hacking agent",
+          "Designed for red team operations"
         ],
         "source": "GitHub description/README",
         "translationAvailable": true,
         "useCases": [
-          "运行 Claude Code bots",
-          "运行 Grok、Agy 或 Codex bots",
-          "在桌面端、移动端或远程环境中运行 bots"
+          "Red team operations"
         ],
-        "zh": "Orca 让你使用自己的订阅来运行一组 bots，例如 Claude Code、Grok、Agy 和 Codex。它支持桌面端、移动端和远程运行环境。"
+        "zh": "Decepticon 是一个面向红队行动的自主黑客代理项目。提供的资料未包含更多功能或实现细节。"
       },
       "topics": [
-        "ade",
-        "agent-ide",
-        "ai-agents",
-        "automation",
-        "bot",
-        "claude-code",
-        "codex",
-        "ghostty",
-        "grok-bot",
-        "hermes-agent",
-        "mobile-app",
-        "openclaw",
-        "opencode",
-        "orchestration",
-        "pi",
-        "runtime",
-        "swarm",
-        "terminal",
-        "worktrees",
-        "yc-backed"
+        "agent",
+        "ai",
+        "ai-penetration-testing",
+        "aof",
+        "autonomous-exploit-testing",
+        "cybersecurity",
+        "generative-ai",
+        "hacking",
+        "langchain",
+        "langgraph",
+        "llm",
+        "pentest",
+        "pentesting"
       ],
-      "trendingScore": 0.555433,
-      "updatedAt": "2026-12-27T03:13:47Z",
-      "url": "https://github.com/stablyai/orca",
+      "trendingScore": 0.579317,
+      "updatedAt": "2026-12-27T05:46:07Z",
+      "url": "https://github.com/BitterSecurity/Decepticon",
       "useCases": [
-        "运行 Claude Code bots",
-        "运行 Grok、Agy 或 Codex bots",
-        "在桌面端、移动端或远程环境中运行 bots"
+        "Red team operations"
       ]
     },
     {
@@ -672,10 +733,10 @@
         "prs": 0.0,
         "pushes": 0.0,
         "releases": 0.0,
-        "score": 0.40863888888888894
+        "score": 0.40709253472222223
       },
       "activityScore": null,
-      "capturedAt": "2026-12-27T11:13:25+08:00",
+      "capturedAt": "2026-12-27T13:41:52+08:00",
       "dataComplete": true,
       "description": "Compare AI image and video generators by quality, consistency and cost per result. Explore the tools and read full reviews at https://aicompanionexplorer.com",
       "forkDelta": 2,
@@ -690,13 +751,13 @@
       ],
       "language": null,
       "pushedAt": "2026-12-24T09:02:45Z",
-      "rank": 9,
+      "rank": 10,
       "readmeExcerpt": "# AI Image and Video Generators | Comparison Guide [![AI Companion Explorer - Browse image and video tools](explorer-1800.png)](https://aicompanionexplorer.com/) Compare the cost of making a usable image or a five-second video across different generators. This repository provides a [downloadable comparison worksheet](comparison.csv) and a repeatable test. It does not host a generation model. **18+ directory** ? [Image generators](https://aicompanionexplorer.com/category/image-generator/) ? [Vid…",
       "repository": "arezoumarita2-spec/ai-image-video-generators-no-filter",
-      "score": 0.517134,
+      "score": 0.567597,
       "source": "GitHub description/README",
-      "starDelta": 607,
-      "stars": 2184,
+      "starDelta": 700,
+      "stars": 2277,
       "summary": {
         "cacheKey": "24021a92741b9f74db614f97",
         "cacheNamespace": "llm:gpt-6.3-astra",
@@ -724,8 +785,8 @@
       "topics": [
         "uncensored-ai-image-video-generator"
       ],
-      "trendingScore": 0.517134,
-      "updatedAt": "2026-12-27T03:26:22Z",
+      "trendingScore": 0.567597,
+      "updatedAt": "2026-12-27T05:50:36Z",
       "url": "https://github.com/arezoumarita2-spec/ai-image-video-generators-no-filter",
       "useCases": [
         "比较不同 AI 生成工具",
@@ -734,62 +795,9 @@
         "比较生成成本",
         "阅读工具完整评测"
       ]
-    },
-    {
-      "activity": {
-        "issues": 76.0,
-        "prs": 0.0,
-        "pushes": 0.0,
-        "releases": 0.0,
-        "score": 0.6017236111111111
-      },
-      "activityScore": null,
-      "capturedAt": "2026-12-27T11:13:25+08:00",
-      "dataComplete": true,
-      "description": "FTLC is a C and C++ compiler",
-      "forkDelta": 33,
-      "forks": 67,
-      "highlights": [
-        "C and C++ compiler",
-        "Open-source GitHub project"
-      ],
-      "language": "C++",
-      "pushedAt": "2026-12-27T02:46:53Z",
-      "rank": 10,
-      "readmeExcerpt": "# FTLC FTLC is a fast C23 and C++23 compiler with its own runtime and library. - Tested against GCC and Clang on tens of millions of programs and real-world projects. - Zero dependencies; static executables for x86-64 Linux (best support), arm64 Linux, macOS, Windows and WebAssembly (WASI). - Optimizes by default and compiles on all cores, direct to machine code. - Clear diagnostics with auto-fixes, built-in lints, and JSON form for tools. - Make it your own: [plugins](docs/plugins.md) fuse int…",
-      "repository": "rysana-os/ftlc",
-      "score": 0.501827,
-      "source": "GitHub description/README",
-      "starDelta": 499,
-      "stars": 1004,
-      "summary": {
-        "cacheKey": "e5b136a04a7c1d558c00f53e",
-        "cacheNamespace": "llm:gpt-6.3-astra",
-        "en": "FTLC is a compiler for C and C++. The repository README does not provide further details about its features or usage.",
-        "generatedBy": "llm",
-        "highlights": [
-          "C and C++ compiler",
-          "Open-source GitHub project"
-        ],
-        "source": "GitHub description/README",
-        "translationAvailable": true,
-        "useCases": [
-          "Compiling C programs",
-          "Compiling C++ programs"
-        ],
-        "zh": "FTLC 是一个用 C 和 C++ 编写的编译器项目。仓库 README 未提供更多功能或使用方式说明。"
-      },
-      "topics": [],
-      "trendingScore": 0.501827,
-      "updatedAt": "2026-12-27T03:25:52Z",
-      "url": "https://github.com/rysana-os/ftlc",
-      "useCases": [
-        "Compiling C programs",
-        "Compiling C++ programs"
-      ]
     }
   ],
-  "generatedAt": "2026-12-27T11:13:25+08:00",
+  "generatedAt": "2026-12-27T13:41:52+08:00",
   "period": "daily",
   "ranking": {
     "approximate": true,

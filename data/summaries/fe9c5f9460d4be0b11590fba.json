@@ -1,0 +1,17 @@
+{
+  "cacheKey": "fe9c5f9460d4be0b11590fba",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "This is the integration and staging repository for Bitcoin Core. It is used to manage code related to the Bitcoin Core project.",
+  "generatedBy": "llm",
+  "highlights": [
+    "Bitcoin Core integration tree",
+    "Bitcoin Core staging tree"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "Integrating Bitcoin Core changes",
+    "Staging Bitcoin Core code"
+  ],
+  "zh": "这是 Bitcoin Core 的集成与暂存代码仓库。该仓库用于管理 Bitcoin Core 项目的相关代码。"
+}

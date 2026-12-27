@@ -1,0 +1,18 @@
+{
+  "cacheKey": "e0cf74f4cbe9990bafbefae9",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "An open-source project for dynamically generating statistics for GitHub READMEs. It helps users display GitHub statistics in their README files.",
+  "generatedBy": "llm",
+  "highlights": [
+    "动态生成统计信息",
+    "面向 GitHub README",
+    "开源项目"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "在 GitHub README 中展示统计信息",
+    "为个人项目 README 添加动态数据"
+  ],
+  "zh": "一个用于在 GitHub README 中动态生成统计信息的开源项目。它帮助用户将 GitHub 统计数据展示在 README 中。"
+}

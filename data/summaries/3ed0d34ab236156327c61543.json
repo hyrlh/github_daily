@@ -1,0 +1,20 @@
+{
+  "cacheKey": "3ed0d34ab236156327c61543",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "iDroid aims to run unmodified iOS natively inside an ordinary Android app. The project also claims support for iPadOS, macOS, watchOS, and tvOS without root access or emulation.",
+  "generatedBy": "llm",
+  "highlights": [
+    "运行未修改的 Apple 操作系统",
+    "面向普通 Android 应用",
+    "无需 root",
+    "无需模拟",
+    "支持 iOS、iPadOS、macOS、watchOS 和 tvOS"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "在 Android 上运行未修改的 iOS",
+    "在 Android 上体验其他 Apple 操作系统"
+  ],
+  "zh": "iDroid 旨在让未修改的 iOS 在普通 Android 应用中原生运行。项目还声称支持 iPadOS、macOS、watchOS 和 tvOS，且无需 root 或模拟。"
+}

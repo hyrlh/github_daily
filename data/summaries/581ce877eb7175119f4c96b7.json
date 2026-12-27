@@ -1,0 +1,17 @@
+{
+  "cacheKey": "581ce877eb7175119f4c96b7",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "TensorFlow is an open-source machine learning framework designed for everyone. It provides a general-purpose framework for machine learning.",
+  "generatedBy": "llm",
+  "highlights": [
+    "开源",
+    "机器学习框架",
+    "面向所有人"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "机器学习"
+  ],
+  "zh": "TensorFlow 是一个开源机器学习框架，旨在服务于所有人。该项目致力于提供通用的机器学习框架。"
+}

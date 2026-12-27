@@ -1,0 +1,22 @@
+{
+  "cacheKey": "d084b784c99e33a33fdcbe4b",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "opensky is an open-source desktop control tool for macOS, Windows, and Linux, described as an alternative to OpenAI Skydive. It lets users control their desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
+  "generatedBy": "llm",
+  "highlights": [
+    "Open-source desktop control",
+    "Supports macOS, Windows, and Linux",
+    "Voice and text interaction",
+    "ChatGPT and Gemini Live support",
+    "Offline operation with Ollama and Whisper"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "Control a desktop using voice",
+    "Control a desktop using text",
+    "Use ChatGPT or Gemini Live for desktop interaction",
+    "Run desktop control workflows offline"
+  ],
+  "zh": "opensky 是一个面向 macOS、Windows 和 Linux 的开源桌面控制工具，被描述为 OpenAI Skydive 的替代方案。它支持通过语音或文本使用 ChatGPT、Gemini Live，也支持结合 Ollama 和 Whisper 离线运行。"
+}

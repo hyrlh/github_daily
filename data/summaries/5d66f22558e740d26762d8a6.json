@@ -1,0 +1,18 @@
+{
+  "cacheKey": "5d66f22558e740d26762d8a6",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "KiroCrew is a persistent workspace for development work. It self-improves and continues working beyond a single session.",
+  "generatedBy": "llm",
+  "highlights": [
+    "Persistent development workspace",
+    "Self-improving",
+    "Continues beyond one session"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "Managing ongoing development work",
+    "Continuing work across sessions"
+  ],
+  "zh": "KiroCrew 是一个用于开发工作的持久化工作空间。它能够自我改进，并在多个会话之间持续推进工作。"
+}

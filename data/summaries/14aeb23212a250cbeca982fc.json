@@ -1,0 +1,19 @@
+{
+  "cacheKey": "14aeb23212a250cbeca982fc",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "PyTorch is a project for tensors and dynamic neural networks in Python. It provides strong GPU acceleration.",
+  "generatedBy": "llm",
+  "highlights": [
+    "Python 张量",
+    "动态神经网络",
+    "GPU 加速"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "张量计算",
+    "动态神经网络开发",
+    "利用 GPU 加速计算"
+  ],
+  "zh": "PyTorch 是一个用于 Python 的张量和动态神经网络项目。它支持强大的 GPU 加速。"
+}

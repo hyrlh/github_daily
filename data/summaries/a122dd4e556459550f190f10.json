@@ -1,0 +1,24 @@
+{
+  "cacheKey": "a122dd4e556459550f190f10",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "multix-cli is an AI multimodal command-line tool. It integrates Gemini, MiniMax, OpenRouter, ffmpeg, and ImageMagick, and supports converting documents to Markdown.",
+  "generatedBy": "llm",
+  "highlights": [
+    "AI multimodal CLI",
+    "Gemini integration",
+    "MiniMax integration",
+    "OpenRouter integration",
+    "ffmpeg integration",
+    "ImageMagick integration",
+    "Document-to-Markdown conversion"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "Run multimodal AI workflows from the command line",
+    "Use Gemini, MiniMax, or OpenRouter through a CLI",
+    "Process media with ffmpeg and ImageMagick",
+    "Convert documents to Markdown"
+  ],
+  "zh": "multix-cli 是一个用于 AI 多模态处理的命令行工具。它集成 Gemini、MiniMax、OpenRouter、ffmpeg、ImageMagick，并支持文档转 Markdown。"
+}

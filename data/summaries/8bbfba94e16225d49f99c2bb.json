@@ -1,0 +1,25 @@
+{
+  "cacheKey": "8bbfba94e16225d49f99c2bb",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "nvdriver is a clean-room Rust Linux kernel driver for NVIDIA GPUs spanning Maxwell through Blackwell. It provides compatibility with stock 580/620 CUDA, NVML, Vulkan, and DRM/KMS.",
+  "generatedBy": "llm",
+  "highlights": [
+    "Clean-room implementation",
+    "Written in Rust",
+    "Supports Maxwell through Blackwell GPUs",
+    "CUDA 580/620 compatibility",
+    "NVML compatibility",
+    "Vulkan compatibility",
+    "DRM/KMS compatibility"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "Running NVIDIA GPUs on Linux",
+    "Using CUDA-compatible workloads",
+    "Using NVML-compatible tooling",
+    "Running Vulkan applications",
+    "Linux DRM/KMS integration"
+  ],
+  "zh": "nvdriver 是一个采用 Rust 编写的 Linux 内核 NVIDIA GPU 驱动，基于 clean-room 实现，支持从 Maxwell 到 Blackwell 的 GPU。它兼容原版 580/620 CUDA、NVML、Vulkan 以及 DRM/KMS。"
+}

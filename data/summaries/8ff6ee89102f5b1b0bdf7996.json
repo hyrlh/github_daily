@@ -1,0 +1,18 @@
+{
+  "cacheKey": "8ff6ee89102f5b1b0bdf7996",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "Spring Framework is an open-source project maintained under spring-projects, named Spring Framework. It is intended for Java application development and provides foundational capabilities for the Spring ecosystem.",
+  "generatedBy": "llm",
+  "highlights": [
+    "Spring 生态基础框架",
+    "面向 Java 应用开发",
+    "开源 GitHub 项目"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "构建 Java 应用",
+    "作为 Spring 生态项目的基础"
+  ],
+  "zh": "Spring Framework 是由 spring-projects 维护的开源项目，项目名称为 Spring Framework。它面向 Java 应用开发，提供 Spring 生态的基础框架能力。"
+}

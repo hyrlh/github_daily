@@ -1,0 +1,22 @@
+{
+  "cacheKey": "5b81d49c86bba9683e83aff5",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "This project is a directory of free-quota resources for Claude Code and Codex, covering AI Coding public-benefit sites and relay services. It automatically checks availability, check-in quotas, and referral rewards every six hours.",
+  "generatedBy": "llm",
+  "highlights": [
+    "Claude Code / Codex 免费额度导航",
+    "收录 AI Coding 公益站和中转站",
+    "自动巡检可用性",
+    "自动检查签到额度和邀请返利",
+    "每 6 小时更新"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "查找 Claude Code 免费额度资源",
+    "查找 Codex 免费额度资源",
+    "查看 AI Coding 公益站和中转站状态",
+    "了解签到额度和邀请返利信息"
+  ],
+  "zh": "这是一个 Claude Code / Codex 免费额度导航项目，收录 AI Coding 公益站和中转站。项目每 6 小时自动巡检可用性、签到额度和邀请返利信息。"
+}

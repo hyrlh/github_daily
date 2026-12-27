@@ -1,0 +1,13 @@
+{
+  "cacheKey": "b0946658b63ccaaeb5e98789",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "This is the official software repository for AstroBox. The available information does not specify its particular features or use cases.",
+  "generatedBy": "llm",
+  "highlights": [
+    "Official AstroBox software repository"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [],
+  "zh": "这是 AstroBox 的官方软件代码仓库。提供的信息未进一步说明其具体功能或用途。"
+}

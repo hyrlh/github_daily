@@ -1,0 +1,28 @@
+{
+  "cacheKey": "3f464f472e29d88f39fe0e5c",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "effect-ical provides iCalendar (RFC 5545) and vCard (RFC 6350) encoding and decoding for Effect, including a typed object model, parser, encoder, fluent builders, and pipeable Calendar, Event, and Todo modules. It is experimental and pre-1.0, with APIs subject to change between minor versions, and includes optional WebDAV-related modules.",
+  "generatedBy": "llm",
+  "highlights": [
+    "iCalendar RFC 5545 support",
+    "vCard RFC 6350 support",
+    "Typed Effect object model",
+    "Parser and encoder",
+    "Fluent builders",
+    "Pipeable Calendar, Event, and Todo modules",
+    "Optional WebDAV, discovery, authentication, and sync modules",
+    "ESM-only package",
+    "MIT license"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "Parse iCalendar or vCard data",
+    "Encode typed calendar or contact objects",
+    "Build calendars, events, and todos fluently",
+    "Compose calendar operations with Effect pipelines",
+    "Interact with WebDAV calendar or address-book services",
+    "Keep a calendar or address book synchronized via DavSync"
+  ],
+  "zh": "effect-ical 是一个面向 Effect 的 iCalendar（RFC 5545）和 vCard（RFC 6350）编码与解码库，提供类型化对象模型、解析器、编码器、流畅构建器以及可管道化的 Calendar、Event 和 Todo 模块。项目处于实验性 pre-1.0 阶段，API 可能在小版本间变化，并提供可选的 WebDAV 相关模块。"
+}

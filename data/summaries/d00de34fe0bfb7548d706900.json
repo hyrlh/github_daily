@@ -1,0 +1,13 @@
+{
+  "cacheKey": "d00de34fe0bfb7548d706900",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "This project is named Visual Studio Code. The provided information does not include further details about its features or usage.",
+  "generatedBy": "llm",
+  "highlights": [
+    "Project name: Visual Studio Code"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [],
+  "zh": "该项目名为 Visual Studio Code。提供的信息未包含更多功能、特性或使用方式说明。"
+}

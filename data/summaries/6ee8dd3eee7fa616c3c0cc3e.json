@@ -1,0 +1,20 @@
+{
+  "cacheKey": "6ee8dd3eee7fa616c3c0cc3e",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "This open-source GitHub project, named “badge--practice,” contains a README made up primarily of numerous numbered Practice entries. The list runs from Practice 1 through Practice 474 and beyond, but no specific exercise content or technical implementation details are provided.",
+  "generatedBy": "llm",
+  "highlights": [
+    "大量编号的 Practice 条目",
+    "README 为主要项目说明",
+    "包含 Practice 1 至 Practice 474 及以上",
+    "未说明具体技术栈或实现方式"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "记录练习项目进度",
+    "浏览编号化的练习条目",
+    "作为连续练习清单使用"
+  ],
+  "zh": "这是一个名为“badge--practice”的开源 GitHub 项目，README 主要由大量编号的 Practice 条目组成。内容从 Practice 1 延伸至 Practice 474 及以上，但未提供具体练习内容或技术实现说明。"
+}

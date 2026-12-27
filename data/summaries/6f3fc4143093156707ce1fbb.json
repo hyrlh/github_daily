@@ -1,0 +1,32 @@
+{
+  "cacheKey": "6f3fc4143093156707ce1fbb",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "Octos is an embeddable coding-agent runtime written in Rust, offering CLI, HTTP, and WebSocket entry points that share the same execution loop, coding tools, and workspace policies. Its 3.0 architecture consists of nine core crates covering multi-provider LLM access, a policy-free agent kernel, layered memory, coding tools, sandboxing, persistence, serving, and extensions.",
+  "generatedBy": "llm",
+  "highlights": [
+    "Rust implementation",
+    "CLI, HTTP, and WebSocket interfaces",
+    "Nine-crate 3.0 architecture",
+    "Multi-provider LLM client",
+    "Three-layer memory engine",
+    "Pure Rust local embedding inference",
+    "Cross-platform sandboxing",
+    "MCP and OUP extensions",
+    "SQLite and JSONL persistence",
+    "Apache-2.0 license"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "Interactive terminal coding assistance",
+    "Local Web client service",
+    "Multi-user or team workspace deployment",
+    "Repository structure analysis",
+    "Workspace file editing and command execution",
+    "Persistent agent memory and retrieval",
+    "Connecting external tools through MCP",
+    "Scheduling goals and cron tasks",
+    "Migrating data from Octos 2.x"
+  ],
+  "zh": "Octos 是一个用 Rust 编写的可嵌入式编码助手运行时，提供 CLI、HTTP 和 WebSocket 入口，并共享执行循环、编码工具与工作区策略。其 3.0 架构由 9 个核心 crate 组成，涵盖多模型 LLM 客户端、无策略 Agent 内核、三层记忆、编码工具、沙箱、持久化、服务端和扩展机制。"
+}

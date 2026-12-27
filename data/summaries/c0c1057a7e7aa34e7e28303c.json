@@ -1,0 +1,25 @@
+{
+  "cacheKey": "c0c1057a7e7aa34e7e28303c",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "Ardia is a free, open-source Chromium browser with an Arc-style sidebar and Dia-inspired polish. It includes uBlock Origin and a CLI for users’ own agents, with support for Mac, Windows, Linux, iOS, and Android.",
+  "generatedBy": "llm",
+  "highlights": [
+    "Free and open source",
+    "Chromium-based browser",
+    "Arc-style sidebar",
+    "Dia-inspired polish",
+    "uBlock Origin included",
+    "CLI for user-owned agents",
+    "Supports Mac, Windows, Linux, iOS, and Android"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "General web browsing",
+    "Browsing with a sidebar interface",
+    "Ad and tracker blocking with uBlock Origin",
+    "Using a CLI with personal agents",
+    "Cross-platform browsing"
+  ],
+  "zh": "Ardia 是一款免费开源的 Chromium 浏览器，提供类似 Arc 的侧边栏和 Dia 风格的界面打磨。它集成 uBlock Origin，并为用户自有的代理提供 CLI，支持 Mac、Windows、Linux、iOS 和 Android。"
+}
