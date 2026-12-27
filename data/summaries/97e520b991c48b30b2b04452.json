@@ -1,0 +1,17 @@
+{
+  "cacheKey": "97e520b991c48b30b2b04452",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "Horizon is an open-source project that rewrites Minecraft 26.4 in Rust. It is hosted in the horizon-rust/horizon GitHub repository.",
+  "generatedBy": "llm",
+  "highlights": [
+    "Minecraft 26.4",
+    "使用 Rust 重写",
+    "开源 GitHub 项目"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "研究 Minecraft 26.4 的 Rust 重写实现"
+  ],
+  "zh": "Horizon 是一个开源项目，旨在使用 Rust 重写 Minecraft 26.4。项目托管于 GitHub 的 horizon-rust/horizon 仓库。"
+}

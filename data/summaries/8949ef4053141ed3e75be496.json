@@ -1,0 +1,20 @@
+{
+  "cacheKey": "8949ef4053141ed3e75be496",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "weirdbricks/zstd.cr is a pure Crystal implementation of native Zstandard compression and decompression. It follows RFC 8878.",
+  "generatedBy": "llm",
+  "highlights": [
+    "纯 Crystal 实现",
+    "支持 Zstandard 压缩",
+    "支持 Zstandard 解压缩",
+    "遵循 RFC 8878"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "在 Crystal 项目中压缩数据",
+    "在 Crystal 项目中解压缩 Zstandard 数据",
+    "处理符合 RFC 8878 的 Zstandard 数据"
+  ],
+  "zh": "weirdbricks/zstd.cr 是一个使用纯 Crystal 实现的原生 Zstandard 压缩与解压缩项目。它遵循 RFC 8878。"
+}

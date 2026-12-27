@@ -1,0 +1,25 @@
+{
+  "cacheKey": "aba2216c3fcefd99f717bb3e",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "An open-source collection for learning how to design large-scale, scalable systems and preparing for system design interviews. It covers topics such as scalability, caching, databases, load balancing, and communication, and includes solved system design and object-oriented design questions plus Anki flashcards.",
+  "generatedBy": "llm",
+  "highlights": [
+    "Large-scale system design fundamentals",
+    "Scalability, performance, availability, and consistency",
+    "Load balancing, caching, databases, and messaging",
+    "System design interview questions with solutions",
+    "Object-oriented design interview questions with solutions",
+    "Anki flashcard decks",
+    "Community contributions and translations"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "Prepare for system design interviews",
+    "Review scalable system design concepts",
+    "Practice system design questions",
+    "Study object-oriented design interview questions",
+    "Memorize key concepts with spaced repetition"
+  ],
+  "zh": "这是一个用于学习大型、可扩展系统设计的开源资源集合，也用于准备系统设计面试。项目涵盖可扩展性、缓存、数据库、负载均衡、通信等主题，并提供带解答的系统设计和面向对象设计面试题及 Anki 抽认卡。"
+}

@@ -1,0 +1,24 @@
+{
+  "cacheKey": "24021a92741b9f74db614f97",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "This open-source project compares AI image and video generators based on quality, consistency, and cost per result. It also provides tool information and directs users to the website for full reviews.",
+  "generatedBy": "llm",
+  "highlights": [
+    "比较 AI 图像生成器",
+    "比较 AI 视频生成器",
+    "评估生成质量",
+    "评估结果一致性",
+    "比较单次结果成本",
+    "提供完整评测链接"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "比较不同 AI 生成工具",
+    "按质量选择生成器",
+    "按一致性评估工具",
+    "比较生成成本",
+    "阅读工具完整评测"
+  ],
+  "zh": "这是一个比较 AI 图像和视频生成工具的开源项目，重点关注生成质量、一致性和每次结果的成本。项目还提供工具介绍，并引导用户前往网站阅读完整评测。"
+}

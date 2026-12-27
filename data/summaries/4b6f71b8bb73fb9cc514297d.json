@@ -1,0 +1,19 @@
+{
+  "cacheKey": "4b6f71b8bb73fb9cc514297d",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "RE is an open-source project for reverse engineering, covering analysis from application behavior down to native binaries. It also emphasizes reimagining what is analyzed and provides a Discord community link.",
+  "generatedBy": "llm",
+  "highlights": [
+    "支持从应用行为到原生二进制文件的逆向分析",
+    "强调重新构想分析对象",
+    "提供 Discord 社区"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "逆向分析应用行为",
+    "分析原生二进制文件",
+    "参与 RE Discord 社区"
+  ],
+  "zh": "RE 是一个用于逆向分析的开源项目，目标是从应用行为一直分析到原生二进制文件。项目也强调对分析结果进行重新构想，并提供 Discord 社区链接。"
+}

@@ -1,0 +1,25 @@
+{
+  "cacheKey": "4762997a9cee1e04ff62eb5e",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "WxJava is a Java SDK for backend development in the WeChat ecosystem. It supports WeChat Pay, the Open Platform, Mini Programs, Enterprise WeChat, Channels, and Official Accounts.",
+  "generatedBy": "llm",
+  "highlights": [
+    "Java SDK",
+    "WeChat Pay support",
+    "Open Platform support",
+    "Mini Program support",
+    "Enterprise WeChat support",
+    "Channels support",
+    "Official Account support"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "WeChat backend development",
+    "WeChat payment integration",
+    "Mini Program backend development",
+    "Enterprise WeChat backend development",
+    "Official Account backend development"
+  ],
+  "zh": "WxJava 是一个用于微信生态后端开发的 Java SDK。它支持微信支付、开放平台、小程序、企业微信、视频号和公众号等场景。"
+}

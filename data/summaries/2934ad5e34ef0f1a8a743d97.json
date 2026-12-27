@@ -1,0 +1,19 @@
+{
+  "cacheKey": "2934ad5e34ef0f1a8a743d97",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "This project is a complete computer science study plan designed to help learners become software engineers. It provides a structured approach to studying computer science.",
+  "generatedBy": "llm",
+  "highlights": [
+    "完整的计算机科学学习计划",
+    "面向软件工程师成长",
+    "系统化学习内容"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "规划计算机科学学习路径",
+    "准备软件工程师学习",
+    "系统复习计算机科学知识"
+  ],
+  "zh": "这是一个完整的计算机科学学习计划，旨在帮助学习者成为软件工程师。项目提供系统化的学习内容。"
+}

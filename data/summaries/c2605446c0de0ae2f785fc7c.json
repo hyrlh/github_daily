@@ -1,0 +1,17 @@
+{
+  "cacheKey": "c2605446c0de0ae2f785fc7c",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "This is the Leek group’s guide to data sharing. The project provides guidance on sharing data.",
+  "generatedBy": "llm",
+  "highlights": [
+    "Data-sharing guide",
+    "Maintained by the Leek group"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "Learn about data sharing",
+    "Follow a group guide on sharing data"
+  ],
+  "zh": "这是 Leek 研究组关于数据共享的指南。项目旨在介绍数据共享相关内容。"
+}

@@ -1,0 +1,25 @@
+{
+  "cacheKey": "0a80ca20a803e32464fee1ca",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "This repository contains CSS exercises designed to complement The Odin Project’s HTML and CSS curriculum. Learners fork and clone the repository, follow each exercise’s README and self-check list, edit the HTML and CSS files, verify the result in a browser, and review the example solution only after completing the exercise.",
+  "generatedBy": "llm",
+  "highlights": [
+    "A series of CSS-related practice tasks",
+    "Each exercise includes a README and self-check list",
+    "Exercises are completed by editing index.html and/or style.css",
+    "Desired outcomes are checked in a web browser",
+    "Example solutions should be viewed after attempting an exercise",
+    "Learners are encouraged to practice Git by committing and pushing to their own fork",
+    "Solutions should not be submitted to this repository via pull requests"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "Practice CSS concepts alongside The Odin Project curriculum",
+    "Build layouts that match provided desired outcomes",
+    "Strengthen HTML and CSS debugging skills",
+    "Practice forking, cloning, committing, and pushing with Git",
+    "Use documentation and other resources while solving exercises"
+  ],
+  "zh": "这是 The Odin Project 配套的 CSS 练习仓库，通过一系列任务帮助学习者练习 HTML 和 CSS。学习者应 fork 并克隆仓库，按照每个练习的 README 和自检清单修改文件，在浏览器中检查结果，完成后再参考示例解决方案。"
+}

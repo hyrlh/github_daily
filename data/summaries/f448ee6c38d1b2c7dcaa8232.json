@@ -1,0 +1,19 @@
+{
+  "cacheKey": "f448ee6c38d1b2c7dcaa8232",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "This repository is a collection of Awesome lists covering many interesting topics. Pull requests are temporarily disabled while the maintainer catches up with existing submissions.",
+  "generatedBy": "llm",
+  "highlights": [
+    "涵盖多种有趣主题",
+    "以 Awesome 列表为核心",
+    "暂时关闭 Pull Request"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "发现不同主题的精选资源",
+    "浏览和参考 Awesome 列表",
+    "查找感兴趣领域的相关内容"
+  ],
+  "zh": "这是一个收集各类有趣主题的 Awesome 资源列表项目。仓库当前暂时关闭了 Pull Request，直到维护者处理完现有请求。"
+}

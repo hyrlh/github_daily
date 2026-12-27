@@ -1,0 +1,19 @@
+{
+  "cacheKey": "65c65c55957d1e54a0f7c72b",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "OpenClaw presents itself as an AI that “really does things.” Its README claims support for any operating system and platform, with “the lobster way” as its project identity.",
+  "generatedBy": "llm",
+  "highlights": [
+    "AI focused on doing things",
+    "Claims support for any OS",
+    "Claims support for any platform",
+    "Lobster-themed identity"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "Using an AI intended to perform tasks",
+    "Cross-platform AI usage"
+  ],
+  "zh": "OpenClaw 将自己定位为一个“真正做事的 AI”项目。README 声称其支持任意操作系统和平台，并以“龙虾方式”作为项目标识。"
+}

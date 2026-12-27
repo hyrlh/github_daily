@@ -1,0 +1,26 @@
+{
+  "cacheKey": "04659bd1f73631bf1b7f26e2",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "Hakoniwa is an open-source isometric pixel-art virtual office TUI for AI coding agents, with Diorama, native text-cell, and painted HD rendering modes. It supports configuration of studios, pipeline stages, and agents through hakoniwa.toml, along with a safe demo mode, event replay, and ready-to-copy local configurations.",
+  "generatedBy": "llm",
+  "highlights": [
+    "Isometric pixel-art virtual office TUI",
+    "Diorama, text-cell, and painted HD renderers",
+    "Configurable agents and pipeline stages",
+    "Built-in looping team demo",
+    "Event replay support",
+    "Homebrew and Cargo installation",
+    "CI checks for formatting, linting, tests, security, and dependencies"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "Visualize AI coding-agent activity",
+    "Run a simulated multi-agent development workflow",
+    "Configure local single-agent or team setups",
+    "Replay existing agent events",
+    "Preview the interface safely with demo mode",
+    "Monitor pipeline stages and approval decisions"
+  ],
+  "zh": "Hakoniwa 是一个面向 AI 编程代理的开源等距像素艺术虚拟办公室 TUI，默认使用 Diorama 模式，并可切换到原生文本单元格或绘制的高清艺术渲染器。它支持通过 hakoniwa.toml 配置工作室、流水线和任意数量的代理，也提供演示模式、事件回放及可复制的本地配置示例。"
+}

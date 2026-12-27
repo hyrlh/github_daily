@@ -1,0 +1,19 @@
+{
+  "cacheKey": "950008c74b8184e2a79d4112",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "This open-source project helps people master programming by recreating their favorite technologies from scratch. It emphasizes hands-on learning through building technologies independently.",
+  "generatedBy": "llm",
+  "highlights": [
+    "从头复现技术",
+    "以实践为导向",
+    "帮助提升编程能力"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "通过动手构建学习编程",
+    "深入理解技术原理",
+    "练习独立实现技术系统"
+  ],
+  "zh": "这是一个通过从头开始复现自己喜欢的技术来掌握编程的开源项目。它以实践为导向，鼓励学习者通过构建技术系统来提升编程能力。"
+}

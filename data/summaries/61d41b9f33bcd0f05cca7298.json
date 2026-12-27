@@ -1,0 +1,31 @@
+{
+  "cacheKey": "61d41b9f33bcd0f05cca7298",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "Jiangshan Map is an interactive historical atlas of China covering 403 BCE to the present across 18 historical periods, with more than 200 territory and administrative snapshots. Users can explore changes through a timeline, trace places, people, and events, and browse historical sites, poetry landmarks, battles, and topic-based readings.",
+  "generatedBy": "llm",
+  "highlights": [
+    "Interactive timeline from 403 BCE to the present",
+    "18 historical periods and 200+ territory snapshots",
+    "Ancient-to-modern place genealogy",
+    "Historical events with source references",
+    "Character journeys and multi-person route comparison",
+    "Battle and turning-point scenario exploration",
+    "Poetry landmarks, famous passes, and battlefields",
+    "Ancient place-name search and history quizzes",
+    "Modern province overlays and historical geography layers",
+    "Shareable links and static history topic pages"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "Explore the evolution of Chinese territories and administrative divisions",
+    "Trace the historical development of cities and famous passes",
+    "Follow the journeys of historical figures",
+    "Study major battles and historical turning points",
+    "Connect classical poetry and landmarks with geography",
+    "Support history and historical-geography learning",
+    "Test knowledge with location and period-identification quizzes",
+    "Read or share curated historical topic pages"
+  ],
+  "zh": "“江山时序”是一幅中国历史交互地图，覆盖公元前403年至今的18个历史时期，并提供200多幅疆域与州郡政区快照。用户可以拖动时间轴、查询古今地名、追踪人物行迹与历史事件，并浏览名城、关隘、诗词名胜、古战场及专题图志。"
+}

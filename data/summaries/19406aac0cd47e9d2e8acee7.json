@@ -1,0 +1,17 @@
+{
+  "cacheKey": "19406aac0cd47e9d2e8acee7",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "This is the rdpeng/ProgrammingAssignment2 repository for Programming Assignment 2 in Coursera's R Programming course. Its contents are intended for this course assignment.",
+  "generatedBy": "llm",
+  "highlights": [
+    "Coursera R Programming assignment repository",
+    "Programming Assignment 2"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "Completing the course assignment",
+    "Reviewing assignment-related materials"
+  ],
+  "zh": "这是 rdpeng/ProgrammingAssignment2 仓库，用于 Coursera 的 R Programming 第二次编程作业。仓库内容面向该课程作业。"
+}

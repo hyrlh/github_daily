@@ -9,26 +9,26 @@
       {
         "days": 365,
         "filters": [
-          "pushed:>=2025-12-26",
-          "created:>=2025-12-26"
+          "pushed:>=2025-12-27",
+          "created:>=2025-12-27"
         ],
-        "startDate": "2025-12-26"
+        "startDate": "2025-12-27"
       },
       {
         "days": 30,
         "filters": [
-          "pushed:>=2026-11-26",
-          "created:>=2026-11-26"
+          "pushed:>=2026-11-27",
+          "created:>=2026-11-27"
         ],
-        "startDate": "2026-11-26"
+        "startDate": "2026-11-27"
       },
       {
         "days": 7,
         "filters": [
-          "pushed:>=2026-12-19",
-          "created:>=2026-12-19"
+          "pushed:>=2026-12-20",
+          "created:>=2026-12-20"
         ],
-        "startDate": "2026-12-19"
+        "startDate": "2026-12-20"
       }
     ],
     "pages": 1,
@@ -36,12 +36,12 @@
     "queries": [
       "is:public fork:false archived:false",
       "is:public fork:false archived:false stars:>=100",
-      "is:public fork:false archived:false pushed:>=2025-12-26",
-      "is:public fork:false archived:false created:>=2025-12-26",
-      "is:public fork:false archived:false pushed:>=2026-11-26",
-      "is:public fork:false archived:false created:>=2026-11-26",
-      "is:public fork:false archived:false pushed:>=2026-12-19",
-      "is:public fork:false archived:false created:>=2026-12-19"
+      "is:public fork:false archived:false pushed:>=2025-12-27",
+      "is:public fork:false archived:false created:>=2025-12-27",
+      "is:public fork:false archived:false pushed:>=2026-11-27",
+      "is:public fork:false archived:false created:>=2026-11-27",
+      "is:public fork:false archived:false pushed:>=2026-12-20",
+      "is:public fork:false archived:false created:>=2026-12-20"
     ],
     "querySorts": {
       "is:public fork:false archived:false": [
@@ -49,22 +49,22 @@
         "forks",
         "updated"
       ],
-      "is:public fork:false archived:false created:>=2025-12-26": [
+      "is:public fork:false archived:false created:>=2025-12-27": [
         "stars"
       ],
-      "is:public fork:false archived:false created:>=2026-11-26": [
+      "is:public fork:false archived:false created:>=2026-11-27": [
         "stars"
       ],
-      "is:public fork:false archived:false created:>=2026-12-19": [
+      "is:public fork:false archived:false created:>=2026-12-20": [
         "stars"
       ],
-      "is:public fork:false archived:false pushed:>=2025-12-26": [
+      "is:public fork:false archived:false pushed:>=2025-12-27": [
         "updated"
       ],
-      "is:public fork:false archived:false pushed:>=2026-11-26": [
+      "is:public fork:false archived:false pushed:>=2026-11-27": [
         "updated"
       ],
-      "is:public fork:false archived:false pushed:>=2026-12-19": [
+      "is:public fork:false archived:false pushed:>=2026-12-20": [
         "updated"
       ],
       "is:public fork:false archived:false stars:>=100": [
@@ -90,35 +90,46 @@
         "prs": 0.0,
         "pushes": 0.0,
         "releases": 0.0,
-        "score": 0.3842357638888889
+        "score": 0.3775171875
       },
       "activityScore": null,
-      "capturedAt": "2026-12-26T23:50:57+08:00",
+      "capturedAt": "2026-12-27T10:35:56+08:00",
       "dataComplete": false,
       "description": "Master programming by recreating your favorite technologies from scratch.",
       "forkDelta": null,
-      "forks": 53215,
-      "highlights": [],
+      "forks": 53226,
+      "highlights": [
+        "从头复现技术",
+        "以实践为导向",
+        "帮助提升编程能力"
+      ],
       "language": "Markdown",
       "pushedAt": "2026-12-22T06:37:35Z",
       "rank": 1,
       "readmeExcerpt": "[![Banner](https://codecrafters.io/images/new-ccgithub-banner.png)](https://codecrafters.io/github-banner) ## Build your own &lt;insert-technology-here&gt; This repository is a compilation of well-written, step-by-step guides for re-creating our favorite technologies from scratch. > *What I cannot create, I do not understand — Richard Feynman.* It's a great way to learn. * [3D Renderer](#build-your-own-3d-renderer) * [AI Model](#build-your-own-ai-model) * [Augmented Reality](#build-your-own-aug…",
       "repository": "codecrafters-io/build-your-own-x",
-      "score": 571198.0,
+      "score": 571276.0,
       "source": "GitHub description/README",
       "starDelta": null,
-      "stars": 571198,
+      "stars": 571276,
       "summary": {
-        "cacheKey": "242112dce1808905a02b97eb",
-        "cacheNamespace": "fallback",
-        "en": "Master programming by recreating your favorite technologies from scratch.",
-        "generatedBy": "fallback",
-        "highlights": [],
+        "cacheKey": "950008c74b8184e2a79d4112",
+        "cacheNamespace": "llm:gpt-6.3-astra",
+        "en": "This open-source project helps people master programming by recreating their favorite technologies from scratch. It emphasizes hands-on learning through building technologies independently.",
+        "generatedBy": "llm",
+        "highlights": [
+          "从头复现技术",
+          "以实践为导向",
+          "帮助提升编程能力"
+        ],
         "source": "GitHub description/README",
-        "sourceLanguage": "source-text",
-        "translationAvailable": false,
-        "useCases": [],
-        "zh": "Master programming by recreating your favorite technologies from scratch."
+        "translationAvailable": true,
+        "useCases": [
+          "通过动手构建学习编程",
+          "深入理解技术原理",
+          "练习独立实现技术系统"
+        ],
+        "zh": "这是一个通过从头开始复现自己喜欢的技术来掌握编程的开源项目。它以实践为导向，鼓励学习者通过构建技术系统来提升编程能力。"
       },
       "topics": [
         "awesome-list",
@@ -129,9 +140,13 @@
         "tutorials"
       ],
       "trendingScore": null,
-      "updatedAt": "2026-12-26T15:49:35Z",
+      "updatedAt": "2026-12-27T02:29:17Z",
       "url": "https://github.com/codecrafters-io/build-your-own-x",
-      "useCases": []
+      "useCases": [
+        "通过动手构建学习编程",
+        "深入理解技术原理",
+        "练习独立实现技术系统"
+      ]
     },
     {
       "activity": {
@@ -142,32 +157,43 @@
         "score": 0.0
       },
       "activityScore": null,
-      "capturedAt": "2026-12-26T23:50:57+08:00",
+      "capturedAt": "2026-12-27T10:35:56+08:00",
       "dataComplete": false,
       "description": "😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chance to catch up with the existing ones]",
       "forkDelta": null,
-      "forks": 39313,
-      "highlights": [],
+      "forks": 39323,
+      "highlights": [
+        "涵盖多种有趣主题",
+        "以 Awesome 列表为核心",
+        "暂时关闭 Pull Request"
+      ],
       "language": null,
       "pushedAt": "2026-09-02T02:10:47Z",
       "rank": 2,
       "readmeExcerpt": "<div align=\"center\"> <img width=\"500\" height=\"350\" src=\"media/logo.svg\" alt=\"Awesome\"> <br> <br> <br> <br> <div> <sub>Check out my macOS app</sub> <br> <h2> <a href=\"https://sindresorhus.com/supercharge\">Supercharge</a> <br> <sup>Elevate your Mac experience</sup> </h2> </div> <br> <br> <br> <br> <hr> <p> <sup> <a href=\"https://github.com/sponsors/sindresorhus\">My open source work is supported by the community</a> </sup> </p> <p> <sup>Special thanks to:</sup> <br> <br> <br> <a href=\"https://depo…",
       "repository": "sindresorhus/awesome",
-      "score": 558854.0,
+      "score": 559075.0,
       "source": "GitHub description/README",
       "starDelta": null,
-      "stars": 558854,
+      "stars": 559075,
       "summary": {
-        "cacheKey": "27fd7df7ff70d898dd169e2a",
-        "cacheNamespace": "fallback",
-        "en": "😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chance to catch up with the existing ones]",
-        "generatedBy": "fallback",
-        "highlights": [],
+        "cacheKey": "f448ee6c38d1b2c7dcaa8232",
+        "cacheNamespace": "llm:gpt-6.3-astra",
+        "en": "This repository is a collection of Awesome lists covering many interesting topics. Pull requests are temporarily disabled while the maintainer catches up with existing submissions.",
+        "generatedBy": "llm",
+        "highlights": [
+          "涵盖多种有趣主题",
+          "以 Awesome 列表为核心",
+          "暂时关闭 Pull Request"
+        ],
         "source": "GitHub description/README",
-        "sourceLanguage": "source-text",
-        "translationAvailable": false,
-        "useCases": [],
-        "zh": "😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chance to catch up with the existing ones]"
+        "translationAvailable": true,
+        "useCases": [
+          "发现不同主题的精选资源",
+          "浏览和参考 Awesome 列表",
+          "查找感兴趣领域的相关内容"
+        ],
+        "zh": "这是一个收集各类有趣主题的 Awesome 资源列表项目。仓库当前暂时关闭了 Pull Request，直到维护者处理完现有请求。"
       },
       "topics": [
         "awesome",
@@ -177,50 +203,66 @@
         "unicorns"
       ],
       "trendingScore": null,
-      "updatedAt": "2026-12-26T15:49:49Z",
+      "updatedAt": "2026-12-27T02:32:04Z",
       "url": "https://github.com/sindresorhus/awesome",
-      "useCases": []
+      "useCases": [
+        "发现不同主题的精选资源",
+        "浏览和参考 Awesome 列表",
+        "查找感兴趣领域的相关内容"
+      ]
     },
     {
       "activity": {
-        "issues": 20.0,
-        "prs": 17.0,
-        "pushes": 18.0,
+        "issues": 27.0,
+        "prs": 38.0,
+        "pushes": 12.0,
         "releases": 0.0,
-        "score": 0.52385
+        "score": 0.5799991319444444
       },
       "activityScore": null,
-      "capturedAt": "2026-12-26T23:50:57+08:00",
+      "capturedAt": "2026-12-27T10:35:56+08:00",
       "dataComplete": false,
       "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
       "forkDelta": null,
-      "forks": 121511,
-      "highlights": [],
+      "forks": 121547,
+      "highlights": [
+        "支持从应用行为到原生二进制文件的逆向分析",
+        "强调重新构想分析对象",
+        "提供 Discord 社区"
+      ],
       "language": "TypeScript",
-      "pushedAt": "2026-12-26T15:36:33Z",
+      "pushedAt": "2026-12-27T02:35:51Z",
       "rank": 3,
       "readmeExcerpt": "<div align=\"center\"> <img src=\"docs/assets/rea-logo.png\" alt=\"REA: Reverse Engineer Anything logo\" width=\"200\"> # REA: Reverse Engineer Anything **See a feature you like. Understand how it works, down to the binary level.** Ask your coding agent about an app, a game or a website. REA lets it look inside,<br /> explain how a feature works, show the evidence, and build a version for your project. [![GitHub stars](https://img.shields.io/github/stars/morluto/rea?style=flat-square&logo=github)](http…",
       "repository": "morluto/rea",
-      "score": 511432.0,
+      "score": 511793.0,
       "source": "GitHub description/README",
       "starDelta": null,
-      "stars": 511432,
+      "stars": 511793,
       "summary": {
-        "cacheKey": "c2021367c26a5cb942ea1af9",
-        "cacheNamespace": "fallback",
-        "en": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools",
-        "generatedBy": "fallback",
-        "highlights": [],
+        "cacheKey": "4b6f71b8bb73fb9cc514297d",
+        "cacheNamespace": "llm:gpt-6.3-astra",
+        "en": "RE is an open-source project for reverse engineering, covering analysis from application behavior down to native binaries. It also emphasizes reimagining what is analyzed and provides a Discord community link.",
+        "generatedBy": "llm",
+        "highlights": [
+          "支持从应用行为到原生二进制文件的逆向分析",
+          "强调重新构想分析对象",
+          "提供 Discord 社区"
+        ],
         "source": "GitHub description/README",
-        "sourceLanguage": "source-text",
-        "translationAvailable": false,
-        "useCases": [],
-        "zh": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools"
+        "translationAvailable": true,
+        "useCases": [
+          "逆向分析应用行为",
+          "分析原生二进制文件",
+          "参与 RE Discord 社区"
+        ],
+        "zh": "RE 是一个用于逆向分析的开源项目，目标是从应用行为一直分析到原生二进制文件。项目也强调对分析结果进行重新构想，并提供 Discord 社区链接。"
       },
       "topics": [
         "agent-skills",
         "ai",
         "android",
+        "blood",
         "claude-code",
         "cli",
         "cpp",
@@ -235,50 +277,64 @@
         "rea",
         "react",
         "rust",
-        "security",
         "touhou",
         "typescript"
       ],
       "trendingScore": null,
-      "updatedAt": "2026-12-26T15:49:37Z",
+      "updatedAt": "2026-12-27T02:35:41Z",
       "url": "https://github.com/morluto/rea",
-      "useCases": []
+      "useCases": [
+        "逆向分析应用行为",
+        "分析原生二进制文件",
+        "参与 RE Discord 社区"
+      ]
     },
     {
       "activity": {
         "issues": 2.0,
-        "prs": 19.0,
-        "pushes": 4.0,
+        "prs": 29.0,
+        "pushes": 3.0,
         "releases": 0.0,
-        "score": 0.4798258680555556
+        "score": 0.49310729166666667
       },
       "activityScore": null,
-      "capturedAt": "2026-12-26T23:50:57+08:00",
+      "capturedAt": "2026-12-27T10:35:56+08:00",
       "dataComplete": false,
       "description": "A collective list of free APIs",
       "forkDelta": null,
-      "forks": 57782,
-      "highlights": [],
+      "forks": 57803,
+      "highlights": [
+        "Collective list of free APIs",
+        "Centralized API directory",
+        "Open-source project"
+      ],
       "language": "Python",
       "pushedAt": "2026-12-25T20:22:14Z",
       "rank": 4,
       "readmeExcerpt": "<h1 align=\"center\">Public APIs</h1> <div align=\"center\">Sponsored by</div> <br/> <div> <p align=\"center\"><a href=\"https://apilayer.com/products?utm_source=Github&utm_medium=Referral&utm_campaign=Public-apis-repo&utm_content=sponsored\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\".github/cs1586-APILayerLogoUpdate2022-LJ_v2-HighRes.png\" width=\"220px\"><source media=\"(prefers-color-scheme: light)\" srcset=\".github/cs1586-APILayerLogoUpdate2022-LJ_v2-HighRes.png\" width=\"220px\"><img a…",
       "repository": "public-apis/public-apis",
-      "score": 506436.0,
+      "score": 506488.0,
       "source": "GitHub description/README",
       "starDelta": null,
-      "stars": 506436,
+      "stars": 506488,
       "summary": {
-        "cacheKey": "513dd33144a6ec7195eea41d",
-        "cacheNamespace": "fallback",
-        "en": "A collective list of free APIs",
-        "generatedBy": "fallback",
-        "highlights": [],
+        "cacheKey": "d31b829e8f533585a66a5c69",
+        "cacheNamespace": "llm:gpt-6.3-astra",
+        "en": "This open-source project is a collective list of free APIs. It provides a centralized directory for discovering relevant services.",
+        "generatedBy": "llm",
+        "highlights": [
+          "Collective list of free APIs",
+          "Centralized API directory",
+          "Open-source project"
+        ],
         "source": "GitHub description/README",
-        "sourceLanguage": "source-text",
-        "translationAvailable": false,
-        "useCases": [],
-        "zh": "A collective list of free APIs"
+        "translationAvailable": true,
+        "useCases": [
+          "Discover free APIs",
+          "Find APIs for projects",
+          "Browse available services"
+        ],
+        "zh": "这是一个汇集免费 API 的开源项目。它提供了一个集中整理的 API 列表，便于用户查找相关服务。"
       },
       "topics": [
         "api",
@@ -296,45 +352,62 @@
         "software"
       ],
       "trendingScore": null,
-      "updatedAt": "2026-12-26T15:49:25Z",
+      "updatedAt": "2026-12-27T02:34:26Z",
       "url": "https://github.com/public-apis/public-apis",
-      "useCases": []
+      "useCases": [
+        "Discover free APIs",
+        "Find APIs for projects",
+        "Browse available services"
+      ]
     },
     {
       "activity": {
         "issues": 5.0,
-        "prs": 7.0,
+        "prs": 8.0,
         "pushes": 3.0,
         "releases": 0.0,
-        "score": 0.46454427083333333
+        "score": 0.4598256944444445
       },
       "activityScore": null,
-      "capturedAt": "2026-12-26T23:50:57+08:00",
+      "capturedAt": "2026-12-27T10:35:56+08:00",
       "dataComplete": false,
       "description": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
       "forkDelta": null,
-      "forks": 46885,
-      "highlights": [],
+      "forks": 46890,
+      "highlights": [
+        "开源代码库",
+        "包含课程内容",
+        "覆盖数学、编程和计算机科学",
+        "免费学习"
+      ],
       "language": "TypeScript",
       "pushedAt": "2026-12-26T00:43:12Z",
       "rank": 5,
       "readmeExcerpt": "[![freeCodeCamp Social Banner](https://cdn.freecodecamp.org/platform/universal/fcc_banner_new.png)](https://www.freecodecamp.org/) [![first-timers-only Friendly](https://img.shields.io/badge/first--timers--only-friendly-blue.svg)](https://www.firsttimersonly.com/) [![Discord](https://img.shields.io/discord/692816967895220344?logo=discord&label=Discord&color=5865F2)](https://discord.gg/PRyKn3Vbay) [![LFX Active Contributors](https://insights.linuxfoundation.org/api/badge/active-contributors?proj…",
       "repository": "freeCodeCamp/freeCodeCamp",
-      "score": 460594.0,
+      "score": 460609.0,
       "source": "GitHub description/README",
       "starDelta": null,
-      "stars": 460594,
+      "stars": 460609,
       "summary": {
-        "cacheKey": "bff8e94edd5ccb171eb8de32",
-        "cacheNamespace": "fallback",
-        "en": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
-        "generatedBy": "fallback",
-        "highlights": [],
+        "cacheKey": "2ac9708ae6b60d7f1cc55d01",
+        "cacheNamespace": "llm:gpt-6.3-astra",
+        "en": "The open-source codebase and curriculum for freeCodeCamp.org. It provides free learning content in mathematics, programming, and computer science.",
+        "generatedBy": "llm",
+        "highlights": [
+          "开源代码库",
+          "包含课程内容",
+          "覆盖数学、编程和计算机科学",
+          "免费学习"
+        ],
         "source": "GitHub description/README",
-        "sourceLanguage": "source-text",
-        "translationAvailable": false,
-        "useCases": [],
-        "zh": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free."
+        "translationAvailable": true,
+        "useCases": [
+          "学习数学",
+          "学习编程",
+          "学习计算机科学"
+        ],
+        "zh": "freeCodeCamp.org 的开源代码库和课程项目。它提供免费的数学、编程和计算机科学学习内容。"
       },
       "topics": [
         "careers",
@@ -354,45 +427,57 @@
         "teachers"
       ],
       "trendingScore": null,
-      "updatedAt": "2026-12-26T15:50:56Z",
+      "updatedAt": "2026-12-27T01:23:12Z",
       "url": "https://github.com/freeCodeCamp/freeCodeCamp",
-      "useCases": []
+      "useCases": [
+        "学习数学",
+        "学习编程",
+        "学习计算机科学"
+      ]
     },
     {
       "activity": {
-        "issues": 1.0,
-        "prs": 17.0,
+        "issues": 3.0,
+        "prs": 19.0,
         "pushes": 0.0,
         "releases": 0.0,
-        "score": 0.41554739583333333
+        "score": 0.4168288194444445
       },
       "activityScore": null,
-      "capturedAt": "2026-12-26T23:50:57+08:00",
+      "capturedAt": "2026-12-27T10:35:56+08:00",
       "dataComplete": false,
       "description": ":books: Freely available programming books",
       "forkDelta": null,
-      "forks": 67424,
-      "highlights": [],
+      "forks": 67429,
+      "highlights": [
+        "免费编程书籍",
+        "开源 GitHub 项目"
+      ],
       "language": "Python",
       "pushedAt": "2026-12-21T23:07:30Z",
       "rank": 6,
       "readmeExcerpt": "# List of Free Learning Resources In Many Languages <div align=\"center\" markdown=\"1\"> [![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome)&#160; [![License: CC BY 4.0](https://img.shields.io/github/license/EbookFoundation/free-programming-books)](https://creativecommons.org/licenses/by/4.0/)&#160; [![Hacktoberfest 2025 stats](https://img.shields.io/github/hacktoberfest/2025/EbookFoundation/fre…",
       "repository": "EbookFoundation/free-programming-books",
-      "score": 404371.0,
+      "score": 404398.0,
       "source": "GitHub description/README",
       "starDelta": null,
-      "stars": 404371,
+      "stars": 404398,
       "summary": {
-        "cacheKey": "92ef6a418106117e0bffcdb3",
-        "cacheNamespace": "fallback",
-        "en": ":books: Freely available programming books",
-        "generatedBy": "fallback",
-        "highlights": [],
+        "cacheKey": "dea75c082dbcc8503e24e65c",
+        "cacheNamespace": "llm:gpt-6.3-astra",
+        "en": "This open-source GitHub project collects freely available programming books. It provides programming book resources for learners.",
+        "generatedBy": "llm",
+        "highlights": [
+          "免费编程书籍",
+          "开源 GitHub 项目"
+        ],
         "source": "GitHub description/README",
-        "sourceLanguage": "source-text",
-        "translationAvailable": false,
-        "useCases": [],
-        "zh": ":books: Freely available programming books"
+        "translationAvailable": true,
+        "useCases": [
+          "查找免费编程书籍",
+          "获取编程学习资源"
+        ],
+        "zh": "这是一个整理免费编程书籍的开源 GitHub 项目。它为学习者提供可获取的编程书籍资源。"
       },
       "topics": [
         "books",
@@ -402,45 +487,60 @@
         "resource"
       ],
       "trendingScore": null,
-      "updatedAt": "2026-12-26T15:42:36Z",
+      "updatedAt": "2026-12-27T01:31:55Z",
       "url": "https://github.com/EbookFoundation/free-programming-books",
-      "useCases": []
+      "useCases": [
+        "查找免费编程书籍",
+        "获取编程学习资源"
+      ]
     },
     {
       "activity": {
-        "issues": 39.0,
-        "prs": 52.0,
-        "pushes": 1.0,
+        "issues": 44.0,
+        "prs": 45.0,
+        "pushes": 7.0,
         "releases": 0.0,
-        "score": 0.6319835069444445
+        "score": 0.6279968749999999
       },
       "activityScore": null,
-      "capturedAt": "2026-12-26T23:50:57+08:00",
+      "capturedAt": "2026-12-27T10:35:56+08:00",
       "dataComplete": false,
       "description": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
       "forkDelta": null,
-      "forks": 83308,
-      "highlights": [],
+      "forks": 83309,
+      "highlights": [
+        "AI focused on doing things",
+        "Claims support for any OS",
+        "Claims support for any platform",
+        "Lobster-themed identity"
+      ],
       "language": "TypeScript",
-      "pushedAt": "2026-12-26T15:49:22Z",
+      "pushedAt": "2026-12-27T02:35:38Z",
       "rank": 7,
       "readmeExcerpt": "# OpenClaw 🦞 — Your assistant, on your devices, in your chats <p align=\"center\"> <picture> <source media=\"(prefers-color-scheme: light)\" srcset=\"https://raw.githubusercontent.com/openclaw/openclaw/main/docs/assets/openclaw-banner-light.png\"> <img src=\"https://raw.githubusercontent.com/openclaw/openclaw/main/docs/assets/openclaw-banner-dark.png\" alt=\"OpenClaw — EXFOLIATE! EXFOLIATE! Your AI assistant, running on your own devices.\"> </picture> </p> <p align=\"center\"> <a href=\"https://github.com/o…",
       "repository": "openclaw/openclaw",
-      "score": 396850.0,
+      "score": 396876.0,
       "source": "GitHub description/README",
       "starDelta": null,
-      "stars": 396850,
+      "stars": 396876,
       "summary": {
-        "cacheKey": "531b02da3b3472c817c8d7f6",
-        "cacheNamespace": "fallback",
-        "en": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞",
-        "generatedBy": "fallback",
-        "highlights": [],
+        "cacheKey": "65c65c55957d1e54a0f7c72b",
+        "cacheNamespace": "llm:gpt-6.3-astra",
+        "en": "OpenClaw presents itself as an AI that “really does things.” Its README claims support for any operating system and platform, with “the lobster way” as its project identity.",
+        "generatedBy": "llm",
+        "highlights": [
+          "AI focused on doing things",
+          "Claims support for any OS",
+          "Claims support for any platform",
+          "Lobster-themed identity"
+        ],
         "source": "GitHub description/README",
-        "sourceLanguage": "source-text",
-        "translationAvailable": false,
-        "useCases": [],
-        "zh": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞"
+        "translationAvailable": true,
+        "useCases": [
+          "Using an AI intended to perform tasks",
+          "Cross-platform AI usage"
+        ],
+        "zh": "OpenClaw 将自己定位为一个“真正做事的 AI”项目。README 声称其支持任意操作系统和平台，并以“龙虾方式”作为项目标识。"
       },
       "topics": [
         "ai",
@@ -452,9 +552,12 @@
         "personal"
       ],
       "trendingScore": null,
-      "updatedAt": "2026-12-26T15:49:43Z",
+      "updatedAt": "2026-12-27T02:25:29Z",
       "url": "https://github.com/openclaw/openclaw",
-      "useCases": []
+      "useCases": [
+        "Using an AI intended to perform tasks",
+        "Cross-platform AI usage"
+      ]
     },
     {
       "activity": {
@@ -465,32 +568,53 @@
         "score": 0.0
       },
       "activityScore": null,
-      "capturedAt": "2026-12-26T23:50:57+08:00",
+      "capturedAt": "2026-12-27T10:35:56+08:00",
       "dataComplete": false,
       "description": "Learn how to design large-scale systems. Prep for the system design interview.  Includes Anki flashcards.",
       "forkDelta": null,
       "forks": 59611,
-      "highlights": [],
+      "highlights": [
+        "Large-scale system design fundamentals",
+        "Scalability, performance, availability, and consistency",
+        "Load balancing, caching, databases, and messaging",
+        "System design interview questions with solutions",
+        "Object-oriented design interview questions with solutions",
+        "Anki flashcard decks",
+        "Community contributions and translations"
+      ],
       "language": "Python",
       "pushedAt": "2026-09-15T01:10:09Z",
       "rank": 8,
       "readmeExcerpt": "*[English](README.md) ∙ [日本語](README-ja.md) ∙ [简体中文](README-zh-Hans.md) ∙ [繁體中文](README-zh-TW.md) | [العَرَبِيَّة‎](https://github.com/donnemartin/system-design-primer/issues/170) ∙ [বাংলা](https://github.com/donnemartin/system-design-primer/issues/220) ∙ [Português do Brasil](https://github.com/donnemartin/system-design-primer/issues/40) ∙ [Deutsch](https://github.com/donnemartin/system-design-primer/issues/186) ∙ [ελληνικά](https://github.com/donnemartin/system-design-primer/issues/130) ∙ [עב…",
       "repository": "donnemartin/system-design-primer",
-      "score": 381528.0,
+      "score": 381566.0,
       "source": "GitHub description/README",
       "starDelta": null,
-      "stars": 381528,
+      "stars": 381566,
       "summary": {
-        "cacheKey": "bd82457ca6ece4456e7c3388",
-        "cacheNamespace": "fallback",
-        "en": "Learn how to design large-scale systems. Prep for the system design interview. Includes Anki flashcards.",
-        "generatedBy": "fallback",
-        "highlights": [],
+        "cacheKey": "aba2216c3fcefd99f717bb3e",
+        "cacheNamespace": "llm:gpt-6.3-astra",
+        "en": "An open-source collection for learning how to design large-scale, scalable systems and preparing for system design interviews. It covers topics such as scalability, caching, databases, load balancing, and communication, and includes solved system design and object-oriented design questions plus Anki flashcards.",
+        "generatedBy": "llm",
+        "highlights": [
+          "Large-scale system design fundamentals",
+          "Scalability, performance, availability, and consistency",
+          "Load balancing, caching, databases, and messaging",
+          "System design interview questions with solutions",
+          "Object-oriented design interview questions with solutions",
+          "Anki flashcard decks",
+          "Community contributions and translations"
+        ],
         "source": "GitHub description/README",
-        "sourceLanguage": "zh-readme",
         "translationAvailable": true,
-        "useCases": [],
-        "zh": "> * 原文地址：[github.com/donnemartin/system-design-primer](https://github.com/donnemartin/system-design-primer) > * 译文出自：[掘金翻译计划](https://github.com/xitu/gold-miner) > * 译者：[XatMassacrE](https://github.com/XatMassacrE)、[L9m](https://github.com/L9m)、[Airmacho](https://github.com/Airmacho)、[xiaoyusilen](https://github.com/xiaoyusilen)、[jifaxu](https://github.com/jifaxu)、[根号三](https://github.com/sqrthree) > * 这个 [链接](https…"
+        "useCases": [
+          "Prepare for system design interviews",
+          "Review scalable system design concepts",
+          "Practice system design questions",
+          "Study object-oriented design interview questions",
+          "Memorize key concepts with spaced repetition"
+        ],
+        "zh": "这是一个用于学习大型、可扩展系统设计的开源资源集合，也用于准备系统设计面试。项目涵盖可扩展性、缓存、数据库、负载均衡、通信等主题，并提供带解答的系统设计和面向对象设计面试题及 Anki 抽认卡。"
       },
       "topics": [
         "design",
@@ -508,45 +632,65 @@
         "webapp"
       ],
       "trendingScore": null,
-      "updatedAt": "2026-12-26T15:33:48Z",
+      "updatedAt": "2026-12-27T02:00:29Z",
       "url": "https://github.com/donnemartin/system-design-primer",
-      "useCases": []
+      "useCases": [
+        "Prepare for system design interviews",
+        "Review scalable system design concepts",
+        "Practice system design questions",
+        "Study object-oriented design interview questions",
+        "Memorize key concepts with spaced repetition"
+      ]
     },
     {
       "activity": {
-        "issues": 0.0,
+        "issues": 3.0,
         "prs": 9.0,
-        "pushes": 1.0,
+        "pushes": 0.0,
         "releases": 0.0,
-        "score": 0.4486144097222223
+        "score": 0.4478958333333334
       },
       "activityScore": null,
-      "capturedAt": "2026-12-26T23:50:57+08:00",
+      "capturedAt": "2026-12-27T10:35:56+08:00",
       "dataComplete": false,
       "description": "Interactive roadmaps, guides and other educational content to help developers grow in their careers.",
       "forkDelta": null,
-      "forks": 45551,
-      "highlights": [],
+      "forks": 45561,
+      "highlights": [
+        "Interactive roadmaps",
+        "Developer guides",
+        "Educational content",
+        "Career growth support"
+      ],
       "language": "TypeScript",
       "pushedAt": "2026-12-25T08:49:56Z",
       "rank": 9,
       "readmeExcerpt": "<p align=\"center\"> <a href=\"https://roadmap.sh/\"><img src=\"https://roadmap.sh/img/brand.png\" height=\"70\"></a> <h2 align=\"center\"><a href=\"https://roadmap.sh\">roadmap.sh</a></h2> <p align=\"center\">Community-driven roadmaps, articles and resources for developers</p> <p align=\"center\"> <a href=\"https://roadmap.sh/roadmaps\"> <img src=\"https://img.shields.io/badge/%E2%9C%A8-Roadmaps%20-0a0a0a.svg?style=flat&colorA=0a0a0a\" alt=\"roadmaps\" /> </a> <a href=\"https://roadmap.sh/best-practices\"> <img src=\"…",
       "repository": "nilbuild/developer-roadmap",
-      "score": 374600.0,
+      "score": 374625.0,
       "source": "GitHub description/README",
       "starDelta": null,
-      "stars": 374600,
+      "stars": 374625,
       "summary": {
-        "cacheKey": "0571db2edb89a925cf5c854d",
-        "cacheNamespace": "fallback",
-        "en": "Interactive roadmaps, guides and other educational content to help developers grow in their careers.",
-        "generatedBy": "fallback",
-        "highlights": [],
+        "cacheKey": "3c882167a8efb8c33646aec9",
+        "cacheNamespace": "llm:gpt-6.3-astra",
+        "en": "This open-source project provides interactive roadmaps, guides, and other educational content for developers. It aims to help developers grow in their careers.",
+        "generatedBy": "llm",
+        "highlights": [
+          "Interactive roadmaps",
+          "Developer guides",
+          "Educational content",
+          "Career growth support"
+        ],
         "source": "GitHub description/README",
-        "sourceLanguage": "source-text",
-        "translationAvailable": false,
-        "useCases": [],
-        "zh": "Interactive roadmaps, guides and other educational content to help developers grow in their careers."
+        "translationAvailable": true,
+        "useCases": [
+          "规划开发者成长路径",
+          "查阅开发指南",
+          "学习相关教育内容",
+          "支持职业发展"
+        ],
+        "zh": "这是一个面向开发者的开源项目，提供交互式路线图、指南及其他教育内容。其目标是帮助开发者在职业发展中持续成长。"
       },
       "topics": [
         "angular-roadmap",
@@ -569,9 +713,14 @@
         "vue-roadmap"
       ],
       "trendingScore": null,
-      "updatedAt": "2026-12-26T15:46:41Z",
+      "updatedAt": "2026-12-27T02:32:59Z",
       "url": "https://github.com/nilbuild/developer-roadmap",
-      "useCases": []
+      "useCases": [
+        "规划开发者成长路径",
+        "查阅开发指南",
+        "学习相关教育内容",
+        "支持职业发展"
+      ]
     },
     {
       "activity": {
@@ -582,32 +731,43 @@
         "score": 0.002
       },
       "activityScore": null,
-      "capturedAt": "2026-12-26T23:50:57+08:00",
+      "capturedAt": "2026-12-27T10:35:56+08:00",
       "dataComplete": false,
       "description": "A complete computer science study plan to become a software engineer.",
       "forkDelta": null,
-      "forks": 85224,
-      "highlights": [],
+      "forks": 85227,
+      "highlights": [
+        "完整的计算机科学学习计划",
+        "面向软件工程师成长",
+        "系统化学习内容"
+      ],
       "language": null,
       "pushedAt": "2026-11-07T16:03:02Z",
       "rank": 10,
       "readmeExcerpt": "# Coding Interview University > I originally created this as a short to-do list of study topics for becoming a software engineer, > but it grew to the large list you see today. After going through this study plan, [I got hired > as a Software Development Engineer at Amazon](https://startupnextdoor.com/ive-been-acquired-by-amazon/?src=ciu)! > You probably won't have to study as much as I did. Anyway, everything you need is here. > > I studied about 8-12 hours a day, for several months. This is m…",
       "repository": "jwasham/coding-interview-university",
-      "score": 366163.0,
+      "score": 366180.0,
       "source": "GitHub description/README",
       "starDelta": null,
-      "stars": 366163,
+      "stars": 366180,
       "summary": {
-        "cacheKey": "3620b0c27fe0adffb74f2f70",
-        "cacheNamespace": "fallback",
-        "en": "A complete computer science study plan to become a software engineer.",
-        "generatedBy": "fallback",
-        "highlights": [],
+        "cacheKey": "2934ad5e34ef0f1a8a743d97",
+        "cacheNamespace": "llm:gpt-6.3-astra",
+        "en": "This project is a complete computer science study plan designed to help learners become software engineers. It provides a structured approach to studying computer science.",
+        "generatedBy": "llm",
+        "highlights": [
+          "完整的计算机科学学习计划",
+          "面向软件工程师成长",
+          "系统化学习内容"
+        ],
         "source": "GitHub description/README",
-        "sourceLanguage": "source-text",
-        "translationAvailable": false,
-        "useCases": [],
-        "zh": "A complete computer science study plan to become a software engineer."
+        "translationAvailable": true,
+        "useCases": [
+          "规划计算机科学学习路径",
+          "准备软件工程师学习",
+          "系统复习计算机科学知识"
+        ],
+        "zh": "这是一个完整的计算机科学学习计划，旨在帮助学习者成为软件工程师。项目提供系统化的学习内容。"
       },
       "topics": [
         "algorithm",
@@ -624,12 +784,16 @@
         "study-plan"
       ],
       "trendingScore": null,
-      "updatedAt": "2026-12-26T15:45:54Z",
+      "updatedAt": "2026-12-27T02:16:55Z",
       "url": "https://github.com/jwasham/coding-interview-university",
-      "useCases": []
+      "useCases": [
+        "规划计算机科学学习路径",
+        "准备软件工程师学习",
+        "系统复习计算机科学知识"
+      ]
     }
   ],
-  "generatedAt": "2026-12-26T23:50:57+08:00",
+  "generatedAt": "2026-12-27T10:35:56+08:00",
   "period": "yearly",
   "ranking": {
     "approximate": false,

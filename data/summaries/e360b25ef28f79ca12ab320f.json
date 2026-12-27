@@ -1,0 +1,16 @@
+{
+  "cacheKey": "e360b25ef28f79ca12ab320f",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "This is an open-source repository intended for demonstration purposes only. The README provides no further information about its features or use cases.",
+  "generatedBy": "llm",
+  "highlights": [
+    "仅用于演示",
+    "README 信息有限"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "项目演示"
+  ],
+  "zh": "这是一个仅用于演示的开源仓库。README 未提供更多项目功能或用途信息。"
+}

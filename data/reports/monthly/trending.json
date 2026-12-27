@@ -9,26 +9,26 @@
       {
         "days": 365,
         "filters": [
-          "pushed:>=2025-12-26",
-          "created:>=2025-12-26"
+          "pushed:>=2025-12-27",
+          "created:>=2025-12-27"
         ],
-        "startDate": "2025-12-26"
+        "startDate": "2025-12-27"
       },
       {
         "days": 30,
         "filters": [
-          "pushed:>=2026-11-26",
-          "created:>=2026-11-26"
+          "pushed:>=2026-11-27",
+          "created:>=2026-11-27"
         ],
-        "startDate": "2026-11-26"
+        "startDate": "2026-11-27"
       },
       {
         "days": 7,
         "filters": [
-          "pushed:>=2026-12-19",
-          "created:>=2026-12-19"
+          "pushed:>=2026-12-20",
+          "created:>=2026-12-20"
         ],
-        "startDate": "2026-12-19"
+        "startDate": "2026-12-20"
       }
     ],
     "pages": 1,
@@ -36,12 +36,12 @@
     "queries": [
       "is:public fork:false archived:false",
       "is:public fork:false archived:false stars:>=100",
-      "is:public fork:false archived:false pushed:>=2025-12-26",
-      "is:public fork:false archived:false created:>=2025-12-26",
-      "is:public fork:false archived:false pushed:>=2026-11-26",
-      "is:public fork:false archived:false created:>=2026-11-26",
-      "is:public fork:false archived:false pushed:>=2026-12-19",
-      "is:public fork:false archived:false created:>=2026-12-19"
+      "is:public fork:false archived:false pushed:>=2025-12-27",
+      "is:public fork:false archived:false created:>=2025-12-27",
+      "is:public fork:false archived:false pushed:>=2026-11-27",
+      "is:public fork:false archived:false created:>=2026-11-27",
+      "is:public fork:false archived:false pushed:>=2026-12-20",
+      "is:public fork:false archived:false created:>=2026-12-20"
     ],
     "querySorts": {
       "is:public fork:false archived:false": [
@@ -49,22 +49,22 @@
         "forks",
         "updated"
       ],
-      "is:public fork:false archived:false created:>=2025-12-26": [
+      "is:public fork:false archived:false created:>=2025-12-27": [
         "stars"
       ],
-      "is:public fork:false archived:false created:>=2026-11-26": [
+      "is:public fork:false archived:false created:>=2026-11-27": [
         "stars"
       ],
-      "is:public fork:false archived:false created:>=2026-12-19": [
+      "is:public fork:false archived:false created:>=2026-12-20": [
         "stars"
       ],
-      "is:public fork:false archived:false pushed:>=2025-12-26": [
+      "is:public fork:false archived:false pushed:>=2025-12-27": [
         "updated"
       ],
-      "is:public fork:false archived:false pushed:>=2026-11-26": [
+      "is:public fork:false archived:false pushed:>=2026-11-27": [
         "updated"
       ],
-      "is:public fork:false archived:false pushed:>=2026-12-19": [
+      "is:public fork:false archived:false pushed:>=2026-12-20": [
         "updated"
       ],
       "is:public fork:false archived:false stars:>=100": [
@@ -86,39 +86,137 @@
   "entries": [
     {
       "activity": {
-        "issues": 38.0,
-        "prs": 31.0,
-        "pushes": 2.0,
+        "issues": 25.0,
+        "prs": 46.0,
+        "pushes": 6.0,
         "releases": 0.0,
-        "score": 0.5880000000000001
+        "score": 0.592
       },
       "activityScore": null,
-      "capturedAt": "2026-12-26T23:50:57+08:00",
+      "capturedAt": "2026-12-27T10:35:56+08:00",
+      "dataComplete": false,
+      "description": "The agent that grows with you",
+      "forkDelta": null,
+      "forks": 63495,
+      "highlights": [
+        "Persistent memory and cross-session conversation search",
+        "Reusable skills that can improve through use",
+        "Support for multiple LLM providers and custom endpoints",
+        "CLI, desktop, mobile, and messaging-platform access",
+        "Built-in cron scheduling for unattended automation",
+        "Parallel workflows with isolated sub-agents",
+        "Local, Docker, SSH, Daytona, Singularity, and Modal backends",
+        "Batch trajectory generation and compression for research"
+      ],
+      "language": "Python",
+      "pushedAt": "2026-12-27T02:36:14Z",
+      "rank": 1,
+      "readmeExcerpt": "<p align=\"center\"> <a href=\"https://hermesagent.com/\"><img src=\"assets/banner.png\" alt=\"Hermes Agent\" width=\"100%\"></a> </p> <h1 align=\"center\">Hermes Agent ☤</h1> <p align=\"center\"> <strong>The self-improving AI agent from <a href=\"https://nousresearch.com\">Nous Research</a></strong> </p> <p align=\"center\"> <a href=\"https://hermesagent.com/\">hermesagent.com</a> · <a href=\"https://hermesagent.com/docs/\">Docs</a> · <a href=\"https://discord.gg/NousResearch\">Discord</a> · <a href=\"LICENSE\">MIT</a>…",
+      "repository": "NousResearch/hermes-agent",
+      "score": 0.2,
+      "source": "GitHub description/README",
+      "starDelta": null,
+      "stars": 276473,
+      "summary": {
+        "cacheKey": "e62927b5becf26f50e6c96a6",
+        "cacheNamespace": "llm:gpt-6.3-astra",
+        "en": "Hermes Agent is an open-source self-improving AI agent from Nous Research that remembers preferences, retrieves past conversations, and turns complex tasks into reusable skills. It supports multiple model providers and interfaces, including CLI, desktop, mobile, messaging platforms, scheduled automation, delegated sub-agents, and several execution backends.",
+        "generatedBy": "llm",
+        "highlights": [
+          "Persistent memory and cross-session conversation search",
+          "Reusable skills that can improve through use",
+          "Support for multiple LLM providers and custom endpoints",
+          "CLI, desktop, mobile, and messaging-platform access",
+          "Built-in cron scheduling for unattended automation",
+          "Parallel workflows with isolated sub-agents",
+          "Local, Docker, SSH, Daytona, Singularity, and Modal backends",
+          "Batch trajectory generation and compression for research"
+        ],
+        "source": "GitHub description/README",
+        "translationAvailable": true,
+        "useCases": [
+          "Conversational assistance across devices and messaging platforms",
+          "Recurring reports, backups, and audits",
+          "Complex tasks split across parallel sub-agents",
+          "Scripted multi-step tool pipelines through RPC",
+          "Persistent personal workflows using memory and skills",
+          "Generating and compressing trajectories for tool-calling model research"
+        ],
+        "zh": "Hermes Agent 是 Nous Research 开源的可持续改进型 AI 智能体，能够记忆用户偏好、检索历史对话，并将复杂任务整理为可复用且可改进的技能。它支持多种模型提供商，可通过 CLI、桌面端、移动端及 Telegram、Discord、Slack、WhatsApp、Signal 和 Email 等渠道运行，并提供定时自动化、子代理委派和多种执行后端。"
+      },
+      "topics": [
+        "ai",
+        "ai-agent",
+        "ai-agents",
+        "anthropic",
+        "chatgpt",
+        "claude",
+        "claude-code",
+        "codex",
+        "hermes",
+        "hermes-agent",
+        "llm",
+        "nous-research",
+        "openai"
+      ],
+      "trendingScore": 0.2,
+      "updatedAt": "2026-12-27T02:28:41Z",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "useCases": [
+        "Conversational assistance across devices and messaging platforms",
+        "Recurring reports, backups, and audits",
+        "Complex tasks split across parallel sub-agents",
+        "Scripted multi-step tool pipelines through RPC",
+        "Persistent personal workflows using memory and skills",
+        "Generating and compressing trajectories for tool-calling model research"
+      ]
+    },
+    {
+      "activity": {
+        "issues": 24.0,
+        "prs": 40.0,
+        "pushes": 5.0,
+        "releases": 0.0,
+        "score": 0.5780000000000001
+      },
+      "activityScore": null,
+      "capturedAt": "2026-12-27T10:35:56+08:00",
       "dataComplete": false,
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "forkDelta": null,
-      "forks": 13996,
-      "highlights": [],
+      "forks": 14041,
+      "highlights": [
+        "运行一组 bots",
+        "使用自己的订阅",
+        "支持桌面端、移动端和远程运行环境"
+      ],
       "language": "TypeScript",
-      "pushedAt": "2026-12-26T15:51:40Z",
-      "rank": 1,
+      "pushedAt": "2026-12-27T02:36:40Z",
+      "rank": 2,
       "readmeExcerpt": "<h1 align=\"center\"> <a href=\"https://orca.dev\"><img src=\"resources/build/icon.png\" alt=\"Orca\" width=\"64\" valign=\"middle\" /></a> Orca </h1> <p align=\"center\"> <a href=\"https://github.com/stablyai/orca\"><img src=\"https://img.shields.io/github/stars/stablyai/orca?style=flat&amp;label=%E2%98%85&amp;color=08C\" alt=\"GitHub stars\" /></a> <a href=\"https://github.com/stablyai/orca/releases\"><img src=\"docs/assets/readme-downloads.svg\" alt=\"Total downloads across all releases\" /></a> <img src=\"https://img…",
       "repository": "stablyai/orca",
       "score": 0.2,
       "source": "GitHub description/README",
       "starDelta": null,
-      "stars": 214845,
+      "stars": 215369,
       "summary": {
-        "cacheKey": "b41325b6b586738dfa608c2f",
-        "cacheNamespace": "fallback",
-        "en": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-        "generatedBy": "fallback",
-        "highlights": [],
+        "cacheKey": "5995bfb3de5be4f7e400343f",
+        "cacheNamespace": "llm:gpt-6.3-astra",
+        "en": "Orca lets you run a fleet of bots using your own subscriptions, such as Claude Code, Grok, Agy, and Codex. It is available on desktop, mobile, and remote runtimes.",
+        "generatedBy": "llm",
+        "highlights": [
+          "运行一组 bots",
+          "使用自己的订阅",
+          "支持桌面端、移动端和远程运行环境"
+        ],
         "source": "GitHub description/README",
-        "sourceLanguage": "source-text",
-        "translationAvailable": false,
-        "useCases": [],
-        "zh": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime."
+        "translationAvailable": true,
+        "useCases": [
+          "运行 Claude Code bots",
+          "运行 Grok、Agy 或 Codex bots",
+          "在桌面端、移动端或远程环境中运行 bots"
+        ],
+        "zh": "Orca 让你使用自己的订阅来运行一组 bots，例如 Claude Code、Grok、Agy 和 Codex。它支持桌面端、移动端和远程运行环境。"
       },
       "topics": [
         "ade",
@@ -143,232 +241,147 @@
         "yc-backed"
       ],
       "trendingScore": 0.2,
-      "updatedAt": "2026-12-26T15:50:10Z",
+      "updatedAt": "2026-12-27T02:35:28Z",
       "url": "https://github.com/stablyai/orca",
-      "useCases": []
+      "useCases": [
+        "运行 Claude Code bots",
+        "运行 Grok、Agy 或 Codex bots",
+        "在桌面端、移动端或远程环境中运行 bots"
+      ]
     },
     {
       "activity": {
-        "issues": 9.0,
+        "issues": 22.0,
         "prs": 23.0,
-        "pushes": 0.0,
-        "releases": 0.0,
-        "score": 0.514
-      },
-      "activityScore": null,
-      "capturedAt": "2026-12-26T23:50:57+08:00",
-      "dataComplete": false,
-      "description": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
-      "forkDelta": null,
-      "forks": 22777,
-      "highlights": [],
-      "language": "Rust",
-      "pushedAt": "2026-12-26T15:54:57Z",
-      "rank": 2,
-      "readmeExcerpt": "<p align=\"center\"> <img src=\"res/logo-header.svg\" alt=\"RustDesk - Your remote desktop\"><br> <a href=\"#raw-steps-to-build\">Build</a> • <a href=\"#how-to-build-with-docker\">Docker</a> • <a href=\"#file-structure\">Structure</a> • <a href=\"#screenshots\">Screenshots</a><br> [<a href=\"docs/README-UA.md\">Українська</a>] | [<a href=\"docs/README-CS.md\">česky</a>] | [<a href=\"docs/README-ZH.md\">中文</a>] | [<a href=\"docs/README-HU.md\">Magyar</a>] | [<a href=\"docs/README-ES.md\">Español</a>] | [<a href=\"docs/R…",
-      "repository": "rustdesk/rustdesk",
-      "score": 0.2,
-      "source": "GitHub description/README",
-      "starDelta": null,
-      "stars": 137710,
-      "summary": {
-        "cacheKey": "d86746ace3688bb6f4a65c75",
-        "cacheNamespace": "fallback",
-        "en": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
-        "generatedBy": "fallback",
-        "highlights": [],
-        "source": "GitHub description/README",
-        "sourceLanguage": "source-text",
-        "translationAvailable": false,
-        "useCases": [],
-        "zh": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer."
-      },
-      "topics": [
-        "android",
-        "anydesk",
-        "dart",
-        "flatpak",
-        "flutter",
-        "flutter-apps",
-        "ios",
-        "linux",
-        "macos",
-        "p2p",
-        "rdp",
-        "remote-control",
-        "remote-desktop",
-        "rust",
-        "rust-lang",
-        "teamviewer",
-        "vnc",
-        "wayland",
-        "windows"
-      ],
-      "trendingScore": 0.2,
-      "updatedAt": "2026-12-26T15:52:51Z",
-      "url": "https://github.com/rustdesk/rustdesk",
-      "useCases": []
-    },
-    {
-      "activity": {
-        "issues": 10.0,
-        "prs": 21.0,
-        "pushes": 2.0,
-        "releases": 0.0,
-        "score": 0.512
-      },
-      "activityScore": null,
-      "capturedAt": "2026-12-26T23:50:57+08:00",
-      "dataComplete": false,
-      "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
-      "forkDelta": null,
-      "forks": 15245,
-      "highlights": [],
-      "language": "Python",
-      "pushedAt": "2026-12-26T15:53:58Z",
-      "rank": 3,
-      "readmeExcerpt": "<div align=\"center\"> <h1><sub><img src=\"docs/logo.png\" alt=\"\" width=\"36\" height=\"36\" /></sub> VoiceStudio</h1> <p> <a href=\"https://trendshift.io/repositories/28176?utm_source=repository-badge&amp;utm_medium=badge&amp;utm_campaign=badge-repository-28176\" target=\"_blank\" rel=\"noopener noreferrer\"><img src=\"https://trendshift.io/api/badge/repositories/28176\" alt=\"Trendshift badge showing where VoiceStudio ranks among trending repositories\" width=\"220\" height=\"48\" /></a> </p> <h2>AI voice studio.…",
-      "repository": "debpalash/VoiceStudio",
-      "score": 0.2,
-      "source": "GitHub description/README",
-      "starDelta": null,
-      "stars": 135938,
-      "summary": {
-        "cacheKey": "a9a1b79699c75dc274f3abbb",
-        "cacheNamespace": "fallback",
-        "en": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
-        "generatedBy": "fallback",
-        "highlights": [],
-        "source": "GitHub description/README",
-        "sourceLanguage": "source-text",
-        "translationAvailable": false,
-        "useCases": [],
-        "zh": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages."
-      },
-      "topics": [
-        "ai",
-        "audiobook",
-        "cuda",
-        "dubbing",
-        "elevenlabs-alternative",
-        "huggingface",
-        "local-first",
-        "mlx",
-        "omnivoice-studio",
-        "speech-to-text",
-        "text-to-speech",
-        "transcription",
-        "translate",
-        "tts",
-        "voice-ai",
-        "voice-cloning",
-        "voice-generation",
-        "voicestudio",
-        "workflow"
-      ],
-      "trendingScore": 0.2,
-      "updatedAt": "2026-12-26T15:54:16Z",
-      "url": "https://github.com/debpalash/VoiceStudio",
-      "useCases": []
-    },
-    {
-      "activity": {
-        "issues": 11.0,
-        "prs": 34.0,
-        "pushes": 0.0,
+        "pushes": 12.0,
         "releases": 0.0,
         "score": 0.54
       },
       "activityScore": null,
-      "capturedAt": "2026-12-26T23:50:57+08:00",
+      "capturedAt": "2026-12-27T10:35:56+08:00",
       "dataComplete": false,
-      "description": "The open-source app everyone uses to manage agents at work",
+      "description": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More",
       "forkDelta": null,
-      "forks": 20793,
-      "highlights": [],
+      "forks": 10990,
+      "highlights": [
+        "Persistent context across sessions",
+        "Captures agent activity",
+        "AI-powered context compression",
+        "Injects relevant context into future sessions",
+        "Supports multiple agent tools"
+      ],
       "language": "TypeScript",
-      "pushedAt": "2026-12-26T15:55:57Z",
-      "rank": 4,
-      "readmeExcerpt": "<p align=\"center\"> <img src=\"doc/assets/banner.jpg\" alt=\"Paperclip is the app people use to manage AI agents for work.\" width=\"720\" /> </p> <p align=\"center\"> <a href=\"#quickstart\"><strong>Quickstart</strong></a> &middot; <a href=\"https://docs.paperclip.ing\"><strong>Docs</strong></a> &middot; <a href=\"https://github.com/paperclipai/paperclip\"><strong>GitHub</strong></a> &middot; <a href=\"https://discord.gg/paperclipai\"><strong>Discord</strong></a> &middot; <a href=\"https://x.com/papercliping\"><…",
-      "repository": "paperclipai/paperclip",
+      "pushedAt": "2026-12-27T02:39:47Z",
+      "rank": 3,
+      "readmeExcerpt": "<h1 align=\"center\"> <br> <a href=\"https://github.com/thedotmack/claude-mem\"> <picture> <source media=\"(prefers-color-scheme: dark)\" srcset=\"docs/public/claude-mem-logo-for-dark-mode.webp\"> <source media=\"(prefers-color-scheme: light)\" srcset=\"docs/public/claude-mem-logo-for-light-mode.webp\"> <img src=\"docs/public/claude-mem-logo-for-light-mode.webp\" alt=\"Claude-Mem\" width=\"400\"> </picture> </a> </h1> <p align=\"center\"> <img alt=\"Vercel OSS Program\" src=\"https://vercel.com/oss/program-badge-2026…",
+      "repository": "thedotmack/claude-mem",
       "score": 0.2,
       "source": "GitHub description/README",
       "starDelta": null,
-      "stars": 124528,
+      "stars": 124253,
       "summary": {
-        "cacheKey": "dfdc84b343ca322418eb41bd",
-        "cacheNamespace": "fallback",
-        "en": "The open-source app everyone uses to manage agents at work",
-        "generatedBy": "fallback",
-        "highlights": [],
+        "cacheKey": "f52a966238555b0687f825b6",
+        "cacheNamespace": "llm:gpt-6.3-astra",
+        "en": "claude-mem is an open-source project for preserving agent context across sessions. It captures an agent’s activity, compresses it with AI, and injects relevant context into future sessions; it supports Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode, and more.",
+        "generatedBy": "llm",
+        "highlights": [
+          "Persistent context across sessions",
+          "Captures agent activity",
+          "AI-powered context compression",
+          "Injects relevant context into future sessions",
+          "Supports multiple agent tools"
+        ],
         "source": "GitHub description/README",
-        "sourceLanguage": "source-text",
-        "translationAvailable": false,
-        "useCases": [],
-        "zh": "The open-source app everyone uses to manage agents at work"
+        "translationAvailable": true,
+        "useCases": [
+          "Retaining context between agent sessions",
+          "Providing relevant historical context to agents",
+          "Reducing repeated context setup",
+          "Using persistent memory across supported coding assistants"
+        ],
+        "zh": "claude-mem 是一个用于在不同会话之间持久化智能体上下文的开源项目。它会记录智能体在会话中的操作，使用 AI 进行压缩，并将相关上下文注入后续会话；支持 Claude Code、OpenClaw、Codex、Gemini、Hermes、Copilot 和 OpenCode 等工具。"
       },
       "topics": [
-        "acpx",
-        "agent-orchestration",
-        "agent-skills",
-        "agentic-ai",
+        "ai",
         "ai-agents",
-        "ai-engineering",
-        "ai-governance",
-        "ai-tools",
-        "autonomous-agents",
+        "ai-memory",
+        "anthropic",
+        "artificial-intelligence",
+        "chromadb",
         "claude",
+        "claude-agent-sdk",
+        "claude-agents",
         "claude-code",
+        "claude-code-plugin",
         "claude-skills",
-        "codex",
-        "hermes",
-        "llm",
-        "mcp",
-        "multi-agent",
-        "openclaw",
-        "project-management",
-        "workflow-automation"
+        "embeddings",
+        "long-term-memory",
+        "mem0",
+        "memory-engine",
+        "openmemory",
+        "rag",
+        "sqlite",
+        "supermemory"
       ],
       "trendingScore": 0.2,
-      "updatedAt": "2026-12-26T15:45:27Z",
-      "url": "https://github.com/paperclipai/paperclip",
-      "useCases": []
+      "updatedAt": "2026-12-27T02:39:23Z",
+      "url": "https://github.com/thedotmack/claude-mem",
+      "useCases": [
+        "Retaining context between agent sessions",
+        "Providing relevant historical context to agents",
+        "Reducing repeated context setup",
+        "Using persistent memory across supported coding assistants"
+      ]
     },
     {
       "activity": {
-        "issues": 2.0,
-        "prs": 6.0,
-        "pushes": 10.0,
+        "issues": 9.0,
+        "prs": 33.0,
+        "pushes": 13.0,
         "releases": 0.0,
-        "score": 0.466
+        "score": 0.534
       },
       "activityScore": null,
-      "capturedAt": "2026-12-26T23:50:57+08:00",
+      "capturedAt": "2026-12-27T10:35:56+08:00",
       "dataComplete": false,
       "description": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
       "forkDelta": null,
-      "forks": 10879,
-      "highlights": [],
+      "forks": 10920,
+      "highlights": [
+        "Open-source AI video editor",
+        "Supports Claude Code, Codex, and HyperFrames Studio",
+        "Write HTML and render MP4",
+        "Edit, create, and remake videos"
+      ],
       "language": "TypeScript",
-      "pushedAt": "2026-12-26T15:53:22Z",
-      "rank": 5,
+      "pushedAt": "2026-12-27T02:41:33Z",
+      "rank": 4,
       "readmeExcerpt": "<p align=\"center\"> <picture> <source media=\"(prefers-color-scheme: dark)\" srcset=\"docs/logo/dark.svg\"> <source media=\"(prefers-color-scheme: light)\" srcset=\"docs/logo/light.svg\"> <img alt=\"HyperFrames\" src=\"docs/logo/light.svg\" width=\"300\"> </picture> </p> <p align=\"center\"> <a href=\"https://skills.sh/heygen-com/hyperframes\"><img src=\"https://img.shields.io/endpoint?style=flat&url=https%3A%2F%2Fskills.sh%2Fapi%2Fbadge%2Fheygen-com%2Fhyperframes\" alt=\"Skills downloads\"></a> <a href=\"https://www.…",
       "repository": "heygen-com/hyperframes",
       "score": 0.2,
       "source": "GitHub description/README",
       "starDelta": null,
-      "stars": 114245,
+      "stars": 114463,
       "summary": {
-        "cacheKey": "abf9b7c45f93717166851e90",
-        "cacheNamespace": "fallback",
-        "en": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
-        "generatedBy": "fallback",
-        "highlights": [],
+        "cacheKey": "39795245b0663b2cf5f20648",
+        "cacheNamespace": "llm:gpt-6.3-astra",
+        "en": "HyperFrames is an open-source AI video editor by HeyGen. It lets users edit, create, and remake videos with Claude Code, Codex, or the HyperFrames Studio app, and render HTML as MP4.",
+        "generatedBy": "llm",
+        "highlights": [
+          "Open-source AI video editor",
+          "Supports Claude Code, Codex, and HyperFrames Studio",
+          "Write HTML and render MP4",
+          "Edit, create, and remake videos"
+        ],
         "source": "GitHub description/README",
-        "sourceLanguage": "source-text",
-        "translationAvailable": false,
-        "useCases": [],
-        "zh": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen."
+        "translationAvailable": true,
+        "useCases": [
+          "Editing existing footage",
+          "Creating new videos",
+          "Remaking videos",
+          "Rendering HTML-based video outputs as MP4"
+        ],
+        "zh": "HyperFrames 是 HeyGen 开源的 AI 视频编辑器。它支持使用 Claude Code、Codex 或 HyperFrames Studio 编辑、创建和重制视频，并可通过编写 HTML 渲染为 MP4。"
       },
       "topics": [
         "agent-skills",
@@ -393,108 +406,61 @@
         "video-generation"
       ],
       "trendingScore": 0.2,
-      "updatedAt": "2026-12-26T15:52:53Z",
+      "updatedAt": "2026-12-27T02:40:46Z",
       "url": "https://github.com/heygen-com/hyperframes",
-      "useCases": []
+      "useCases": [
+        "Editing existing footage",
+        "Creating new videos",
+        "Remaking videos",
+        "Rendering HTML-based video outputs as MP4"
+      ]
     },
     {
       "activity": {
-        "issues": 11.0,
-        "prs": 12.0,
-        "pushes": 19.0,
-        "releases": 0.0,
-        "score": 0.49600000000000005
+        "issues": 20.0,
+        "prs": 53.0,
+        "pushes": 7.0,
+        "releases": 1.0,
+        "score": 0.6034999999999999
       },
       "activityScore": null,
-      "capturedAt": "2026-12-26T23:50:57+08:00",
-      "dataComplete": false,
-      "description": "The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Share work, exchange feedback, and iterate together in one workspace.",
-      "forkDelta": null,
-      "forks": 12700,
-      "highlights": [],
-      "language": "TypeScript",
-      "pushedAt": "2026-12-26T15:55:44Z",
-      "rank": 6,
-      "readmeExcerpt": "<h1 align=\"center\">OpenDesign: The 1st Collaborative AI Design Agent Workspace</h1> > [!TIP] > **☁️ Prefer zero local setup? Try [OpenDesign Cloud](https://open-design.ai/?utm_source=github&utm_medium=referral&utm_campaign=repo_to_cloud&utm_content=open_design_top_en) directly in your browser.** > Build websites, prototypes, slides, motion videos, and games with AI agents — no CLI install or API keys needed. **[Launch Studio →](https://open-design.ai/?utm_source=github&utm_medium=referral&utm_c…",
-      "repository": "nexu-io/open-design",
-      "score": 0.2,
-      "source": "GitHub description/README",
-      "starDelta": null,
-      "stars": 113611,
-      "summary": {
-        "cacheKey": "7264ef6e59a0698878abefd4",
-        "cacheNamespace": "fallback",
-        "en": "The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Share work, exchange feedback, and iterate together in one workspace.",
-        "generatedBy": "fallback",
-        "highlights": [],
-        "source": "GitHub description/README",
-        "sourceLanguage": "source-text",
-        "translationAvailable": false,
-        "useCases": [],
-        "zh": "The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Share work, exchange feedback, and iterate together in one workspace."
-      },
-      "topics": [
-        "agent-skills",
-        "ai-design",
-        "byok",
-        "claude-code-for-design",
-        "claude-design",
-        "codex-design",
-        "cursor-design",
-        "deepseek",
-        "deepseek-harness",
-        "design-systems",
-        "desktop-app",
-        "desktop-apps",
-        "dsh",
-        "dsh-plugin",
-        "figma-alternative",
-        "hermes-agent",
-        "local-first",
-        "prototyping",
-        "ui-generator",
-        "vibe-coding"
-      ],
-      "trendingScore": 0.2,
-      "updatedAt": "2026-12-26T15:55:59Z",
-      "url": "https://github.com/nexu-io/open-design",
-      "useCases": []
-    },
-    {
-      "activity": {
-        "issues": 27.0,
-        "prs": 34.0,
-        "pushes": 4.0,
-        "releases": 0.0,
-        "score": 0.5720000000000001
-      },
-      "activityScore": null,
-      "capturedAt": "2026-12-26T23:50:57+08:00",
+      "capturedAt": "2026-12-27T10:35:56+08:00",
       "dataComplete": false,
       "description": "The best way to control Claude Code, Codex and more from any computer or phone",
       "forkDelta": null,
-      "forks": 18585,
-      "highlights": [],
+      "forks": 18631,
+      "highlights": [
+        "支持 Claude Code",
+        "支持 Codex 及更多工具",
+        "可从电脑或手机控制"
+      ],
       "language": "TypeScript",
-      "pushedAt": "2026-12-26T15:56:46Z",
-      "rank": 7,
+      "pushedAt": "2026-12-27T02:40:17Z",
+      "rank": 5,
       "readmeExcerpt": "<p align=\"center\"> <a href=\"https://t3.codes\"> <img src=\"./assets/prod/t3-black-web-icon-192x192.png\" width=\"80\" height=\"80\" alt=\"T3 Code logo\" /> </a> </p> <h1 align=\"center\">T3 Code</h1> <p align=\"center\">The open-source control plane for coding agents.</p> <p align=\"center\"> <a href=\"https://t3.codes/download\"><strong>Download</strong></a> · <a href=\"https://apps.apple.com/us/app/t3-code-remote-claude-more/id6787819824\">iOS</a> · <a href=\"https://play.google.com/store/apps/details?id=com.t3t…",
       "repository": "pingdotgg/t3code",
       "score": 0.2,
       "source": "GitHub description/README",
       "starDelta": null,
-      "stars": 113005,
+      "stars": 113409,
       "summary": {
-        "cacheKey": "ee0cc4fc03e36d58804db9b3",
-        "cacheNamespace": "fallback",
-        "en": "The best way to control Claude Code, Codex and more from any computer or phone",
-        "generatedBy": "fallback",
-        "highlights": [],
+        "cacheKey": "2ad83f15bf8bf10959d1c6cc",
+        "cacheNamespace": "llm:gpt-6.3-astra",
+        "en": "t3code is an open-source project for controlling Claude Code, Codex, and more. It is designed to let users control these tools from any computer or phone.",
+        "generatedBy": "llm",
+        "highlights": [
+          "支持 Claude Code",
+          "支持 Codex 及更多工具",
+          "可从电脑或手机控制"
+        ],
         "source": "GitHub description/README",
-        "sourceLanguage": "source-text",
-        "translationAvailable": false,
-        "useCases": [],
-        "zh": "The best way to control Claude Code, Codex and more from any computer or phone"
+        "translationAvailable": true,
+        "useCases": [
+          "从电脑控制 Claude Code",
+          "从手机控制 Codex",
+          "远程使用相关工具"
+        ],
+        "zh": "t3code 是一个用于控制 Claude Code、Codex 等工具的开源项目。它支持从任何电脑或手机进行控制。"
       },
       "topics": [
         "agent-orchestration",
@@ -507,108 +473,58 @@
         "vibe-coding"
       ],
       "trendingScore": 0.2,
-      "updatedAt": "2026-12-26T15:56:13Z",
+      "updatedAt": "2026-12-27T02:40:09Z",
       "url": "https://github.com/pingdotgg/t3code",
-      "useCases": []
+      "useCases": [
+        "从电脑控制 Claude Code",
+        "从手机控制 Codex",
+        "远程使用相关工具"
+      ]
     },
     {
       "activity": {
-        "issues": 19.0,
-        "prs": 56.0,
-        "pushes": 0.0,
-        "releases": 0.0,
-        "score": 0.6
-      },
-      "activityScore": null,
-      "capturedAt": "2026-12-26T23:50:57+08:00",
-      "dataComplete": false,
-      "description": "Open-source AI job search agent and job finder with a shared map of who's hiring: millions of job postings from tens of thousands of companies. Scores each job 1-5 against your CV, tailors an ATS-friendly resume and cover letter, preps interviews and tracks applications. You press Submit. Runs locally in Claude Code, Codex and other AI CLIs.",
-      "forkDelta": null,
-      "forks": 16387,
-      "highlights": [],
-      "language": "JavaScript",
-      "pushedAt": "2026-12-26T15:56:16Z",
-      "rank": 8,
-      "readmeExcerpt": "<p align=\"center\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"docs/wordmark-dark.svg\"><img src=\"docs/wordmark-light.svg\" alt=\"career-ops\" width=\"250\" height=\"56\"></picture></p> <p align=\"center\">The open-source AI job search agent.</p> <p align=\"center\"> <a href=\"README.md\">English</a> | <a href=\"README.es.md\">Español</a> | <a href=\"README.de.md\">Deutsch</a> | <a href=\"README.fr.md\">Français</a> | <a href=\"README.pt-BR.md\">Português (Brasil)</a> | <a href=\"README.ko-KR.md\">한국어…",
-      "repository": "career-ops-hq/career-ops",
-      "score": 0.2,
-      "source": "GitHub description/README",
-      "starDelta": null,
-      "stars": 90780,
-      "summary": {
-        "cacheKey": "7c1f6164989ec4a48dece31d",
-        "cacheNamespace": "fallback",
-        "en": "Open-source AI job search agent and job finder with a shared map of who's hiring: millions of job postings from tens of thousands of companies. Scores each job 1-5 against your CV, tailors an ATS-friendly resume and cover letter, preps interviews and tracks applications. You press Submit. Runs locally in Claude Code, Codex and other AI CLIs.",
-        "generatedBy": "fallback",
-        "highlights": [],
-        "source": "GitHub description/README",
-        "sourceLanguage": "zh-readme",
-        "translationAvailable": true,
-        "useCases": [],
-        "zh": "<p align=\"center\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"docs/wordmark-dark.svg\"><img src=\"docs/wordmark-light.svg\" alt=\"career-ops\" width=\"250\" height=\"56\"></picture></p> <p align=\"center\">开源的 AI 求职智能体。</p> <p align=\"center\"> <a href=\"README.md\">English</a> | <a href=\"README.es.md\">Español</a> | <a href=\"README.de.md\">Deutsch</a> | <a href=\"README.fr.md\">Français</a> | <a href=\"README.pt-BR.m…"
-      },
-      "topics": [
-        "agent-skills",
-        "ai-agent",
-        "ai-job-search",
-        "ats",
-        "career-ops",
-        "claude-code",
-        "claude-code-plugin",
-        "claude-plugin",
-        "cover-letter",
-        "gemini-cli-extension",
-        "good-first-issue",
-        "interview-preparation",
-        "job-application",
-        "job-board",
-        "job-hunting",
-        "job-search",
-        "job-search-tools",
-        "mcp",
-        "open-source",
-        "resume"
-      ],
-      "trendingScore": 0.2,
-      "updatedAt": "2026-12-26T15:54:28Z",
-      "url": "https://github.com/career-ops-hq/career-ops",
-      "useCases": []
-    },
-    {
-      "activity": {
-        "issues": 22.0,
+        "issues": 36.0,
         "prs": 53.0,
         "pushes": 1.0,
         "releases": 0.0,
-        "score": 0.6
+        "score": 0.628
       },
       "activityScore": null,
-      "capturedAt": "2026-12-26T23:50:57+08:00",
+      "capturedAt": "2026-12-27T10:35:56+08:00",
       "dataComplete": false,
       "description": "PhotoCraft: An open-source photo editor written from scratch in pure Rust",
       "forkDelta": null,
-      "forks": 14866,
-      "highlights": [],
+      "forks": 14876,
+      "highlights": [
+        "开源项目",
+        "纯 Rust 实现",
+        "从头编写"
+      ],
       "language": "Rust",
-      "pushedAt": "2026-12-26T15:53:48Z",
-      "rank": 9,
+      "pushedAt": "2026-12-27T02:42:22Z",
+      "rank": 6,
       "readmeExcerpt": "<p align=\"center\"> <a href=\"https://getartcraft.com/\"> <picture> <source media=\"(prefers-color-scheme: dark)\" srcset=\"docs/brand/artcraft-logo-white.svg\"> <img alt=\"ArtCraft\" src=\"docs/brand/artcraft-logo.svg\" width=\"200\"> </picture> </a> </p> <p align=\"center\"> <img src=\"assets/app-icon/hicolor/256x256/apps/ai.storyteller.photocraft.png\" width=\"128\" height=\"128\" alt=\"PhotoCraft icon: an engraved nine-tailed fox on a blue tile\"> </p> <h1 align=\"center\">PhotoCraft</h1> <p align=\"center\"> <b>Imag…",
       "repository": "storytold/photocraft",
       "score": 0.2,
       "source": "GitHub description/README",
       "starDelta": null,
-      "stars": 86097,
+      "stars": 86170,
       "summary": {
-        "cacheKey": "9d1a68eb95e6ebd5b99822e3",
-        "cacheNamespace": "fallback",
-        "en": "PhotoCraft: An open-source photo editor written from scratch in pure Rust",
-        "generatedBy": "fallback",
-        "highlights": [],
+        "cacheKey": "0b6b9dfa0d258366280de92e",
+        "cacheNamespace": "llm:gpt-6.3-astra",
+        "en": "PhotoCraft is an open-source photo editor. It is written from scratch entirely in Rust.",
+        "generatedBy": "llm",
+        "highlights": [
+          "开源项目",
+          "纯 Rust 实现",
+          "从头编写"
+        ],
         "source": "GitHub description/README",
-        "sourceLanguage": "source-text",
-        "translationAvailable": false,
-        "useCases": [],
-        "zh": "PhotoCraft: An open-source photo editor written from scratch in pure Rust"
+        "translationAvailable": true,
+        "useCases": [
+          "照片编辑"
+        ],
+        "zh": "PhotoCraft 是一个开源照片编辑器。它完全使用 Rust 从头编写。"
       },
       "topics": [
         "art",
@@ -620,72 +536,285 @@
         "rust"
       ],
       "trendingScore": 0.2,
-      "updatedAt": "2026-12-26T15:42:26Z",
+      "updatedAt": "2026-12-27T02:36:49Z",
       "url": "https://github.com/storytold/photocraft",
-      "useCases": []
+      "useCases": [
+        "照片编辑"
+      ]
+    },
+    {
+      "activity": {
+        "issues": 52.0,
+        "prs": 41.0,
+        "pushes": 2.0,
+        "releases": 0.0,
+        "score": 0.636
+      },
+      "activityScore": null,
+      "capturedAt": "2026-12-27T10:35:56+08:00",
+      "dataComplete": false,
+      "description": "微信开发 Java SDK ，支持包括微信支付，开放平台，小程序，企业微信，视频号，公众号等的后端开发",
+      "forkDelta": null,
+      "forks": 9035,
+      "highlights": [
+        "Java SDK",
+        "WeChat Pay support",
+        "Open Platform support",
+        "Mini Program support",
+        "Enterprise WeChat support",
+        "Channels support",
+        "Official Account support"
+      ],
+      "language": "Java",
+      "pushedAt": "2026-12-27T02:37:53Z",
+      "rank": 7,
+      "readmeExcerpt": "<div align=\"center\"> # WxJava - 微信开发 Java SDK 微信服务端 `Java` 开发工具包，覆盖微信支付、公众号、小程序、企业微信、开放平台、视频号、微信小店等全场景。 [![Github](https://img.shields.io/github/stars/binarywang/WxJava?logo=github&style=flat&label=Stars)](https://github.com/binarywang/WxJava) [![Gitee](https://gitee.com/binary/weixin-java-tools/badge/star.svg?theme=blue)](https://gitee.com/binary/weixin-java-tools) [![GitCode](https://gitcode.com/binary/WxJava/star/badge.svg)](https://gitcode.com/binary/WxJava) [![GitHub release](https://img.s…",
+      "repository": "binarywang/WxJava",
+      "score": 0.2,
+      "source": "GitHub description/README",
+      "starDelta": null,
+      "stars": 33249,
+      "summary": {
+        "cacheKey": "4762997a9cee1e04ff62eb5e",
+        "cacheNamespace": "llm:gpt-6.3-astra",
+        "en": "WxJava is a Java SDK for backend development in the WeChat ecosystem. It supports WeChat Pay, the Open Platform, Mini Programs, Enterprise WeChat, Channels, and Official Accounts.",
+        "generatedBy": "llm",
+        "highlights": [
+          "Java SDK",
+          "WeChat Pay support",
+          "Open Platform support",
+          "Mini Program support",
+          "Enterprise WeChat support",
+          "Channels support",
+          "Official Account support"
+        ],
+        "source": "GitHub description/README",
+        "translationAvailable": true,
+        "useCases": [
+          "WeChat backend development",
+          "WeChat payment integration",
+          "Mini Program backend development",
+          "Enterprise WeChat backend development",
+          "Official Account backend development"
+        ],
+        "zh": "WxJava 是一个用于微信生态后端开发的 Java SDK。它支持微信支付、开放平台、小程序、企业微信、视频号和公众号等场景。"
+      },
+      "topics": [
+        "cp",
+        "hacktoberfest",
+        "java",
+        "miniapp",
+        "miniprogram",
+        "mp",
+        "open",
+        "sdk",
+        "weapp",
+        "wechat",
+        "wechat-sdk",
+        "weixin",
+        "weixin-sdk",
+        "wxjava",
+        "wxpay"
+      ],
+      "trendingScore": 0.2,
+      "updatedAt": "2026-12-26T23:41:20Z",
+      "url": "https://github.com/binarywang/WxJava",
+      "useCases": [
+        "WeChat backend development",
+        "WeChat payment integration",
+        "Mini Program backend development",
+        "Enterprise WeChat backend development",
+        "Official Account backend development"
+      ]
+    },
+    {
+      "activity": {
+        "issues": 32.0,
+        "prs": 40.0,
+        "pushes": 20.0,
+        "releases": 0.0,
+        "score": 0.5940000000000001
+      },
+      "activityScore": null,
+      "capturedAt": "2026-12-27T10:35:56+08:00",
+      "dataComplete": false,
+      "description": "🚀 The fast, Pythonic way to build MCP servers and clients.",
+      "forkDelta": null,
+      "forks": 2828,
+      "highlights": [
+        "快速",
+        "Python 风格",
+        "支持构建 MCP 服务器和客户端"
+      ],
+      "language": "Python",
+      "pushedAt": "2026-12-27T02:38:16Z",
+      "rank": 8,
+      "readmeExcerpt": "<div align=\"center\"> <!-- omit in toc --> <picture> <source width=\"550\" media=\"(prefers-color-scheme: dark)\" srcset=\"https://raw.githubusercontent.com/PrefectHQ/fastmcp/main/docs/assets/brand/f-watercolor-waves-4-dark.png\"> <source width=\"550\" media=\"(prefers-color-scheme: light)\" srcset=\"https://raw.githubusercontent.com/PrefectHQ/fastmcp/main/docs/assets/brand/f-watercolor-waves-4.png\"> <img width=\"550\" alt=\"FastMCP Logo\" src=\"https://raw.githubusercontent.com/PrefectHQ/fastmcp/main/docs/asse…",
+      "repository": "PrefectHQ/fastmcp",
+      "score": 0.2,
+      "source": "GitHub description/README",
+      "starDelta": null,
+      "stars": 29135,
+      "summary": {
+        "cacheKey": "02143be14b37a24e2b3a200d",
+        "cacheNamespace": "llm:gpt-6.3-astra",
+        "en": "FastMCP is a fast, Pythonic way to build MCP servers and clients. It is designed to simplify MCP development.",
+        "generatedBy": "llm",
+        "highlights": [
+          "快速",
+          "Python 风格",
+          "支持构建 MCP 服务器和客户端"
+        ],
+        "source": "GitHub description/README",
+        "translationAvailable": true,
+        "useCases": [
+          "构建 MCP 服务器",
+          "构建 MCP 客户端"
+        ],
+        "zh": "FastMCP 是一个快速且符合 Python 风格的工具，用于构建 MCP 服务器和客户端。它旨在简化 MCP 相关开发。"
+      },
+      "topics": [
+        "agents",
+        "fastmcp",
+        "llms",
+        "mcp",
+        "mcp-clients",
+        "mcp-servers",
+        "mcp-tools",
+        "model-context-protocol",
+        "python"
+      ],
+      "trendingScore": 0.2,
+      "updatedAt": "2026-12-27T02:39:56Z",
+      "url": "https://github.com/PrefectHQ/fastmcp",
+      "useCases": [
+        "构建 MCP 服务器",
+        "构建 MCP 客户端"
+      ]
+    },
+    {
+      "activity": {
+        "issues": 0.0,
+        "prs": 0.0,
+        "pushes": 83.0,
+        "releases": 0.0,
+        "score": 0.45
+      },
+      "activityScore": null,
+      "capturedAt": "2026-12-27T10:35:56+08:00",
+      "dataComplete": false,
+      "description": "The official GitHub mirror of the Chromium source",
+      "forkDelta": null,
+      "forks": 9589,
+      "highlights": [
+        "官方 GitHub 镜像",
+        "Chromium 源代码"
+      ],
+      "language": null,
+      "pushedAt": "2026-12-27T02:37:49Z",
+      "rank": 9,
+      "readmeExcerpt": "# ![Logo](chrome/app/theme/chromium/product_logo_64.png) Chromium Chromium is an open-source browser project that aims to build a safer, faster, and more stable way for all users to experience the web. The project's web site is https://www.chromium.org. To check out the source code locally, don't use `git clone`! Instead, follow [the instructions on how to get the code](docs/get_the_code.md). Documentation in the source is rooted in [docs/README.md](docs/README.md). Learn how to [Get Around the…",
+      "repository": "chromium/chromium",
+      "score": 0.2,
+      "source": "GitHub description/README",
+      "starDelta": null,
+      "stars": 25674,
+      "summary": {
+        "cacheKey": "57a8fcbd8bc77f91afd35c3b",
+        "cacheNamespace": "llm:gpt-6.3-astra",
+        "en": "This repository is the official GitHub mirror of the Chromium source. It hosts and provides access to the Chromium project’s source code.",
+        "generatedBy": "llm",
+        "highlights": [
+          "官方 GitHub 镜像",
+          "Chromium 源代码"
+        ],
+        "source": "GitHub description/README",
+        "translationAvailable": true,
+        "useCases": [
+          "浏览 Chromium 源代码",
+          "访问 Chromium 项目源代码"
+        ],
+        "zh": "这是 Chromium 源代码的官方 GitHub 镜像。仓库用于托管和访问 Chromium 项目源代码。"
+      },
+      "topics": [
+        "browser",
+        "chromium"
+      ],
+      "trendingScore": 0.2,
+      "updatedAt": "2026-12-27T01:50:04Z",
+      "url": "https://github.com/chromium/chromium",
+      "useCases": [
+        "浏览 Chromium 源代码",
+        "访问 Chromium 项目源代码"
+      ]
     },
     {
       "activity": {
         "issues": 5.0,
-        "prs": 13.0,
-        "pushes": 1.0,
+        "prs": 3.0,
+        "pushes": 8.0,
         "releases": 0.0,
-        "score": 0.48600000000000004
+        "score": 0.466
       },
       "activityScore": null,
-      "capturedAt": "2026-12-26T23:50:57+08:00",
+      "capturedAt": "2026-12-27T10:35:56+08:00",
       "dataComplete": false,
-      "description": "XiaoZhi AI · Real-time voice & multimodal AI interaction system for smart hardware — open-source ESP32 implementation & open protocols (companions, AI toys, smart devices, MCP) | 小智 AI · 面向智能硬件的实时语音与多模态 AI 交互系统（开源 ESP32 硬件端实现与通信协议，支持陪伴机器人、AI 玩具等智能设备及 MCP 控制）",
+      "description": "Autonomous Hacking Agent for Red Team",
       "forkDelta": null,
-      "forks": 8647,
-      "highlights": [],
-      "language": "C++",
-      "pushedAt": "2026-12-26T15:53:18Z",
+      "forks": 4218,
+      "highlights": [
+        "面向红队行动",
+        "自主黑客代理"
+      ],
+      "language": "Python",
+      "pushedAt": "2026-12-27T02:37:08Z",
       "rank": 10,
-      "readmeExcerpt": "# XiaoZhi AI · Real-Time Voice & Multimodal AI Interaction System (English | [中文](README_zh.md) | [日本語](README_ja.md)) [![GitHub Stars](https://img.shields.io/github/stars/78/xiaozhi-esp32?style=social)](https://github.com/78/xiaozhi-esp32/stargazers) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) ## Introduction 📖 [XiaoZhi AI Guides & Help](https://docs.xiaozhi.me/en/) 👉 [Human: Give AI a camera vs AI: Instantly finds out the owner hasn't washed hair for three…",
-      "repository": "78/xiaozhi-esp32",
+      "readmeExcerpt": "<a href=\"README.md\"> <picture> <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://img.shields.io/badge/Language-English-blue?style=for-the-badge&amp;labelColor=30363d\"/> <img src=\"https://img.shields.io/badge/Language-English-blue?style=for-the-badge\" alt=\"English\"/> </picture> </a> <a href=\"README_KO.md\"> <picture> <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://img.shields.io/badge/Language-한국어-red?style=for-the-badge&amp;labelColor=30363d\"/> <img src=\"https://img.shiel…",
+      "repository": "BitterSecurity/Decepticon",
       "score": 0.2,
       "source": "GitHub description/README",
       "starDelta": null,
-      "stars": 35113,
+      "stars": 24574,
       "summary": {
-        "cacheKey": "2cfb56c53be440864e987e5f",
-        "cacheNamespace": "fallback",
-        "en": "XiaoZhi AI · Real-time voice & multimodal AI interaction system for smart hardware — open-source ESP32 implementation & open protocols (companions, AI toys, smart devices, MCP) | 小智 AI · 面向智能硬件的实时语音与多模态 AI 交互系统（开源 ESP32 硬件端实现与通信协议，支持陪伴机器人、AI 玩具等智能设备及 MCP 控制）",
-        "generatedBy": "fallback",
-        "highlights": [],
+        "cacheKey": "c78a06bafcd1bd6129c71fe4",
+        "cacheNamespace": "llm:gpt-6.3-astra",
+        "en": "Decepticon is a project described as an autonomous hacking agent for red-team operations. The available information does not provide further implementation or feature details.",
+        "generatedBy": "llm",
+        "highlights": [
+          "面向红队行动",
+          "自主黑客代理"
+        ],
         "source": "GitHub description/README",
-        "sourceLanguage": "zh-readme",
         "translationAvailable": true,
-        "useCases": [],
-        "zh": "# 小智 AI · 实时语音与多模态 AI 交互系统 （中文 | [English](README.md) | [日本語](README_ja.md)） [![GitHub Stars](https://img.shields.io/github/stars/78/xiaozhi-esp32?style=social)](https://github.com/78/xiaozhi-esp32/stargazers) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) ## 介绍 📖 [小智 AI 教程与帮助](https://docs.xiaozhi.me/zh/) 👉 [人类：给 AI 装摄像头 vs AI：当场发现主人三天没洗头【bilibili】](https://www.bilibili.com/video/BV…"
+        "useCases": [
+          "红队安全测试"
+        ],
+        "zh": "Decepticon 是一个面向红队行动的自主黑客代理项目。当前提供的信息仅将其描述为“Autonomous Hacking Agent for Red Team”。"
       },
       "topics": [
-        "aec",
-        "ai-companion",
-        "ai-toys",
-        "chatbot",
-        "esp-idf",
-        "esp32",
-        "esp32-s3",
-        "full-duplex",
-        "iot",
+        "agent",
+        "ai",
+        "ai-penetration-testing",
+        "aof",
+        "autonomous-exploit-testing",
+        "cybersecurity",
+        "generative-ai",
+        "hacking",
+        "langchain",
+        "langgraph",
         "llm",
-        "mcp",
-        "opus",
-        "plush-toy",
-        "smart-home",
-        "voice-ai",
-        "voice-assistant",
-        "wake-word"
+        "pentest",
+        "pentesting"
       ],
       "trendingScore": 0.2,
-      "updatedAt": "2026-12-26T15:43:24Z",
-      "url": "https://github.com/78/xiaozhi-esp32",
-      "useCases": []
+      "updatedAt": "2026-12-27T02:37:41Z",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "useCases": [
+        "红队安全测试"
+      ]
     }
   ],
-  "generatedAt": "2026-12-26T23:50:57+08:00",
+  "generatedAt": "2026-12-27T10:35:56+08:00",
   "period": "monthly",
   "ranking": {
     "approximate": true,

@@ -1,0 +1,19 @@
+{
+  "cacheKey": "57998ec89b0424ac1cd3b38c",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "This repository contains course files for the Udemy Complete Python 3 Bootcamp course. It provides supporting materials for learning Python 3 alongside the course.",
+  "generatedBy": "llm",
+  "highlights": [
+    "Udemy Complete Python 3 Bootcamp course files",
+    "Python 3 learning materials",
+    "Open-source GitHub repository"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "Support learning alongside the Udemy course",
+    "Reference course materials",
+    "Practice Python 3 concepts"
+  ],
+  "zh": "这是 Udemy《Complete Python 3 Bootcamp》课程的配套文件仓库。仓库用于提供该课程相关的 Python 3 学习资料。"
+}

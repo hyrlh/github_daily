@@ -1,0 +1,27 @@
+{
+  "cacheKey": "f79df4540fd49f35088e390e",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "DSH Go is a community client based on DeepSeek Harness that runs on Android, iOS, HarmonyOS, Windows, macOS, and Linux, with support for Claude Code, Codex, Antigravity, Gemini CLI, OpenCode, Qwen Code, Goose, Pi, and custom ACP agents. It can run agents locally on a phone or connect to computer-based agent hosts over SSH, while also providing cross-device multi-agent collaboration, task boards, and centralized approval.",
+  "generatedBy": "llm",
+  "highlights": [
+    "Multi-platform client",
+    "Support for multiple coding agents",
+    "SSH connection to agent hosts",
+    "Cross-device Agent Hive",
+    "Shared task boards",
+    "Centralized command approval",
+    "Local companion memory",
+    "AGPL-3.0 license"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "Run AI coding agents from a phone",
+    "Switch between local and computer-based agents",
+    "Coordinate agents across phones and computers",
+    "Divide work through shared task boards",
+    "Collect independent agent responses",
+    "Review commands requiring approval"
+  ],
+  "zh": "DSH Go 是一个基于 DeepSeek Harness 的社区客户端，支持在 Android、iOS、鸿蒙、Windows、macOS 和 Linux 上使用，并可接入 Claude Code、Codex、Antigravity、Gemini CLI、OpenCode、Qwen Code、Goose、Pi 及自定义 ACP。它支持手机本机运行或通过 SSH 连接电脑上的 Agent 主机，还提供跨设备多 Agent 协作、任务看板和集中审批功能。"
+}

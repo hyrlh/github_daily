@@ -1,0 +1,23 @@
+{
+  "cacheKey": "de0aad7584794e4e2d169ea7",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "A curated open-source list of AI plugins for assistants such as Claude Code, OpenAI Codex / ChatGPT, Gemini, Antigravity, Pi / Oh My Pi, Grok, OpenCodek DSH, and Kimi. More information is available at https://hol.org/plugins.",
+  "generatedBy": "llm",
+  "highlights": [
+    "Curated AI plugin list",
+    "Supports multiple AI assistants",
+    "Includes Claude Code and OpenAI Codex / ChatGPT",
+    "Includes Gemini, Grok, Kimi, and others",
+    "Project website: hol.org/plugins"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "Discover AI assistant plugins",
+    "Browse plugins by supported assistant",
+    "Explore plugin options for Claude Code",
+    "Explore plugin options for OpenAI Codex / ChatGPT",
+    "Find plugins for other listed AI assistants"
+  ],
+  "zh": "这是一个精选 AI 插件的开源列表，面向 Claude Code、OpenAI Codex / ChatGPT、Gemini、Antigravity、Pi / Oh My Pi、Grok、OpenCodek DSH 和 Kimi 等 AI 助手。更多信息可访问 https://hol.org/plugins。"
+}

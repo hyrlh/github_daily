@@ -1,0 +1,17 @@
+{
+  "cacheKey": "57a8fcbd8bc77f91afd35c3b",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "This repository is the official GitHub mirror of the Chromium source. It hosts and provides access to the Chromium project’s source code.",
+  "generatedBy": "llm",
+  "highlights": [
+    "官方 GitHub 镜像",
+    "Chromium 源代码"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "浏览 Chromium 源代码",
+    "访问 Chromium 项目源代码"
+  ],
+  "zh": "这是 Chromium 源代码的官方 GitHub 镜像。仓库用于托管和访问 Chromium 项目源代码。"
+}

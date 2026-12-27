@@ -1,0 +1,26 @@
+{
+  "cacheKey": "fe329794c891240686e6995f",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "SenseVoice is an open-source audio foundation model project whose public SenseVoiceSmall checkpoint supports ASR and language identification for Mandarin, Cantonese, English, Japanese, and Korean, along with emotion and audio event labels. The project provides model documentation, benchmarks, inference examples, fine-tuning guidance, and deployment options.",
+  "generatedBy": "llm",
+  "highlights": [
+    "Multilingual ASR for five languages",
+    "Language identification",
+    "Speech emotion recognition",
+    "Acoustic event detection",
+    "Non-autoregressive, low-latency inference",
+    "Fine-tuning support",
+    "Multi-concurrency service deployment"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "Multilingual speech transcription",
+    "Browser-based audio and video captioning",
+    "Emotion-aware audio analysis",
+    "Detection of music, applause, laughter, crying, coughs, and sneezes",
+    "Long-audio transcription",
+    "Speaker diarization with additional FunASR models"
+  ],
+  "zh": "SenseVoice 是一个开源音频基础模型项目，公开的 SenseVoiceSmall checkpoint 支持中文、粤语、英语、日语和韩语的语音识别与语种识别，并可输出情感和音频事件标签。项目提供模型介绍、基准测试、推理示例、微调策略以及服务部署方案。"
+}

@@ -1,0 +1,19 @@
+{
+  "cacheKey": "d31b829e8f533585a66a5c69",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "This open-source project is a collective list of free APIs. It provides a centralized directory for discovering relevant services.",
+  "generatedBy": "llm",
+  "highlights": [
+    "Collective list of free APIs",
+    "Centralized API directory",
+    "Open-source project"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "Discover free APIs",
+    "Find APIs for projects",
+    "Browse available services"
+  ],
+  "zh": "这是一个汇集免费 API 的开源项目。它提供了一个集中整理的 API 列表，便于用户查找相关服务。"
+}

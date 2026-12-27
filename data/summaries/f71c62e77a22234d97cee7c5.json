@@ -1,0 +1,28 @@
+{
+  "cacheKey": "f71c62e77a22234d97cee7c5",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "Future-AGI is an open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. It provides tracing, evaluations, simulations, datasets, a gateway, and guardrails, with self-hosting support under the Apache 2.0 license.",
+  "generatedBy": "llm",
+  "highlights": [
+    "Open-source",
+    "End-to-end platform",
+    "LLM and AI agent evaluation",
+    "Tracing and observability",
+    "Simulations and datasets",
+    "Gateway and guardrails",
+    "Self-hostable",
+    "Apache 2.0 licensed"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "Evaluate LLM applications",
+    "Evaluate AI agent applications",
+    "Observe application behavior through tracing",
+    "Improve LLM and AI agent applications",
+    "Run simulations",
+    "Manage datasets",
+    "Apply gateway and guardrail capabilities"
+  ],
+  "zh": "Future-AGI 是一个开源的端到端平台，用于评估、观测和改进 LLM 及 AI 智能体应用。平台提供追踪、评测、模拟、数据集、网关和护栏功能，支持自托管，并采用 Apache 2.0 许可证。"
+}

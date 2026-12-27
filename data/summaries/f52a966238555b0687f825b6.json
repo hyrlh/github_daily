@@ -1,0 +1,22 @@
+{
+  "cacheKey": "f52a966238555b0687f825b6",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "claude-mem is an open-source project for preserving agent context across sessions. It captures an agent’s activity, compresses it with AI, and injects relevant context into future sessions; it supports Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode, and more.",
+  "generatedBy": "llm",
+  "highlights": [
+    "Persistent context across sessions",
+    "Captures agent activity",
+    "AI-powered context compression",
+    "Injects relevant context into future sessions",
+    "Supports multiple agent tools"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "Retaining context between agent sessions",
+    "Providing relevant historical context to agents",
+    "Reducing repeated context setup",
+    "Using persistent memory across supported coding assistants"
+  ],
+  "zh": "claude-mem 是一个用于在不同会话之间持久化智能体上下文的开源项目。它会记录智能体在会话中的操作，使用 AI 进行压缩，并将相关上下文注入后续会话；支持 Claude Code、OpenClaw、Codex、Gemini、Hermes、Copilot 和 OpenCode 等工具。"
+}

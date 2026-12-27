@@ -1,0 +1,19 @@
+{
+  "cacheKey": "a567cb54692023104af4a6bd",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "This GitHub project helps beginners contribute to open-source projects. It is intended to support people making their first open-source contribution.",
+  "generatedBy": "llm",
+  "highlights": [
+    "面向开源新手",
+    "帮助进行首次贡献",
+    "开源项目"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "学习如何参与开源项目",
+    "完成首次开源贡献",
+    "为开源贡献初学者提供入门支持"
+  ],
+  "zh": "这是一个帮助初学者参与开源项目的 GitHub 项目。它旨在为初次贡献开源项目的人提供入门支持。"
+}

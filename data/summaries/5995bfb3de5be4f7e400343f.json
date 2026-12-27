@@ -1,0 +1,19 @@
+{
+  "cacheKey": "5995bfb3de5be4f7e400343f",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "Orca lets you run a fleet of bots using your own subscriptions, such as Claude Code, Grok, Agy, and Codex. It is available on desktop, mobile, and remote runtimes.",
+  "generatedBy": "llm",
+  "highlights": [
+    "运行一组 bots",
+    "使用自己的订阅",
+    "支持桌面端、移动端和远程运行环境"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "运行 Claude Code bots",
+    "运行 Grok、Agy 或 Codex bots",
+    "在桌面端、移动端或远程环境中运行 bots"
+  ],
+  "zh": "Orca 让你使用自己的订阅来运行一组 bots，例如 Claude Code、Grok、Agy 和 Codex。它支持桌面端、移动端和远程运行环境。"
+}

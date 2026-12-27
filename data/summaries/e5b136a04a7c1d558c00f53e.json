@@ -1,0 +1,17 @@
+{
+  "cacheKey": "e5b136a04a7c1d558c00f53e",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "FTLC is a compiler for C and C++. The repository README does not provide further details about its features or usage.",
+  "generatedBy": "llm",
+  "highlights": [
+    "C and C++ compiler",
+    "Open-source GitHub project"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "Compiling C programs",
+    "Compiling C++ programs"
+  ],
+  "zh": "FTLC 是一个用 C 和 C++ 编写的编译器项目。仓库 README 未提供更多功能或使用方式说明。"
+}

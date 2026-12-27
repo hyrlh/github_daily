@@ -1,0 +1,18 @@
+{
+  "cacheKey": "9e34a9f16da2d09db2d317fe",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "Horizon is an AI-powered personal news radar. It generates daily news briefings in English and Chinese.",
+  "generatedBy": "llm",
+  "highlights": [
+    "AI-powered news radar",
+    "Daily briefings",
+    "English and Chinese support"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "Create personalized daily news briefings",
+    "Track news in English and Chinese"
+  ],
+  "zh": "Horizon 是一个由 AI 驱动的个人新闻雷达。它可生成中文和英文的每日新闻简报。"
+}

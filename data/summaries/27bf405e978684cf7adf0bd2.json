@@ -1,0 +1,25 @@
+{
+  "cacheKey": "27bf405e978684cf7adf0bd2",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "Auto-Empirical-Research-Skills is an AI-agent skill library for reproducible empirical research across eight social sciences. It includes 1,100+ skills in 78 audited collections and an ecosystem map covering 23,000+ skills across 119 repositories.",
+  "generatedBy": "llm",
+  "highlights": [
+    "8 social science disciplines",
+    "1,100+ research skills",
+    "78 audited collections",
+    "23,000+ skills mapped across 119 repositories",
+    "19 benchmark tasks",
+    "43 evaluation scenarios with 223 criteria",
+    "CC BY-SA 4.0 license"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "Discover skills for empirical research workflows",
+    "Browse and filter the skill catalog",
+    "Support reproducible social science research",
+    "Review benchmark and evaluation resources",
+    "Explore related research-agent skill repositories"
+  ],
+  "zh": "Auto-Empirical-Research-Skills 是一个面向 8 个社会科学领域、用于可复现实证研究的 AI Agent 技能库。项目包含 78 个经过审计的技能合集和 1,100+ 个 skill，并提供涵盖 119 个仓库、23,000+ 个 skill 的生态地图。"
+}

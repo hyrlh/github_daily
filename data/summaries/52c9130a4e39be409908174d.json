@@ -1,0 +1,19 @@
+{
+  "cacheKey": "52c9130a4e39be409908174d",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "SmartThingsPublic is an open-source project maintained by the SmartThings community. It contains SmartThings DeviceType Handlers and SmartApps code.",
+  "generatedBy": "llm",
+  "highlights": [
+    "Open-source SmartThings code",
+    "DeviceType Handlers",
+    "SmartApps"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "Explore SmartThings DeviceType Handlers",
+    "Review SmartApps code",
+    "Use as a reference for SmartThings development"
+  ],
+  "zh": "SmartThingsPublic 是 SmartThings 社区维护的开源项目，包含 DeviceType Handlers 和 SmartApps 代码。该仓库用于公开这些 SmartThings 相关代码。"
+}

@@ -1,0 +1,21 @@
+{
+  "cacheKey": "39795245b0663b2cf5f20648",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "HyperFrames is an open-source AI video editor by HeyGen. It lets users edit, create, and remake videos with Claude Code, Codex, or the HyperFrames Studio app, and render HTML as MP4.",
+  "generatedBy": "llm",
+  "highlights": [
+    "Open-source AI video editor",
+    "Supports Claude Code, Codex, and HyperFrames Studio",
+    "Write HTML and render MP4",
+    "Edit, create, and remake videos"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "Editing existing footage",
+    "Creating new videos",
+    "Remaking videos",
+    "Rendering HTML-based video outputs as MP4"
+  ],
+  "zh": "HyperFrames 是 HeyGen 开源的 AI 视频编辑器。它支持使用 Claude Code、Codex 或 HyperFrames Studio 编辑、创建和重制视频，并可通过编写 HTML 渲染为 MP4。"
+}

@@ -1,0 +1,25 @@
+{
+  "cacheKey": "7d1797636d2ffc10e857ed8d",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "Claw Code is a public Rust implementation of the `claw` CLI agent tool, with the canonical implementation in the `rust/` workspace. It is presented as an agent-managed museum exhibit rather than a serious production project; the README recommends LazyCodex or Gajae-Code for practical work tasks.",
+  "generatedBy": "llm",
+  "highlights": [
+    "Rust workspace with a `claw` CLI binary",
+    "Agent-managed exhibit maintained with Gajae-Code and LazyCodex",
+    "Source builds are the supported installation method",
+    "`claw doctor` provides a post-build health check",
+    "Includes usage, parity, roadmap, security, and workspace documentation",
+    "ACP/Zed daemon and JSON-RPC support are not yet released"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "Build and inspect the Rust implementation from source",
+    "Run the `claw` CLI after configuring an Anthropic API key",
+    "Check local configuration with `claw doctor`",
+    "Study agent-managed software maintenance workflows",
+    "Review Rust migration parity and project roadmap",
+    "Explore documented container and local OpenAI-compatible provider workflows"
+  ],
+  "zh": "Claw Code 是 `claw` CLI 智能体工具的公开 Rust 实现，规范代码位于 `rust/` 工作区。项目定位为由智能体管理的博物馆展品，而非严肃的生产级产品；如需实际运行工作任务，README 建议使用 LazyCodex 或 Gajae-Code。"
+}

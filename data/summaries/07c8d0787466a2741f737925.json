@@ -1,0 +1,17 @@
+{
+  "cacheKey": "07c8d0787466a2741f737925",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "anomalyco/bloodshot is a code-first film studio project. It is written in Blood.",
+  "generatedBy": "llm",
+  "highlights": [
+    "Code-first film studio",
+    "Written in Blood"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "Code-first film creation",
+    "Film studio development in Blood"
+  ],
+  "zh": "anomalyco/bloodshot 是一个以代码为先的电影工作室项目。该项目使用 Blood 编写。"
+}

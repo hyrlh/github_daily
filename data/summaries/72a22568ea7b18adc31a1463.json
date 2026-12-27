@@ -1,0 +1,16 @@
+{
+  "cacheKey": "72a22568ea7b18adc31a1463",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "Tern is a terminal with the workspace wired in. It is built by Stencil Labs.",
+  "generatedBy": "llm",
+  "highlights": [
+    "Terminal with workspace integration",
+    "Built by Stencil Labs"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "Working with a workspace through an integrated terminal"
+  ],
+  "zh": "Tern 是一款与工作区集成的终端工具。该项目由 Stencil Labs 构建。"
+}

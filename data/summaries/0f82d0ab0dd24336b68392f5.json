@@ -1,0 +1,17 @@
+{
+  "cacheKey": "0f82d0ab0dd24336b68392f5",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "This is a custom component for retrieving weather information from the Bureau of Meteorology. The README provides no further feature details.",
+  "generatedBy": "llm",
+  "highlights": [
+    "Custom component",
+    "Retrieves weather information",
+    "Uses the Bureau of Meteorology"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "Access Bureau of Meteorology weather information"
+  ],
+  "zh": "这是一个用于从澳大利亚气象局获取天气信息的自定义组件。README 未提供更多功能细节。"
+}

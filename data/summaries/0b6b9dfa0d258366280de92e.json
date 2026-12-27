@@ -1,0 +1,17 @@
+{
+  "cacheKey": "0b6b9dfa0d258366280de92e",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "PhotoCraft is an open-source photo editor. It is written from scratch entirely in Rust.",
+  "generatedBy": "llm",
+  "highlights": [
+    "开源项目",
+    "纯 Rust 实现",
+    "从头编写"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "照片编辑"
+  ],
+  "zh": "PhotoCraft 是一个开源照片编辑器。它完全使用 Rust 从头编写。"
+}

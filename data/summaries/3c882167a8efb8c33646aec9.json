@@ -1,0 +1,21 @@
+{
+  "cacheKey": "3c882167a8efb8c33646aec9",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "This open-source project provides interactive roadmaps, guides, and other educational content for developers. It aims to help developers grow in their careers.",
+  "generatedBy": "llm",
+  "highlights": [
+    "Interactive roadmaps",
+    "Developer guides",
+    "Educational content",
+    "Career growth support"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "规划开发者成长路径",
+    "查阅开发指南",
+    "学习相关教育内容",
+    "支持职业发展"
+  ],
+  "zh": "这是一个面向开发者的开源项目，提供交互式路线图、指南及其他教育内容。其目标是帮助开发者在职业发展中持续成长。"
+}

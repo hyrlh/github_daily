@@ -1,0 +1,23 @@
+{
+  "cacheKey": "853067fb6928baf005e01804",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "This project searches more than 2.3 million machine learning and AI papers from arXiv and OpenReview. It also covers benchmark leaderboards, linked GitHub code and Hugging Face datasets/models, research directions, authors, and conference schedules.",
+  "generatedBy": "llm",
+  "highlights": [
+    "Searches 2.3M+ ML and AI papers",
+    "Includes arXiv and OpenReview content",
+    "Provides benchmark leaderboards",
+    "Links GitHub code and Hugging Face resources",
+    "Covers research directions, authors, and conferences"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "Finding relevant ML and AI papers",
+    "Comparing benchmark results",
+    "Locating associated code and datasets/models",
+    "Exploring research directions and authors",
+    "Checking conference schedules"
+  ],
+  "zh": "该项目用于搜索超过230万篇机器学习与人工智能论文，涵盖 arXiv 和 OpenReview。它还提供基准排行榜、关联的 GitHub 代码与 Hugging Face 数据集/模型、研究方向、作者及会议日程信息。"
+}

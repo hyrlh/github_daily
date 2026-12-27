@@ -1,0 +1,22 @@
+{
+  "cacheKey": "e0c6594eb6fe14e43226eb9d",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "A collection of specialized AI agents designed to function as a complete AI agency. Agents cover areas such as frontend development, Reddit communities, creative ideation, and reality checking, with defined personalities, processes, and proven deliverables.",
+  "generatedBy": "llm",
+  "highlights": [
+    "Specialized AI agents",
+    "Distinct agent personalities",
+    "Defined processes",
+    "Proven deliverables",
+    "Broad expert coverage"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "Frontend development assistance",
+    "Reddit community work",
+    "Creative idea generation",
+    "Reality checking"
+  ],
+  "zh": "这是一个完整的 AI 专家代理集合，涵盖前端开发、Reddit 社区运营、创意表达和现实检验等方向。每个代理都具备专门的角色设定、个性、工作流程和经过验证的交付成果。"
+}

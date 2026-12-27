@@ -1,0 +1,20 @@
+{
+  "cacheKey": "2ac9708ae6b60d7f1cc55d01",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "The open-source codebase and curriculum for freeCodeCamp.org. It provides free learning content in mathematics, programming, and computer science.",
+  "generatedBy": "llm",
+  "highlights": [
+    "开源代码库",
+    "包含课程内容",
+    "覆盖数学、编程和计算机科学",
+    "免费学习"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "学习数学",
+    "学习编程",
+    "学习计算机科学"
+  ],
+  "zh": "freeCodeCamp.org 的开源代码库和课程项目。它提供免费的数学、编程和计算机科学学习内容。"
+}
