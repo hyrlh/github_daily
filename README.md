@@ -136,7 +136,7 @@ npm run preview
 
 ## GitHub Pages 部署
 
-仓库内的 `.github/workflows/pages.yml` 会在每天中国标准时间 08:15 左右运行。GitHub 的定时任务可能受平台负载影响而延迟，页面展示实际生成时间。
+仓库内的 `.github/workflows/pages.yml` 会在每天中国标准时间 09:00 左右运行。GitHub 的定时任务可能受平台负载影响而延迟，页面展示实际生成时间。
 
 工作流执行以下步骤。
 

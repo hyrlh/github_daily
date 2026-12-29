@@ -15,7 +15,7 @@
 ## 约束与默认值
 - 全球 public 仓库，排除 fork 和 archived
 - 每榜 Top 10
-- Asia/Shanghai，默认每日 08:15 运行
+- Asia/Shanghai，默认每日 09:00 运行
 - GitHub Actions + GitHub Pages
 - LLM 摘要适配器可配置，失败回退原文
 - 没有中文 README 时可使用 Google Cloud Translation 生成中文速览，翻译失败不写入缓存

@@ -1,9 +1,9 @@
 name: Refresh data and deploy dashboard
 
 on:
-  # 08:15 Asia/Shanghai is 00:15 UTC. GitHub may delay scheduled jobs under load.
+  # 09:00 Asia/Shanghai is 01:00 UTC. GitHub may delay scheduled jobs under load.
   schedule:
-    - cron: '15 0 * * *'
+    - cron: '0 1 * * *'
   workflow_dispatch:
     inputs:
       refresh_data:
