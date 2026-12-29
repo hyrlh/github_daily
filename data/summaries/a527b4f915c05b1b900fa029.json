@@ -1,0 +1,18 @@
+{
+  "cacheKey": "a527b4f915c05b1b900fa029",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "This open-source project collects freely available programming books. It provides resources for finding and learning from programming-related books.",
+  "generatedBy": "llm",
+  "highlights": [
+    "免费编程书籍",
+    "开源项目",
+    "编程学习资源"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "查找免费编程书籍",
+    "获取编程学习资源"
+  ],
+  "zh": "这是一个收集免费编程书籍的开源项目。它为学习和查找编程相关书籍提供资源。"
+}

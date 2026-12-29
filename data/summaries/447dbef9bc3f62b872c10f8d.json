@@ -1,0 +1,20 @@
+{
+  "cacheKey": "447dbef9bc3f62b872c10f8d",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "Agent-Reach aims to give AI agents the ability to read and search across the internet through a single CLI. It supports Twitter, Reddit, YouTube, GitHub, Bilibili, and XiaoHongShu, and claims to require zero API fees.",
+  "generatedBy": "llm",
+  "highlights": [
+    "Single CLI",
+    "Read and search online content",
+    "Supports six listed platforms",
+    "No API fees claimed"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "Enable AI agents to search supported platforms",
+    "Let AI agents read content from supported platforms",
+    "Access multiple platforms through one CLI"
+  ],
+  "zh": "Agent-Reach 旨在让 AI Agent 通过一个 CLI 查看、搜索整个互联网。项目支持 Twitter、Reddit、YouTube、GitHub、Bilibili 和小红书，并宣称无需 API 费用。"
+}

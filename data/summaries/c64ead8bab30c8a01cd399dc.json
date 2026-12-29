@@ -1,0 +1,24 @@
+{
+  "cacheKey": "c64ead8bab30c8a01cd399dc",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "UI UX Pro Max is an AI skill that provides design intelligence for building professional UI/UX across multiple platforms and frameworks. Version 2.0 introduces an AI-powered design system generator that produces recommendations for layouts, styles, colors, typography, interaction effects, and delivery checks.",
+  "generatedBy": "llm",
+  "highlights": [
+    "AI-powered design system generation",
+    "194 reasoning rules",
+    "80 searchable UI styles",
+    "Supports Python 3.x",
+    "Provides an npm CLI package",
+    "Includes accessibility and responsive design checks"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "Generate a design system for a landing page",
+    "Plan UI/UX for beauty, wellness, and lifestyle brands",
+    "Define layouts, color palettes, typography, and CTA placement",
+    "Create cross-platform interface design guidance",
+    "Review UI designs for accessibility and responsive behavior"
+  ],
+  "zh": "UI UX Pro Max 是一个为跨平台和多种框架构建专业 UI/UX 提供设计智能的 AI 技能。v2.0 引入 AI 驱动的设计系统生成器，可根据项目需求生成布局、风格、配色、字体、交互效果和交付检查清单。"
+}

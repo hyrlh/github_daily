@@ -1,0 +1,17 @@
+{
+  "cacheKey": "0e8e52c94b86f282bea2afa5",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "fnmonitor is a monitoring software project for the Feiniu system. Its description states that it was created entirely by AI without manual development.",
+  "generatedBy": "llm",
+  "highlights": [
+    "面向飞牛系统",
+    "AI 全程完成",
+    "系统监控软件"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "监控飞牛系统"
+  ],
+  "zh": "fnmonitor 是一款面向飞牛系统的监控软件。项目描述称其全程由 AI 完成，未进行手工开发。"
+}

@@ -1,0 +1,23 @@
+{
+  "cacheKey": "e48f6bd3483f2867af665546",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "smooth is a Windows 11 desktop tool that provides a bar, home panel, Start menu, and window switcher. It is written in Rust.",
+  "generatedBy": "llm",
+  "highlights": [
+    "面向 Windows 11",
+    "提供桌面栏",
+    "包含主页面板",
+    "支持开始菜单",
+    "提供窗口切换器",
+    "使用 Rust 编写"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "在 Windows 11 上使用桌面栏",
+    "访问主页面板",
+    "打开开始菜单",
+    "切换窗口"
+  ],
+  "zh": "smooth 是一个面向 Windows 11 的桌面工具，提供栏、主页面板、开始菜单和窗口切换器功能。该项目使用 Rust 编写。"
+}

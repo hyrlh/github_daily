@@ -1,7 +1,7 @@
 {
   "board": "heat",
   "coverage": {
-    "candidateCount": 459,
+    "candidateCount": 480,
     "dataLimitations": "Period deltas are unavailable until a prior snapshot exists.",
     "historyAvailable": true,
     "limitations": "Candidate set is bounded by configured searches and GitHub Search result limits.",
@@ -9,26 +9,26 @@
       {
         "days": 365,
         "filters": [
-          "pushed:>=2025-12-27",
-          "created:>=2025-12-27"
+          "pushed:>=2025-12-29",
+          "created:>=2025-12-29"
         ],
-        "startDate": "2025-12-27"
+        "startDate": "2025-12-29"
       },
       {
         "days": 30,
         "filters": [
-          "pushed:>=2026-11-27",
-          "created:>=2026-11-27"
+          "pushed:>=2026-11-29",
+          "created:>=2026-11-29"
         ],
-        "startDate": "2026-11-27"
+        "startDate": "2026-11-29"
       },
       {
         "days": 7,
         "filters": [
-          "pushed:>=2026-12-20",
-          "created:>=2026-12-20"
+          "pushed:>=2026-12-22",
+          "created:>=2026-12-22"
         ],
-        "startDate": "2026-12-20"
+        "startDate": "2026-12-22"
       }
     ],
     "pages": 1,
@@ -36,12 +36,12 @@
     "queries": [
       "is:public fork:false archived:false",
       "is:public fork:false archived:false stars:>=100",
-      "is:public fork:false archived:false pushed:>=2025-12-27",
-      "is:public fork:false archived:false created:>=2025-12-27",
-      "is:public fork:false archived:false pushed:>=2026-11-27",
-      "is:public fork:false archived:false created:>=2026-11-27",
-      "is:public fork:false archived:false pushed:>=2026-12-20",
-      "is:public fork:false archived:false created:>=2026-12-20"
+      "is:public fork:false archived:false pushed:>=2025-12-29",
+      "is:public fork:false archived:false created:>=2025-12-29",
+      "is:public fork:false archived:false pushed:>=2026-11-29",
+      "is:public fork:false archived:false created:>=2026-11-29",
+      "is:public fork:false archived:false pushed:>=2026-12-22",
+      "is:public fork:false archived:false created:>=2026-12-22"
     ],
     "querySorts": {
       "is:public fork:false archived:false": [
@@ -49,22 +49,22 @@
         "forks",
         "updated"
       ],
-      "is:public fork:false archived:false created:>=2025-12-27": [
+      "is:public fork:false archived:false created:>=2025-12-29": [
         "stars"
       ],
-      "is:public fork:false archived:false created:>=2026-11-27": [
+      "is:public fork:false archived:false created:>=2026-11-29": [
         "stars"
       ],
-      "is:public fork:false archived:false created:>=2026-12-20": [
+      "is:public fork:false archived:false created:>=2026-12-22": [
         "stars"
       ],
-      "is:public fork:false archived:false pushed:>=2025-12-27": [
+      "is:public fork:false archived:false pushed:>=2025-12-29": [
         "updated"
       ],
-      "is:public fork:false archived:false pushed:>=2026-11-27": [
+      "is:public fork:false archived:false pushed:>=2026-11-29": [
         "updated"
       ],
-      "is:public fork:false archived:false pushed:>=2026-12-20": [
+      "is:public fork:false archived:false pushed:>=2026-12-22": [
         "updated"
       ],
       "is:public fork:false archived:false stars:>=100": [
@@ -73,7 +73,7 @@
         "updated"
       ]
     },
-    "rankedCount": 459,
+    "rankedCount": 480,
     "sorts": [
       "stars",
       "forks",
@@ -82,7 +82,7 @@
     "source": "GitHub REST Search API",
     "topN": 10
   },
-  "endDate": "2026-12-27",
+  "endDate": "2027-01-03",
   "entries": [
     {
       "activity": {
@@ -90,716 +90,767 @@
         "prs": 0.0,
         "pushes": 0.0,
         "releases": 0.0,
-        "score": 0.37558038194444443
+        "score": 0.43748611111111113
       },
       "activityScore": null,
-      "capturedAt": "2026-12-27T13:41:52+08:00",
+      "capturedAt": "2026-12-29T11:57:52+08:00",
       "dataComplete": false,
-      "description": "Master programming by recreating your favorite technologies from scratch.",
+      "description": "A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables.",
       "forkDelta": null,
-      "forks": 53229,
+      "forks": 29222,
       "highlights": [
-        "从头复现技术",
-        "以实践为导向",
-        "帮助提升编程能力"
+        "Specialized AI agents",
+        "Distinct personalities",
+        "Defined processes",
+        "Proven deliverables",
+        "Broad role coverage"
       ],
-      "language": "Markdown",
-      "pushedAt": "2026-12-22T06:37:35Z",
+      "language": "Shell",
+      "pushedAt": "2026-12-28T07:56:32Z",
       "rank": 1,
-      "readmeExcerpt": "[![Banner](https://codecrafters.io/images/new-ccgithub-banner.png)](https://codecrafters.io/github-banner) ## Build your own &lt;insert-technology-here&gt; This repository is a compilation of well-written, step-by-step guides for re-creating our favorite technologies from scratch. > *What I cannot create, I do not understand — Richard Feynman.* It's a great way to learn. * [3D Renderer](#build-your-own-3d-renderer) * [AI Model](#build-your-own-ai-model) * [Augmented Reality](#build-your-own-aug…",
-      "repository": "codecrafters-io/build-your-own-x",
-      "score": 571292.0,
+      "readmeExcerpt": "# 🎭 The Agency: AI Specialists Ready to Transform Your Workflow > **A complete AI agency at your fingertips** - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables. [![GitHub stars](https://img.shields.io/github/stars/msitarzewski/agency-agents?style=social)](https://github.com/msitarzewski/agency-agents) [![License: MIT](https://img.shields.io/badge/License-MIT-yello…",
+      "repository": "msitarzewski/agency-agents",
+      "score": 178725.0,
       "source": "GitHub description/README",
       "starDelta": null,
-      "stars": 571292,
+      "stars": 178725,
       "summary": {
-        "cacheKey": "950008c74b8184e2a79d4112",
+        "cacheKey": "d0dcd031287a94a21af1aa75",
         "cacheNamespace": "llm:gpt-6.3-astra",
-        "en": "This open-source project helps people master programming by recreating their favorite technologies from scratch. It emphasizes hands-on learning through building technologies independently.",
+        "en": "This project presents a complete AI agency composed of specialized agents with distinct expertise, personalities, processes, and deliverables. Its roles range from frontend development and Reddit community work to injecting whimsy and reality-checking.",
         "generatedBy": "llm",
         "highlights": [
-          "从头复现技术",
-          "以实践为导向",
-          "帮助提升编程能力"
+          "Specialized AI agents",
+          "Distinct personalities",
+          "Defined processes",
+          "Proven deliverables",
+          "Broad role coverage"
         ],
         "source": "GitHub description/README",
         "translationAvailable": true,
         "useCases": [
-          "通过动手构建学习编程",
-          "深入理解技术原理",
-          "练习独立实现技术系统"
+          "Frontend development assistance",
+          "Reddit community engagement",
+          "Creative idea generation",
+          "Reality checking"
         ],
-        "zh": "这是一个通过从头开始复现自己喜欢的技术来掌握编程的开源项目。它以实践为导向，鼓励学习者通过构建技术系统来提升编程能力。"
+        "zh": "这是一个完整的 AI 代理机构项目，提供多种具有不同专业方向和个性的专用 AI 代理。代理涵盖前端开发、Reddit 社区运营、创意表达和现实检验等角色，并配有相应的工作流程与交付成果。"
       },
-      "topics": [
-        "awesome-list",
-        "free",
-        "programming",
-        "tutorial-code",
-        "tutorial-exercises",
-        "tutorials"
-      ],
+      "topics": [],
       "trendingScore": null,
-      "updatedAt": "2026-12-27T05:36:28Z",
-      "url": "https://github.com/codecrafters-io/build-your-own-x",
+      "updatedAt": "2026-12-29T03:56:19Z",
+      "url": "https://github.com/msitarzewski/agency-agents",
       "useCases": [
-        "通过动手构建学习编程",
-        "深入理解技术原理",
-        "练习独立实现技术系统"
+        "Frontend development assistance",
+        "Reddit community engagement",
+        "Creative idea generation",
+        "Reality checking"
       ]
     },
     {
       "activity": {
-        "issues": 0.0,
-        "prs": 0.0,
+        "issues": 1.0,
+        "prs": 4.0,
         "pushes": 0.0,
         "releases": 0.0,
-        "score": 0.0
+        "score": 0.4413477430555556
       },
       "activityScore": null,
-      "capturedAt": "2026-12-27T13:41:52+08:00",
+      "capturedAt": "2026-12-29T11:57:52+08:00",
       "dataComplete": false,
-      "description": "😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chance to catch up with the existing ones]",
+      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
       "forkDelta": null,
-      "forks": 39326,
+      "forks": 18120,
       "highlights": [
-        "涵盖多种有趣主题",
-        "以 Awesome 列表为核心",
-        "暂时关闭 Pull Request"
+        "AI-powered design system generation",
+        "194 reasoning rules",
+        "80 searchable UI styles",
+        "Supports Python 3.x",
+        "Provides an npm CLI package",
+        "Includes accessibility and responsive design checks"
       ],
-      "language": null,
-      "pushedAt": "2026-09-02T02:10:47Z",
+      "language": "Python",
+      "pushedAt": "2026-12-27T22:07:15Z",
       "rank": 2,
-      "readmeExcerpt": "<div align=\"center\"> <img width=\"500\" height=\"350\" src=\"media/logo.svg\" alt=\"Awesome\"> <br> <br> <br> <br> <div> <sub>Check out my macOS app</sub> <br> <h2> <a href=\"https://sindresorhus.com/supercharge\">Supercharge</a> <br> <sup>Elevate your Mac experience</sup> </h2> </div> <br> <br> <br> <br> <hr> <p> <sup> <a href=\"https://github.com/sponsors/sindresorhus\">My open source work is supported by the community</a> </sup> </p> <p> <sup>Special thanks to:</sup> <br> <br> <br> <a href=\"https://depo…",
-      "repository": "sindresorhus/awesome",
-      "score": 559128.0,
+      "readmeExcerpt": "# [UI UX Pro Max](https://uupm.cc) <p align=\"center\"> <a href=\"https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/README.az.md\">🇦🇿 Azərbaycanca</a> | <a href=\"https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/README.ar.md\">🇸🇦 العربية</a> | <a href=\"https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/README.id.md\">🇮🇩 Bahasa Indonesia</a> | <a href=\"https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/README.ja.md\">🇯🇵 日本語</a> | <a href=\"ht…",
+      "repository": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "score": 174974.0,
       "source": "GitHub description/README",
       "starDelta": null,
-      "stars": 559128,
+      "stars": 174974,
       "summary": {
-        "cacheKey": "f448ee6c38d1b2c7dcaa8232",
+        "cacheKey": "c64ead8bab30c8a01cd399dc",
         "cacheNamespace": "llm:gpt-6.3-astra",
-        "en": "This repository is a collection of Awesome lists covering many interesting topics. Pull requests are temporarily disabled while the maintainer catches up with existing submissions.",
+        "en": "UI UX Pro Max is an AI skill that provides design intelligence for building professional UI/UX across multiple platforms and frameworks. Version 2.0 introduces an AI-powered design system generator that produces recommendations for layouts, styles, colors, typography, interaction effects, and delivery checks.",
         "generatedBy": "llm",
         "highlights": [
-          "涵盖多种有趣主题",
-          "以 Awesome 列表为核心",
-          "暂时关闭 Pull Request"
+          "AI-powered design system generation",
+          "194 reasoning rules",
+          "80 searchable UI styles",
+          "Supports Python 3.x",
+          "Provides an npm CLI package",
+          "Includes accessibility and responsive design checks"
         ],
         "source": "GitHub description/README",
         "translationAvailable": true,
         "useCases": [
-          "发现不同主题的精选资源",
-          "浏览和参考 Awesome 列表",
-          "查找感兴趣领域的相关内容"
+          "Generate a design system for a landing page",
+          "Plan UI/UX for beauty, wellness, and lifestyle brands",
+          "Define layouts, color palettes, typography, and CTA placement",
+          "Create cross-platform interface design guidance",
+          "Review UI designs for accessibility and responsive behavior"
         ],
-        "zh": "这是一个收集各类有趣主题的 Awesome 资源列表项目。仓库当前暂时关闭了 Pull Request，直到维护者处理完现有请求。"
+        "zh": "UI UX Pro Max 是一个为跨平台和多种框架构建专业 UI/UX 提供设计智能的 AI 技能。v2.0 引入 AI 驱动的设计系统生成器，可根据项目需求生成布局、风格、配色、字体、交互效果和交付检查清单。"
       },
       "topics": [
-        "awesome",
-        "awesome-list",
-        "lists",
-        "resources",
-        "unicorns"
+        "ai-skills",
+        "antigravity",
+        "claude",
+        "claude-code",
+        "codex",
+        "command-line",
+        "copilot",
+        "cursor-ai",
+        "html5",
+        "kiro",
+        "landing-page",
+        "mobile-ui",
+        "qoder",
+        "react",
+        "tailwindcss",
+        "trae",
+        "ui-design",
+        "uikit",
+        "windsurf-ai"
       ],
       "trendingScore": null,
-      "updatedAt": "2026-12-27T05:41:21Z",
-      "url": "https://github.com/sindresorhus/awesome",
+      "updatedAt": "2026-12-29T03:58:24Z",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
       "useCases": [
-        "发现不同主题的精选资源",
-        "浏览和参考 Awesome 列表",
-        "查找感兴趣领域的相关内容"
+        "Generate a design system for a landing page",
+        "Plan UI/UX for beauty, wellness, and lifestyle brands",
+        "Define layouts, color palettes, typography, and CTA placement",
+        "Create cross-platform interface design guidance",
+        "Review UI designs for accessibility and responsive behavior"
+      ]
+    },
+    {
+      "activity": {
+        "issues": 33.0,
+        "prs": 16.0,
+        "pushes": 5.0,
+        "releases": 0.0,
+        "score": 0.546165625
+      },
+      "activityScore": null,
+      "capturedAt": "2026-12-29T11:57:52+08:00",
+      "dataComplete": false,
+      "description": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. ",
+      "forkDelta": null,
+      "forks": 35648,
+      "highlights": [
+        "支持文本模型",
+        "支持视觉模型",
+        "支持音频模型",
+        "支持多模态模型",
+        "支持推理与训练"
+      ],
+      "language": "Python",
+      "pushedAt": "2026-12-29T01:01:46Z",
+      "rank": 3,
+      "readmeExcerpt": "<!--- Copyright 2020 The HuggingFace Team. All rights reserved. Licensed under the Apache License, Version 2.0 (the \"License\"); you may not use this file except in compliance with the License. You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0 Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License…",
+      "repository": "huggingface/transformers",
+      "score": 170476.0,
+      "source": "GitHub description/README",
+      "starDelta": null,
+      "stars": 170476,
+      "summary": {
+        "cacheKey": "9a7a1fac88f6b6e274e1b72d",
+        "cacheNamespace": "llm:gpt-6.3-astra",
+        "en": "🤗 Transformers is a model-definition framework for state-of-the-art machine learning models across text, vision, audio, and multimodal domains. It supports both inference and training.",
+        "generatedBy": "llm",
+        "highlights": [
+          "支持文本模型",
+          "支持视觉模型",
+          "支持音频模型",
+          "支持多模态模型",
+          "支持推理与训练"
+        ],
+        "source": "GitHub description/README",
+        "translationAvailable": true,
+        "useCases": [
+          "文本模型推理",
+          "视觉模型推理",
+          "音频模型推理",
+          "多模态模型推理",
+          "机器学习模型训练"
+        ],
+        "zh": "🤗 Transformers 是一个用于定义先进机器学习模型的框架，支持文本、视觉、音频和多模态模型。它可用于模型推理和训练。"
+      },
+      "topics": [
+        "audio",
+        "deep-learning",
+        "deepseek",
+        "gemma",
+        "glm",
+        "hacktoberfest",
+        "llm",
+        "machine-learning",
+        "model-hub",
+        "natural-language-processing",
+        "nlp",
+        "pretrained-models",
+        "python",
+        "pytorch",
+        "pytorch-transformers",
+        "qwen",
+        "speech-recognition",
+        "transformer",
+        "vlm"
+      ],
+      "trendingScore": null,
+      "updatedAt": "2026-12-29T03:35:51Z",
+      "url": "https://github.com/huggingface/transformers",
+      "useCases": [
+        "文本模型推理",
+        "视觉模型推理",
+        "音频模型推理",
+        "多模态模型推理",
+        "机器学习模型训练"
+      ]
+    },
+    {
+      "activity": {
+        "issues": 14.0,
+        "prs": 6.0,
+        "pushes": 0.0,
+        "releases": 0.0,
+        "score": 0.4884244791666667
+      },
+      "activityScore": null,
+      "capturedAt": "2026-12-29T11:57:52+08:00",
+      "dataComplete": false,
+      "description": "A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience",
+      "forkDelta": null,
+      "forks": 12014,
+      "highlights": [
+        "Built with Tauri",
+        "Modern GUI client",
+        "Supports Windows, macOS, and Linux",
+        "Designed for tailored proxy experiences"
+      ],
+      "language": "Rust",
+      "pushedAt": "2026-12-29T01:26:37Z",
+      "rank": 4,
+      "readmeExcerpt": "<h1 align=\"center\"> <img src=\"./src-tauri/icons/icon.png\" alt=\"Clash\" width=\"128\" /> <br> Continuation of <a href=\"https://github.com/zzzgydi/clash-verge\">Clash Verge</a> <br> </h1> <h3 align=\"center\"> A Clash Meta GUI based on <a href=\"https://github.com/tauri-apps/tauri\">Tauri</a>. </h3> <p align=\"center\"> Languages: <a href=\"./docs/README_en.md\">English</a> · <a href=\"./docs/README_es.md\">Español</a> · <a href=\"./docs/README_fa.md\">فارسی</a> · <a href=\"./docs/README_ja.md\">日本語</a> · <a href=…",
+      "repository": "clash-verge-rev/clash-verge-rev",
+      "score": 168427.0,
+      "source": "GitHub description/README",
+      "starDelta": null,
+      "stars": 168427,
+      "summary": {
+        "cacheKey": "a3d0bffa24a7e016cefc9d73",
+        "cacheNamespace": "llm:gpt-6.3-astra",
+        "en": "Clash Verge Rev is a modern GUI client built with Tauri for a tailored proxy experience. It runs on Windows, macOS, and Linux.",
+        "generatedBy": "llm",
+        "highlights": [
+          "Built with Tauri",
+          "Modern GUI client",
+          "Supports Windows, macOS, and Linux",
+          "Designed for tailored proxy experiences"
+        ],
+        "source": "GitHub description/README",
+        "translationAvailable": true,
+        "useCases": [
+          "Using a GUI-based proxy client",
+          "Managing proxy experiences on Windows",
+          "Managing proxy experiences on macOS",
+          "Managing proxy experiences on Linux"
+        ],
+        "zh": "Clash Verge Rev 是一款基于 Tauri 构建的现代 GUI 客户端，旨在提供定制化的代理体验。它支持 Windows、macOS 和 Linux。"
+      },
+      "topics": [
+        "clash",
+        "clash-meta",
+        "clash-verge",
+        "linux",
+        "mac",
+        "mihomo",
+        "tauri-app",
+        "windows"
+      ],
+      "trendingScore": null,
+      "updatedAt": "2026-12-29T03:50:44Z",
+      "url": "https://github.com/clash-verge-rev/clash-verge-rev",
+      "useCases": [
+        "Using a GUI-based proxy client",
+        "Managing proxy experiences on Windows",
+        "Managing proxy experiences on macOS",
+        "Managing proxy experiences on Linux"
+      ]
+    },
+    {
+      "activity": {
+        "issues": 1.0,
+        "prs": 2.0,
+        "pushes": 0.0,
+        "releases": 0.0,
+        "score": 0.006
+      },
+      "activityScore": null,
+      "capturedAt": "2026-12-29T11:57:52+08:00",
+      "dataComplete": false,
+      "description": "Stable Diffusion web UI",
+      "forkDelta": null,
+      "forks": 30342,
+      "highlights": [
+        "Web-based interface",
+        "For Stable Diffusion",
+        "Open-source GitHub project"
+      ],
+      "language": "Python",
+      "pushedAt": "2026-03-02T07:00:53Z",
+      "rank": 5,
+      "readmeExcerpt": "# Stable Diffusion web UI A web interface for Stable Diffusion, implemented using Gradio library. ![](screenshot.png) ## Features [Detailed feature showcase with images](https://github.com/AUTOMATIC1111/stable-diffusion-webui/wiki/Features): - Original txt2img and img2img modes - One click install and run script (but you still must install python and git) - Outpainting - Inpainting - Color Sketch - Prompt Matrix - Stable Diffusion Upscale - Attention, specify parts of text that the model should…",
+      "repository": "AUTOMATIC1111/stable-diffusion-webui",
+      "score": 165537.0,
+      "source": "GitHub description/README",
+      "starDelta": null,
+      "stars": 165537,
+      "summary": {
+        "cacheKey": "7ecb4dcee4e51e755a311728",
+        "cacheNamespace": "llm:gpt-6.3-astra",
+        "en": "Stable Diffusion Web UI is a web-based interface for Stable Diffusion. The project is hosted on GitHub.",
+        "generatedBy": "llm",
+        "highlights": [
+          "Web-based interface",
+          "For Stable Diffusion",
+          "Open-source GitHub project"
+        ],
+        "source": "GitHub description/README",
+        "translationAvailable": true,
+        "useCases": [
+          "Accessing Stable Diffusion through a web UI"
+        ],
+        "zh": "Stable Diffusion Web UI 是一个用于 Stable Diffusion 的网页界面项目。该项目托管在 GitHub 上。"
+      },
+      "topics": [
+        "ai",
+        "ai-art",
+        "deep-learning",
+        "diffusion",
+        "gradio",
+        "image-generation",
+        "image2image",
+        "img2img",
+        "pytorch",
+        "stable-diffusion",
+        "text2image",
+        "torch",
+        "txt2img",
+        "unstable",
+        "upscaling",
+        "web"
+      ],
+      "trendingScore": null,
+      "updatedAt": "2026-12-29T03:51:55Z",
+      "url": "https://github.com/AUTOMATIC1111/stable-diffusion-webui",
+      "useCases": [
+        "Accessing Stable Diffusion through a web UI"
       ]
     },
     {
       "activity": {
         "issues": 20.0,
-        "prs": 37.0,
-        "pushes": 9.0,
+        "prs": 33.0,
+        "pushes": 1.0,
         "releases": 0.0,
-        "score": 0.5639171875
+        "score": 0.5559895833333333
       },
       "activityScore": null,
-      "capturedAt": "2026-12-27T13:41:52+08:00",
+      "capturedAt": "2026-12-29T11:57:52+08:00",
       "dataComplete": false,
-      "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
+      "description": "A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io",
       "forkDelta": null,
-      "forks": 121567,
+      "forks": 10663,
       "highlights": [
-        "支持从应用行为到原生二进制文件的逆向分析",
-        "强调重新构想分析对象",
-        "提供 Discord 社区"
+        "Cross-platform desktop application",
+        "Supports multiple AI coding and agent tools",
+        "One-click API provider switching",
+        "Centralized MCP management",
+        "Centralized Skills and prompt management",
+        "Built with Tauri 2"
       ],
-      "language": "TypeScript",
-      "pushedAt": "2026-12-27T05:33:55Z",
-      "rank": 3,
-      "readmeExcerpt": "<div align=\"center\"> <img src=\"docs/assets/rea-logo.png\" alt=\"REA: Reverse Engineer Anything logo\" width=\"200\"> # REA: Reverse Engineer Anything **See a feature you like. Understand how it works, down to the binary level.** Ask your coding agent about an app, a game or a website. REA lets it look inside,<br /> explain how a feature works, show the evidence, and build a version for your project. [![GitHub stars](https://img.shields.io/github/stars/morluto/rea?style=flat-square&logo=github)](http…",
-      "repository": "morluto/rea",
-      "score": 511913.0,
-      "source": "GitHub description/README",
-      "starDelta": null,
-      "stars": 511913,
-      "summary": {
-        "cacheKey": "4b6f71b8bb73fb9cc514297d",
-        "cacheNamespace": "llm:gpt-6.3-astra",
-        "en": "RE is an open-source project for reverse engineering, covering analysis from application behavior down to native binaries. It also emphasizes reimagining what is analyzed and provides a Discord community link.",
-        "generatedBy": "llm",
-        "highlights": [
-          "支持从应用行为到原生二进制文件的逆向分析",
-          "强调重新构想分析对象",
-          "提供 Discord 社区"
-        ],
-        "source": "GitHub description/README",
-        "translationAvailable": true,
-        "useCases": [
-          "逆向分析应用行为",
-          "分析原生二进制文件",
-          "参与 RE Discord 社区"
-        ],
-        "zh": "RE 是一个用于逆向分析的开源项目，目标是从应用行为一直分析到原生二进制文件。项目也强调对分析结果进行重新构想，并提供 Discord 社区链接。"
-      },
-      "topics": [
-        "agent-skills",
-        "ai",
-        "android",
-        "blood",
-        "claude-code",
-        "cli",
-        "cpp",
-        "dsh-plugin",
-        "html",
-        "java",
-        "javascript",
-        "linux",
-        "mcp",
-        "nodejs",
-        "python",
-        "rea",
-        "react",
-        "rust",
-        "touhou",
-        "typescript"
-      ],
-      "trendingScore": null,
-      "updatedAt": "2026-12-27T05:40:56Z",
-      "url": "https://github.com/morluto/rea",
-      "useCases": [
-        "逆向分析应用行为",
-        "分析原生二进制文件",
-        "参与 RE Discord 社区"
-      ]
-    },
-    {
-      "activity": {
-        "issues": 2.0,
-        "prs": 22.0,
-        "pushes": 3.0,
-        "releases": 0.0,
-        "score": 0.47717048611111107
-      },
-      "activityScore": null,
-      "capturedAt": "2026-12-27T13:41:52+08:00",
-      "dataComplete": false,
-      "description": "A collective list of free APIs",
-      "forkDelta": null,
-      "forks": 57807,
-      "highlights": [
-        "Collective list of free APIs",
-        "Centralized API directory",
-        "Open-source project"
-      ],
-      "language": "Python",
-      "pushedAt": "2026-12-25T20:22:14Z",
-      "rank": 4,
-      "readmeExcerpt": "<h1 align=\"center\">Public APIs</h1> <div align=\"center\">Sponsored by</div> <br/> <div> <p align=\"center\"><a href=\"https://apilayer.com/products?utm_source=Github&utm_medium=Referral&utm_campaign=Public-apis-repo&utm_content=sponsored\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\".github/cs1586-APILayerLogoUpdate2022-LJ_v2-HighRes.png\" width=\"220px\"><source media=\"(prefers-color-scheme: light)\" srcset=\".github/cs1586-APILayerLogoUpdate2022-LJ_v2-HighRes.png\" width=\"220px\"><img a…",
-      "repository": "public-apis/public-apis",
-      "score": 506493.0,
-      "source": "GitHub description/README",
-      "starDelta": null,
-      "stars": 506493,
-      "summary": {
-        "cacheKey": "d31b829e8f533585a66a5c69",
-        "cacheNamespace": "llm:gpt-6.3-astra",
-        "en": "This open-source project is a collective list of free APIs. It provides a centralized directory for discovering relevant services.",
-        "generatedBy": "llm",
-        "highlights": [
-          "Collective list of free APIs",
-          "Centralized API directory",
-          "Open-source project"
-        ],
-        "source": "GitHub description/README",
-        "translationAvailable": true,
-        "useCases": [
-          "Discover free APIs",
-          "Find APIs for projects",
-          "Browse available services"
-        ],
-        "zh": "这是一个汇集免费 API 的开源项目。它提供了一个集中整理的 API 列表，便于用户查找相关服务。"
-      },
-      "topics": [
-        "api",
-        "apis",
-        "dataset",
-        "development",
-        "free",
-        "list",
-        "lists",
-        "open-source",
-        "public",
-        "public-api",
-        "public-apis",
-        "resources",
-        "software"
-      ],
-      "trendingScore": null,
-      "updatedAt": "2026-12-27T05:33:05Z",
-      "url": "https://github.com/public-apis/public-apis",
-      "useCases": [
-        "Discover free APIs",
-        "Find APIs for projects",
-        "Browse available services"
-      ]
-    },
-    {
-      "activity": {
-        "issues": 5.0,
-        "prs": 7.0,
-        "pushes": 3.0,
-        "releases": 0.0,
-        "score": 0.4558888888888889
-      },
-      "activityScore": null,
-      "capturedAt": "2026-12-27T13:41:52+08:00",
-      "dataComplete": false,
-      "description": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
-      "forkDelta": null,
-      "forks": 46891,
-      "highlights": [
-        "开源代码库",
-        "包含课程内容",
-        "覆盖数学、编程和计算机科学",
-        "免费学习"
-      ],
-      "language": "TypeScript",
-      "pushedAt": "2026-12-26T00:43:12Z",
-      "rank": 5,
-      "readmeExcerpt": "[![freeCodeCamp Social Banner](https://cdn.freecodecamp.org/platform/universal/fcc_banner_new.png)](https://www.freecodecamp.org/) [![first-timers-only Friendly](https://img.shields.io/badge/first--timers--only-friendly-blue.svg)](https://www.firsttimersonly.com/) [![Discord](https://img.shields.io/discord/692816967895220344?logo=discord&label=Discord&color=5865F2)](https://discord.gg/PRyKn3Vbay) [![LFX Active Contributors](https://insights.linuxfoundation.org/api/badge/active-contributors?proj…",
-      "repository": "freeCodeCamp/freeCodeCamp",
-      "score": 460613.0,
-      "source": "GitHub description/README",
-      "starDelta": null,
-      "stars": 460613,
-      "summary": {
-        "cacheKey": "2ac9708ae6b60d7f1cc55d01",
-        "cacheNamespace": "llm:gpt-6.3-astra",
-        "en": "The open-source codebase and curriculum for freeCodeCamp.org. It provides free learning content in mathematics, programming, and computer science.",
-        "generatedBy": "llm",
-        "highlights": [
-          "开源代码库",
-          "包含课程内容",
-          "覆盖数学、编程和计算机科学",
-          "免费学习"
-        ],
-        "source": "GitHub description/README",
-        "translationAvailable": true,
-        "useCases": [
-          "学习数学",
-          "学习编程",
-          "学习计算机科学"
-        ],
-        "zh": "freeCodeCamp.org 的开源代码库和课程项目。它提供免费的数学、编程和计算机科学学习内容。"
-      },
-      "topics": [
-        "careers",
-        "certification",
-        "community",
-        "curriculum",
-        "d3",
-        "education",
-        "freecodecamp",
-        "javascript",
-        "learn-to-code",
-        "math",
-        "nodejs",
-        "nonprofits",
-        "programming",
-        "react",
-        "teachers"
-      ],
-      "trendingScore": null,
-      "updatedAt": "2026-12-27T04:14:23Z",
-      "url": "https://github.com/freeCodeCamp/freeCodeCamp",
-      "useCases": [
-        "学习数学",
-        "学习编程",
-        "学习计算机科学"
-      ]
-    },
-    {
-      "activity": {
-        "issues": 3.0,
-        "prs": 20.0,
-        "pushes": 0.0,
-        "releases": 0.0,
-        "score": 0.41689201388888886
-      },
-      "activityScore": null,
-      "capturedAt": "2026-12-27T13:41:52+08:00",
-      "dataComplete": false,
-      "description": ":books: Freely available programming books",
-      "forkDelta": null,
-      "forks": 67431,
-      "highlights": [
-        "免费编程书籍",
-        "开源 GitHub 项目"
-      ],
-      "language": "Python",
-      "pushedAt": "2026-12-21T23:07:30Z",
+      "language": "Rust",
+      "pushedAt": "2026-12-29T03:56:52Z",
       "rank": 6,
-      "readmeExcerpt": "# List of Free Learning Resources In Many Languages <div align=\"center\" markdown=\"1\"> [![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome)&#160; [![License: CC BY 4.0](https://img.shields.io/github/license/EbookFoundation/free-programming-books)](https://creativecommons.org/licenses/by/4.0/)&#160; [![Hacktoberfest 2025 stats](https://img.shields.io/github/hacktoberfest/2025/EbookFoundation/fre…",
-      "repository": "EbookFoundation/free-programming-books",
-      "score": 404405.0,
+      "readmeExcerpt": "<div align=\"center\"> # CC Switch ### The All-in-One Manager for Claude Code, Claude Desktop, Codex, Gemini CLI, Grok Build, OpenCode, OpenClaw, Hermes Agent, Pi, MiniMax Code, Kimi Code, DeepSeek Harness, Antigravity, Oh My Pi, GitHub Copilot CLI, WorkBuddy, CodeBuddy CLI, ZCode, Qoder CLI & Step Code **Switch API providers in one click and manage MCP, Skills, and Prompts in one place — no more hand-editing JSON / TOML / YAML config files.** [![Version](https://img.shields.io/github/v/release/f…",
+      "repository": "farion1231/cc-switch",
+      "score": 164763.0,
       "source": "GitHub description/README",
       "starDelta": null,
-      "stars": 404405,
+      "stars": 164763,
       "summary": {
-        "cacheKey": "dea75c082dbcc8503e24e65c",
+        "cacheKey": "4c1c3c2c34566f81e4de3bc2",
         "cacheNamespace": "llm:gpt-6.3-astra",
-        "en": "This open-source GitHub project collects freely available programming books. It provides programming book resources for learners.",
+        "en": "CC Switch is a cross-platform desktop all-in-one management tool for Claude Code, Claude Desktop, Codex, Gemini CLI, OpenCode, DeepSeek Harness, and more. It enables one-click API provider switching and centralized management of MCP, Skills, and prompts without manually editing JSON, TOML, or YAML configuration files.",
         "generatedBy": "llm",
         "highlights": [
-          "免费编程书籍",
-          "开源 GitHub 项目"
+          "Cross-platform desktop application",
+          "Supports multiple AI coding and agent tools",
+          "One-click API provider switching",
+          "Centralized MCP management",
+          "Centralized Skills and prompt management",
+          "Built with Tauri 2"
         ],
         "source": "GitHub description/README",
         "translationAvailable": true,
         "useCases": [
-          "查找免费编程书籍",
-          "获取编程学习资源"
+          "Switch API providers for supported AI assistants",
+          "Manage MCP configurations across tools",
+          "Organize Skills and prompts",
+          "Avoid manual JSON, TOML, or YAML configuration edits",
+          "Use AI assistant configurations on Windows, macOS, or Linux"
         ],
-        "zh": "这是一个整理免费编程书籍的开源 GitHub 项目。它为学习者提供可获取的编程书籍资源。"
+        "zh": "CC Switch 是一款跨平台桌面全能管理工具，支持 Claude Code、Claude Desktop、Codex、Gemini CLI、OpenCode、DeepSeek Harness 等多种 AI 助手。它可一键切换 API 供应商，并统一管理 MCP、Skills 和提示词，减少手动编辑 JSON、TOML 或 YAML 配置文件的需要。"
       },
       "topics": [
-        "books",
-        "education",
-        "hacktoberfest",
-        "list",
-        "resource"
+        "ai-tools",
+        "claude-code",
+        "codex",
+        "deepseek-harness",
+        "desktop-app",
+        "grok",
+        "grokbuild",
+        "hermes",
+        "kimi-code",
+        "mcp",
+        "open-source",
+        "opencode",
+        "pi",
+        "provider-management",
+        "rust",
+        "skills",
+        "skills-management",
+        "tauri",
+        "wsl-support"
       ],
       "trendingScore": null,
-      "updatedAt": "2026-12-27T05:39:58Z",
-      "url": "https://github.com/EbookFoundation/free-programming-books",
+      "updatedAt": "2026-12-29T03:49:43Z",
+      "url": "https://github.com/farion1231/cc-switch",
       "useCases": [
-        "查找免费编程书籍",
-        "获取编程学习资源"
+        "Switch API providers for supported AI assistants",
+        "Manage MCP configurations across tools",
+        "Organize Skills and prompts",
+        "Avoid manual JSON, TOML, or YAML configuration edits",
+        "Use AI assistant configurations on Windows, macOS, or Linux"
       ]
     },
     {
       "activity": {
-        "issues": 43.0,
-        "prs": 42.0,
-        "pushes": 10.0,
+        "issues": 13.0,
+        "prs": 62.0,
+        "pushes": 2.0,
         "releases": 0.0,
-        "score": 0.6199946180555556
+        "score": 0.5999402777777778
       },
       "activityScore": null,
-      "capturedAt": "2026-12-27T13:41:52+08:00",
+      "capturedAt": "2026-12-29T11:57:52+08:00",
       "dataComplete": false,
-      "description": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
+      "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
       "forkDelta": null,
-      "forks": 83307,
+      "forks": 26035,
       "highlights": [
-        "AI focused on doing things",
-        "Claims support for any OS",
-        "Claims support for any platform",
-        "Lobster-themed identity"
+        "Agentic workflow development",
+        "RAG pipeline building",
+        "Rich AI model support",
+        "Tool integration",
+        "Collaborative workspace",
+        "Cloud, VPC, and self-hosted deployment"
       ],
-      "language": "TypeScript",
-      "pushedAt": "2026-12-27T05:41:21Z",
+      "language": "Python",
+      "pushedAt": "2026-12-29T03:52:08Z",
       "rank": 7,
-      "readmeExcerpt": "# OpenClaw 🦞 — Your assistant, on your devices, in your chats <p align=\"center\"> <picture> <source media=\"(prefers-color-scheme: light)\" srcset=\"https://raw.githubusercontent.com/openclaw/openclaw/main/docs/assets/openclaw-banner-light.png\"> <img src=\"https://raw.githubusercontent.com/openclaw/openclaw/main/docs/assets/openclaw-banner-dark.png\" alt=\"OpenClaw — EXFOLIATE! EXFOLIATE! Your AI assistant, running on your own devices.\"> </picture> </p> <p align=\"center\"> <a href=\"https://github.com/o…",
-      "repository": "openclaw/openclaw",
-      "score": 396888.0,
+      "readmeExcerpt": "<h1 align=\"center\">Build AI agents and workflows with Dify</h1> <p align=\"center\">Use Dify’s open-source visual editor to connect models, tools, and data. Publish a web app or API.</p> <p align=\"center\"> <strong><a href=\"https://cloud.dify.ai\">Try Dify Cloud</a></strong> · <strong><a href=\"#self-host-with-docker-compose\">Self-host with Docker</a></strong> · <a href=\"https://docs.dify.ai/en/home\">Documentation</a> </p> <p align=\"center\"> <a href=\"https://cloud.dify.ai\"><img src=\"./images/GitHub_…",
+      "repository": "langgenius/dify",
+      "score": 163891.0,
       "source": "GitHub description/README",
       "starDelta": null,
-      "stars": 396888,
+      "stars": 163891,
       "summary": {
-        "cacheKey": "65c65c55957d1e54a0f7c72b",
+        "cacheKey": "785e6fe3ab1e7e504f4048e9",
         "cacheNamespace": "llm:gpt-6.3-astra",
-        "en": "OpenClaw presents itself as an AI that “really does things.” Its README claims support for any operating system and platform, with “the lobster way” as its project identity.",
+        "en": "Dify is a collaborative workspace for building agentic workflows and RAG pipelines with broad AI model and tool support. It can be deployed in the cloud, within a VPC, or self-hosted, helping teams move from prototyping to production without rebuilding the stack.",
         "generatedBy": "llm",
         "highlights": [
-          "AI focused on doing things",
-          "Claims support for any OS",
-          "Claims support for any platform",
-          "Lobster-themed identity"
+          "Agentic workflow development",
+          "RAG pipeline building",
+          "Rich AI model support",
+          "Tool integration",
+          "Collaborative workspace",
+          "Cloud, VPC, and self-hosted deployment"
         ],
         "source": "GitHub description/README",
         "translationAvailable": true,
         "useCases": [
-          "Using an AI intended to perform tasks",
-          "Cross-platform AI usage"
+          "Build agentic workflows",
+          "Create RAG pipelines",
+          "Prototype AI applications",
+          "Deploy AI applications to production",
+          "Collaborate on AI projects"
         ],
-        "zh": "OpenClaw 将自己定位为一个“真正做事的 AI”项目。README 声称其支持任意操作系统和平台，并以“龙虾方式”作为项目标识。"
+        "zh": "Dify 是一个用于构建智能体工作流和 RAG 管道的协作式工作空间，支持丰富的 AI 模型与工具。它可部署在云端、VPC 或自托管环境中，帮助团队从原型开发推进到生产环境，而无需重建技术栈。"
+      },
+      "topics": [
+        "agent",
+        "agentic-ai",
+        "agentic-framework",
+        "agentic-workflow",
+        "ai",
+        "automation",
+        "claude",
+        "deepseek",
+        "genai",
+        "gpt",
+        "llm",
+        "low-code",
+        "mcp",
+        "no-code",
+        "openai",
+        "python",
+        "skills",
+        "workflow"
+      ],
+      "trendingScore": null,
+      "updatedAt": "2026-12-29T03:52:50Z",
+      "url": "https://github.com/langgenius/dify",
+      "useCases": [
+        "Build agentic workflows",
+        "Create RAG pipelines",
+        "Prototype AI applications",
+        "Deploy AI applications to production",
+        "Collaborate on AI projects"
+      ]
+    },
+    {
+      "activity": {
+        "issues": 36.0,
+        "prs": 38.0,
+        "pushes": 1.0,
+        "releases": 0.0,
+        "score": 0.5977887152777777
+      },
+      "activityScore": null,
+      "capturedAt": "2026-12-29T11:57:52+08:00",
+      "dataComplete": false,
+      "description": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
+      "forkDelta": null,
+      "forks": 23519,
+      "highlights": [
+        "Self-hosted and extensible",
+        "Supports fully offline operation",
+        "Connects to Ollama",
+        "Supports OpenAI-compatible APIs",
+        "Supports Agent Client Protocol",
+        "Available through Python and Docker"
+      ],
+      "language": "Svelte",
+      "pushedAt": "2026-12-29T03:37:35Z",
+      "rank": 8,
+      "readmeExcerpt": "<h2>Open WebUI</h2> <p>Open WebUI is <a href=\"https://docs.openwebui.com/\"><strong>a home for AI</strong></a>: an extensible, easy-to-use, self-hosted platform built to run entirely offline. Connect local models through Ollama, use OpenAI-compatible APIs for local and cloud models, or add agents through <a href=\"https://docs.openwebui.com/features/open-terminal/agents\">Agent Client Protocol (ACP)</a>.</p> [English](README.md) | [简体中文](README.zh.md) | [繁體中文](README.zht.md) | [한국어](README.ko.md)…",
+      "repository": "open-webui/open-webui",
+      "score": 162386.0,
+      "source": "GitHub description/README",
+      "starDelta": null,
+      "stars": 162386,
+      "summary": {
+        "cacheKey": "3735bf76b4af3c7967068294",
+        "cacheNamespace": "llm:gpt-6.3-astra",
+        "en": "Open WebUI is a user-friendly, extensible, self-hosted AI platform that can run fully offline. It connects to local models through Ollama, to local or cloud models through OpenAI-compatible APIs, and can add agents through the Agent Client Protocol.",
+        "generatedBy": "llm",
+        "highlights": [
+          "Self-hosted and extensible",
+          "Supports fully offline operation",
+          "Connects to Ollama",
+          "Supports OpenAI-compatible APIs",
+          "Supports Agent Client Protocol",
+          "Available through Python and Docker"
+        ],
+        "source": "GitHub description/README",
+        "translationAvailable": true,
+        "useCases": [
+          "Access local AI models through a web interface",
+          "Connect local and cloud AI services",
+          "Run an AI interface in offline environments",
+          "Add agent capabilities",
+          "Deploy through Docker or Python"
+        ],
+        "zh": "Open WebUI 是一个易于使用、可扩展的自托管 AI 平台，支持完全离线运行。它可通过 Ollama 连接本地模型，通过兼容 OpenAI 的 API 连接本地或云端模型，也可通过 Agent Client Protocol 添加智能体。"
       },
       "topics": [
         "ai",
-        "assistant",
-        "crustacean",
-        "molty",
-        "openclaw",
-        "own-your-data",
-        "personal"
+        "llm",
+        "llm-ui",
+        "llm-webui",
+        "llms",
+        "mcp",
+        "ollama",
+        "ollama-webui",
+        "open-webui",
+        "openai",
+        "openapi",
+        "rag",
+        "self-hosted",
+        "ui",
+        "webui"
       ],
       "trendingScore": null,
-      "updatedAt": "2026-12-27T05:26:05Z",
-      "url": "https://github.com/openclaw/openclaw",
+      "updatedAt": "2026-12-29T03:25:41Z",
+      "url": "https://github.com/open-webui/open-webui",
       "useCases": [
-        "Using an AI intended to perform tasks",
-        "Cross-platform AI usage"
+        "Access local AI models through a web interface",
+        "Connect local and cloud AI services",
+        "Run an AI interface in offline environments",
+        "Add agent capabilities",
+        "Deploy through Docker or Python"
       ]
     },
     {
       "activity": {
-        "issues": 0.0,
-        "prs": 0.0,
+        "issues": 4.0,
+        "prs": 2.0,
         "pushes": 0.0,
         "releases": 0.0,
-        "score": 0.0
+        "score": 0.4365685763888889
       },
       "activityScore": null,
-      "capturedAt": "2026-12-27T13:41:52+08:00",
+      "capturedAt": "2026-12-29T11:57:52+08:00",
       "dataComplete": false,
-      "description": "Learn how to design large-scale systems. Prep for the system design interview.  Includes Anki flashcards.",
+      "description": "Display and control your Android device",
       "forkDelta": null,
-      "forks": 59613,
+      "forks": 14584,
       "highlights": [
-        "Large-scale system design fundamentals",
-        "Scalability, performance, availability, and consistency",
-        "Load balancing, caching, databases, and messaging",
-        "System design interview questions with solutions",
-        "Object-oriented design interview questions with solutions",
-        "Anki flashcard decks",
-        "Community contributions and translations"
+        "显示 Android 设备屏幕",
+        "控制 Android 设备"
+      ],
+      "language": "C",
+      "pushedAt": "2026-12-27T11:16:27Z",
+      "rank": 9,
+      "readmeExcerpt": "> [!WARNING] > **This GitHub repo (<https://github.com/Genymobile/scrcpy>) is the only official source for the project. Do not download releases from random websites, even if their name contains `scrcpy`.** # scrcpy (v5.2) <img src=\"app/data/scrcpy.svg\" width=\"128\" height=\"128\" alt=\"scrcpy\" align=\"right\" /> _pronounced \"**scr**een **c**o**py**\"_ This application mirrors Android devices (video and audio) connected via USB or [TCP/IP](doc/connection.md#tcpip-wireless) and allows control using the…",
+      "repository": "Genymobile/scrcpy",
+      "score": 159495.0,
+      "source": "GitHub description/README",
+      "starDelta": null,
+      "stars": 159495,
+      "summary": {
+        "cacheKey": "1d0ec964633f12c222dbfb95",
+        "cacheNamespace": "llm:gpt-6.3-astra",
+        "en": "scrcpy displays the screen of an Android device. It also allows the device to be controlled.",
+        "generatedBy": "llm",
+        "highlights": [
+          "显示 Android 设备屏幕",
+          "控制 Android 设备"
+        ],
+        "source": "GitHub description/README",
+        "translationAvailable": true,
+        "useCases": [
+          "查看 Android 设备屏幕",
+          "控制 Android 设备"
+        ],
+        "zh": "scrcpy 用于显示 Android 设备的屏幕。它还支持控制 Android 设备。"
+      },
+      "topics": [
+        "android",
+        "c",
+        "camera",
+        "ffmpeg",
+        "libav",
+        "mirroring",
+        "recording",
+        "screen",
+        "sdl3",
+        "virtualdisplay"
+      ],
+      "trendingScore": null,
+      "updatedAt": "2026-12-29T03:47:06Z",
+      "url": "https://github.com/Genymobile/scrcpy",
+      "useCases": [
+        "查看 Android 设备屏幕",
+        "控制 Android 设备"
+      ]
+    },
+    {
+      "activity": {
+        "issues": 32.0,
+        "prs": 36.0,
+        "pushes": 8.0,
+        "releases": 0.0,
+        "score": 0.5858878472222222
+      },
+      "activityScore": null,
+      "capturedAt": "2026-12-29T11:57:52+08:00",
+      "dataComplete": false,
+      "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows.",
+      "forkDelta": null,
+      "forks": 10570,
+      "highlights": [
+        "用于构建 AI 智能体",
+        "用于构建 AI 工作流",
+        "支持部署 AI 驱动的智能体和工作流"
       ],
       "language": "Python",
-      "pushedAt": "2026-09-15T01:10:09Z",
-      "rank": 8,
-      "readmeExcerpt": "*[English](README.md) ∙ [日本語](README-ja.md) ∙ [简体中文](README-zh-Hans.md) ∙ [繁體中文](README-zh-TW.md) | [العَرَبِيَّة‎](https://github.com/donnemartin/system-design-primer/issues/170) ∙ [বাংলা](https://github.com/donnemartin/system-design-primer/issues/220) ∙ [Português do Brasil](https://github.com/donnemartin/system-design-primer/issues/40) ∙ [Deutsch](https://github.com/donnemartin/system-design-primer/issues/186) ∙ [ελληνικά](https://github.com/donnemartin/system-design-primer/issues/130) ∙ [עב…",
-      "repository": "donnemartin/system-design-primer",
-      "score": 381575.0,
-      "source": "GitHub description/README",
-      "starDelta": null,
-      "stars": 381575,
-      "summary": {
-        "cacheKey": "aba2216c3fcefd99f717bb3e",
-        "cacheNamespace": "llm:gpt-6.3-astra",
-        "en": "An open-source collection for learning how to design large-scale, scalable systems and preparing for system design interviews. It covers topics such as scalability, caching, databases, load balancing, and communication, and includes solved system design and object-oriented design questions plus Anki flashcards.",
-        "generatedBy": "llm",
-        "highlights": [
-          "Large-scale system design fundamentals",
-          "Scalability, performance, availability, and consistency",
-          "Load balancing, caching, databases, and messaging",
-          "System design interview questions with solutions",
-          "Object-oriented design interview questions with solutions",
-          "Anki flashcard decks",
-          "Community contributions and translations"
-        ],
-        "source": "GitHub description/README",
-        "translationAvailable": true,
-        "useCases": [
-          "Prepare for system design interviews",
-          "Review scalable system design concepts",
-          "Practice system design questions",
-          "Study object-oriented design interview questions",
-          "Memorize key concepts with spaced repetition"
-        ],
-        "zh": "这是一个用于学习大型、可扩展系统设计的开源资源集合，也用于准备系统设计面试。项目涵盖可扩展性、缓存、数据库、负载均衡、通信等主题，并提供带解答的系统设计和面向对象设计面试题及 Anki 抽认卡。"
-      },
-      "topics": [
-        "design",
-        "design-patterns",
-        "design-system",
-        "development",
-        "interview",
-        "interview-practice",
-        "interview-questions",
-        "programming",
-        "python",
-        "system",
-        "web",
-        "web-application",
-        "webapp"
-      ],
-      "trendingScore": null,
-      "updatedAt": "2026-12-27T05:25:33Z",
-      "url": "https://github.com/donnemartin/system-design-primer",
-      "useCases": [
-        "Prepare for system design interviews",
-        "Review scalable system design concepts",
-        "Practice system design questions",
-        "Study object-oriented design interview questions",
-        "Memorize key concepts with spaced repetition"
-      ]
-    },
-    {
-      "activity": {
-        "issues": 3.0,
-        "prs": 9.0,
-        "pushes": 0.0,
-        "releases": 0.0,
-        "score": 0.4459590277777778
-      },
-      "activityScore": null,
-      "capturedAt": "2026-12-27T13:41:52+08:00",
-      "dataComplete": false,
-      "description": "Interactive roadmaps, guides and other educational content to help developers grow in their careers.",
-      "forkDelta": null,
-      "forks": 45559,
-      "highlights": [
-        "Interactive roadmaps",
-        "Developer guides",
-        "Educational content",
-        "Career growth support"
-      ],
-      "language": "TypeScript",
-      "pushedAt": "2026-12-25T08:49:56Z",
-      "rank": 9,
-      "readmeExcerpt": "<p align=\"center\"> <a href=\"https://roadmap.sh/\"><img src=\"https://roadmap.sh/img/brand.png\" height=\"70\"></a> <h2 align=\"center\"><a href=\"https://roadmap.sh\">roadmap.sh</a></h2> <p align=\"center\">Community-driven roadmaps, articles and resources for developers</p> <p align=\"center\"> <a href=\"https://roadmap.sh/roadmaps\"> <img src=\"https://img.shields.io/badge/%E2%9C%A8-Roadmaps%20-0a0a0a.svg?style=flat&colorA=0a0a0a\" alt=\"roadmaps\" /> </a> <a href=\"https://roadmap.sh/best-practices\"> <img src=\"…",
-      "repository": "nilbuild/developer-roadmap",
-      "score": 374632.0,
-      "source": "GitHub description/README",
-      "starDelta": null,
-      "stars": 374632,
-      "summary": {
-        "cacheKey": "3c882167a8efb8c33646aec9",
-        "cacheNamespace": "llm:gpt-6.3-astra",
-        "en": "This open-source project provides interactive roadmaps, guides, and other educational content for developers. It aims to help developers grow in their careers.",
-        "generatedBy": "llm",
-        "highlights": [
-          "Interactive roadmaps",
-          "Developer guides",
-          "Educational content",
-          "Career growth support"
-        ],
-        "source": "GitHub description/README",
-        "translationAvailable": true,
-        "useCases": [
-          "规划开发者成长路径",
-          "查阅开发指南",
-          "学习相关教育内容",
-          "支持职业发展"
-        ],
-        "zh": "这是一个面向开发者的开源项目，提供交互式路线图、指南及其他教育内容。其目标是帮助开发者在职业发展中持续成长。"
-      },
-      "topics": [
-        "angular-roadmap",
-        "backend-roadmap",
-        "blockchain-roadmap",
-        "computer-science",
-        "dba-roadmap",
-        "developer-roadmap",
-        "devops-roadmap",
-        "frontend-roadmap",
-        "go-roadmap",
-        "java-roadmap",
-        "javascript-roadmap",
-        "nodejs-roadmap",
-        "python-roadmap",
-        "qa-roadmap",
-        "react-roadmap",
-        "roadmap",
-        "software-architect-roadmap",
-        "vue-roadmap"
-      ],
-      "trendingScore": null,
-      "updatedAt": "2026-12-27T05:07:19Z",
-      "url": "https://github.com/nilbuild/developer-roadmap",
-      "useCases": [
-        "规划开发者成长路径",
-        "查阅开发指南",
-        "学习相关教育内容",
-        "支持职业发展"
-      ]
-    },
-    {
-      "activity": {
-        "issues": 0.0,
-        "prs": 1.0,
-        "pushes": 0.0,
-        "releases": 0.0,
-        "score": 0.002
-      },
-      "activityScore": null,
-      "capturedAt": "2026-12-27T13:41:52+08:00",
-      "dataComplete": false,
-      "description": "A complete computer science study plan to become a software engineer.",
-      "forkDelta": null,
-      "forks": 85228,
-      "highlights": [
-        "完整的计算机科学学习计划",
-        "面向软件工程师成长",
-        "系统化学习内容"
-      ],
-      "language": null,
-      "pushedAt": "2026-11-07T16:03:02Z",
+      "pushedAt": "2026-12-29T03:47:06Z",
       "rank": 10,
-      "readmeExcerpt": "# Coding Interview University > I originally created this as a short to-do list of study topics for becoming a software engineer, > but it grew to the large list you see today. After going through this study plan, [I got hired > as a Software Development Engineer at Amazon](https://startupnextdoor.com/ive-been-acquired-by-amazon/?src=ciu)! > You probably won't have to study as much as I did. Anyway, everything you need is here. > > I studied about 8-12 hours a day, for several months. This is m…",
-      "repository": "jwasham/coding-interview-university",
-      "score": 366182.0,
+      "readmeExcerpt": "<!-- markdownlint-disable MD030 --> <picture> <source media=\"(prefers-color-scheme: dark)\" srcset=\"./docs/static/img/langflow-logo-color-blue-bg.svg\"> <img src=\"./docs/static/img/langflow-logo-color-black-solid.svg\" alt=\"Langflow logo\"> </picture> [![Release Notes](https://img.shields.io/github/release/langflow-ai/langflow?style=flat-square)](https://github.com/langflow-ai/langflow/releases) [![PyPI - License](https://img.shields.io/badge/license-MIT-orange)](https://opensource.org/licenses/MIT…",
+      "repository": "langflow-ai/langflow",
+      "score": 157571.0,
       "source": "GitHub description/README",
       "starDelta": null,
-      "stars": 366182,
+      "stars": 157571,
       "summary": {
-        "cacheKey": "2934ad5e34ef0f1a8a743d97",
+        "cacheKey": "adf5b470957c51c0a7ff1a23",
         "cacheNamespace": "llm:gpt-6.3-astra",
-        "en": "This project is a complete computer science study plan designed to help learners become software engineers. It provides a structured approach to studying computer science.",
+        "en": "Langflow is a tool for building and deploying AI-powered agents and workflows. It is designed to support the development and deployment of AI-driven agents and workflows.",
         "generatedBy": "llm",
         "highlights": [
-          "完整的计算机科学学习计划",
-          "面向软件工程师成长",
-          "系统化学习内容"
+          "用于构建 AI 智能体",
+          "用于构建 AI 工作流",
+          "支持部署 AI 驱动的智能体和工作流"
         ],
         "source": "GitHub description/README",
         "translationAvailable": true,
         "useCases": [
-          "规划计算机科学学习路径",
-          "准备软件工程师学习",
-          "系统复习计算机科学知识"
+          "构建 AI 智能体",
+          "构建 AI 工作流",
+          "部署 AI 驱动的应用流程"
         ],
-        "zh": "这是一个完整的计算机科学学习计划，旨在帮助学习者成为软件工程师。项目提供系统化的学习内容。"
+        "zh": "Langflow 是一个用于构建和部署 AI 智能体与工作流的工具。它旨在支持 AI 驱动的智能体和工作流的开发与部署。"
       },
       "topics": [
-        "algorithm",
-        "algorithms",
-        "coding-interview",
-        "coding-interviews",
-        "computer-science",
-        "data-structures",
-        "interview",
-        "interview-prep",
-        "interview-preparation",
-        "programming-interviews",
-        "software-engineering",
-        "study-plan"
+        "agents",
+        "chatgpt",
+        "generative-ai",
+        "large-language-models",
+        "multiagent",
+        "react-flow"
       ],
       "trendingScore": null,
-      "updatedAt": "2026-12-27T05:26:49Z",
-      "url": "https://github.com/jwasham/coding-interview-university",
+      "updatedAt": "2026-12-29T03:33:33Z",
+      "url": "https://github.com/langflow-ai/langflow",
       "useCases": [
-        "规划计算机科学学习路径",
-        "准备软件工程师学习",
-        "系统复习计算机科学知识"
+        "构建 AI 智能体",
+        "构建 AI 工作流",
+        "部署 AI 驱动的应用流程"
       ]
     }
   ],
-  "generatedAt": "2026-12-27T13:41:52+08:00",
+  "generatedAt": "2026-12-29T11:57:52+08:00",
   "period": "weekly",
   "ranking": {
     "approximate": false,
     "primaryMetric": "period star delta",
     "weights": {}
   },
-  "startDate": "2026-12-21",
+  "startDate": "2026-12-28",
   "timezone": "Asia/Shanghai"
 }

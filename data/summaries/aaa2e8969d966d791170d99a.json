@@ -1,0 +1,19 @@
+{
+  "cacheKey": "aaa2e8969d966d791170d99a",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "morphe-patches is an open-source project containing custom patches for apps. Users can open an issue to request a patch for an app.",
+  "generatedBy": "llm",
+  "highlights": [
+    "Custom patches for apps",
+    "Issue-based patch requests",
+    "Open-source GitHub repository"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "Apply available app patches",
+    "Request a patch for an app",
+    "Browse the repository’s custom patches"
+  ],
+  "zh": "morphe-patches 是一个用于应用的自定义补丁开源项目。用户可以通过提交 Issue 请求为特定应用制作补丁。"
+}

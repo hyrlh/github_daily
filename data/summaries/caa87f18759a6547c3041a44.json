@@ -1,0 +1,27 @@
+{
+  "cacheKey": "caa87f18759a6547c3041a44",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "Ant Design is an enterprise-class UI design language and React component library focused on interaction patterns and visual styles for enterprise products. It provides high-quality ready-to-use components, complete TypeScript definitions, internationalization support, and CSS-in-JS theme customization.",
+  "generatedBy": "llm",
+  "highlights": [
+    "Enterprise-class UI design language",
+    "Ready-to-use React components",
+    "Built with TypeScript",
+    "Complete type definitions",
+    "Internationalization support",
+    "CSS-in-JS theme customization",
+    "Server-side rendering support",
+    "Modern browser and Electron support"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "Enterprise product interfaces",
+    "Back-office applications",
+    "React application development",
+    "Internationalized applications",
+    "Themed user interfaces",
+    "Server-rendered React applications"
+  ],
+  "zh": "Ant Design 是一套企业级 UI 设计语言和 React 组件库，提炼自企业级中后台产品的交互语言与视觉风格。它提供开箱即用的高质量组件、完整的 TypeScript 类型定义、国际化支持和基于 CSS-in-JS 的主题定制能力。"
+}

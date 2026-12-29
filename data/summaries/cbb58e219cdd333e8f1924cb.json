@@ -1,0 +1,17 @@
+{
+  "cacheKey": "cbb58e219cdd333e8f1924cb",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "Node.js is a JavaScript runtime. This repository contains the open-source implementation and related code for Node.js.",
+  "generatedBy": "llm",
+  "highlights": [
+    "JavaScript 运行时",
+    "开源项目",
+    "nodejs/node GitHub 仓库"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "运行 JavaScript 程序"
+  ],
+  "zh": "Node.js 是一个 JavaScript 运行时。该项目提供 Node.js 的开源实现与相关代码。"
+}

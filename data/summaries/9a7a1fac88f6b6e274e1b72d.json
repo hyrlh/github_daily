@@ -1,0 +1,23 @@
+{
+  "cacheKey": "9a7a1fac88f6b6e274e1b72d",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "🤗 Transformers is a model-definition framework for state-of-the-art machine learning models across text, vision, audio, and multimodal domains. It supports both inference and training.",
+  "generatedBy": "llm",
+  "highlights": [
+    "支持文本模型",
+    "支持视觉模型",
+    "支持音频模型",
+    "支持多模态模型",
+    "支持推理与训练"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "文本模型推理",
+    "视觉模型推理",
+    "音频模型推理",
+    "多模态模型推理",
+    "机器学习模型训练"
+  ],
+  "zh": "🤗 Transformers 是一个用于定义先进机器学习模型的框架，支持文本、视觉、音频和多模态模型。它可用于模型推理和训练。"
+}

@@ -1,0 +1,17 @@
+{
+  "cacheKey": "7ecb4dcee4e51e755a311728",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "Stable Diffusion Web UI is a web-based interface for Stable Diffusion. The project is hosted on GitHub.",
+  "generatedBy": "llm",
+  "highlights": [
+    "Web-based interface",
+    "For Stable Diffusion",
+    "Open-source GitHub project"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "Accessing Stable Diffusion through a web UI"
+  ],
+  "zh": "Stable Diffusion Web UI 是一个用于 Stable Diffusion 的网页界面项目。该项目托管在 GitHub 上。"
+}

@@ -1,7 +1,7 @@
 {
   "board": "activity",
   "coverage": {
-    "candidateCount": 459,
+    "candidateCount": 480,
     "dataLimitations": "Period deltas are unavailable until a prior snapshot exists.",
     "historyAvailable": true,
     "limitations": "Candidate set is bounded by configured searches and GitHub Search result limits.",
@@ -9,26 +9,26 @@
       {
         "days": 365,
         "filters": [
-          "pushed:>=2025-12-27",
-          "created:>=2025-12-27"
+          "pushed:>=2025-12-29",
+          "created:>=2025-12-29"
         ],
-        "startDate": "2025-12-27"
+        "startDate": "2025-12-29"
       },
       {
         "days": 30,
         "filters": [
-          "pushed:>=2026-11-27",
-          "created:>=2026-11-27"
+          "pushed:>=2026-11-29",
+          "created:>=2026-11-29"
         ],
-        "startDate": "2026-11-27"
+        "startDate": "2026-11-29"
       },
       {
         "days": 7,
         "filters": [
-          "pushed:>=2026-12-20",
-          "created:>=2026-12-20"
+          "pushed:>=2026-12-22",
+          "created:>=2026-12-22"
         ],
-        "startDate": "2026-12-20"
+        "startDate": "2026-12-22"
       }
     ],
     "pages": 1,
@@ -36,12 +36,12 @@
     "queries": [
       "is:public fork:false archived:false",
       "is:public fork:false archived:false stars:>=100",
-      "is:public fork:false archived:false pushed:>=2025-12-27",
-      "is:public fork:false archived:false created:>=2025-12-27",
-      "is:public fork:false archived:false pushed:>=2026-11-27",
-      "is:public fork:false archived:false created:>=2026-11-27",
-      "is:public fork:false archived:false pushed:>=2026-12-20",
-      "is:public fork:false archived:false created:>=2026-12-20"
+      "is:public fork:false archived:false pushed:>=2025-12-29",
+      "is:public fork:false archived:false created:>=2025-12-29",
+      "is:public fork:false archived:false pushed:>=2026-11-29",
+      "is:public fork:false archived:false created:>=2026-11-29",
+      "is:public fork:false archived:false pushed:>=2026-12-22",
+      "is:public fork:false archived:false created:>=2026-12-22"
     ],
     "querySorts": {
       "is:public fork:false archived:false": [
@@ -49,22 +49,22 @@
         "forks",
         "updated"
       ],
-      "is:public fork:false archived:false created:>=2025-12-27": [
+      "is:public fork:false archived:false created:>=2025-12-29": [
         "stars"
       ],
-      "is:public fork:false archived:false created:>=2026-11-27": [
+      "is:public fork:false archived:false created:>=2026-11-29": [
         "stars"
       ],
-      "is:public fork:false archived:false created:>=2026-12-20": [
+      "is:public fork:false archived:false created:>=2026-12-22": [
         "stars"
       ],
-      "is:public fork:false archived:false pushed:>=2025-12-27": [
+      "is:public fork:false archived:false pushed:>=2025-12-29": [
         "updated"
       ],
-      "is:public fork:false archived:false pushed:>=2026-11-27": [
+      "is:public fork:false archived:false pushed:>=2026-11-29": [
         "updated"
       ],
-      "is:public fork:false archived:false pushed:>=2026-12-20": [
+      "is:public fork:false archived:false pushed:>=2026-12-22": [
         "updated"
       ],
       "is:public fork:false archived:false stars:>=100": [
@@ -73,7 +73,7 @@
         "updated"
       ]
     },
-    "rankedCount": 459,
+    "rankedCount": 480,
     "sorts": [
       "stars",
       "forks",
@@ -86,670 +86,692 @@
   "entries": [
     {
       "activity": {
-        "issues": 58.0,
-        "prs": 0.0,
-        "pushes": 18.0,
-        "releases": 13.0,
-        "score": 0.6635000000000001
+        "issues": 66.0,
+        "prs": 4.0,
+        "pushes": 4.0,
+        "releases": 9.0,
+        "score": 0.6575000000000001
       },
-      "activityScore": 0.6635,
-      "capturedAt": "2026-12-27T13:41:52+08:00",
+      "activityScore": 0.6575,
+      "capturedAt": "2026-12-29T11:57:52+08:00",
       "dataComplete": false,
-      "description": "Claude Code / Codex 免费额度导航：收录 AI Coding 公益站 / 中转站，自动巡检可用性、签到额度、邀请返利，每 6 小时更新",
+      "description": "全程AI没有手工的飞牛系统监控软件",
       "forkDelta": null,
-      "forks": 9,
+      "forks": 13,
       "highlights": [
-        "Claude Code / Codex 免费额度导航",
-        "收录 AI Coding 公益站和中转站",
-        "自动巡检可用性",
-        "自动检查签到额度和邀请返利",
-        "每 6 小时更新"
+        "面向飞牛系统",
+        "AI 全程完成",
+        "系统监控软件"
       ],
-      "language": "JavaScript",
-      "pushedAt": "2026-12-27T05:44:47Z",
+      "language": "Python",
+      "pushedAt": "2026-12-29T04:02:00Z",
       "rank": 1,
-      "readmeExcerpt": "<p align=\"center\"><kbd> 中文 </kbd> <a href=\"README.en.md\"><kbd> English </kbd></a></p> <h1 align=\"center\">AI 福利站 · Claude Code / Codex 免费额度白嫖导航</h1> <p align=\"center\">免费额度 · 白嫖 Claude Code / Codex / Cursor 的中转与公益站合集 · 每日签到领福利</p> <p align=\"center\"> <img src=\"https://img.shields.io/badge/%E6%94%B6%E5%BD%95%E7%A6%8F%E5%88%A9%E7%AB%99-14%20%E4%B8%AA-blue\" alt=\"收录福利站\"> <img src=\"https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF-14%2F14-brightgreen\" alt=\"在线\"> <img src=\"https://img.shields.io/badge/%E9%…",
-      "repository": "Q-shuang-dot/ai-coding-welfare",
-      "score": 0.6635,
+      "readmeExcerpt": "> **🏪 本项目已上架飞牛官方应用商城**：在飞牛 fnOS 应用中心搜索「fnMonitor」即可一键安装 / 升级，无需手动下载 fpk。 # fnMonitor <p> <img alt=\"Version\" src=\"https://img.shields.io/badge/version-2.42.46-blue\"> <img alt=\"fnOS\" src=\"https://img.shields.io/badge/fnOS-x86%20%7C%20arm64-success\"> <img alt=\"License\" src=\"https://img.shields.io/badge/license-MIT-orange\"> </p> 飞牛 fnOS 系统监控应用（FPK 原生应用）：实时监控 **CPU / 内存 / 磁盘 / 网络 / 温度 / 功耗 / GPU**，支持 Docker 容器管理、端口占用、硬盘 SMART、历史趋势与提醒阈值，深浅色 + 5 种主色。**流量统计模块**（整机 / 网卡 / 容器上下行流量、今日 / 本月累计、容器流量排行、CSV 导出…",
+      "repository": "MisiteQ/fnmonitor",
+      "score": 0.6575,
       "source": "GitHub description/README",
       "starDelta": null,
-      "stars": 129,
+      "stars": 108,
       "summary": {
-        "cacheKey": "5b81d49c86bba9683e83aff5",
+        "cacheKey": "0e8e52c94b86f282bea2afa5",
         "cacheNamespace": "llm:gpt-6.3-astra",
-        "en": "This project is a directory of free-quota resources for Claude Code and Codex, covering AI Coding public-benefit sites and relay services. It automatically checks availability, check-in quotas, and referral rewards every six hours.",
+        "en": "fnmonitor is a monitoring software project for the Feiniu system. Its description states that it was created entirely by AI without manual development.",
         "generatedBy": "llm",
         "highlights": [
-          "Claude Code / Codex 免费额度导航",
-          "收录 AI Coding 公益站和中转站",
-          "自动巡检可用性",
-          "自动检查签到额度和邀请返利",
-          "每 6 小时更新"
+          "面向飞牛系统",
+          "AI 全程完成",
+          "系统监控软件"
         ],
         "source": "GitHub description/README",
         "translationAvailable": true,
         "useCases": [
-          "查找 Claude Code 免费额度资源",
-          "查找 Codex 免费额度资源",
-          "查看 AI Coding 公益站和中转站状态",
-          "了解签到额度和邀请返利信息"
+          "监控飞牛系统"
         ],
-        "zh": "这是一个 Claude Code / Codex 免费额度导航项目，收录 AI Coding 公益站和中转站。项目每 6 小时自动巡检可用性、签到额度和邀请返利信息。"
+        "zh": "fnmonitor 是一款面向飞牛系统的监控软件。项目描述称其全程由 AI 完成，未进行手工开发。"
       },
-      "topics": [
-        "ai-coding",
-        "anthropic",
-        "api-relay",
-        "awesome-list",
-        "china",
-        "claude-code",
-        "codex",
-        "devtools",
-        "free-api",
-        "free-tier",
-        "llm",
-        "new-api",
-        "one-api",
-        "openai"
-      ],
+      "topics": [],
       "trendingScore": null,
-      "updatedAt": "2026-12-26T12:25:21Z",
-      "url": "https://github.com/Q-shuang-dot/ai-coding-welfare",
+      "updatedAt": "2026-12-27T17:30:08Z",
+      "url": "https://github.com/MisiteQ/fnmonitor",
       "useCases": [
-        "查找 Claude Code 免费额度资源",
-        "查找 Codex 免费额度资源",
-        "查看 AI Coding 公益站和中转站状态",
-        "了解签到额度和邀请返利信息"
+        "监控飞牛系统"
       ]
-    },
-    {
-      "activity": {
-        "issues": 62.0,
-        "prs": 37.0,
-        "pushes": 1.0,
-        "releases": 0.0,
-        "score": 0.648
-      },
-      "activityScore": 0.648,
-      "capturedAt": "2026-12-27T13:41:52+08:00",
-      "dataComplete": false,
-      "description": "Official software repo for AstroBox",
-      "forkDelta": null,
-      "forks": 403,
-      "highlights": [
-        "Official AstroBox software repository"
-      ],
-      "language": "Python",
-      "pushedAt": "2026-12-27T05:44:02Z",
-      "rank": 2,
-      "readmeExcerpt": "# AstroBox-Repo AstroBox的官方软件源仓库 ## 相关公告 ### 2026-8-18 自AstroBox v2.1版本起，现有“表盘 快应用”分类将被调整为“表盘 快应用 模块”。 表盘与快应用和传统定义别无二异 模块：由Canopus支撑的特殊资源类型，模块具有两种类型的能力：原生应用注册能力&系统拓展能力。模块可以只包含其一种能力，也可以两种能力同时拥有。这意味着你可以基于Canopus 拥有纯粹的原生应用能力的模块，制作一个功能更丰富的应用；也可以基于 Canopus 打造一个拥有系统拓展能力的模块，修改系统内的一些功能，期待大家的想象力。 同时，自该版本起，我们也将开放「模块资源类型」的上架。由于模块自身权限极高，出于对用户设备安全的考量，开发者除了进行合理分类外，还需向审核人员提交完整的模块源代码与编译流程，最终上架的模块文件须由审核人员在完成安全审计后自行编译，开发者自行提交的模块产物将不予采用。上架审核过程中，开发者有义务回答并协助审核人员解决在编译过程中遇到的任何问题。 ### 2025-7-26 即日起，任何作者在 AstroBox 官方源上…",
-      "repository": "AstralSightStudios/AstroBox-Repo",
-      "score": 0.648,
-      "source": "GitHub description/README",
-      "starDelta": null,
-      "stars": 122,
-      "summary": {
-        "cacheKey": "b0946658b63ccaaeb5e98789",
-        "cacheNamespace": "llm:gpt-6.3-astra",
-        "en": "This is the official software repository for AstroBox. The available information does not specify its particular features or use cases.",
-        "generatedBy": "llm",
-        "highlights": [
-          "Official AstroBox software repository"
-        ],
-        "source": "GitHub description/README",
-        "translationAvailable": true,
-        "useCases": [],
-        "zh": "这是 AstroBox 的官方软件代码仓库。提供的信息未进一步说明其具体功能或用途。"
-      },
-      "topics": [
-        "astrobox",
-        "astrobox-resource"
-      ],
-      "trendingScore": null,
-      "updatedAt": "2026-12-27T01:35:54Z",
-      "url": "https://github.com/AstralSightStudios/AstroBox-Repo",
-      "useCases": []
     },
     {
       "activity": {
         "issues": 9.0,
-        "prs": 87.0,
-        "pushes": 0.0,
-        "releases": 0.0,
-        "score": 0.642
+        "prs": 15.0,
+        "pushes": 45.0,
+        "releases": 20.0,
+        "score": 0.648
       },
-      "activityScore": 0.642,
-      "capturedAt": "2026-12-27T13:41:52+08:00",
+      "activityScore": 0.648,
+      "capturedAt": "2026-12-29T11:57:52+08:00",
       "dataComplete": false,
-      "description": "Octos - Embeddable Agent Runtime",
+      "description": "Custom patches for apps. Have an app you want patched? Open an issue! If you find these patches useful, consider giving the repo a star ⭐.",
       "forkDelta": null,
-      "forks": 100,
+      "forks": 0,
       "highlights": [
-        "Rust implementation",
-        "CLI, HTTP, and WebSocket interfaces",
-        "Nine-crate 3.0 architecture",
-        "Multi-provider LLM client",
-        "Three-layer memory engine",
-        "Pure Rust local embedding inference",
-        "Cross-platform sandboxing",
-        "MCP and OUP extensions",
-        "SQLite and JSONL persistence",
-        "Apache-2.0 license"
+        "Custom patches for apps",
+        "Issue-based patch requests",
+        "Open-source GitHub repository"
       ],
-      "language": "Rust",
-      "pushedAt": "2026-12-27T05:45:15Z",
-      "rank": 3,
-      "readmeExcerpt": "# Octos [中文](README-zh.md) · [Architecture](docs/ARCHITECTURE.md) · [Configuration and usage](docs/CONFIGURATION.md) · [GAAC and OASP](docs/GAAC.md) · [Extensions](docs/EXTENSIONS.md) The `next` branch contains Octos 3.0, a Rust coding agent with a terminal client and an HTTP/WebSocket server. The CLI and server share the same agent loop, coding tools and workspace policies. ## Quick start From a checkout of `next` with the [Rust toolchain used by CI](docs/TESTING.md), install the CLI. For the…",
-      "repository": "octos-org/octos",
-      "score": 0.642,
+      "language": "C",
+      "pushedAt": "2026-12-29T04:00:29Z",
+      "rank": 2,
+      "readmeExcerpt": "<div align=\"center\"> # HaiGH-Space / morphe-patches Custom Android app patches for **Morphe** — unlock features, remove restrictions, and patch cleanly. [![Release](https://img.shields.io/github/v/release/HaiGH-Space/morphe-patches?include_prereleases&style=for-the-badge&logo=github&logoColor=white&labelColor=0b1120&color=2d5ba8)](https://github.com/HaiGH-Space/morphe-patches/releases) [![CI/CD](https://img.shields.io/github/actions/workflow/status/HaiGH-Space/morphe-patches/release.yml?branch=…",
+      "repository": "HaiGH-Space/morphe-patches",
+      "score": 0.648,
       "source": "GitHub description/README",
       "starDelta": null,
-      "stars": 744,
+      "stars": 12,
       "summary": {
-        "cacheKey": "6f3fc4143093156707ce1fbb",
+        "cacheKey": "aaa2e8969d966d791170d99a",
         "cacheNamespace": "llm:gpt-6.3-astra",
-        "en": "Octos is an embeddable coding-agent runtime written in Rust, offering CLI, HTTP, and WebSocket entry points that share the same execution loop, coding tools, and workspace policies. Its 3.0 architecture consists of nine core crates covering multi-provider LLM access, a policy-free agent kernel, layered memory, coding tools, sandboxing, persistence, serving, and extensions.",
+        "en": "morphe-patches is an open-source project containing custom patches for apps. Users can open an issue to request a patch for an app.",
         "generatedBy": "llm",
         "highlights": [
-          "Rust implementation",
-          "CLI, HTTP, and WebSocket interfaces",
-          "Nine-crate 3.0 architecture",
-          "Multi-provider LLM client",
-          "Three-layer memory engine",
-          "Pure Rust local embedding inference",
-          "Cross-platform sandboxing",
-          "MCP and OUP extensions",
-          "SQLite and JSONL persistence",
-          "Apache-2.0 license"
+          "Custom patches for apps",
+          "Issue-based patch requests",
+          "Open-source GitHub repository"
         ],
         "source": "GitHub description/README",
         "translationAvailable": true,
         "useCases": [
-          "Interactive terminal coding assistance",
-          "Local Web client service",
-          "Multi-user or team workspace deployment",
-          "Repository structure analysis",
-          "Workspace file editing and command execution",
-          "Persistent agent memory and retrieval",
-          "Connecting external tools through MCP",
-          "Scheduling goals and cron tasks",
-          "Migrating data from Octos 2.x"
+          "Apply available app patches",
+          "Request a patch for an app",
+          "Browse the repository’s custom patches"
         ],
-        "zh": "Octos 是一个用 Rust 编写的可嵌入式编码助手运行时，提供 CLI、HTTP 和 WebSocket 入口，并共享执行循环、编码工具与工作区策略。其 3.0 架构由 9 个核心 crate 组成，涵盖多模型 LLM 客户端、无策略 Agent 内核、三层记忆、编码工具、沙箱、持久化、服务端和扩展机制。"
+        "zh": "morphe-patches 是一个用于应用的自定义补丁开源项目。用户可以通过提交 Issue 请求为特定应用制作补丁。"
       },
       "topics": [],
       "trendingScore": null,
-      "updatedAt": "2026-12-24T07:33:30Z",
-      "url": "https://github.com/octos-org/octos",
+      "updatedAt": "2026-12-28T22:02:01Z",
+      "url": "https://github.com/HaiGH-Space/morphe-patches",
       "useCases": [
-        "Interactive terminal coding assistance",
-        "Local Web client service",
-        "Multi-user or team workspace deployment",
-        "Repository structure analysis",
-        "Workspace file editing and command execution",
-        "Persistent agent memory and retrieval",
-        "Connecting external tools through MCP",
-        "Scheduling goals and cron tasks",
-        "Migrating data from Octos 2.x"
+        "Apply available app patches",
+        "Request a patch for an app",
+        "Browse the repository’s custom patches"
       ]
     },
     {
       "activity": {
-        "issues": 0.0,
-        "prs": 94.0,
-        "pushes": 2.0,
+        "issues": 91.0,
+        "prs": 6.0,
+        "pushes": 0.0,
+        "releases": 0.0,
+        "score": 0.644
+      },
+      "activityScore": 0.644,
+      "capturedAt": "2026-12-29T11:57:52+08:00",
+      "dataComplete": false,
+      "description": "DJI Cloud API 2 Official Repository — a free PaaS for DJI docks and drones.",
+      "forkDelta": null,
+      "forks": 50,
+      "highlights": [
+        "Official DJI Cloud API 2 repository",
+        "Open source",
+        "Free PaaS",
+        "Supports DJI docks and drones"
+      ],
+      "language": "C++",
+      "pushedAt": "2026-12-29T04:01:52Z",
+      "rank": 3,
+      "readmeExcerpt": "<p align=\"center\"> <picture> <!-- 暗黑模式下显示的 Logo --> <source media=\"(prefers-color-scheme: dark)\" srcset=\"./docs/assets/logo-dark.svg\"> <!-- 明亮模式下显示的 Logo（同时作为默认回退方案） --> <img src=\"./docs/assets/logo.svg\" alt=\"大疆上云 API 2\" height=\"100\"> </picture> </p> 上云 API 2 是面向 DJI 硬件生态的开放 PaaS 产品。以免费、DJI 原厂能力开放、原生易集成为设计目标，一体化提供二次开发 SDK、前端组件、AI Plugin 与 AI Coding 脚手架、设备模拟器、调试工具、开源 Demo 等开放能力，助力软件集成商与开发者更高效地基于 DJI 硬件完成二次开发与垂直行业的解决方案交付。 ## 📋 关键特性 1. **免费开放**：上云 API 2 License 完全免费，不限设备台数，在 [DJI 开发者平台](https://de…",
+      "repository": "dji-sdk/Cloud-API-2",
+      "score": 0.644,
+      "source": "GitHub description/README",
+      "starDelta": null,
+      "stars": 255,
+      "summary": {
+        "cacheKey": "ef77c32b5469308a7ffefef1",
+        "cacheNamespace": "llm:gpt-6.3-astra",
+        "en": "The official open-source repository for DJI Cloud API 2. It provides a free PaaS for DJI docks and drones.",
+        "generatedBy": "llm",
+        "highlights": [
+          "Official DJI Cloud API 2 repository",
+          "Open source",
+          "Free PaaS",
+          "Supports DJI docks and drones"
+        ],
+        "source": "GitHub description/README",
+        "translationAvailable": true,
+        "useCases": [
+          "Cloud platforms for DJI docks",
+          "Cloud platforms for DJI drones"
+        ],
+        "zh": "DJI Cloud API 2 官方开源仓库。它提供面向 DJI Dock 和无人机的免费 PaaS。"
+      },
+      "topics": [],
+      "trendingScore": null,
+      "updatedAt": "2026-12-25T18:01:30Z",
+      "url": "https://github.com/dji-sdk/Cloud-API-2",
+      "useCases": [
+        "Cloud platforms for DJI docks",
+        "Cloud platforms for DJI drones"
+      ]
+    },
+    {
+      "activity": {
+        "issues": 74.0,
+        "prs": 20.0,
+        "pushes": 0.0,
         "releases": 0.0,
         "score": 0.638
       },
       "activityScore": 0.638,
-      "capturedAt": "2026-12-27T13:41:52+08:00",
+      "capturedAt": "2026-12-29T11:57:52+08:00",
       "dataComplete": false,
-      "description": "",
+      "description": "在一加平板 2 Pro（骁龙 8 至尊版）上原生运行 macOS · Native macOS on the OnePlus Pad 2 Pro (Snapdragon 8 Elite)",
       "forkDelta": null,
-      "forks": 0,
+      "forks": 414,
       "highlights": [
-        "大量编号的 Practice 条目",
-        "README 为主要项目说明",
-        "包含 Practice 1 至 Practice 474 及以上",
-        "未说明具体技术栈或实现方式"
+        "原生运行 macOS",
+        "面向一加平板 2 Pro",
+        "搭载骁龙 8 至尊版"
       ],
-      "language": null,
-      "pushedAt": "2026-12-27T05:46:43Z",
+      "language": "C++",
+      "pushedAt": "2026-12-29T04:03:44Z",
       "rank": 4,
-      "readmeExcerpt": "# badge--practice practice 1 practice 2 practice 3 Practice 3 Practice 4 Practice 5 Practice 6 Practice 7 Practice 10 Practice 11 Practice 12 Practice 13 Practice 14 Practice 15 Practice 16 Practice 17 Practice 18 Practice 19 Practice 20 Practice 21 Practice 22 Practice 23 Practice 24 Practice 25 Practice 26 Practice 28 Practice 29 Practice 30 Practice 31 Practice 32 Practice 33 Practice 34 Practice 36 Practice 37 Practice 38 Practice 39 Practice 40 Practice 41 Practice 42 Practice 43 Practice…",
-      "repository": "ganesha67ganesh-ai/badge--practice",
+      "readmeExcerpt": "<!-- SPDX-License-Identifier: BSD-2-Clause-Patent --> <div align=\"center\"> # 一加平板 2 Pro 运行原生 macOS **你的下一台 Mac，何必是 Mac** 一加平板 2 Pro 直接运行 macOS，支持触控、压感手写笔和磁吸键盘，骁龙 8 至尊版的 CPU 性能介于 Apple M2 与 M3 之间，待机一晚耗电约 2%。 不是虚拟机、远程桌面或模拟器：macOS 的内核直接运行在平板的硬件上。 [![release](https://img.shields.io/github/v/release/yzddmr6/onepluspad-2pro-macos?include_prereleases&label=release&color=orange)](https://github.com/yzddmr6/onepluspad-2pro-macos/releases) ![macOS](https://img.shields.io/badge/macOS-27.3.1-lightgrey) [![…",
+      "repository": "yzddmr6/onepluspad-2pro-macos",
       "score": 0.638,
       "source": "GitHub description/README",
       "starDelta": null,
-      "stars": 0,
+      "stars": 3422,
       "summary": {
-        "cacheKey": "6ee8dd3eee7fa616c3c0cc3e",
+        "cacheKey": "23d0f976e7f585421e9bfe8e",
         "cacheNamespace": "llm:gpt-6.3-astra",
-        "en": "This open-source GitHub project, named “badge--practice,” contains a README made up primarily of numerous numbered Practice entries. The list runs from Practice 1 through Practice 474 and beyond, but no specific exercise content or technical implementation details are provided.",
+        "en": "This project focuses on running macOS natively on the OnePlus Pad 2 Pro. The target device is powered by the Snapdragon 8 Elite.",
         "generatedBy": "llm",
         "highlights": [
-          "大量编号的 Practice 条目",
-          "README 为主要项目说明",
-          "包含 Practice 1 至 Practice 474 及以上",
-          "未说明具体技术栈或实现方式"
+          "原生运行 macOS",
+          "面向一加平板 2 Pro",
+          "搭载骁龙 8 至尊版"
         ],
         "source": "GitHub description/README",
         "translationAvailable": true,
         "useCases": [
-          "记录练习项目进度",
-          "浏览编号化的练习条目",
-          "作为连续练习清单使用"
+          "在一加平板 2 Pro 上运行 macOS",
+          "探索骁龙 8 至尊版设备上的 macOS"
         ],
-        "zh": "这是一个名为“badge--practice”的开源 GitHub 项目，README 主要由大量编号的 Practice 条目组成。内容从 Practice 1 延伸至 Practice 474 及以上，但未提供具体练习内容或技术实现说明。"
-      },
-      "topics": [],
-      "trendingScore": null,
-      "updatedAt": "2026-12-26T09:30:13Z",
-      "url": "https://github.com/ganesha67ganesh-ai/badge--practice",
-      "useCases": [
-        "记录练习项目进度",
-        "浏览编号化的练习条目",
-        "作为连续练习清单使用"
-      ]
-    },
-    {
-      "activity": {
-        "issues": 47.0,
-        "prs": 29.0,
-        "pushes": 17.0,
-        "releases": 4.0,
-        "score": 0.6320000000000001
-      },
-      "activityScore": 0.632,
-      "capturedAt": "2026-12-27T13:41:52+08:00",
-      "dataComplete": false,
-      "description": "AI multimodal CLI — Gemini, MiniMax, OpenRouter, ffmpeg, ImageMagick, doc-to-md",
-      "forkDelta": null,
-      "forks": 39,
-      "highlights": [
-        "AI multimodal CLI",
-        "Gemini integration",
-        "MiniMax integration",
-        "OpenRouter integration",
-        "ffmpeg integration",
-        "ImageMagick integration",
-        "Document-to-Markdown conversion"
-      ],
-      "language": "TypeScript",
-      "pushedAt": "2026-12-27T05:45:19Z",
-      "rank": 5,
-      "readmeExcerpt": "# multix **Give every AI agent eyes, ears, a voice and imagination.** One CLI, one MCP server and one REST API for image, video, speech, music and 3D across 20 providers. Bring your own keys, validate any request for free with `--dry-run`, and get one JSON result shape whichever provider runs it. [![npm](https://img.shields.io/npm/v/@mrgoonie/multix?color=black)](https://www.npmjs.com/package/@mrgoonie/multix) [![CI](https://github.com/mrgoonie/multix-cli/actions/workflows/ci.yml/badge.svg)](ht…",
-      "repository": "mrgoonie/multix-cli",
-      "score": 0.632,
-      "source": "GitHub description/README",
-      "starDelta": null,
-      "stars": 106,
-      "summary": {
-        "cacheKey": "a122dd4e556459550f190f10",
-        "cacheNamespace": "llm:gpt-6.3-astra",
-        "en": "multix-cli is an AI multimodal command-line tool. It integrates Gemini, MiniMax, OpenRouter, ffmpeg, and ImageMagick, and supports converting documents to Markdown.",
-        "generatedBy": "llm",
-        "highlights": [
-          "AI multimodal CLI",
-          "Gemini integration",
-          "MiniMax integration",
-          "OpenRouter integration",
-          "ffmpeg integration",
-          "ImageMagick integration",
-          "Document-to-Markdown conversion"
-        ],
-        "source": "GitHub description/README",
-        "translationAvailable": true,
-        "useCases": [
-          "Run multimodal AI workflows from the command line",
-          "Use Gemini, MiniMax, or OpenRouter through a CLI",
-          "Process media with ffmpeg and ImageMagick",
-          "Convert documents to Markdown"
-        ],
-        "zh": "multix-cli 是一个用于 AI 多模态处理的命令行工具。它集成 Gemini、MiniMax、OpenRouter、ffmpeg、ImageMagick，并支持文档转 Markdown。"
-      },
-      "topics": [],
-      "trendingScore": null,
-      "updatedAt": "2026-12-25T01:41:16Z",
-      "url": "https://github.com/mrgoonie/multix-cli",
-      "useCases": [
-        "Run multimodal AI workflows from the command line",
-        "Use Gemini, MiniMax, or OpenRouter through a CLI",
-        "Process media with ffmpeg and ImageMagick",
-        "Convert documents to Markdown"
-      ]
-    },
-    {
-      "activity": {
-        "issues": 22.0,
-        "prs": 69.0,
-        "pushes": 5.0,
-        "releases": 0.0,
-        "score": 0.632
-      },
-      "activityScore": 0.632,
-      "capturedAt": "2026-12-27T13:41:52+08:00",
-      "dataComplete": false,
-      "description": "A web browser written from scratch — a platform-agnostic Rust engine (networking, HTML/CSS parsing, DOM, style, layout, paint) with a thin native app shell per OS.",
-      "forkDelta": null,
-      "forks": 10,
-      "highlights": [
-        "Written from scratch",
-        "Platform-agnostic Rust engine",
-        "Networking support",
-        "HTML/CSS parsing",
-        "DOM, style, layout, and paint pipeline",
-        "Thin native shell per OS"
-      ],
-      "language": "Rust",
-      "pushedAt": "2026-12-27T05:45:42Z",
-      "rank": 6,
-      "readmeExcerpt": "<h1 align=\"center\">Untitled Browser</h1> <p align=\"center\">A web browser written from scratch in Rust for Windows, Linux and macOS.</p> <p align=\"center\"> <a href=\"https://untitledbrowser.com\">untitledbrowser.com</a> · <a href=\"https://github.com/lucid-softworks/browser/releases\">Releases</a> · <a href=\"docs/desktop.md\">Desktop setup</a> · <a href=\"docs/development.md\">Development</a> · <a href=\"docs/website-gauntlet.md\">Website gauntlet</a> · <a href=\"https://github.com/lucid-softworks/browser…",
-      "repository": "lucid-softworks/browser",
-      "score": 0.632,
-      "source": "GitHub description/README",
-      "starDelta": null,
-      "stars": 184,
-      "summary": {
-        "cacheKey": "2ac3654691b1d4b7762c3bf3",
-        "cacheNamespace": "llm:gpt-6.3-astra",
-        "en": "Lucid is a web browser written from scratch. Its platform-agnostic core engine is implemented in Rust and includes networking, HTML/CSS parsing, the DOM, styling, layout, and painting, with a thin native app shell for each operating system.",
-        "generatedBy": "llm",
-        "highlights": [
-          "Written from scratch",
-          "Platform-agnostic Rust engine",
-          "Networking support",
-          "HTML/CSS parsing",
-          "DOM, style, layout, and paint pipeline",
-          "Thin native shell per OS"
-        ],
-        "source": "GitHub description/README",
-        "translationAvailable": true,
-        "useCases": [
-          "Browser engine development",
-          "HTML/CSS rendering research",
-          "Cross-platform browser experimentation"
-        ],
-        "zh": "Lucid 是一个从零开始编写的 Web 浏览器项目。它使用 Rust 实现平台无关的核心引擎，涵盖网络、HTML/CSS 解析、DOM、样式、布局和绘制，并为各操作系统提供轻量原生应用外壳。"
+        "zh": "该项目旨在让 macOS 原生运行于一加平板 2 Pro 上。目标设备搭载骁龙 8 至尊版。"
       },
       "topics": [
-        "appkit",
-        "browser",
-        "browser-engine",
-        "css",
-        "dom",
-        "from-scratch",
-        "html-parser",
-        "layout-engine",
-        "rendering-engine",
-        "rust",
-        "swift",
-        "web-browser"
+        "macos",
+        "oneplus-pad",
+        "sm8750",
+        "unixnu",
+        "xnu"
       ],
       "trendingScore": null,
-      "updatedAt": "2026-12-27T05:45:16Z",
-      "url": "https://github.com/lucid-softworks/browser",
+      "updatedAt": "2026-12-29T04:06:05Z",
+      "url": "https://github.com/yzddmr6/onepluspad-2pro-macos",
       "useCases": [
-        "Browser engine development",
-        "HTML/CSS rendering research",
-        "Cross-platform browser experimentation"
+        "在一加平板 2 Pro 上运行 macOS",
+        "探索骁龙 8 至尊版设备上的 macOS"
+      ]
+    },
+    {
+      "activity": {
+        "issues": 63.0,
+        "prs": 27.0,
+        "pushes": 8.0,
+        "releases": 1.0,
+        "score": 0.6375000000000001
+      },
+      "activityScore": 0.6375,
+      "capturedAt": "2026-12-29T11:57:52+08:00",
+      "dataComplete": false,
+      "description": "AI agent orchestration for open and closed source — a fully customizable fleet of AI agents covering every level of project maintenance, from brainstorming to full autonomy",
+      "forkDelta": null,
+      "forks": 67,
+      "highlights": [
+        "AI agent orchestration",
+        "Supports open- and closed-source environments",
+        "Fully customizable agent fleet",
+        "Covers the full project-maintenance spectrum"
+      ],
+      "language": "Go",
+      "pushedAt": "2026-12-29T04:02:12Z",
+      "rank": 5,
+      "readmeExcerpt": "<p align=\"center\"> <img src=\"docs/hive-bee.png\" width=\"120\" height=\"120\" alt=\"\"> </p> <h1 align=\"center\">Hive</h1> <p align=\"center\"> <em>Useful work. Clear limits. A record you can follow.</em> </p> <p align=\"center\"> <a href=\"#install\">Get started</a> · <a href=\"src/docs/what-is-hive.md\">Overview</a> · <a href=\"https://www.youtube.com/watch?v=uo1KGTyJJyU\">How Hive works (video)</a> · <a href=\"#community\">Community</a> </p> <p align=\"center\"> <a href=\"https://www.twitch.tv/hivecommons\"><img sr…",
+      "repository": "hivecommons/hive",
+      "score": 0.6375,
+      "source": "GitHub description/README",
+      "starDelta": null,
+      "stars": 110,
+      "summary": {
+        "cacheKey": "4e4b7e6fc61372c5edcb3945",
+        "cacheNamespace": "llm:gpt-6.3-astra",
+        "en": "Hive is an AI agent orchestration project for both open- and closed-source environments. It provides a fully customizable fleet of AI agents covering project maintenance from brainstorming to full autonomy.",
+        "generatedBy": "llm",
+        "highlights": [
+          "AI agent orchestration",
+          "Supports open- and closed-source environments",
+          "Fully customizable agent fleet",
+          "Covers the full project-maintenance spectrum"
+        ],
+        "source": "GitHub description/README",
+        "translationAvailable": true,
+        "useCases": [
+          "Brainstorming",
+          "Project maintenance",
+          "Fully autonomous project operations"
+        ],
+        "zh": "Hive 是一个用于编排 AI agent 的开源项目，支持开源和闭源场景。它提供一组高度可定制的 AI agent，覆盖从头脑风暴到完全自主运行的项目维护流程。"
+      },
+      "topics": [
+        "agent-orchestration",
+        "ai-agents",
+        "autonomous-agents",
+        "ci-cd",
+        "code-review",
+        "developer-tools",
+        "devops",
+        "github-automation",
+        "golang",
+        "hacktoberfest",
+        "kubernetes",
+        "llm",
+        "multi-agent-systems"
+      ],
+      "trendingScore": null,
+      "updatedAt": "2026-12-29T04:01:48Z",
+      "url": "https://github.com/hivecommons/hive",
+      "useCases": [
+        "Brainstorming",
+        "Project maintenance",
+        "Fully autonomous project operations"
+      ]
+    },
+    {
+      "activity": {
+        "issues": 46.0,
+        "prs": 48.0,
+        "pushes": 1.0,
+        "releases": 0.0,
+        "score": 0.6362232638888888
+      },
+      "activityScore": 0.636223,
+      "capturedAt": "2026-12-29T11:57:52+08:00",
+      "dataComplete": false,
+      "description": "Node.js JavaScript runtime ✨🐢🚀✨",
+      "forkDelta": null,
+      "forks": 37582,
+      "highlights": [
+        "JavaScript 运行时",
+        "开源项目",
+        "nodejs/node GitHub 仓库"
+      ],
+      "language": "JavaScript",
+      "pushedAt": "2026-12-29T01:07:18Z",
+      "rank": 6,
+      "readmeExcerpt": "# Node.js Node.js is an open-source, cross-platform JavaScript runtime environment. For information on using Node.js, see the [Node.js website][]. The Node.js project uses an [open governance model](./GOVERNANCE.md). The [OpenJS Foundation][] provides support for the project. Contributors are expected to act in a collaborative manner to move the project forward. We encourage the constructive exchange of contrary opinions and compromise. The [TSC](./GOVERNANCE.md#technical-steering-committee) re…",
+      "repository": "nodejs/node",
+      "score": 0.636223,
+      "source": "GitHub description/README",
+      "starDelta": null,
+      "stars": 122790,
+      "summary": {
+        "cacheKey": "cbb58e219cdd333e8f1924cb",
+        "cacheNamespace": "llm:gpt-6.3-astra",
+        "en": "Node.js is a JavaScript runtime. This repository contains the open-source implementation and related code for Node.js.",
+        "generatedBy": "llm",
+        "highlights": [
+          "JavaScript 运行时",
+          "开源项目",
+          "nodejs/node GitHub 仓库"
+        ],
+        "source": "GitHub description/README",
+        "translationAvailable": true,
+        "useCases": [
+          "运行 JavaScript 程序"
+        ],
+        "zh": "Node.js 是一个 JavaScript 运行时。该项目提供 Node.js 的开源实现与相关代码。"
+      },
+      "topics": [
+        "javascript",
+        "js",
+        "linux",
+        "macos",
+        "mit",
+        "node",
+        "nodejs",
+        "runtime",
+        "windows"
+      ],
+      "trendingScore": null,
+      "updatedAt": "2026-12-29T03:22:34Z",
+      "url": "https://github.com/nodejs/node",
+      "useCases": [
+        "运行 JavaScript 程序"
       ]
     },
     {
       "activity": {
         "issues": 44.0,
-        "prs": 47.0,
+        "prs": 48.0,
         "pushes": 4.0,
         "releases": 0.0,
-        "score": 0.632
+        "score": 0.634
       },
-      "activityScore": 0.632,
-      "capturedAt": "2026-12-27T13:41:52+08:00",
+      "activityScore": 0.634,
+      "capturedAt": "2026-12-29T11:57:52+08:00",
       "dataComplete": false,
-      "description": "",
+      "description": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
       "forkDelta": null,
-      "forks": 0,
+      "forks": 83297,
       "highlights": [
-        "iCalendar RFC 5545 support",
-        "vCard RFC 6350 support",
-        "Typed Effect object model",
-        "Parser and encoder",
-        "Fluent builders",
-        "Pipeable Calendar, Event, and Todo modules",
-        "Optional WebDAV, discovery, authentication, and sync modules",
-        "ESM-only package",
-        "MIT license"
+        "AI focused on doing things",
+        "Claims support for any OS",
+        "Claims support for any platform",
+        "Lobster-themed identity"
       ],
       "language": "TypeScript",
-      "pushedAt": "2026-12-27T05:44:22Z",
+      "pushedAt": "2026-12-29T03:59:22Z",
       "rank": 7,
-      "readmeExcerpt": "# @thomasfosterau/effect-ical iCalendar ([RFC 5545](https://datatracker.ietf.org/doc/html/rfc5545)) and vCard ([RFC 6350](https://datatracker.ietf.org/doc/html/rfc6350)) encoding and decoding for [Effect](https://effect.website): a typed object model, a parser and encoder, fluent builders and pipeable `Calendar` / `Event` / `Todo` modules. > [!CAUTION] > Experimental and pre-1.0, largely written with Claude Code. The API may change between minor versions. ## Install ```sh pnpm add @thomasfoster…",
-      "repository": "thomasfosterau/effect-ical",
-      "score": 0.632,
+      "readmeExcerpt": "# OpenClaw 🦞 — Your assistant, on your devices, in your chats <p align=\"center\"> <picture> <source media=\"(prefers-color-scheme: light)\" srcset=\"https://raw.githubusercontent.com/openclaw/openclaw/main/docs/assets/openclaw-banner-light.png\"> <img src=\"https://raw.githubusercontent.com/openclaw/openclaw/main/docs/assets/openclaw-banner-dark.png\" alt=\"OpenClaw — EXFOLIATE! EXFOLIATE! Your AI assistant, running on your own devices.\"> </picture> </p> <p align=\"center\"> <a href=\"https://github.com/o…",
+      "repository": "openclaw/openclaw",
+      "score": 0.634,
       "source": "GitHub description/README",
       "starDelta": null,
-      "stars": 1,
+      "stars": 397004,
       "summary": {
-        "cacheKey": "3f464f472e29d88f39fe0e5c",
+        "cacheKey": "65c65c55957d1e54a0f7c72b",
         "cacheNamespace": "llm:gpt-6.3-astra",
-        "en": "effect-ical provides iCalendar (RFC 5545) and vCard (RFC 6350) encoding and decoding for Effect, including a typed object model, parser, encoder, fluent builders, and pipeable Calendar, Event, and Todo modules. It is experimental and pre-1.0, with APIs subject to change between minor versions, and includes optional WebDAV-related modules.",
+        "en": "OpenClaw presents itself as an AI that “really does things.” Its README claims support for any operating system and platform, with “the lobster way” as its project identity.",
         "generatedBy": "llm",
         "highlights": [
-          "iCalendar RFC 5545 support",
-          "vCard RFC 6350 support",
-          "Typed Effect object model",
-          "Parser and encoder",
-          "Fluent builders",
-          "Pipeable Calendar, Event, and Todo modules",
-          "Optional WebDAV, discovery, authentication, and sync modules",
-          "ESM-only package",
-          "MIT license"
+          "AI focused on doing things",
+          "Claims support for any OS",
+          "Claims support for any platform",
+          "Lobster-themed identity"
         ],
         "source": "GitHub description/README",
         "translationAvailable": true,
         "useCases": [
-          "Parse iCalendar or vCard data",
-          "Encode typed calendar or contact objects",
-          "Build calendars, events, and todos fluently",
-          "Compose calendar operations with Effect pipelines",
-          "Interact with WebDAV calendar or address-book services",
-          "Keep a calendar or address book synchronized via DavSync"
+          "Using an AI intended to perform tasks",
+          "Cross-platform AI usage"
         ],
-        "zh": "effect-ical 是一个面向 Effect 的 iCalendar（RFC 5545）和 vCard（RFC 6350）编码与解码库，提供类型化对象模型、解析器、编码器、流畅构建器以及可管道化的 Calendar、Event 和 Todo 模块。项目处于实验性 pre-1.0 阶段，API 可能在小版本间变化，并提供可选的 WebDAV 相关模块。"
+        "zh": "OpenClaw 将自己定位为一个“真正做事的 AI”项目。README 声称其支持任意操作系统和平台，并以“龙虾方式”作为项目标识。"
       },
-      "topics": [],
+      "topics": [
+        "ai",
+        "assistant",
+        "crustacean",
+        "molty",
+        "openclaw",
+        "own-your-data",
+        "personal"
+      ],
       "trendingScore": null,
-      "updatedAt": "2026-11-11T06:15:36Z",
-      "url": "https://github.com/thomasfosterau/effect-ical",
+      "updatedAt": "2026-12-29T03:52:39Z",
+      "url": "https://github.com/openclaw/openclaw",
       "useCases": [
-        "Parse iCalendar or vCard data",
-        "Encode typed calendar or contact objects",
-        "Build calendars, events, and todos fluently",
-        "Compose calendar operations with Effect pipelines",
-        "Interact with WebDAV calendar or address-book services",
-        "Keep a calendar or address book synchronized via DavSync"
+        "Using an AI intended to perform tasks",
+        "Cross-platform AI usage"
       ]
     },
     {
       "activity": {
-        "issues": 49.0,
-        "prs": 41.0,
-        "pushes": 7.0,
+        "issues": 28.0,
+        "prs": 64.0,
+        "pushes": 1.0,
+        "releases": 0.0,
+        "score": 0.634
+      },
+      "activityScore": 0.634,
+      "capturedAt": "2026-12-29T11:57:52+08:00",
+      "dataComplete": false,
+      "description": "SGLang is a high-performance serving framework for large language models and multimodal models.",
+      "forkDelta": null,
+      "forks": 12117,
+      "highlights": [
+        "高性能模型服务框架",
+        "支持大语言模型",
+        "支持多模态模型"
+      ],
+      "language": "Python",
+      "pushedAt": "2026-12-29T04:00:32Z",
+      "rank": 8,
+      "readmeExcerpt": "# SGLang: Fast inference for LLMs and multimodal models <p align=\"center\" id=\"sglangtop\"> <img src=\"https://raw.githubusercontent.com/sgl-project/sglang/main/assets/logo.png\" alt=\"SGLang\" width=\"400\"> </p> <p align=\"center\"> <a href=\"https://pypi.org/project/sglang/\"><img src=\"https://img.shields.io/pypi/v/sglang?style=flat&amp;label=PyPI&amp;labelColor=555555&amp;color=orange\" alt=\"PyPI version\"></a> <a href=\"LICENSE\"><img src=\"https://img.shields.io/badge/License-Apache%202.0-green?style=flat…",
+      "repository": "sgl-project/sglang",
+      "score": 0.634,
+      "source": "GitHub description/README",
+      "starDelta": null,
+      "stars": 40284,
+      "summary": {
+        "cacheKey": "d5181726bf03a26b6b6fb584",
+        "cacheNamespace": "llm:gpt-6.3-astra",
+        "en": "SGLang is a high-performance serving framework for large language models and multimodal models. It is designed to support the deployment and serving of these models.",
+        "generatedBy": "llm",
+        "highlights": [
+          "高性能模型服务框架",
+          "支持大语言模型",
+          "支持多模态模型"
+        ],
+        "source": "GitHub description/README",
+        "translationAvailable": true,
+        "useCases": [
+          "部署大语言模型服务",
+          "部署多模态模型服务"
+        ],
+        "zh": "SGLang 是一个用于大语言模型和多模态模型的高性能服务框架。它旨在支持这些模型的部署与服务。"
+      },
+      "topics": [
+        "attention",
+        "blackwell",
+        "cuda",
+        "deepseek",
+        "diffusion",
+        "glm",
+        "gpt-oss",
+        "inference",
+        "llama",
+        "llm",
+        "minimax",
+        "moe",
+        "qwen",
+        "qwen-image",
+        "reinforcement-learning",
+        "transformer",
+        "vlm",
+        "wan"
+      ],
+      "trendingScore": null,
+      "updatedAt": "2026-12-29T04:01:49Z",
+      "url": "https://github.com/sgl-project/sglang",
+      "useCases": [
+        "部署大语言模型服务",
+        "部署多模态模型服务"
+      ]
+    },
+    {
+      "activity": {
+        "issues": 56.0,
+        "prs": 35.0,
+        "pushes": 2.0,
+        "releases": 0.0,
+        "score": 0.6314348958333333
+      },
+      "activityScore": 0.631435,
+      "capturedAt": "2026-12-29T11:57:52+08:00",
+      "dataComplete": false,
+      "description": "An enterprise-class UI design language and React UI library",
+      "forkDelta": null,
+      "forks": 54652,
+      "highlights": [
+        "Enterprise-class UI design language",
+        "Ready-to-use React components",
+        "Built with TypeScript",
+        "Complete type definitions",
+        "Internationalization support",
+        "CSS-in-JS theme customization",
+        "Server-side rendering support",
+        "Modern browser and Electron support"
+      ],
+      "language": "TypeScript",
+      "pushedAt": "2026-12-29T03:03:37Z",
+      "rank": 9,
+      "readmeExcerpt": "<div align=\"center\"><a name=\"readme-top\"></a> <img height=\"180\" src=\"https://gw.alipayobjects.com/zos/rmsportal/KDpgvguMpGfqaHPjicRK.svg\"> <h1>Ant Design</h1> An enterprise-class UI design language and React UI library. [![CI status][github-action-image]][github-action-url] [![codecov][codecov-image]][codecov-url] [![NPM version][npm-image]][npm-url] [![NPM downloads][download-image]][download-url] [![][bundlephobia-image]][bundlephobia-url] [![][jsdelivr-image]][jsdelivr-url] [![Follow Twitter…",
+      "repository": "ant-design/ant-design",
+      "score": 0.631435,
+      "source": "GitHub description/README",
+      "starDelta": null,
+      "stars": 100823,
+      "summary": {
+        "cacheKey": "caa87f18759a6547c3041a44",
+        "cacheNamespace": "llm:gpt-6.3-astra",
+        "en": "Ant Design is an enterprise-class UI design language and React component library focused on interaction patterns and visual styles for enterprise products. It provides high-quality ready-to-use components, complete TypeScript definitions, internationalization support, and CSS-in-JS theme customization.",
+        "generatedBy": "llm",
+        "highlights": [
+          "Enterprise-class UI design language",
+          "Ready-to-use React components",
+          "Built with TypeScript",
+          "Complete type definitions",
+          "Internationalization support",
+          "CSS-in-JS theme customization",
+          "Server-side rendering support",
+          "Modern browser and Electron support"
+        ],
+        "source": "GitHub description/README",
+        "translationAvailable": true,
+        "useCases": [
+          "Enterprise product interfaces",
+          "Back-office applications",
+          "React application development",
+          "Internationalized applications",
+          "Themed user interfaces",
+          "Server-rendered React applications"
+        ],
+        "zh": "Ant Design 是一套企业级 UI 设计语言和 React 组件库，提炼自企业级中后台产品的交互语言与视觉风格。它提供开箱即用的高质量组件、完整的 TypeScript 类型定义、国际化支持和基于 CSS-in-JS 的主题定制能力。"
+      },
+      "topics": [
+        "ant-design",
+        "antd",
+        "design-systems",
+        "react",
+        "typescript",
+        "ui-kit",
+        "ui-library"
+      ],
+      "trendingScore": null,
+      "updatedAt": "2026-12-29T01:24:13Z",
+      "url": "https://github.com/ant-design/ant-design",
+      "useCases": [
+        "Enterprise product interfaces",
+        "Back-office applications",
+        "React application development",
+        "Internationalized applications",
+        "Themed user interfaces",
+        "Server-rendered React applications"
+      ]
+    },
+    {
+      "activity": {
+        "issues": 39.0,
+        "prs": 51.0,
+        "pushes": 3.0,
         "releases": 0.0,
         "score": 0.63
       },
       "activityScore": 0.63,
-      "capturedAt": "2026-12-27T13:41:52+08:00",
+      "capturedAt": "2026-12-29T11:57:52+08:00",
       "dataComplete": false,
-      "description": "A persistent workspace for development work that self-improves and continues beyond one session.",
+      "description": "~11.8B free tokens a month. 541 providers, 78 with free access. 311 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.",
       "forkDelta": null,
-      "forks": 1283,
+      "forks": 15632,
       "highlights": [
-        "Persistent development workspace",
-        "Self-improving",
-        "Continues beyond one session"
+        "OpenAI-compatible endpoint",
+        "541 providers",
+        "311 free models",
+        "78 providers with free access",
+        "Smart routing",
+        "Quota-aware fallback",
+        "Caching",
+        "Token compression",
+        "Encrypted keys",
+        "MIT licensed"
       ],
-      "language": "Python",
-      "pushedAt": "2026-12-27T05:42:56Z",
-      "rank": 8,
-      "readmeExcerpt": "<p align=\"center\"> <img src=\"assets/banner.svg\" alt=\"Kiro Crew. Keep work moving. Runs on your hardware, remembers across sessions, keeps working unattended.\"> </p> <h1 align=\"center\">Kiro Crew</h1> <p align=\"center\"> <strong>A persistent workspace for development work that self-improves and continues beyond one session.</strong> </p> <p align=\"center\"> <a href=\"https://trendshift.io/repositories/103032\" target=\"_blank\" rel=\"noopener noreferrer\"><img src=\"https://trendshift.io/api/badge/trendsh…",
-      "repository": "kirodotdev/KiroCrew",
+      "language": "TypeScript",
+      "pushedAt": "2026-12-29T04:01:07Z",
+      "rank": 10,
+      "readmeExcerpt": "<div align=\"center\"> # OmniRoute — The Free AI Gateway **Created by [Diego Souza](https://github.com/diegosouzapw)** <img src=\"./docs/diagrams/readme-hero.svg\" width=\"100%\" alt=\"OmniRoute — Never stop coding. Every AI tool → 541 providers — 140+ with a free offer — through one endpoint. Claude Code, Codex, Cursor, Cline, Copilot & Antigravity into FREE Claude / GPT / Gemini with auto-fallback. RTK + Caveman stacked compression saves 15–95% tokens (~89% avg) — never hit limits. 541 AI providers…",
+      "repository": "cheaper-inference/OmniRoute",
       "score": 0.63,
       "source": "GitHub description/README",
       "starDelta": null,
-      "stars": 5554,
+      "stars": 97431,
       "summary": {
-        "cacheKey": "5d66f22558e740d26762d8a6",
+        "cacheKey": "5f4d4f641f5926462bac5a21",
         "cacheNamespace": "llm:gpt-6.3-astra",
-        "en": "KiroCrew is a persistent workspace for development work. It self-improves and continues working beyond a single session.",
+        "en": "OmniRoute is a free, open-source MIT-licensed inference routing project that provides a single OpenAI-compatible endpoint. It offers smart routing, quota-aware fallback, caching, token compression, and encrypted keys, with access to 541 providers and 311 free models, including 78 providers with free access.",
         "generatedBy": "llm",
         "highlights": [
-          "Persistent development workspace",
-          "Self-improving",
-          "Continues beyond one session"
+          "OpenAI-compatible endpoint",
+          "541 providers",
+          "311 free models",
+          "78 providers with free access",
+          "Smart routing",
+          "Quota-aware fallback",
+          "Caching",
+          "Token compression",
+          "Encrypted keys",
+          "MIT licensed"
         ],
         "source": "GitHub description/README",
         "translationAvailable": true,
         "useCases": [
-          "Managing ongoing development work",
-          "Continuing work across sessions"
+          "Connect Claude Code",
+          "Connect Codex",
+          "Connect Cursor",
+          "Connect Cline",
+          "Connect Copilot",
+          "Route inference across multiple providers",
+          "Use quota-aware fallback",
+          "Access free models through one endpoint"
         ],
-        "zh": "KiroCrew 是一个用于开发工作的持久化工作空间。它能够自我改进，并在多个会话之间持续推进工作。"
+        "zh": "OmniRoute 是一个免费、开源且采用 MIT 许可证的 AI 推理路由项目，提供兼容 OpenAI 的统一端点。它支持智能路由、配额感知故障转移、缓存、Token 压缩和密钥加密，并可连接 541 个提供商、311 个免费模型，其中 78 个提供商提供免费访问。"
       },
       "topics": [
-        "agent",
-        "agentic-ai",
-        "agents",
-        "ai-agent",
+        "a2a",
         "ai-agents",
-        "automation",
-        "devtools",
-        "kiro",
-        "llm"
+        "ai-gateway",
+        "anthropic",
+        "claude",
+        "claude-code",
+        "cline",
+        "codex",
+        "copilot",
+        "cursor",
+        "deepseek",
+        "free-ai",
+        "gemini",
+        "kimi",
+        "llm-gateway",
+        "mcp",
+        "openai",
+        "openai-proxy",
+        "qwen",
+        "token-saver"
       ],
       "trendingScore": null,
-      "updatedAt": "2026-12-27T05:43:33Z",
-      "url": "https://github.com/kirodotdev/KiroCrew",
+      "updatedAt": "2026-12-29T04:01:48Z",
+      "url": "https://github.com/cheaper-inference/OmniRoute",
       "useCases": [
-        "Managing ongoing development work",
-        "Continuing work across sessions"
+        "Connect Claude Code",
+        "Connect Codex",
+        "Connect Cursor",
+        "Connect Cline",
+        "Connect Copilot",
+        "Route inference across multiple providers",
+        "Use quota-aware fallback",
+        "Access free models through one endpoint"
       ]
-    },
-    {
-      "activity": {
-        "issues": 60.0,
-        "prs": 28.0,
-        "pushes": 2.0,
-        "releases": 0.0,
-        "score": 0.6250052083333333
-      },
-      "activityScore": 0.625005,
-      "capturedAt": "2026-12-27T13:41:52+08:00",
-      "dataComplete": false,
-      "description": "An Open Source Machine Learning Framework for Everyone",
-      "forkDelta": null,
-      "forks": 76802,
-      "highlights": [
-        "开源",
-        "机器学习框架",
-        "面向所有人"
-      ],
-      "language": "C++",
-      "pushedAt": "2026-12-27T04:06:22Z",
-      "rank": 9,
-      "readmeExcerpt": "<div align=\"center\"> <img src=\"https://www.tensorflow.org/images/tf_logo_horizontal.png\"> </div> [![Python](https://img.shields.io/pypi/pyversions/tensorflow.svg)](https://badge.fury.io/py/tensorflow) [![PyPI](https://badge.fury.io/py/tensorflow.svg)](https://badge.fury.io/py/tensorflow) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.4724125.svg)](https://doi.org/10.5281/zenodo.4724125) [![CII Best Practices](https://bestpractices.coreinfrastructure.org/projects/1486/badge)](https://bestpr…",
-      "repository": "tensorflow/tensorflow",
-      "score": 0.625005,
-      "source": "GitHub description/README",
-      "starDelta": null,
-      "stars": 200357,
-      "summary": {
-        "cacheKey": "581ce877eb7175119f4c96b7",
-        "cacheNamespace": "llm:gpt-6.3-astra",
-        "en": "TensorFlow is an open-source machine learning framework designed for everyone. It provides a general-purpose framework for machine learning.",
-        "generatedBy": "llm",
-        "highlights": [
-          "开源",
-          "机器学习框架",
-          "面向所有人"
-        ],
-        "source": "GitHub description/README",
-        "translationAvailable": true,
-        "useCases": [
-          "机器学习"
-        ],
-        "zh": "TensorFlow 是一个开源机器学习框架，旨在服务于所有人。该项目致力于提供通用的机器学习框架。"
-      },
-      "topics": [
-        "deep-learning",
-        "deep-neural-networks",
-        "distributed",
-        "machine-learning",
-        "ml",
-        "neural-network",
-        "python",
-        "tensorflow"
-      ],
-      "trendingScore": null,
-      "updatedAt": "2026-12-27T05:35:54Z",
-      "url": "https://github.com/tensorflow/tensorflow",
-      "useCases": [
-        "机器学习"
-      ]
-    },
-    {
-      "activity": {
-        "issues": 60.0,
-        "prs": 26.0,
-        "pushes": 1.0,
-        "releases": 0.0,
-        "score": 0.6218623263888889
-      },
-      "activityScore": 0.621862,
-      "capturedAt": "2026-12-27T13:41:52+08:00",
-      "dataComplete": false,
-      "description": "Visual Studio Code",
-      "forkDelta": null,
-      "forks": 43512,
-      "highlights": [
-        "Project name: Visual Studio Code"
-      ],
-      "language": "TypeScript",
-      "pushedAt": "2026-12-27T05:28:39Z",
-      "rank": 10,
-      "readmeExcerpt": "# Visual Studio Code - Open Source (\"Code - OSS\") [![Feature Requests](https://img.shields.io/github/issues/microsoft/vscode/feature-request.svg)](https://github.com/microsoft/vscode/issues?q=is%3Aopen+is%3Aissue+label%3Afeature-request+sort%3Areactions-%2B1-desc) [![Bugs](https://img.shields.io/github/issues/microsoft/vscode/bug.svg)](https://github.com/microsoft/vscode/issues?utf8=✓&q=is%3Aissue+is%3Aopen+label%3Abug) ## The Repository This repository (\"`Code - OSS`\") is where we (Microsoft)…",
-      "repository": "microsoft/vscode",
-      "score": 0.621862,
-      "source": "GitHub description/README",
-      "starDelta": null,
-      "stars": 194755,
-      "summary": {
-        "cacheKey": "d00de34fe0bfb7548d706900",
-        "cacheNamespace": "llm:gpt-6.3-astra",
-        "en": "This project is named Visual Studio Code. The provided information does not include further details about its features or usage.",
-        "generatedBy": "llm",
-        "highlights": [
-          "Project name: Visual Studio Code"
-        ],
-        "source": "GitHub description/README",
-        "translationAvailable": true,
-        "useCases": [],
-        "zh": "该项目名为 Visual Studio Code。提供的信息未包含更多功能、特性或使用方式说明。"
-      },
-      "topics": [
-        "editor",
-        "electron",
-        "microsoft",
-        "typescript",
-        "visual-studio-code"
-      ],
-      "trendingScore": null,
-      "updatedAt": "2026-12-27T05:39:22Z",
-      "url": "https://github.com/microsoft/vscode",
-      "useCases": []
     }
   ],
-  "generatedAt": "2026-12-27T13:41:52+08:00",
+  "generatedAt": "2026-12-29T11:57:52+08:00",
   "period": "yearly",
   "ranking": {
     "approximate": false,

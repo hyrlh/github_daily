@@ -1,0 +1,24 @@
+{
+  "cacheKey": "3735bf76b4af3c7967068294",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "Open WebUI is a user-friendly, extensible, self-hosted AI platform that can run fully offline. It connects to local models through Ollama, to local or cloud models through OpenAI-compatible APIs, and can add agents through the Agent Client Protocol.",
+  "generatedBy": "llm",
+  "highlights": [
+    "Self-hosted and extensible",
+    "Supports fully offline operation",
+    "Connects to Ollama",
+    "Supports OpenAI-compatible APIs",
+    "Supports Agent Client Protocol",
+    "Available through Python and Docker"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "Access local AI models through a web interface",
+    "Connect local and cloud AI services",
+    "Run an AI interface in offline environments",
+    "Add agent capabilities",
+    "Deploy through Docker or Python"
+  ],
+  "zh": "Open WebUI 是一个易于使用、可扩展的自托管 AI 平台，支持完全离线运行。它可通过 Ollama 连接本地模型，通过兼容 OpenAI 的 API 连接本地或云端模型，也可通过 Agent Client Protocol 添加智能体。"
+}

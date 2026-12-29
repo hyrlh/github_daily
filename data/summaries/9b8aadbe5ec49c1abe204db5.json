@@ -1,0 +1,18 @@
+{
+  "cacheKey": "9b8aadbe5ec49c1abe204db5",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "alma is an AI agent harness and GUI client for herdr. It supports macOS, Windows, Linux, iPhone, and Android.",
+  "generatedBy": "llm",
+  "highlights": [
+    "AI agent harness",
+    "GUI client for herdr",
+    "Cross-platform support"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "使用 herdr 的 AI agent",
+    "在桌面和移动设备上使用图形界面客户端"
+  ],
+  "zh": "alma 是 herdr 的 AI agent harness 和图形界面客户端。它支持 macOS、Windows、Linux、iPhone 和 Android。"
+}

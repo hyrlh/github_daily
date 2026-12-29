@@ -1,0 +1,19 @@
+{
+  "cacheKey": "adf5b470957c51c0a7ff1a23",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "Langflow is a tool for building and deploying AI-powered agents and workflows. It is designed to support the development and deployment of AI-driven agents and workflows.",
+  "generatedBy": "llm",
+  "highlights": [
+    "用于构建 AI 智能体",
+    "用于构建 AI 工作流",
+    "支持部署 AI 驱动的智能体和工作流"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "构建 AI 智能体",
+    "构建 AI 工作流",
+    "部署 AI 驱动的应用流程"
+  ],
+  "zh": "Langflow 是一个用于构建和部署 AI 智能体与工作流的工具。它旨在支持 AI 驱动的智能体和工作流的开发与部署。"
+}

@@ -1,0 +1,21 @@
+{
+  "cacheKey": "a3d0bffa24a7e016cefc9d73",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "Clash Verge Rev is a modern GUI client built with Tauri for a tailored proxy experience. It runs on Windows, macOS, and Linux.",
+  "generatedBy": "llm",
+  "highlights": [
+    "Built with Tauri",
+    "Modern GUI client",
+    "Supports Windows, macOS, and Linux",
+    "Designed for tailored proxy experiences"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "Using a GUI-based proxy client",
+    "Managing proxy experiences on Windows",
+    "Managing proxy experiences on macOS",
+    "Managing proxy experiences on Linux"
+  ],
+  "zh": "Clash Verge Rev 是一款基于 Tauri 构建的现代 GUI 客户端，旨在提供定制化的代理体验。它支持 Windows、macOS 和 Linux。"
+}

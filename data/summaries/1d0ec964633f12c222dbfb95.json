@@ -1,0 +1,17 @@
+{
+  "cacheKey": "1d0ec964633f12c222dbfb95",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "scrcpy displays the screen of an Android device. It also allows the device to be controlled.",
+  "generatedBy": "llm",
+  "highlights": [
+    "显示 Android 设备屏幕",
+    "控制 Android 设备"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "查看 Android 设备屏幕",
+    "控制 Android 设备"
+  ],
+  "zh": "scrcpy 用于显示 Android 设备的屏幕。它还支持控制 Android 设备。"
+}

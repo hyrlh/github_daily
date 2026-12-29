@@ -1,0 +1,19 @@
+{
+  "cacheKey": "35a2cee8e41b384b151d0970",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "Public APIs is an open-source project that maintains a collective list of free APIs. It provides a centralized resource for discovering and browsing available free APIs.",
+  "generatedBy": "llm",
+  "highlights": [
+    "免费 API 汇总",
+    "开源项目",
+    "集中式 API 列表"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "查找免费的 API",
+    "浏览可用的 API 资源",
+    "为项目寻找 API 服务"
+  ],
+  "zh": "Public APIs 是一个汇集免费 API 的开源项目。它为用户提供一个集中查找和浏览免费 API 的列表。"
+}

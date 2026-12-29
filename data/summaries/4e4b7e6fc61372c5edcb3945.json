@@ -1,0 +1,20 @@
+{
+  "cacheKey": "4e4b7e6fc61372c5edcb3945",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "Hive is an AI agent orchestration project for both open- and closed-source environments. It provides a fully customizable fleet of AI agents covering project maintenance from brainstorming to full autonomy.",
+  "generatedBy": "llm",
+  "highlights": [
+    "AI agent orchestration",
+    "Supports open- and closed-source environments",
+    "Fully customizable agent fleet",
+    "Covers the full project-maintenance spectrum"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "Brainstorming",
+    "Project maintenance",
+    "Fully autonomous project operations"
+  ],
+  "zh": "Hive 是一个用于编排 AI agent 的开源项目，支持开源和闭源场景。它提供一组高度可定制的 AI agent，覆盖从头脑风暴到完全自主运行的项目维护流程。"
+}

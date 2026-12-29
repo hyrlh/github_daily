@@ -1,0 +1,21 @@
+{
+  "cacheKey": "ceb4b843d234622c417e98cc",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "God's Eye View is a browser-based spy satellite simulator that uses real data. It presents open-source spatial intelligence on a photorealistic 3D globe; its official site is godseyeview.ai.",
+  "generatedBy": "llm",
+  "highlights": [
+    "Browser-based experience",
+    "Uses real data",
+    "Open-source spatial intelligence",
+    "Photorealistic 3D globe",
+    "Official site: godseyeview.ai"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "Explore spatial intelligence on a 3D globe",
+    "Simulate a spy satellite view in a browser",
+    "View real data through a globe-based interface"
+  ],
+  "zh": "God's Eye View 是一个运行在浏览器中的间谍卫星模拟器，使用真实数据呈现开放源空间情报。它提供一个照片级逼真的 3D 地球仪，官方网站为 godseyeview.ai。"
+}

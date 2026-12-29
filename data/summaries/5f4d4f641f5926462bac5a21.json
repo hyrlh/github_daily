@@ -1,0 +1,31 @@
+{
+  "cacheKey": "5f4d4f641f5926462bac5a21",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "OmniRoute is a free, open-source MIT-licensed inference routing project that provides a single OpenAI-compatible endpoint. It offers smart routing, quota-aware fallback, caching, token compression, and encrypted keys, with access to 541 providers and 311 free models, including 78 providers with free access.",
+  "generatedBy": "llm",
+  "highlights": [
+    "OpenAI-compatible endpoint",
+    "541 providers",
+    "311 free models",
+    "78 providers with free access",
+    "Smart routing",
+    "Quota-aware fallback",
+    "Caching",
+    "Token compression",
+    "Encrypted keys",
+    "MIT licensed"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "Connect Claude Code",
+    "Connect Codex",
+    "Connect Cursor",
+    "Connect Cline",
+    "Connect Copilot",
+    "Route inference across multiple providers",
+    "Use quota-aware fallback",
+    "Access free models through one endpoint"
+  ],
+  "zh": "OmniRoute 是一个免费、开源且采用 MIT 许可证的 AI 推理路由项目，提供兼容 OpenAI 的统一端点。它支持智能路由、配额感知故障转移、缓存、Token 压缩和密钥加密，并可连接 541 个提供商、311 个免费模型，其中 78 个提供商提供免费访问。"
+}

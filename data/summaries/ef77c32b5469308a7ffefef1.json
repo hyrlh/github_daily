@@ -1,0 +1,19 @@
+{
+  "cacheKey": "ef77c32b5469308a7ffefef1",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "The official open-source repository for DJI Cloud API 2. It provides a free PaaS for DJI docks and drones.",
+  "generatedBy": "llm",
+  "highlights": [
+    "Official DJI Cloud API 2 repository",
+    "Open source",
+    "Free PaaS",
+    "Supports DJI docks and drones"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "Cloud platforms for DJI docks",
+    "Cloud platforms for DJI drones"
+  ],
+  "zh": "DJI Cloud API 2 官方开源仓库。它提供面向 DJI Dock 和无人机的免费 PaaS。"
+}
