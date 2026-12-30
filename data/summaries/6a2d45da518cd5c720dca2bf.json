@@ -1,0 +1,19 @@
+{
+  "cacheKey": "6a2d45da518cd5c720dca2bf",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "A performant and scalable approach to instrumenting React applications. It supports a pluggable architecture.",
+  "generatedBy": "llm",
+  "highlights": [
+    "面向 React 应用",
+    "高性能",
+    "可扩展",
+    "插件化"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "为 React 应用添加埋点",
+    "扩展应用监测能力"
+  ],
+  "zh": "一个用于为 React 应用添加埋点的高性能、可扩展方案。该方案支持插件化。"
+}

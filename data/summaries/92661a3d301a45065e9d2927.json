@@ -1,0 +1,15 @@
+{
+  "cacheKey": "92661a3d301a45065e9d2927",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "django/django is an open-source web framework project. Its README describes it as “The Web framework for perfectionists with deadlines.”",
+  "generatedBy": "llm",
+  "highlights": [
+    "开源 GitHub 项目",
+    "Web 框架",
+    "强调在截止期限内追求完善"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [],
+  "zh": "django/django 是一个开源 Web 框架项目。其 README 将它定位为“为有截止期限的完美主义者打造的 Web 框架”。"
+}

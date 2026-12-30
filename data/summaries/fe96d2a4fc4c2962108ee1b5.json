@@ -1,0 +1,31 @@
+{
+  "cacheKey": "fe96d2a4fc4c2962108ee1b5",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "RAGFlow is an open-source agent-native database and Retrieval-Augmented Generation (RAG) engine that provides context infrastructure for large language models. It offers deep document understanding, controllable chunking, knowledge compilation, agentic retrieval, citation traceability, and end-to-end RAG workflows for heterogeneous data sources.",
+  "generatedBy": "llm",
+  "highlights": [
+    "深度文档理解",
+    "可控且可解释的文本切片",
+    "知识编译",
+    "多步 Agentic Retrieval",
+    "引用快照与溯源",
+    "支持多种异构数据源",
+    "可配置的 LLM 与向量模型",
+    "多路召回与融合重排序",
+    "提供企业集成 API",
+    "支持 Docker 和源码部署"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "构建企业级 RAG 应用",
+    "将复杂文档转化为可检索知识",
+    "基于多步检索回答复杂问题",
+    "生成 Wiki、知识图谱和思维导图等知识产物",
+    "处理 Word、PPT、Excel、PDF、图片和网页",
+    "集成到企业内部系统",
+    "本地部署 RAG 服务",
+    "开发和调试 RAG 工作流"
+  ],
+  "zh": "RAGFlow 是一个开源的、面向 Agent 的数据库与检索增强生成（RAG）引擎，为大型语言模型提供上下文基础设施。它支持深度文档理解、可控文本切片、知识编译、多步智能检索、引用溯源以及端到端 RAG 工作流，并兼容多种异构数据源。"
+}

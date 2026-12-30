@@ -1,0 +1,18 @@
+{
+  "cacheKey": "9a19a27e48b4efa33cb8c927",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "LibreNMS is a community-based network monitoring system. It is released under the GPL license.",
+  "generatedBy": "llm",
+  "highlights": [
+    "社区驱动",
+    "网络监控",
+    "GPL 许可证"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "监控网络环境",
+    "开源网络管理"
+  ],
+  "zh": "LibreNMS 是一个社区驱动的网络监控系统。该项目采用 GPL 许可证发布。"
+}

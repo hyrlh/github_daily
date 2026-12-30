@@ -1,0 +1,19 @@
+{
+  "cacheKey": "6695c15ec9e61bf2abd1aa7a",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "microsoft/winget-pkgs is the Microsoft community manifest repository for Windows Package Manager. It centralizes community-maintained package manifests.",
+  "generatedBy": "llm",
+  "highlights": [
+    "Microsoft community repository",
+    "Windows Package Manager manifests",
+    "Community-maintained package metadata"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "Store package manifests",
+    "Maintain community package metadata",
+    "Support Windows Package Manager package management"
+  ],
+  "zh": "microsoft/winget-pkgs 是 Windows Package Manager 的微软社区软件包清单仓库。它用于集中管理社区维护的软件包清单。"
+}

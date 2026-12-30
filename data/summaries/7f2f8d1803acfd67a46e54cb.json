@@ -1,0 +1,26 @@
+{
+  "cacheKey": "7f2f8d1803acfd67a46e54cb",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "Spec Kit is an open-source toolkit that provides AI coding assistants with structured processes, reusable templates, and traceable artifacts. It includes Spec-Driven Development and optional extensions for bug fixing and idea assessment, while supporting customizable processes, presets, workflows, and catalogs.",
+  "generatedBy": "llm",
+  "highlights": [
+    "Spec-Driven Development workflow",
+    "Optional bug-fixing extension",
+    "Optional idea-assessment extension",
+    "Reusable templates and presets",
+    "Custom extensions and workflows",
+    "Support for multiple AI coding assistant integrations",
+    "Community and private catalogs"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "Build a feature or application",
+    "Diagnose and fix unexpected behavior",
+    "Evaluate an idea before investing",
+    "Adapt or create a custom development process",
+    "Apply organizational or regulatory requirements",
+    "Work offline or behind a firewall"
+  ],
+  "zh": "Spec Kit 是一个开源工具套件，为 AI 编码助手提供结构化流程、可复用模板和有据可查的成果。它支持规范驱动开发，并通过可选扩展提供缺陷修复和想法评估流程，同时支持自定义流程、预设、工作流与目录。"
+}

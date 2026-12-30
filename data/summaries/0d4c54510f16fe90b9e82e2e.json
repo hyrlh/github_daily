@@ -1,0 +1,18 @@
+{
+  "cacheKey": "0d4c54510f16fe90b9e82e2e",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "Odoo is an open-source project that provides applications to help grow businesses. It is designed to support business growth.",
+  "generatedBy": "llm",
+  "highlights": [
+    "开源",
+    "面向企业",
+    "提供业务应用"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "支持企业发展",
+    "使用业务应用"
+  ],
+  "zh": "Odoo 是一个开源项目，提供用于帮助企业发展的应用程序。该项目旨在支持企业业务增长。"
+}

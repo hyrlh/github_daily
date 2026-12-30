@@ -1,0 +1,22 @@
+{
+  "cacheKey": "69f8cf63fefd569dcd994f45",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "gstack is designed to help users ship agent-written code they can trust. It provides review, QA, destructive-command protection, and pull requests that carry their own evidence for Claude Code and other coding agents.",
+  "generatedBy": "llm",
+  "highlights": [
+    "Code review",
+    "Quality assurance",
+    "Destructive-command guard",
+    "Evidence-backed pull requests",
+    "Supports Claude Code and other coding agents"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "Review agent-written code",
+    "Run QA on agent-generated changes",
+    "Guard against destructive commands",
+    "Create pull requests with supporting evidence"
+  ],
+  "zh": "gstack 旨在帮助用户更可靠地交付由代理编写的代码。它为 Claude Code 及其他编码代理提供代码审查、质量保证、破坏性命令防护，以及包含自身证据的 Pull Request 支持。"
+}

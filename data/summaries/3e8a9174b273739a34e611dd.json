@@ -1,0 +1,16 @@
+{
+  "cacheKey": "3e8a9174b273739a34e611dd",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "Next.js is a React framework. It is designed for building React applications.",
+  "generatedBy": "llm",
+  "highlights": [
+    "React 框架",
+    "开源项目"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "构建 React 应用"
+  ],
+  "zh": "Next.js 是一个 React 框架。该项目旨在用于构建 React 应用。"
+}

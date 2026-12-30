@@ -1,0 +1,26 @@
+{
+  "cacheKey": "77802e203b478e8b6fec8f94",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "career-ops is an open-source AI job-search agent that runs locally in Claude Code, Codex, and other AI CLIs. It finds jobs through a shared map of postings, scores them from 1–5 against your CV, tailors ATS-friendly resumes and cover letters, prepares interviews, and tracks applications while leaving submission to you.",
+  "generatedBy": "llm",
+  "highlights": [
+    "Shared map of millions of job postings",
+    "Listings from tens of thousands of companies",
+    "1–5 job-fit scoring against your CV",
+    "ATS-friendly resume and cover-letter tailoring",
+    "Interview preparation and application tracking",
+    "Runs locally in AI command-line tools",
+    "Your resume is not sent to the Map"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "Discover relevant job openings",
+    "Evaluate job fit against a CV",
+    "Customize application materials",
+    "Prepare for interviews",
+    "Track submitted applications",
+    "Review jobs before submitting applications"
+  ],
+  "zh": "career-ops 是一个开源 AI 求职智能体，可在本地的 Claude Code、Codex 及其他 AI CLI 中运行。它从共享的招聘职位地图中发现职位，依据你的简历以 1–5 分评分，并定制 ATS 友好的简历、求职信和面试准备材料；最终由你点击提交。"
+}

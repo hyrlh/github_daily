@@ -1,0 +1,23 @@
+{
+  "cacheKey": "901ecc5ce0b4f3e36662cc7b",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "Claude Code is an agentic coding tool that runs in the terminal and understands your codebase. Through natural language commands, it helps users code faster by handling routine tasks, explaining complex code, and managing Git workflows.",
+  "generatedBy": "llm",
+  "highlights": [
+    "Runs in the terminal",
+    "Understands the codebase",
+    "Uses natural language commands",
+    "Executes routine coding tasks",
+    "Explains complex code",
+    "Handles Git workflows"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "Speeding up coding tasks",
+    "Automating routine work",
+    "Understanding complex code",
+    "Managing Git workflows"
+  ],
+  "zh": "Claude Code 是一个运行在终端中的智能编码工具，能够理解代码库，并通过自然语言命令帮助用户更快地编程。它可以执行日常任务、解释复杂代码，并处理 Git 工作流。"
+}

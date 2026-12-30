@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T11:57:52+08:00",
+  "generatedAt": "2026-12-30T15:38:30+08:00",
   "periods": {
     "daily": {
       "activity": "reports/daily/activity.json",
@@ -33,43 +33,43 @@
   "reportList": [
     {
       "board": "heat",
-      "endDate": "2026-12-29",
+      "endDate": "2026-12-30",
       "entries": 10,
       "path": "reports/daily/heat.json",
       "period": "daily",
-      "startDate": "2026-12-29"
+      "startDate": "2026-12-30"
     },
     {
       "board": "trending",
-      "endDate": "2026-12-29",
+      "endDate": "2026-12-30",
       "entries": 10,
       "path": "reports/daily/trending.json",
       "period": "daily",
-      "startDate": "2026-12-29"
+      "startDate": "2026-12-30"
     },
     {
       "board": "popularity",
-      "endDate": "2026-12-29",
+      "endDate": "2026-12-30",
       "entries": 10,
       "path": "reports/daily/popularity.json",
       "period": "daily",
-      "startDate": "2026-12-29"
+      "startDate": "2026-12-30"
     },
     {
       "board": "forks",
-      "endDate": "2026-12-29",
+      "endDate": "2026-12-30",
       "entries": 10,
       "path": "reports/daily/forks.json",
       "period": "daily",
-      "startDate": "2026-12-29"
+      "startDate": "2026-12-30"
     },
     {
       "board": "activity",
-      "endDate": "2026-12-29",
+      "endDate": "2026-12-30",
       "entries": 10,
       "path": "reports/daily/activity.json",
       "period": "daily",
-      "startDate": "2026-12-29"
+      "startDate": "2026-12-30"
     },
     {
       "board": "heat",

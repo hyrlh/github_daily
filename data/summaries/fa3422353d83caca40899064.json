@@ -1,0 +1,24 @@
+{
+  "cacheKey": "fa3422353d83caca40899064",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "open-design is a local-first, open-source collaborative AI design agent workspace. Teams can create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with AI agents, while sharing work, exchanging feedback, and iterating in one workspace.",
+  "generatedBy": "llm",
+  "highlights": [
+    "Local-first",
+    "Open source",
+    "Collaborative workspace",
+    "Supports AI agents",
+    "Integrated sharing, feedback, and iteration"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "Creating motion designs",
+    "Building prototypes",
+    "Designing websites and apps",
+    "Creating dashboards and presentations",
+    "Producing images and videos",
+    "Collaborating with teams and AI agents"
+  ],
+  "zh": "open-design 是一个本地优先、开源的协作式 AI 设计代理工作区。团队可以与 AI 代理共同创建动效、原型、网站、应用、仪表板、演示文稿、图像和视频，并在同一工作区中分享成果、交流反馈和迭代。"
+}

@@ -1,0 +1,19 @@
+{
+  "cacheKey": "c35eabad88684d9de0bd28f6",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "This project aims to help people master programming by recreating their favorite technologies from scratch. It emphasizes hands-on learning through building technologies.",
+  "generatedBy": "llm",
+  "highlights": [
+    "从零重现技术",
+    "通过实践掌握编程",
+    "面向喜爱的技术"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "练习编程",
+    "通过构建技术进行学习",
+    "探索如何从零实现技术"
+  ],
+  "zh": "该项目旨在通过从零开始重现你喜爱的技术来掌握编程。它强调以实践方式学习和构建技术。"
+}

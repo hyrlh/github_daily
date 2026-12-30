@@ -1,0 +1,18 @@
+{
+  "cacheKey": "1ac084f2171558b2a46d0a55",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "Bloodshot is a code-first film studio written in Blood. It is designed for creating films with code at its core.",
+  "generatedBy": "llm",
+  "highlights": [
+    "代码优先",
+    "使用 Blood 编写",
+    "面向电影创作"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "以代码为核心进行电影创作",
+    "探索 Blood 在电影工作室项目中的应用"
+  ],
+  "zh": "Bloodshot 是一个用 Blood 编写的代码优先电影工作室项目。该项目旨在以代码为核心进行电影创作。"
+}

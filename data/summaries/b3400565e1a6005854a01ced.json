@@ -1,0 +1,28 @@
+{
+  "cacheKey": "b3400565e1a6005854a01ced",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "colibri is a pure-C hierarchical inference engine for very large mixture-of-experts models. It keeps hot experts on the GPU, warm data in RAM, and streams cold experts from NVMe when needed, with support for CPU, Vulkan, and NVIDIA CUDA backends.",
+  "generatedBy": "llm",
+  "highlights": [
+    "Hierarchical GPU, RAM, and NVMe expert placement",
+    "Written in C",
+    "Runs without a GPU",
+    "Supports CUDA and Vulkan",
+    "Reads published GGUF files",
+    "Automatic hardware checks and model recommendations",
+    "Resumable model downloads",
+    "Browser chat interface",
+    "OpenAI and Anthropic compatible base URLs"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "Running large open MoE language models on existing hardware",
+    "Using models whose full parameters do not fit in GPU memory",
+    "Running GGUF models on CPU or supported GPUs",
+    "Serving model inference through local API endpoints",
+    "Using supported image-generation models",
+    "Answering decision-oriented queries with supported decision models"
+  ],
+  "zh": "colibri 是一个用纯 C 编写的分层推理引擎，面向超大规模专家混合（MoE）模型：将热点专家放在 GPU、温数据放在内存，并在需要时从 NVMe 磁盘流式读取冷专家。它可在现有硬件上运行多种开放模型，支持 CPU、Vulkan 和 NVIDIA CUDA，并提供浏览器聊天界面及 OpenAI/Anthropic 兼容接口。"
+}

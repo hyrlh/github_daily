@@ -1,0 +1,23 @@
+{
+  "cacheKey": "257d3e918f1f8d809a8dc1ee",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "Unsloth is designed to run and train large language models (LLMs) and diffusion models locally. It supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX, and more.",
+  "generatedBy": "llm",
+  "highlights": [
+    "本地运行模型",
+    "本地训练模型",
+    "支持大语言模型",
+    "支持扩散模型",
+    "支持 GGUF 和 MLX",
+    "支持 Qwen4、DeepSeek-V4.1、Gemma 4 和 FLUX"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "本地运行大语言模型",
+    "本地训练大语言模型",
+    "本地运行扩散模型",
+    "本地训练扩散模型"
+  ],
+  "zh": "Unsloth 用于在本地运行和训练大语言模型（LLM）与扩散模型。项目支持 GGUF、MLX、Qwen4、DeepSeek-V4.1、Gemma 4、FLUX 等模型或格式。"
+}

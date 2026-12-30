@@ -1,0 +1,17 @@
+{
+  "cacheKey": "a228991b0711209f9692ec7d",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "Kubernetes is a production-grade project for container scheduling and management. It is designed to help users manage containerized workloads.",
+  "generatedBy": "llm",
+  "highlights": [
+    "生产级容器调度",
+    "容器管理"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "调度容器化工作负载",
+    "管理容器化应用"
+  ],
+  "zh": "Kubernetes 是一个面向生产环境的容器调度与管理项目。它旨在帮助用户管理容器化工作负载。"
+}

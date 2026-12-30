@@ -1,0 +1,18 @@
+{
+  "cacheKey": "eb4a0bdd9c1b39e77a623304",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "Material UI is a comprehensive React component library that implements Google’s Material Design. It is free forever.",
+  "generatedBy": "llm",
+  "highlights": [
+    "全面的 React 组件库",
+    "实现 Google Material Design",
+    "永久免费"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "构建基于 React 的用户界面",
+    "使用 Material Design 组件开发应用"
+  ],
+  "zh": "Material UI 是一个全面的 React 组件库，实现了 Google Material Design。该项目永久免费。"
+}

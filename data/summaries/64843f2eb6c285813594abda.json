@@ -1,0 +1,17 @@
+{
+  "cacheKey": "64843f2eb6c285813594abda",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "This project is a collection of skills for engineers. Its content comes directly from the project's .agents directory.",
+  "generatedBy": "llm",
+  "highlights": [
+    "面向工程师的技能集合",
+    "内容源自 .agents 目录"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "查阅工程师技能内容",
+    "使用 .agents 目录中的技能"
+  ],
+  "zh": "这是一个面向工程师的技能集合项目。内容直接来自其 .agents 目录。"
+}

@@ -1,0 +1,25 @@
+{
+  "cacheKey": "3d162b30aa2b6a7437a4bc97",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "GTOpen is an open-source GTO poker solver with heads-up postflop CFR solving on CPU or CUDA. It also includes a multiway Preflop Lab supporting limps and arbitrary sizings, player profiling, max-exploitation, and a zero-install web UI built around a Rust project.",
+  "generatedBy": "llm",
+  "highlights": [
+    "Open-source GTO poker solver",
+    "Heads-up postflop CFR",
+    "CPU and CUDA support",
+    "Multiway Preflop Lab",
+    "Supports limps and arbitrary sizings",
+    "Player profiling and max-exploitation",
+    "Rust-based with zero-install web UI"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "Solve heads-up postflop poker spots",
+    "Explore multiway preflop strategies",
+    "Analyze limps and varied bet sizes",
+    "Profile players",
+    "Study maximum exploitation strategies"
+  ],
+  "zh": "GTOpen 是一个开源 GTO 德州扑克求解器，支持基于 CFR 的单挑翻牌后求解，并可使用 CPU 或 CUDA。它还提供支持多人局、跛入和任意下注尺度的翻牌前实验室，以及玩家画像和最大化剥削功能；项目使用 Rust，并配备零安装 Web UI。"
+}

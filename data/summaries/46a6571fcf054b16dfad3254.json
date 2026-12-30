@@ -1,0 +1,22 @@
+{
+  "cacheKey": "46a6571fcf054b16dfad3254",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "Dify is a collaborative workspace for building agentic workflows and RAG pipelines with broad AI model and tool support. It can be deployed in the cloud, a VPC, or self-hosted, enabling teams to move from prototyping to production without rebuilding the stack.",
+  "generatedBy": "llm",
+  "highlights": [
+    "Agentic workflow building",
+    "RAG pipeline support",
+    "Rich AI model and tool support",
+    "Collaborative workspace",
+    "Cloud, VPC, and self-hosted deployment"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "Building agentic workflows",
+    "Creating RAG pipelines",
+    "Collaborative AI application development",
+    "Moving AI projects from prototype to production"
+  ],
+  "zh": "Dify 是一个协作式工作空间，用于构建智能体工作流和 RAG 管道，并支持丰富的 AI 模型与工具。它可部署在云端、VPC 或自托管环境中，帮助团队从原型推进到生产，而无需重建技术栈。"
+}

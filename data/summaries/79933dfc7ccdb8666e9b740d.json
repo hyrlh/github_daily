@@ -1,0 +1,30 @@
+{
+  "cacheKey": "79933dfc7ccdb8666e9b740d",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "The Art of Command Line is a concise, broad collection of command-line tips, primarily focused on Linux and interactive Bash. It covers fundamentals, everyday usage, file and data processing, system debugging, one-liners, and selected OS X and Windows topics through practical examples.",
+  "generatedBy": "llm",
+  "highlights": [
+    "Bash fundamentals and shortcuts",
+    "Input/output redirection and pipelines",
+    "File and filesystem management",
+    "Process and job management",
+    "Remote access with SSH",
+    "Networking and troubleshooting tools",
+    "Regular expressions and text processing",
+    "One-line shell scripts",
+    "OS X and Windows-specific sections"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "Learn command-line basics",
+    "Improve interactive Bash productivity",
+    "Manage files and filesystems",
+    "Inspect and control processes",
+    "Debug system and network issues",
+    "Automate tasks with shell one-liners",
+    "Find and install command-line tools",
+    "Build practical Unix command knowledge"
+  ],
+  "zh": "《命令行的艺术》是一份简洁而全面的命令行技巧汇总，主要面向 Linux 和交互式 Bash，也涵盖部分 OS X、Windows 及其他类 Unix 系统内容。项目通过具体示例介绍命令行基础、日常操作、文件与数据处理、系统调试、单行脚本及更多实用技巧。"
+}
