@@ -1,0 +1,19 @@
+{
+  "cacheKey": "cee0b57f237ff3da7ec0edb7",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "A curated collection of coding interview preparation materials for busy software engineers. It is designed to help users prepare for coding interviews efficiently.",
+  "generatedBy": "llm",
+  "highlights": [
+    "Curated interview preparation materials",
+    "Focused on coding interviews",
+    "Designed for busy software engineers"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "Preparing for coding interviews",
+    "Reviewing interview preparation materials",
+    "Planning efficient interview study"
+  ],
+  "zh": "这是一个为忙碌的软件工程师整理的编程面试准备资料库。项目提供经过筛选的相关学习材料，帮助用户准备编程面试。"
+}

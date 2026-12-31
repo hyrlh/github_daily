@@ -1,0 +1,18 @@
+{
+  "cacheKey": "cab688889409d89be6fb5776",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "This open-source project is a collection of publicly available IPTV channels from around the world. It brings together IPTV channel resources from many regions.",
+  "generatedBy": "llm",
+  "highlights": [
+    "全球 IPTV 频道集合",
+    "公开可用的频道资源",
+    "开源项目"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "整理公开可用的 IPTV 频道",
+    "探索来自世界各地的 IPTV 频道资源"
+  ],
+  "zh": "这是一个收集全球公开可用 IPTV 频道的开源项目。其内容覆盖世界各地的 IPTV 频道资源。"
+}

@@ -1,0 +1,16 @@
+{
+  "cacheKey": "3fea756066c0003bb49cc7a7",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "LangChain is a platform for agent engineering. The provided repository description does not include further feature or usage details.",
+  "generatedBy": "llm",
+  "highlights": [
+    "面向智能体工程",
+    "平台定位"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "智能体工程"
+  ],
+  "zh": "LangChain 是一个面向智能体工程的平台。该仓库的描述未提供更多功能或使用细节。"
+}

@@ -1,0 +1,22 @@
+{
+  "cacheKey": "70c4ff1ed5fa96cc0aa55523",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "freefall is an open-source voice and screen agent for macOS. It is positioned as an alternative to OpenAI Skydive and works with any model.",
+  "generatedBy": "llm",
+  "highlights": [
+    "开源项目",
+    "面向 macOS",
+    "支持语音交互",
+    "支持屏幕交互",
+    "兼容任何模型",
+    "OpenAI Skydive 的替代方案"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "在 macOS 上使用语音代理",
+    "通过屏幕与代理交互",
+    "结合不同模型使用代理"
+  ],
+  "zh": "freefall 是一个开源的 macOS 语音与屏幕代理项目，也是 OpenAI Skydive 的替代方案。它支持与任何模型协作，通过语音和屏幕进行交互。"
+}

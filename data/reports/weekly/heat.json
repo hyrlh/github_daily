@@ -1,7 +1,7 @@
 {
   "board": "heat",
   "coverage": {
-    "candidateCount": 478,
+    "candidateCount": 481,
     "dataLimitations": "Period deltas are unavailable until a prior snapshot exists.",
     "historyAvailable": true,
     "limitations": "Candidate set is bounded by configured searches and GitHub Search result limits.",
@@ -9,26 +9,26 @@
       {
         "days": 365,
         "filters": [
-          "pushed:>=2025-12-30",
-          "created:>=2025-12-30"
+          "pushed:>=2025-12-31",
+          "created:>=2025-12-31"
         ],
-        "startDate": "2025-12-30"
+        "startDate": "2025-12-31"
       },
       {
         "days": 30,
         "filters": [
-          "pushed:>=2026-11-30",
-          "created:>=2026-11-30"
+          "pushed:>=2026-12-01",
+          "created:>=2026-12-01"
         ],
-        "startDate": "2026-11-30"
+        "startDate": "2026-12-01"
       },
       {
         "days": 7,
         "filters": [
-          "pushed:>=2026-12-23",
-          "created:>=2026-12-23"
+          "pushed:>=2026-12-24",
+          "created:>=2026-12-24"
         ],
-        "startDate": "2026-12-23"
+        "startDate": "2026-12-24"
       }
     ],
     "pages": 1,
@@ -36,12 +36,12 @@
     "queries": [
       "is:public fork:false archived:false",
       "is:public fork:false archived:false stars:>=100",
-      "is:public fork:false archived:false pushed:>=2025-12-30",
-      "is:public fork:false archived:false created:>=2025-12-30",
-      "is:public fork:false archived:false pushed:>=2026-11-30",
-      "is:public fork:false archived:false created:>=2026-11-30",
-      "is:public fork:false archived:false pushed:>=2026-12-23",
-      "is:public fork:false archived:false created:>=2026-12-23"
+      "is:public fork:false archived:false pushed:>=2025-12-31",
+      "is:public fork:false archived:false created:>=2025-12-31",
+      "is:public fork:false archived:false pushed:>=2026-12-01",
+      "is:public fork:false archived:false created:>=2026-12-01",
+      "is:public fork:false archived:false pushed:>=2026-12-24",
+      "is:public fork:false archived:false created:>=2026-12-24"
     ],
     "querySorts": {
       "is:public fork:false archived:false": [
@@ -49,22 +49,22 @@
         "forks",
         "updated"
       ],
-      "is:public fork:false archived:false created:>=2025-12-30": [
+      "is:public fork:false archived:false created:>=2025-12-31": [
         "stars"
       ],
-      "is:public fork:false archived:false created:>=2026-11-30": [
+      "is:public fork:false archived:false created:>=2026-12-01": [
         "stars"
       ],
-      "is:public fork:false archived:false created:>=2026-12-23": [
+      "is:public fork:false archived:false created:>=2026-12-24": [
         "stars"
       ],
-      "is:public fork:false archived:false pushed:>=2025-12-30": [
+      "is:public fork:false archived:false pushed:>=2025-12-31": [
         "updated"
       ],
-      "is:public fork:false archived:false pushed:>=2026-11-30": [
+      "is:public fork:false archived:false pushed:>=2026-12-01": [
         "updated"
       ],
-      "is:public fork:false archived:false pushed:>=2026-12-23": [
+      "is:public fork:false archived:false pushed:>=2026-12-24": [
         "updated"
       ],
       "is:public fork:false archived:false stars:>=100": [
@@ -73,7 +73,7 @@
         "updated"
       ]
     },
-    "rankedCount": 478,
+    "rankedCount": 481,
     "sorts": [
       "stars",
       "forks",
@@ -86,18 +86,18 @@
   "entries": [
     {
       "activity": {
-        "issues": 0.0,
-        "prs": 1.0,
+        "issues": 5.0,
+        "prs": 15.0,
         "pushes": 0.0,
         "releases": 0.0,
-        "score": 0.43479548611111113
+        "score": 0.4577447916666667
       },
       "activityScore": null,
-      "capturedAt": "2026-12-30T15:38:30+08:00",
+      "capturedAt": "2026-12-31T15:43:22+08:00",
       "dataComplete": false,
       "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
       "forkDelta": null,
-      "forks": 18208,
+      "forks": 18272,
       "highlights": [
         "AI-powered design system generation",
         "194 reasoning rules",
@@ -111,10 +111,10 @@
       "rank": 1,
       "readmeExcerpt": "# [UI UX Pro Max](https://uupm.cc) <p align=\"center\"> <a href=\"https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/README.az.md\">🇦🇿 Azərbaycanca</a> | <a href=\"https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/README.ar.md\">🇸🇦 العربية</a> | <a href=\"https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/README.id.md\">🇮🇩 Bahasa Indonesia</a> | <a href=\"https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/README.ja.md\">🇯🇵 日本語</a> | <a href=\"ht…",
       "repository": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "score": 176061.0,
+      "score": 176899.0,
       "source": "GitHub description/README",
       "starDelta": null,
-      "stars": 176061,
+      "stars": 176899,
       "summary": {
         "cacheKey": "c64ead8bab30c8a01cd399dc",
         "cacheNamespace": "llm:gpt-6.3-astra",
@@ -161,7 +161,7 @@
         "windsurf-ai"
       ],
       "trendingScore": null,
-      "updatedAt": "2026-12-30T07:38:19Z",
+      "updatedAt": "2026-12-31T07:42:05Z",
       "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
       "useCases": [
         "Generate a design system for a landing page",
@@ -173,18 +173,18 @@
     },
     {
       "activity": {
-        "issues": 26.0,
-        "prs": 15.0,
-        "pushes": 7.0,
+        "issues": 29.0,
+        "prs": 16.0,
+        "pushes": 5.0,
         "releases": 0.0,
-        "score": 0.5265380208333333
+        "score": 0.5353329861111111
       },
       "activityScore": null,
-      "capturedAt": "2026-12-30T15:38:30+08:00",
+      "capturedAt": "2026-12-31T15:43:22+08:00",
       "dataComplete": false,
       "description": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. ",
       "forkDelta": null,
-      "forks": 35660,
+      "forks": 35672,
       "highlights": [
         "支持文本模型",
         "支持视觉模型",
@@ -193,14 +193,14 @@
         "支持推理与训练"
       ],
       "language": "Python",
-      "pushedAt": "2026-12-29T22:54:09Z",
+      "pushedAt": "2026-12-31T00:15:20Z",
       "rank": 2,
       "readmeExcerpt": "<!--- Copyright 2020 The HuggingFace Team. All rights reserved. Licensed under the Apache License, Version 2.0 (the \"License\"); you may not use this file except in compliance with the License. You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0 Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License…",
       "repository": "huggingface/transformers",
-      "score": 170512.0,
+      "score": 170545.0,
       "source": "GitHub description/README",
       "starDelta": null,
-      "stars": 170512,
+      "stars": 170545,
       "summary": {
         "cacheKey": "9a7a1fac88f6b6e274e1b72d",
         "cacheNamespace": "llm:gpt-6.3-astra",
@@ -246,7 +246,7 @@
         "vlm"
       ],
       "trendingScore": null,
-      "updatedAt": "2026-12-30T07:15:03Z",
+      "updatedAt": "2026-12-31T07:38:29Z",
       "url": "https://github.com/huggingface/transformers",
       "useCases": [
         "文本模型推理",
@@ -258,18 +258,84 @@
     },
     {
       "activity": {
-        "issues": 0.0,
+        "issues": 9.0,
+        "prs": 6.0,
+        "pushes": 0.0,
+        "releases": 0.0,
+        "score": 0.47908142361111117
+      },
+      "activityScore": null,
+      "capturedAt": "2026-12-31T15:43:22+08:00",
+      "dataComplete": false,
+      "description": "A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience. DESKTOP devices only. ",
+      "forkDelta": null,
+      "forks": 12052,
+      "highlights": [
+        "基于 Tauri",
+        "现代图形界面",
+        "支持 Windows、macOS 和 Linux",
+        "面向桌面设备"
+      ],
+      "language": "Rust",
+      "pushedAt": "2026-12-31T06:15:11Z",
+      "rank": 3,
+      "readmeExcerpt": "<h1 align=\"center\"> <img src=\"./src-tauri/icons/icon.png\" alt=\"Clash\" width=\"128\" /> <br> Continuation of <a href=\"https://github.com/zzzgydi/clash-verge\">Clash Verge</a> <br> </h1> <h3 align=\"center\"> A Clash Meta GUI based on <a href=\"https://github.com/tauri-apps/tauri\">Tauri</a>. </h3> <p align=\"center\"> Languages: <a href=\"./docs/README_en.md\">English</a> · <a href=\"./docs/README_es.md\">Español</a> · <a href=\"./docs/README_fa.md\">فارسی</a> · <a href=\"./docs/README_ja.md\">日本語</a> · <a href=…",
+      "repository": "clash-verge-rev/clash-verge-rev",
+      "score": 169238.0,
+      "source": "GitHub description/README",
+      "starDelta": null,
+      "stars": 169238,
+      "summary": {
+        "cacheKey": "73c611241bfed76a8df1f445",
+        "cacheNamespace": "llm:gpt-6.3-astra",
+        "en": "Clash Verge Rev is a modern GUI client built with Tauri for a tailored proxy experience. It supports Windows, macOS, and Linux, and is intended for desktop devices only.",
+        "generatedBy": "llm",
+        "highlights": [
+          "基于 Tauri",
+          "现代图形界面",
+          "支持 Windows、macOS 和 Linux",
+          "面向桌面设备"
+        ],
+        "source": "GitHub description/README",
+        "translationAvailable": true,
+        "useCases": [
+          "在桌面设备上使用代理",
+          "在 Windows、macOS 或 Linux 上获得定制化代理体验"
+        ],
+        "zh": "Clash Verge Rev 是一款基于 Tauri 构建的现代图形化客户端，旨在提供定制化的代理体验。它支持 Windows、macOS 和 Linux，仅面向桌面设备。"
+      },
+      "topics": [
+        "clash",
+        "clash-meta",
+        "clash-verge",
+        "linux",
+        "mac",
+        "mihomo",
+        "tauri-app",
+        "windows"
+      ],
+      "trendingScore": null,
+      "updatedAt": "2026-12-31T07:39:23Z",
+      "url": "https://github.com/clash-verge-rev/clash-verge-rev",
+      "useCases": [
+        "在桌面设备上使用代理",
+        "在 Windows、macOS 或 Linux 上获得定制化代理体验"
+      ]
+    },
+    {
+      "activity": {
+        "issues": 1.0,
         "prs": 2.0,
         "pushes": 0.0,
         "releases": 0.0,
-        "score": 0.004
+        "score": 0.006
       },
       "activityScore": null,
-      "capturedAt": "2026-12-30T15:38:30+08:00",
+      "capturedAt": "2026-12-31T15:43:22+08:00",
       "dataComplete": false,
       "description": "Stable Diffusion web UI",
       "forkDelta": null,
-      "forks": 30332,
+      "forks": 30326,
       "highlights": [
         "Web-based interface",
         "For Stable Diffusion",
@@ -277,13 +343,13 @@
       ],
       "language": "Python",
       "pushedAt": "2026-03-02T07:00:53Z",
-      "rank": 3,
+      "rank": 4,
       "readmeExcerpt": "# Stable Diffusion web UI A web interface for Stable Diffusion, implemented using Gradio library. ![](screenshot.png) ## Features [Detailed feature showcase with images](https://github.com/AUTOMATIC1111/stable-diffusion-webui/wiki/Features): - Original txt2img and img2img modes - One click install and run script (but you still must install python and git) - Outpainting - Inpainting - Color Sketch - Prompt Matrix - Stable Diffusion Upscale - Attention, specify parts of text that the model should…",
       "repository": "AUTOMATIC1111/stable-diffusion-webui",
-      "score": 165537.0,
+      "score": 165533.0,
       "source": "GitHub description/README",
       "starDelta": null,
-      "stars": 165537,
+      "stars": 165533,
       "summary": {
         "cacheKey": "7ecb4dcee4e51e755a311728",
         "cacheNamespace": "llm:gpt-6.3-astra",
@@ -320,7 +386,7 @@
         "web"
       ],
       "trendingScore": null,
-      "updatedAt": "2026-12-30T07:32:24Z",
+      "updatedAt": "2026-12-31T07:44:09Z",
       "url": "https://github.com/AUTOMATIC1111/stable-diffusion-webui",
       "useCases": [
         "Accessing Stable Diffusion through a web UI"
@@ -328,18 +394,18 @@
     },
     {
       "activity": {
-        "issues": 35.0,
-        "prs": 45.0,
-        "pushes": 2.0,
+        "issues": 14.0,
+        "prs": 67.0,
+        "pushes": 1.0,
         "releases": 0.0,
-        "score": 0.6098786458333333
+        "score": 0.6104809027777778
       },
       "activityScore": null,
-      "capturedAt": "2026-12-30T15:38:30+08:00",
+      "capturedAt": "2026-12-31T15:43:22+08:00",
       "dataComplete": false,
       "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
       "forkDelta": null,
-      "forks": 26059,
+      "forks": 26073,
       "highlights": [
         "Agentic workflow building",
         "RAG pipeline support",
@@ -348,14 +414,14 @@
         "Cloud, VPC, and self-hosted deployment"
       ],
       "language": "Python",
-      "pushedAt": "2026-12-30T07:26:51Z",
-      "rank": 4,
+      "pushedAt": "2026-12-31T05:17:32Z",
+      "rank": 5,
       "readmeExcerpt": "<h1 align=\"center\">Build AI agents and workflows with Dify</h1> <p align=\"center\">Use Dify’s open-source visual editor to connect models, tools, and data. Publish a web app or API.</p> <p align=\"center\"> <strong><a href=\"https://cloud.dify.ai\">Try Dify Cloud</a></strong> · <strong><a href=\"#self-host-with-docker-compose\">Self-host with Docker</a></strong> · <a href=\"https://docs.dify.ai/en/home\">Documentation</a> </p> <p align=\"center\"> <a href=\"https://cloud.dify.ai\"><img src=\"./images/GitHub_…",
       "repository": "langgenius/dify",
-      "score": 163968.0,
+      "score": 164023.0,
       "source": "GitHub description/README",
       "starDelta": null,
-      "stars": 163968,
+      "stars": 164023,
       "summary": {
         "cacheKey": "46a6571fcf054b16dfad3254",
         "cacheNamespace": "llm:gpt-6.3-astra",
@@ -399,7 +465,7 @@
         "workflow"
       ],
       "trendingScore": null,
-      "updatedAt": "2026-12-30T07:21:33Z",
+      "updatedAt": "2026-12-31T07:39:03Z",
       "url": "https://github.com/langgenius/dify",
       "useCases": [
         "Building agentic workflows",
@@ -417,11 +483,11 @@
         "score": 0.0
       },
       "activityScore": null,
-      "capturedAt": "2026-12-30T15:38:30+08:00",
+      "capturedAt": "2026-12-31T15:43:22+08:00",
       "dataComplete": false,
       "description": "Master the command line, in one page",
       "forkDelta": null,
-      "forks": 14831,
+      "forks": 14829,
       "highlights": [
         "Bash fundamentals and shortcuts",
         "Input/output redirection and pipelines",
@@ -435,13 +501,13 @@
       ],
       "language": null,
       "pushedAt": "2024-06-25T18:13:44Z",
-      "rank": 5,
+      "rank": 6,
       "readmeExcerpt": "🌍 *[Čeština](README-cs.md) ∙ [Deutsch](README-de.md) ∙ [Ελληνικά](README-el.md) ∙ [English](README.md) ∙ [Español](README-es.md) ∙ [Français](README-fr.md) ∙ [Indonesia](README-id.md) ∙ [Italiano](README-it.md) ∙ [日本語](README-ja.md) ∙ [한국어](README-ko.md) ∙ [polski](README-pl.md) ∙ [Português](README-pt.md) ∙ [Română](README-ro.md) ∙ [Русский](README-ru.md) ∙ [Slovenščina](README-sl.md) ∙ [Українська](README-uk.md) ∙ [简体中文](README-zh.md) ∙ [繁體中文](README-zh-Hant.md)* # The Art of Command Line *No…",
       "repository": "jlevy/the-art-of-command-line",
-      "score": 163025.0,
+      "score": 163027.0,
       "source": "GitHub description/README",
       "starDelta": null,
-      "stars": 163025,
+      "stars": 163027,
       "summary": {
         "cacheKey": "79933dfc7ccdb8666e9b740d",
         "cacheNamespace": "llm:gpt-6.3-astra",
@@ -481,7 +547,7 @@
         "windows"
       ],
       "trendingScore": null,
-      "updatedAt": "2026-12-30T07:05:37Z",
+      "updatedAt": "2026-12-31T06:48:11Z",
       "url": "https://github.com/jlevy/the-art-of-command-line",
       "useCases": [
         "Learn command-line basics",
@@ -496,375 +562,280 @@
     },
     {
       "activity": {
-        "issues": 93.0,
-        "prs": 0.0,
-        "pushes": 0.0,
+        "issues": 30.0,
+        "prs": 33.0,
+        "pushes": 13.0,
         "releases": 0.0,
-        "score": 0.6359720486111111
+        "score": 0.57515625
       },
       "activityScore": null,
-      "capturedAt": "2026-12-30T15:38:30+08:00",
+      "capturedAt": "2026-12-31T15:43:22+08:00",
       "dataComplete": false,
-      "description": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.",
+      "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows.",
       "forkDelta": null,
-      "forks": 24917,
+      "forks": 10594,
       "highlights": [
-        "Runs in the terminal",
-        "Understands the codebase",
-        "Uses natural language commands",
-        "Executes routine coding tasks",
-        "Explains complex code",
-        "Handles Git workflows"
-      ],
-      "language": "TypeScript",
-      "pushedAt": "2026-12-30T07:35:49Z",
-      "rank": 6,
-      "readmeExcerpt": "# Claude Code ![](https://img.shields.io/badge/Node.js-18%2B-brightgreen?style=flat-square) [![npm]](https://www.npmjs.com/package/@anthropic-ai/claude-code) [npm]: https://img.shields.io/npm/v/@anthropic-ai/claude-code.svg?style=flat-square Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows -- all through natural language commands. Use it in your…",
-      "repository": "anthropics/claude-code",
-      "score": 160954.0,
-      "source": "GitHub description/README",
-      "starDelta": null,
-      "stars": 160954,
-      "summary": {
-        "cacheKey": "901ecc5ce0b4f3e36662cc7b",
-        "cacheNamespace": "llm:gpt-6.3-astra",
-        "en": "Claude Code is an agentic coding tool that runs in the terminal and understands your codebase. Through natural language commands, it helps users code faster by handling routine tasks, explaining complex code, and managing Git workflows.",
-        "generatedBy": "llm",
-        "highlights": [
-          "Runs in the terminal",
-          "Understands the codebase",
-          "Uses natural language commands",
-          "Executes routine coding tasks",
-          "Explains complex code",
-          "Handles Git workflows"
-        ],
-        "source": "GitHub description/README",
-        "translationAvailable": true,
-        "useCases": [
-          "Speeding up coding tasks",
-          "Automating routine work",
-          "Understanding complex code",
-          "Managing Git workflows"
-        ],
-        "zh": "Claude Code 是一个运行在终端中的智能编码工具，能够理解代码库，并通过自然语言命令帮助用户更快地编程。它可以执行日常任务、解释复杂代码，并处理 Git 工作流。"
-      },
-      "topics": [],
-      "trendingScore": null,
-      "updatedAt": "2026-12-30T07:22:57Z",
-      "url": "https://github.com/anthropics/claude-code",
-      "useCases": [
-        "Speeding up coding tasks",
-        "Automating routine work",
-        "Understanding complex code",
-        "Managing Git workflows"
-      ]
-    },
-    {
-      "activity": {
-        "issues": 22.0,
-        "prs": 9.0,
-        "pushes": 0.0,
-        "releases": 0.0,
-        "score": 0.43090347222222225
-      },
-      "activityScore": null,
-      "capturedAt": "2026-12-30T15:38:30+08:00",
-      "dataComplete": false,
-      "description": "💫 Toolkit to help you get started with SDD or any other process!",
-      "forkDelta": null,
-      "forks": 14125,
-      "highlights": [
-        "Spec-Driven Development workflow",
-        "Optional bug-fixing extension",
-        "Optional idea-assessment extension",
-        "Reusable templates and presets",
-        "Custom extensions and workflows",
-        "Support for multiple AI coding assistant integrations",
-        "Community and private catalogs"
+        "用于构建 AI 智能体",
+        "用于构建 AI 工作流",
+        "支持部署 AI 驱动的智能体和工作流"
       ],
       "language": "Python",
-      "pushedAt": "2026-12-24T21:53:14Z",
+      "pushedAt": "2026-12-31T06:22:22Z",
       "rank": 7,
-      "readmeExcerpt": "<div align=\"center\"> <img src=\"https://raw.githubusercontent.com/github/spec-kit/main/media/logo_large.webp\" alt=\"Spec Kit Logo\" width=\"200\" height=\"200\"/> <h1>🌱 Spec Kit</h1> <h3><em>Build with a spec, fix a bug, or assess an idea — with your coding agent.</em></h3> </div> <p align=\"center\"> <a href=\"https://github.com/github/spec-kit/releases/latest\"><img src=\"https://img.shields.io/github/v/release/github/spec-kit\" alt=\"Latest Release\"/></a> <a href=\"https://github.com/github/spec-kit/starga…",
-      "repository": "github/spec-kit",
-      "score": 157606.0,
+      "readmeExcerpt": "<!-- markdownlint-disable MD030 --> <picture> <source media=\"(prefers-color-scheme: dark)\" srcset=\"./docs/static/img/langflow-logo-color-blue-bg.svg\"> <img src=\"./docs/static/img/langflow-logo-color-black-solid.svg\" alt=\"Langflow logo\"> </picture> [![Release Notes](https://img.shields.io/github/release/langflow-ai/langflow?style=flat-square)](https://github.com/langflow-ai/langflow/releases) [![PyPI - License](https://img.shields.io/badge/license-MIT-orange)](https://opensource.org/licenses/MIT…",
+      "repository": "langflow-ai/langflow",
+      "score": 157610.0,
       "source": "GitHub description/README",
       "starDelta": null,
-      "stars": 157606,
+      "stars": 157610,
       "summary": {
-        "cacheKey": "7f2f8d1803acfd67a46e54cb",
+        "cacheKey": "adf5b470957c51c0a7ff1a23",
         "cacheNamespace": "llm:gpt-6.3-astra",
-        "en": "Spec Kit is an open-source toolkit that provides AI coding assistants with structured processes, reusable templates, and traceable artifacts. It includes Spec-Driven Development and optional extensions for bug fixing and idea assessment, while supporting customizable processes, presets, workflows, and catalogs.",
+        "en": "Langflow is a tool for building and deploying AI-powered agents and workflows. It is designed to support the development and deployment of AI-driven agents and workflows.",
         "generatedBy": "llm",
         "highlights": [
-          "Spec-Driven Development workflow",
-          "Optional bug-fixing extension",
-          "Optional idea-assessment extension",
-          "Reusable templates and presets",
-          "Custom extensions and workflows",
-          "Support for multiple AI coding assistant integrations",
-          "Community and private catalogs"
+          "用于构建 AI 智能体",
+          "用于构建 AI 工作流",
+          "支持部署 AI 驱动的智能体和工作流"
         ],
         "source": "GitHub description/README",
         "translationAvailable": true,
         "useCases": [
-          "Build a feature or application",
-          "Diagnose and fix unexpected behavior",
-          "Evaluate an idea before investing",
-          "Adapt or create a custom development process",
-          "Apply organizational or regulatory requirements",
-          "Work offline or behind a firewall"
+          "构建 AI 智能体",
+          "构建 AI 工作流",
+          "部署 AI 驱动的应用流程"
         ],
-        "zh": "Spec Kit 是一个开源工具套件，为 AI 编码助手提供结构化流程、可复用模板和有据可查的成果。它支持规范驱动开发，并通过可选扩展提供缺陷修复和想法评估流程，同时支持自定义流程、预设、工作流与目录。"
+        "zh": "Langflow 是一个用于构建和部署 AI 智能体与工作流的工具。它旨在支持 AI 驱动的智能体和工作流的开发与部署。"
       },
       "topics": [
-        "ai",
-        "copilot",
-        "development",
-        "engineering",
-        "prd",
-        "spec",
-        "spec-driven"
+        "agents",
+        "chatgpt",
+        "generative-ai",
+        "large-language-models",
+        "multiagent",
+        "react-flow"
       ],
       "trendingScore": null,
-      "updatedAt": "2026-12-30T07:33:51Z",
-      "url": "https://github.com/github/spec-kit",
+      "updatedAt": "2026-12-31T07:02:38Z",
+      "url": "https://github.com/langflow-ai/langflow",
       "useCases": [
-        "Build a feature or application",
-        "Diagnose and fix unexpected behavior",
-        "Evaluate an idea before investing",
-        "Adapt or create a custom development process",
-        "Apply organizational or regulatory requirements",
-        "Work offline or behind a firewall"
+        "构建 AI 智能体",
+        "构建 AI 工作流",
+        "部署 AI 驱动的应用流程"
       ]
     },
     {
       "activity": {
-        "issues": 19.0,
-        "prs": 56.0,
-        "pushes": 9.0,
+        "issues": 1.0,
+        "prs": 5.0,
+        "pushes": 3.0,
         "releases": 0.0,
-        "score": 0.5997324652777778
+        "score": 0.4445253472222222
       },
       "activityScore": null,
-      "capturedAt": "2026-12-30T15:38:30+08:00",
+      "capturedAt": "2026-12-31T15:43:22+08:00",
       "dataComplete": false,
-      "description": "The React Framework",
+      "description": "利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow.",
       "forkDelta": null,
-      "forks": 32179,
+      "forks": 24527,
       "highlights": [
-        "React 框架",
-        "开源项目"
+        "AI large-model integration",
+        "Automated workflow",
+        "Topic- or keyword-based generation",
+        "HD short-video output"
       ],
-      "language": "JavaScript",
-      "pushedAt": "2026-12-30T07:12:49Z",
+      "language": "Python",
+      "pushedAt": "2026-12-30T03:45:48Z",
       "rank": 8,
-      "readmeExcerpt": "<div align=\"center\"> <a href=\"https://nextjs.org\"> <picture> <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://assets.vercel.com/image/upload/v1662130559/nextjs/Icon_dark_background.png\"> <img alt=\"Next.js logo\" src=\"https://assets.vercel.com/image/upload/v1662130559/nextjs/Icon_light_background.png\" height=\"128\"> </picture> </a> <h1>Next.js</h1> <a href=\"https://vercel.com\"><img alt=\"Vercel logo\" src=\"https://img.shields.io/badge/MADE%20BY%20Vercel-000000.svg?style=for-the-badge&log…",
-      "repository": "vercel/next.js",
-      "score": 144190.0,
+      "readmeExcerpt": "<div align=\"center\"> # MoneyPrinterTurbo 💸 ### 一站式 AI 短视频生成工具 只需提供视频<b>主题</b>或<b>关键词</b>，即可自动生成视频脚本、匹配素材、生成字幕和背景音乐，并合成高清短视频。 [![Version](https://img.shields.io/github/v/release/harry0703/MoneyPrinterTurbo?color=blue&label=version)](https://github.com/harry0703/MoneyPrinterTurbo/releases) [![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey.svg)](https://github.com/harry0703/MoneyPrinterTurbo/releases/latest) [![Python](https://img.shields.io/badge/pyt…",
+      "repository": "harry0703/MoneyPrinterTurbo",
+      "score": 151559.0,
       "source": "GitHub description/README",
       "starDelta": null,
-      "stars": 144190,
+      "stars": 151559,
       "summary": {
-        "cacheKey": "3e8a9174b273739a34e611dd",
+        "cacheKey": "ad5b9e9afb3d5dae5f4e64af",
         "cacheNamespace": "llm:gpt-6.3-astra",
-        "en": "Next.js is a React framework. It is designed for building React applications.",
+        "en": "MoneyPrinterTurbo uses large AI models and an automated workflow to generate HD short videos from a topic or keyword. It is designed for automated short-video creation.",
         "generatedBy": "llm",
         "highlights": [
-          "React 框架",
-          "开源项目"
+          "AI large-model integration",
+          "Automated workflow",
+          "Topic- or keyword-based generation",
+          "HD short-video output"
         ],
         "source": "GitHub description/README",
         "translationAvailable": true,
         "useCases": [
-          "构建 React 应用"
+          "Generate short videos from topics",
+          "Generate short videos from keywords",
+          "Automate short-video production"
         ],
-        "zh": "Next.js 是一个 React 框架。该项目旨在用于构建 React 应用。"
+        "zh": "MoneyPrinterTurbo 利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清视频。该项目面向短视频生成场景，强调自动化制作流程。"
       },
       "topics": [
-        "blog",
-        "browser",
-        "compiler",
-        "components",
-        "hybrid",
-        "nextjs",
-        "node",
-        "react",
-        "server-rendering",
-        "ssg",
-        "static",
-        "static-site-generator",
-        "universal",
-        "vercel"
+        "ai-video-generator",
+        "content-creation",
+        "ffmpeg",
+        "instagram-reels",
+        "llm",
+        "python",
+        "short-video",
+        "subtitles",
+        "text-to-speech",
+        "tiktok",
+        "video-automation",
+        "video-workflow",
+        "workflow-automation",
+        "youtube-shorts"
       ],
       "trendingScore": null,
-      "updatedAt": "2026-12-30T06:52:06Z",
-      "url": "https://github.com/vercel/next.js",
+      "updatedAt": "2026-12-31T07:34:59Z",
+      "url": "https://github.com/harry0703/MoneyPrinterTurbo",
       "useCases": [
-        "构建 React 应用"
+        "Generate short videos from topics",
+        "Generate short videos from keywords",
+        "Automate short-video production"
       ]
     },
     {
       "activity": {
-        "issues": 36.0,
-        "prs": 47.0,
-        "pushes": 1.0,
-        "releases": 0.0,
-        "score": 0.6152272569444445
-      },
-      "activityScore": null,
-      "capturedAt": "2026-12-30T15:38:30+08:00",
-      "dataComplete": false,
-      "description": "Material UI: Comprehensive React component library that implements Google's Material Design. Free forever.",
-      "forkDelta": null,
-      "forks": 32464,
-      "highlights": [
-        "全面的 React 组件库",
-        "实现 Google Material Design",
-        "永久免费"
-      ],
-      "language": "JavaScript",
-      "pushedAt": "2026-12-30T06:24:19Z",
-      "rank": 9,
-      "readmeExcerpt": "<!-- lint disable mui-first-block-heading --> <!-- #host-reference --> <p align=\"center\"> <a href=\"https://mui.com/core/\" target=\"_blank\"><img width=\"150\" height=\"133\" src=\"https://mui.com/static/logo.svg\" alt=\"Material UI logo\"></a> </p> <h1 align=\"center\">Material UI</h1> <div align=\"center\"> [![license](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE) [![npm latest package](https://img.shields.io/npm/v/@mui/material/latest.svg)](https://www.npmjs.com/package/@mui/material) [![npm…",
-      "repository": "mui/material-ui",
-      "score": 99615.0,
-      "source": "GitHub description/README",
-      "starDelta": null,
-      "stars": 99615,
-      "summary": {
-        "cacheKey": "eb4a0bdd9c1b39e77a623304",
-        "cacheNamespace": "llm:gpt-6.3-astra",
-        "en": "Material UI is a comprehensive React component library that implements Google’s Material Design. It is free forever.",
-        "generatedBy": "llm",
-        "highlights": [
-          "全面的 React 组件库",
-          "实现 Google Material Design",
-          "永久免费"
-        ],
-        "source": "GitHub description/README",
-        "translationAvailable": true,
-        "useCases": [
-          "构建基于 React 的用户界面",
-          "使用 Material Design 组件开发应用"
-        ],
-        "zh": "Material UI 是一个全面的 React 组件库，实现了 Google Material Design。该项目永久免费。"
-      },
-      "topics": [
-        "design-system",
-        "material-design",
-        "material-ui",
-        "react",
-        "react-components"
-      ],
-      "trendingScore": null,
-      "updatedAt": "2026-12-30T06:17:14Z",
-      "url": "https://github.com/mui/material-ui",
-      "useCases": [
-        "构建基于 React 的用户界面",
-        "使用 Material Design 组件开发应用"
-      ]
-    },
-    {
-      "activity": {
-        "issues": 26.0,
-        "prs": 54.0,
+        "issues": 48.0,
+        "prs": 21.0,
         "pushes": 0.0,
         "releases": 0.0,
-        "score": 0.61
+        "score": 0.5871640625000001
       },
       "activityScore": null,
-      "capturedAt": "2026-12-30T15:38:30+08:00",
+      "capturedAt": "2026-12-31T15:43:22+08:00",
       "dataComplete": false,
-      "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+      "description": "The agent engineering platform.",
       "forkDelta": null,
-      "forks": 11879,
+      "forks": 25423,
       "highlights": [
-        "深度文档理解",
-        "可控且可解释的文本切片",
-        "知识编译",
-        "多步 Agentic Retrieval",
-        "引用快照与溯源",
-        "支持多种异构数据源",
-        "可配置的 LLM 与向量模型",
-        "多路召回与融合重排序",
-        "提供企业集成 API",
-        "支持 Docker 和源码部署"
+        "面向智能体工程",
+        "平台定位"
       ],
-      "language": "Go",
-      "pushedAt": "2026-12-30T07:42:28Z",
-      "rank": 10,
-      "readmeExcerpt": "<div align=\"center\"> <a href=\"https://cloud.ragflow.io/\"> <img src=\"https://raw.githubusercontent.com/infiniflow/ragflow/main/web/src/assets/logo-with-text.svg\" width=\"520\" alt=\"ragflow logo\"> </a> </div> <p align=\"center\"> <a href=\"./README.md\"><img alt=\"README in English\" src=\"https://img.shields.io/badge/English-DBEDFA\"></a> <a href=\"./README_zh.md\"><img alt=\"简体中文版自述文件\" src=\"https://img.shields.io/badge/简体中文-DFE0E5\"></a> <a href=\"./README_tzh.md\"><img alt=\"繁體版中文自述文件\" src=\"https://img.shields…",
-      "repository": "infiniflow/ragflow",
-      "score": 96869.0,
+      "language": "Python",
+      "pushedAt": "2026-12-31T06:23:07Z",
+      "rank": 9,
+      "readmeExcerpt": "<div align=\"center\"> <a href=\"https://docs.langchain.com/oss/python/langchain/overview\"> <picture> <source media=\"(prefers-color-scheme: dark)\" srcset=\".github/images/logo-dark.svg\"> <source media=\"(prefers-color-scheme: light)\" srcset=\".github/images/logo-light.svg\"> <img alt=\"LangChain Logo\" src=\".github/images/logo-dark.svg\" width=\"50%\"> </picture> </a> </div> <div align=\"center\"> <h3>The agent engineering platform.</h3> </div> <div align=\"center\"> <a href=\"https://opensource.org/licenses/MI…",
+      "repository": "langchain-ai/langchain",
+      "score": 151386.0,
       "source": "GitHub description/README",
       "starDelta": null,
-      "stars": 96869,
+      "stars": 151386,
       "summary": {
-        "cacheKey": "fe96d2a4fc4c2962108ee1b5",
+        "cacheKey": "3fea756066c0003bb49cc7a7",
         "cacheNamespace": "llm:gpt-6.3-astra",
-        "en": "RAGFlow is an open-source agent-native database and Retrieval-Augmented Generation (RAG) engine that provides context infrastructure for large language models. It offers deep document understanding, controllable chunking, knowledge compilation, agentic retrieval, citation traceability, and end-to-end RAG workflows for heterogeneous data sources.",
+        "en": "LangChain is a platform for agent engineering. The provided repository description does not include further feature or usage details.",
         "generatedBy": "llm",
         "highlights": [
-          "深度文档理解",
-          "可控且可解释的文本切片",
-          "知识编译",
-          "多步 Agentic Retrieval",
-          "引用快照与溯源",
-          "支持多种异构数据源",
-          "可配置的 LLM 与向量模型",
-          "多路召回与融合重排序",
-          "提供企业集成 API",
-          "支持 Docker 和源码部署"
+          "面向智能体工程",
+          "平台定位"
         ],
         "source": "GitHub description/README",
         "translationAvailable": true,
         "useCases": [
-          "构建企业级 RAG 应用",
-          "将复杂文档转化为可检索知识",
-          "基于多步检索回答复杂问题",
-          "生成 Wiki、知识图谱和思维导图等知识产物",
-          "处理 Word、PPT、Excel、PDF、图片和网页",
-          "集成到企业内部系统",
-          "本地部署 RAG 服务",
-          "开发和调试 RAG 工作流"
+          "智能体工程"
         ],
-        "zh": "RAGFlow 是一个开源的、面向 Agent 的数据库与检索增强生成（RAG）引擎，为大型语言模型提供上下文基础设施。它支持深度文档理解、可控文本切片、知识编译、多步智能检索、引用溯源以及端到端 RAG 工作流，并兼容多种异构数据源。"
+        "zh": "LangChain 是一个面向智能体工程的平台。该仓库的描述未提供更多功能或使用细节。"
       },
       "topics": [
-        "agent-harness",
-        "agent-native-database",
-        "agentic-ai",
-        "agentic-retrieval",
-        "agentic-search",
+        "agents",
         "ai",
         "ai-agents",
-        "context-engine",
-        "context-engineering",
-        "context-management",
-        "harness-engineering",
-        "knowledge-compilation",
+        "anthropic",
+        "chatgpt",
+        "deepagents",
+        "enterprise",
+        "framework",
+        "gemini",
+        "generative-ai",
+        "langchain",
+        "langgraph",
+        "llm",
+        "multiagent",
+        "open-source",
+        "openai",
+        "pydantic",
+        "python",
         "rag",
-        "retrieval-augmented-generation",
-        "retrieval-harness",
-        "search-harness"
+        "typescript"
       ],
       "trendingScore": null,
-      "updatedAt": "2026-12-30T07:42:44Z",
-      "url": "https://github.com/infiniflow/ragflow",
+      "updatedAt": "2026-12-31T07:22:10Z",
+      "url": "https://github.com/langchain-ai/langchain",
       "useCases": [
-        "构建企业级 RAG 应用",
-        "将复杂文档转化为可检索知识",
-        "基于多步检索回答复杂问题",
-        "生成 Wiki、知识图谱和思维导图等知识产物",
-        "处理 Word、PPT、Excel、PDF、图片和网页",
-        "集成到企业内部系统",
-        "本地部署 RAG 服务",
-        "开发和调试 RAG 工作流"
+        "智能体工程"
+      ]
+    },
+    {
+      "activity": {
+        "issues": 9.0,
+        "prs": 33.0,
+        "pushes": 0.0,
+        "releases": 0.0,
+        "score": 0.5292720486111111
+      },
+      "activityScore": null,
+      "capturedAt": "2026-12-31T15:43:22+08:00",
+      "dataComplete": false,
+      "description": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
+      "forkDelta": null,
+      "forks": 22206,
+      "highlights": [
+        "100+ AI agents",
+        "Agent skills",
+        "RAG apps",
+        "Free and open source"
+      ],
+      "language": "Python",
+      "pushedAt": "2026-12-31T00:09:29Z",
+      "rank": 10,
+      "readmeExcerpt": "<a name=\"top\"></a> <h1 align=\"center\"> <a href=\"docs/gallery/adaptive/awesome-llm-apps-150k.svg\"><img src=\"docs/gallery/adaptive/awesome-llm-apps-150k.svg\" width=\"100%\" alt=\"Awesome LLM Apps. AI Agents, Skills &amp; RAG Apps. 150K GitHub Stars.\"></a> </h1> <div align=\"center\"> AI agents, skills, and RAG apps built with Gemini, OpenAI GPT, Claude, and open-source models. **100% free and open source.** Clone&nbsp;it,&nbsp;ship&nbsp;it,&nbsp;sell&nbsp;it. [🚀 Quick start](#-quick-start) · [📂 All te…",
+      "repository": "Shubhamsaboo/awesome-llm-apps",
+      "score": 150124.0,
+      "source": "GitHub description/README",
+      "starDelta": null,
+      "stars": 150124,
+      "summary": {
+        "cacheKey": "00469372608933fe11af27fb",
+        "cacheNamespace": "llm:gpt-6.3-astra",
+        "en": "This repository is a collection of 100+ AI agents, agent skills, and RAG apps. It is free and open source.",
+        "generatedBy": "llm",
+        "highlights": [
+          "100+ AI agents",
+          "Agent skills",
+          "RAG apps",
+          "Free and open source"
+        ],
+        "source": "GitHub description/README",
+        "translationAvailable": true,
+        "useCases": [
+          "浏览 AI Agent 项目",
+          "参考 Agent Skills 实现",
+          "探索 RAG 应用"
+        ],
+        "zh": "这是一个开源项目集合，包含 100 多个 AI Agent、Agent Skills 和 RAG 应用。项目免费提供这些示例和应用。"
+      },
+      "topics": [
+        "agents",
+        "llms",
+        "python",
+        "rag"
+      ],
+      "trendingScore": null,
+      "updatedAt": "2026-12-31T07:35:13Z",
+      "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+      "useCases": [
+        "浏览 AI Agent 项目",
+        "参考 Agent Skills 实现",
+        "探索 RAG 应用"
       ]
     }
   ],
-  "generatedAt": "2026-12-30T15:38:30+08:00",
+  "generatedAt": "2026-12-31T15:43:22+08:00",
   "period": "weekly",
   "ranking": {
     "approximate": false,

@@ -1,0 +1,23 @@
+{
+  "cacheKey": "48e3166ed8787775aeef3421",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "Claw Code is a public Rust implementation of the `claw` CLI agent tool, with the canonical implementation located in `rust/`. It is presented as an agent-managed museum exhibit rather than a serious production project, with tools that plan, execute, verify, label, and maintain the artifact.",
+  "generatedBy": "llm",
+  "highlights": [
+    "Public Rust implementation of the `claw` CLI agent",
+    "Canonical implementation in the `rust/` workspace",
+    "Agent-managed museum exhibit",
+    "Includes usage, parity, roadmap, and security documentation",
+    "ACP/Zed support is still tracked on the roadmap"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "Study the Claw Code agent-managed artifact",
+    "Build and inspect the Rust workspace",
+    "Run the `claw` CLI workflows",
+    "Use `claw doctor` for a post-build health check",
+    "Consult parity and container workflow documentation"
+  ],
+  "zh": "Claw Code 是 `claw` CLI 智能体工具的公开 Rust 实现，规范实现位于 `rust/`。它被定位为由智能体管理的博物馆展品，而非严肃的生产级项目；工具会规划、执行、验证、标记并维护该工件。"
+}

@@ -1,7 +1,7 @@
 {
   "board": "trending",
   "coverage": {
-    "candidateCount": 478,
+    "candidateCount": 481,
     "dataLimitations": "Period deltas are unavailable until a prior snapshot exists.",
     "historyAvailable": true,
     "limitations": "Candidate set is bounded by configured searches and GitHub Search result limits.",
@@ -9,26 +9,26 @@
       {
         "days": 365,
         "filters": [
-          "pushed:>=2025-12-30",
-          "created:>=2025-12-30"
+          "pushed:>=2025-12-31",
+          "created:>=2025-12-31"
         ],
-        "startDate": "2025-12-30"
+        "startDate": "2025-12-31"
       },
       {
         "days": 30,
         "filters": [
-          "pushed:>=2026-11-30",
-          "created:>=2026-11-30"
+          "pushed:>=2026-12-01",
+          "created:>=2026-12-01"
         ],
-        "startDate": "2026-11-30"
+        "startDate": "2026-12-01"
       },
       {
         "days": 7,
         "filters": [
-          "pushed:>=2026-12-23",
-          "created:>=2026-12-23"
+          "pushed:>=2026-12-24",
+          "created:>=2026-12-24"
         ],
-        "startDate": "2026-12-23"
+        "startDate": "2026-12-24"
       }
     ],
     "pages": 1,
@@ -36,12 +36,12 @@
     "queries": [
       "is:public fork:false archived:false",
       "is:public fork:false archived:false stars:>=100",
-      "is:public fork:false archived:false pushed:>=2025-12-30",
-      "is:public fork:false archived:false created:>=2025-12-30",
-      "is:public fork:false archived:false pushed:>=2026-11-30",
-      "is:public fork:false archived:false created:>=2026-11-30",
-      "is:public fork:false archived:false pushed:>=2026-12-23",
-      "is:public fork:false archived:false created:>=2026-12-23"
+      "is:public fork:false archived:false pushed:>=2025-12-31",
+      "is:public fork:false archived:false created:>=2025-12-31",
+      "is:public fork:false archived:false pushed:>=2026-12-01",
+      "is:public fork:false archived:false created:>=2026-12-01",
+      "is:public fork:false archived:false pushed:>=2026-12-24",
+      "is:public fork:false archived:false created:>=2026-12-24"
     ],
     "querySorts": {
       "is:public fork:false archived:false": [
@@ -49,22 +49,22 @@
         "forks",
         "updated"
       ],
-      "is:public fork:false archived:false created:>=2025-12-30": [
+      "is:public fork:false archived:false created:>=2025-12-31": [
         "stars"
       ],
-      "is:public fork:false archived:false created:>=2026-11-30": [
+      "is:public fork:false archived:false created:>=2026-12-01": [
         "stars"
       ],
-      "is:public fork:false archived:false created:>=2026-12-23": [
+      "is:public fork:false archived:false created:>=2026-12-24": [
         "stars"
       ],
-      "is:public fork:false archived:false pushed:>=2025-12-30": [
+      "is:public fork:false archived:false pushed:>=2025-12-31": [
         "updated"
       ],
-      "is:public fork:false archived:false pushed:>=2026-11-30": [
+      "is:public fork:false archived:false pushed:>=2026-12-01": [
         "updated"
       ],
-      "is:public fork:false archived:false pushed:>=2026-12-23": [
+      "is:public fork:false archived:false pushed:>=2026-12-24": [
         "updated"
       ],
       "is:public fork:false archived:false stars:>=100": [
@@ -73,7 +73,7 @@
         "updated"
       ]
     },
-    "rankedCount": 478,
+    "rankedCount": 481,
     "sorts": [
       "stars",
       "forks",
@@ -86,48 +86,113 @@
   "entries": [
     {
       "activity": {
-        "issues": 20.0,
-        "prs": 33.0,
-        "pushes": 11.0,
+        "issues": 55.0,
+        "prs": 38.0,
+        "pushes": 0.0,
         "releases": 0.0,
-        "score": 0.556
+        "score": 0.6360000000000001
       },
       "activityScore": null,
-      "capturedAt": "2026-12-30T15:38:30+08:00",
+      "capturedAt": "2026-12-31T15:43:22+08:00",
+      "dataComplete": false,
+      "description": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
+      "forkDelta": null,
+      "forks": 83327,
+      "highlights": [
+        "AI focused on doing things",
+        "Claims support for any OS",
+        "Claims support for any platform",
+        "Lobster-themed identity"
+      ],
+      "language": "TypeScript",
+      "pushedAt": "2026-12-31T07:45:05Z",
+      "rank": 1,
+      "readmeExcerpt": "# OpenClaw 🦞 — Your assistant, on your devices, in your chats <p align=\"center\"> <picture> <source media=\"(prefers-color-scheme: light)\" srcset=\"https://raw.githubusercontent.com/openclaw/openclaw/main/docs/assets/openclaw-banner-light.png\"> <img src=\"https://raw.githubusercontent.com/openclaw/openclaw/main/docs/assets/openclaw-banner-dark.png\" alt=\"OpenClaw — EXFOLIATE! EXFOLIATE! Your AI assistant, running on your own devices.\"> </picture> </p> <p align=\"center\"> <a href=\"https://github.com/o…",
+      "repository": "openclaw/openclaw",
+      "score": 0.2,
+      "source": "GitHub description/README",
+      "starDelta": null,
+      "stars": 397166,
+      "summary": {
+        "cacheKey": "65c65c55957d1e54a0f7c72b",
+        "cacheNamespace": "llm:gpt-6.3-astra",
+        "en": "OpenClaw presents itself as an AI that “really does things.” Its README claims support for any operating system and platform, with “the lobster way” as its project identity.",
+        "generatedBy": "llm",
+        "highlights": [
+          "AI focused on doing things",
+          "Claims support for any OS",
+          "Claims support for any platform",
+          "Lobster-themed identity"
+        ],
+        "source": "GitHub description/README",
+        "translationAvailable": true,
+        "useCases": [
+          "Using an AI intended to perform tasks",
+          "Cross-platform AI usage"
+        ],
+        "zh": "OpenClaw 将自己定位为一个“真正做事的 AI”项目。README 声称其支持任意操作系统和平台，并以“龙虾方式”作为项目标识。"
+      },
+      "topics": [
+        "ai",
+        "assistant",
+        "crustacean",
+        "molty",
+        "openclaw",
+        "own-your-data",
+        "personal"
+      ],
+      "trendingScore": 0.2,
+      "updatedAt": "2026-12-31T07:37:22Z",
+      "url": "https://github.com/openclaw/openclaw",
+      "useCases": [
+        "Using an AI intended to perform tasks",
+        "Cross-platform AI usage"
+      ]
+    },
+    {
+      "activity": {
+        "issues": 28.0,
+        "prs": 27.0,
+        "pushes": 7.0,
+        "releases": 0.0,
+        "score": 0.56
+      },
+      "activityScore": null,
+      "capturedAt": "2026-12-31T15:43:22+08:00",
       "dataComplete": false,
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "forkDelta": null,
-      "forks": 14662,
+      "forks": 14822,
       "highlights": [
-        "Runs a fleet of bots",
-        "Uses your own subscriptions",
-        "Supports desktop, mobile, and remote runtime",
-        "Supports Claude Code, Grok, Agy, and Codex"
+        "Run a fleet of bots",
+        "Use your own subscriptions",
+        "Supports Claude Code, Grok, Agy, and Codex",
+        "Available on desktop, mobile, and remote runtime"
       ],
       "language": "TypeScript",
-      "pushedAt": "2026-12-30T07:42:13Z",
-      "rank": 1,
+      "pushedAt": "2026-12-31T07:43:54Z",
+      "rank": 2,
       "readmeExcerpt": "<h1 align=\"center\"> <a href=\"https://orca.dev\"><img src=\"resources/build/icon.png\" alt=\"Orca\" width=\"64\" valign=\"middle\" /></a> Orca </h1> <p align=\"center\"> <a href=\"https://github.com/stablyai/orca\"><img src=\"https://img.shields.io/github/stars/stablyai/orca?style=flat&amp;label=%E2%98%85&amp;color=08C\" alt=\"GitHub stars\" /></a> <a href=\"https://github.com/stablyai/orca/releases\"><img src=\"docs/assets/readme-downloads.svg\" alt=\"Total downloads across all releases\" /></a> <img src=\"https://img…",
       "repository": "stablyai/orca",
       "score": 0.2,
       "source": "GitHub description/README",
       "starDelta": null,
-      "stars": 224176,
+      "stars": 226980,
       "summary": {
-        "cacheKey": "15d97dd02015f2d9567cf7aa",
+        "cacheKey": "e30106156d3caffeef61594b",
         "cacheNamespace": "llm:gpt-6.3-astra",
         "en": "Orca lets you run a fleet of bots using your own subscriptions, such as Claude Code, Grok, Agy, and Codex. It is available on desktop, mobile, and remote runtimes.",
         "generatedBy": "llm",
         "highlights": [
-          "Runs a fleet of bots",
-          "Uses your own subscriptions",
-          "Supports desktop, mobile, and remote runtime",
-          "Supports Claude Code, Grok, Agy, and Codex"
+          "Run a fleet of bots",
+          "Use your own subscriptions",
+          "Supports Claude Code, Grok, Agy, and Codex",
+          "Available on desktop, mobile, and remote runtime"
         ],
         "source": "GitHub description/README",
         "translationAvailable": true,
         "useCases": [
-          "Running multiple bots with personal subscriptions",
+          "Running multiple subscription-based bots",
           "Using bots across desktop and mobile",
           "Running bots in a remote environment"
         ],
@@ -156,110 +221,194 @@
         "yc-backed"
       ],
       "trendingScore": 0.2,
-      "updatedAt": "2026-12-30T07:42:11Z",
+      "updatedAt": "2026-12-31T07:43:51Z",
       "url": "https://github.com/stablyai/orca",
       "useCases": [
-        "Running multiple bots with personal subscriptions",
+        "Running multiple subscription-based bots",
         "Using bots across desktop and mobile",
         "Running bots in a remote environment"
       ]
     },
     {
       "activity": {
-        "issues": 13.0,
-        "prs": 22.0,
-        "pushes": 4.0,
+        "issues": 17.0,
+        "prs": 45.0,
+        "pushes": 2.0,
         "releases": 0.0,
-        "score": 0.52
+        "score": 0.574
       },
       "activityScore": null,
-      "capturedAt": "2026-12-30T15:38:30+08:00",
+      "capturedAt": "2026-12-31T15:43:22+08:00",
       "dataComplete": false,
-      "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
+      "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
       "forkDelta": null,
-      "forks": 21569,
+      "forks": 45745,
       "highlights": [
-        "Code review",
-        "Quality assurance",
-        "Destructive-command guard",
-        "Evidence-backed pull requests",
-        "Supports Claude Code and other coding agents"
+        "AI experts for research, content, sales, and operations",
+        "Natural-language task delegation",
+        "Multi-expert coordination through Otto",
+        "Custom experts with instructions, context, skills, and apps",
+        "Managed platform or self-hosted deployment",
+        "Visual workflow builder and marketplace",
+        "Integrations plus API and MCP servers"
       ],
-      "language": "TypeScript",
-      "pushedAt": "2026-12-30T07:42:09Z",
-      "rank": 2,
-      "readmeExcerpt": "# gstack **gstack is a set of commands for your coding agent. One questions your idea before you build it, one reviews your changes, and one opens a pull request that says what was checked.** It's for people who build with Claude Code, Codex CLI or [another coding agent](docs/hosts.md). It's free and MIT-licensed, made by [Garry Tan](https://x.com/garrytan), President & CEO of [Y Combinator](https://www.ycombinator.com/). ## Start Open Claude Code, Codex CLI or [Capy](https://capy.ai) and say:…",
-      "repository": "garrytan/gstack",
+      "language": "Python",
+      "pushedAt": "2026-12-31T07:46:32Z",
+      "rank": 3,
+      "readmeExcerpt": "<p align=\"center\"> <a href=\"https://platform.agpt.co/signup?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=autogpt_readme&amp;utm_content=hero_banner\"> <img src=\"docs/content/imgs/readme/experts-team.webp\" alt=\"AutoGPT: Your ambition. An AI team behind it. Meet Otto, Maria, Max, and Frankie.\" width=\"100%\" /> </a> </p> <h1 align=\"center\">AutoGPT — Your team of AI Experts</h1> <!-- Keep these links. The zdoc.app translations update automatically with the README. --> <p align=\"center\">…",
+      "repository": "Significant-Gravitas/AutoGPT",
       "score": 0.2,
       "source": "GitHub description/README",
       "starDelta": null,
-      "stars": 146455,
+      "stars": 188839,
       "summary": {
-        "cacheKey": "69f8cf63fefd569dcd994f45",
+        "cacheKey": "1e1b7bced2aee42e1346989b",
         "cacheNamespace": "llm:gpt-6.3-astra",
-        "en": "gstack is designed to help users ship agent-written code they can trust. It provides review, QA, destructive-command protection, and pull requests that carry their own evidence for Claude Code and other coding agents.",
+        "en": "AutoGPT is an AI expert-team platform for research, content, sales, and operations. It supports a managed platform or self-hosting, with natural-language task delegation, customizable experts, connected applications, workflows, and API/MCP access.",
         "generatedBy": "llm",
         "highlights": [
-          "Code review",
-          "Quality assurance",
-          "Destructive-command guard",
-          "Evidence-backed pull requests",
-          "Supports Claude Code and other coding agents"
+          "AI experts for research, content, sales, and operations",
+          "Natural-language task delegation",
+          "Multi-expert coordination through Otto",
+          "Custom experts with instructions, context, skills, and apps",
+          "Managed platform or self-hosted deployment",
+          "Visual workflow builder and marketplace",
+          "Integrations plus API and MCP servers"
         ],
         "source": "GitHub description/README",
         "translationAvailable": true,
         "useCases": [
-          "Review agent-written code",
-          "Run QA on agent-generated changes",
-          "Guard against destructive commands",
-          "Create pull requests with supporting evidence"
+          "SEO content briefs and article drafts",
+          "Prospect research and outreach drafts",
+          "Meeting preparation and email drafting",
+          "Coordinating multi-step team tasks",
+          "Creating repeatable workflows",
+          "Reviewing and refining generated work"
         ],
-        "zh": "gstack 旨在帮助用户更可靠地交付由代理编写的代码。它为 Claude Code 及其他编码代理提供代码审查、质量保证、破坏性命令防护，以及包含自身证据的 Pull Request 支持。"
+        "zh": "AutoGPT 是一个面向调研、内容、销售和运营工作的 AI 专家团队平台，可使用托管服务，也可在自有基础设施上自托管。用户可以通过自然语言协调多个专家、创建自定义专家、连接应用，并审阅和完善工作成果。"
       },
       "topics": [
-        "agent-skills",
+        "agentic-ai",
+        "agentic-workflow",
+        "agents",
+        "ai",
+        "ai-agent-builder",
         "ai-agents",
-        "claude-code",
-        "code-review",
-        "codex"
+        "artificial-intelligence",
+        "automation",
+        "autonomous-agents",
+        "claude",
+        "gpt",
+        "llm",
+        "mcp",
+        "mcp-client",
+        "n8n-alternative",
+        "no-code",
+        "openai",
+        "python",
+        "self-hosted",
+        "workflow-automation"
       ],
       "trendingScore": 0.2,
-      "updatedAt": "2026-12-30T07:43:08Z",
-      "url": "https://github.com/garrytan/gstack",
+      "updatedAt": "2026-12-31T07:19:08Z",
+      "url": "https://github.com/Significant-Gravitas/AutoGPT",
       "useCases": [
-        "Review agent-written code",
-        "Run QA on agent-generated changes",
-        "Guard against destructive commands",
-        "Create pull requests with supporting evidence"
+        "SEO content briefs and article drafts",
+        "Prospect research and outreach drafts",
+        "Meeting preparation and email drafting",
+        "Coordinating multi-step team tasks",
+        "Creating repeatable workflows",
+        "Reviewing and refining generated work"
       ]
     },
     {
       "activity": {
-        "issues": 9.0,
-        "prs": 28.0,
-        "pushes": 13.0,
+        "issues": 54.0,
+        "prs": 6.0,
+        "pushes": 2.0,
         "releases": 0.0,
-        "score": 0.524
+        "score": 0.5700000000000001
       },
       "activityScore": null,
-      "capturedAt": "2026-12-30T15:38:30+08:00",
+      "capturedAt": "2026-12-31T15:43:22+08:00",
+      "dataComplete": false,
+      "description": "Collection of publicly available IPTV channels from all over the world",
+      "forkDelta": null,
+      "forks": 8845,
+      "highlights": [
+        "全球 IPTV 频道集合",
+        "公开可用的频道资源",
+        "开源项目"
+      ],
+      "language": "TypeScript",
+      "pushedAt": "2026-12-31T07:44:25Z",
+      "rank": 4,
+      "readmeExcerpt": "# IPTV [![update](https://github.com/iptv-org/iptv/actions/workflows/update.yml/badge.svg)](https://github.com/iptv-org/iptv/actions/workflows/update.yml) <!-- @auto-generated locales:start --> **English** • [Español](docs/es/readme.md) <!-- @auto-generated locales:end --> Collection of publicly available IPTV (Internet Protocol television) channels from all over the world. ## Table of contents - 🚀 [How to use?](#how-to-use) - 📺 [Playlists](#playlists) - 🗓 [EPG](#epg) - 🗄 [Database](#database)…",
+      "repository": "iptv-org/iptv",
+      "score": 0.2,
+      "source": "GitHub description/README",
+      "starDelta": null,
+      "stars": 148193,
+      "summary": {
+        "cacheKey": "cab688889409d89be6fb5776",
+        "cacheNamespace": "llm:gpt-6.3-astra",
+        "en": "This open-source project is a collection of publicly available IPTV channels from around the world. It brings together IPTV channel resources from many regions.",
+        "generatedBy": "llm",
+        "highlights": [
+          "全球 IPTV 频道集合",
+          "公开可用的频道资源",
+          "开源项目"
+        ],
+        "source": "GitHub description/README",
+        "translationAvailable": true,
+        "useCases": [
+          "整理公开可用的 IPTV 频道",
+          "探索来自世界各地的 IPTV 频道资源"
+        ],
+        "zh": "这是一个收集全球公开可用 IPTV 频道的开源项目。其内容覆盖世界各地的 IPTV 频道资源。"
+      },
+      "topics": [
+        "iptv",
+        "m3u",
+        "playlist",
+        "streams",
+        "tv"
+      ],
+      "trendingScore": 0.2,
+      "updatedAt": "2026-12-31T07:42:19Z",
+      "url": "https://github.com/iptv-org/iptv",
+      "useCases": [
+        "整理公开可用的 IPTV 频道",
+        "探索来自世界各地的 IPTV 频道资源"
+      ]
+    },
+    {
+      "activity": {
+        "issues": 22.0,
+        "prs": 23.0,
+        "pushes": 13.0,
+        "releases": 0.0,
+        "score": 0.54
+      },
+      "activityScore": null,
+      "capturedAt": "2026-12-31T15:43:22+08:00",
       "dataComplete": false,
       "description": "The open-source app everyone uses to manage agents at work",
       "forkDelta": null,
-      "forks": 20890,
+      "forks": 20930,
       "highlights": [
         "开源应用",
         "用于管理工作中的代理"
       ],
       "language": "TypeScript",
-      "pushedAt": "2026-12-30T07:42:01Z",
-      "rank": 3,
+      "pushedAt": "2026-12-31T07:50:50Z",
+      "rank": 5,
       "readmeExcerpt": "<p align=\"center\"> <img src=\"doc/assets/banner.jpg\" alt=\"Paperclip is the app people use to manage AI agents for work.\" width=\"720\" /> </p> <p align=\"center\"> <a href=\"#quickstart\"><strong>Quickstart</strong></a> &middot; <a href=\"https://docs.paperclip.ing\"><strong>Docs</strong></a> &middot; <a href=\"https://github.com/paperclipai/paperclip\"><strong>GitHub</strong></a> &middot; <a href=\"https://discord.gg/paperclipai\"><strong>Discord</strong></a> &middot; <a href=\"https://x.com/papercliping\"><…",
       "repository": "paperclipai/paperclip",
       "score": 0.2,
       "source": "GitHub description/README",
       "starDelta": null,
-      "stars": 125433,
+      "stars": 125803,
       "summary": {
         "cacheKey": "df60fa0b047b8f19a93ea32c",
         "cacheNamespace": "llm:gpt-6.3-astra",
@@ -299,7 +448,7 @@
         "workflow-automation"
       ],
       "trendingScore": 0.2,
-      "updatedAt": "2026-12-30T07:44:36Z",
+      "updatedAt": "2026-12-31T07:35:38Z",
       "url": "https://github.com/paperclipai/paperclip",
       "useCases": [
         "在工作场景中管理代理"
@@ -307,50 +456,54 @@
     },
     {
       "activity": {
-        "issues": 10.0,
-        "prs": 49.0,
-        "pushes": 9.0,
+        "issues": 14.0,
+        "prs": 45.0,
+        "pushes": 3.0,
         "releases": 0.0,
         "score": 0.5680000000000001
       },
       "activityScore": null,
-      "capturedAt": "2026-12-30T15:38:30+08:00",
+      "capturedAt": "2026-12-31T15:43:22+08:00",
       "dataComplete": false,
       "description": "The best way to control Claude Code, Codex and more from any computer or phone",
       "forkDelta": null,
-      "forks": 19161,
+      "forks": 19315,
       "highlights": [
+        "开源项目",
         "支持 Claude Code",
-        "支持 Codex 及更多工具",
-        "可从电脑或手机控制"
+        "支持 Codex",
+        "可从电脑或手机控制",
+        "支持更多工具"
       ],
       "language": "TypeScript",
-      "pushedAt": "2026-12-30T07:44:06Z",
-      "rank": 4,
+      "pushedAt": "2026-12-31T07:50:39Z",
+      "rank": 6,
       "readmeExcerpt": "<p align=\"center\"> <a href=\"https://t3.codes\"> <img src=\"./assets/prod/t3-black-web-icon-192x192.png\" width=\"80\" height=\"80\" alt=\"T3 Code logo\" /> </a> </p> <h1 align=\"center\">T3 Code</h1> <p align=\"center\">The open-source control plane for coding agents.</p> <p align=\"center\"> <a href=\"https://t3.codes/download\"><strong>Download</strong></a> · <a href=\"https://apps.apple.com/us/app/t3-code-remote-claude-more/id6787819824\">iOS</a> · <a href=\"https://play.google.com/store/apps/details?id=com.t3t…",
       "repository": "pingdotgg/t3code",
       "score": 0.2,
       "source": "GitHub description/README",
       "starDelta": null,
-      "stars": 117513,
+      "stars": 118787,
       "summary": {
-        "cacheKey": "2ad83f15bf8bf10959d1c6cc",
+        "cacheKey": "0d68a86c21365c9a93000df2",
         "cacheNamespace": "llm:gpt-6.3-astra",
-        "en": "t3code is an open-source project for controlling Claude Code, Codex, and more. It is designed to let users control these tools from any computer or phone.",
+        "en": "t3code is an open-source GitHub project designed to let users control Claude Code, Codex, and more from any computer or phone. It focuses on cross-device remote control.",
         "generatedBy": "llm",
         "highlights": [
+          "开源项目",
           "支持 Claude Code",
-          "支持 Codex 及更多工具",
-          "可从电脑或手机控制"
+          "支持 Codex",
+          "可从电脑或手机控制",
+          "支持更多工具"
         ],
         "source": "GitHub description/README",
         "translationAvailable": true,
         "useCases": [
-          "从电脑控制 Claude Code",
-          "从手机控制 Codex",
-          "远程使用相关工具"
+          "从手机控制 Claude Code",
+          "从电脑控制 Codex",
+          "跨设备使用相关工具"
         ],
-        "zh": "t3code 是一个用于控制 Claude Code、Codex 等工具的开源项目。它支持从任何电脑或手机进行控制。"
+        "zh": "t3code 是一个开源 GitHub 项目，旨在让用户从任意电脑或手机控制 Claude Code、Codex 及更多工具。项目强调跨设备远程控制体验。"
       },
       "topics": [
         "agent-orchestration",
@@ -363,149 +516,67 @@
         "vibe-coding"
       ],
       "trendingScore": 0.2,
-      "updatedAt": "2026-12-30T07:43:42Z",
+      "updatedAt": "2026-12-31T07:51:02Z",
       "url": "https://github.com/pingdotgg/t3code",
       "useCases": [
-        "从电脑控制 Claude Code",
-        "从手机控制 Codex",
-        "远程使用相关工具"
+        "从手机控制 Claude Code",
+        "从电脑控制 Codex",
+        "跨设备使用相关工具"
       ]
     },
     {
       "activity": {
-        "issues": 2.0,
-        "prs": 22.0,
-        "pushes": 4.0,
+        "issues": 26.0,
+        "prs": 49.0,
+        "pushes": 10.0,
         "releases": 0.0,
-        "score": 0.498
+        "score": 0.6
       },
       "activityScore": null,
-      "capturedAt": "2026-12-30T15:38:30+08:00",
-      "dataComplete": false,
-      "description": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
-      "forkDelta": null,
-      "forks": 11304,
-      "highlights": [
-        "Open-source AI video editor",
-        "Supports Claude Code, Codex, and HyperFrames Studio",
-        "Write HTML and render MP4",
-        "Edit, create, and remake videos"
-      ],
-      "language": "TypeScript",
-      "pushedAt": "2026-12-30T07:43:27Z",
-      "rank": 5,
-      "readmeExcerpt": "<p align=\"center\"> <picture> <source media=\"(prefers-color-scheme: dark)\" srcset=\"docs/logo/dark.svg\"> <source media=\"(prefers-color-scheme: light)\" srcset=\"docs/logo/light.svg\"> <img alt=\"HyperFrames\" src=\"docs/logo/light.svg\" width=\"300\"> </picture> </p> <p align=\"center\"> <a href=\"https://skills.sh/heygen-com/hyperframes\"><img src=\"https://img.shields.io/endpoint?style=flat&url=https%3A%2F%2Fskills.sh%2Fapi%2Fbadge%2Fheygen-com%2Fhyperframes\" alt=\"Skills downloads\"></a> <a href=\"https://www.…",
-      "repository": "heygen-com/hyperframes",
-      "score": 0.2,
-      "source": "GitHub description/README",
-      "starDelta": null,
-      "stars": 116561,
-      "summary": {
-        "cacheKey": "39795245b0663b2cf5f20648",
-        "cacheNamespace": "llm:gpt-6.3-astra",
-        "en": "HyperFrames is an open-source AI video editor by HeyGen. It lets users edit, create, and remake videos with Claude Code, Codex, or the HyperFrames Studio app, and render HTML as MP4.",
-        "generatedBy": "llm",
-        "highlights": [
-          "Open-source AI video editor",
-          "Supports Claude Code, Codex, and HyperFrames Studio",
-          "Write HTML and render MP4",
-          "Edit, create, and remake videos"
-        ],
-        "source": "GitHub description/README",
-        "translationAvailable": true,
-        "useCases": [
-          "Editing existing footage",
-          "Creating new videos",
-          "Remaking videos",
-          "Rendering HTML-based video outputs as MP4"
-        ],
-        "zh": "HyperFrames 是 HeyGen 开源的 AI 视频编辑器。它支持使用 Claude Code、Codex 或 HyperFrames Studio 编辑、创建和重制视频，并可通过编写 HTML 渲染为 MP4。"
-      },
-      "topics": [
-        "agent-skills",
-        "ai",
-        "ai-agents",
-        "ai-video",
-        "ai-video-editor",
-        "animation",
-        "claude-code",
-        "ffmpeg",
-        "gsap",
-        "html",
-        "html-to-video",
-        "mcp",
-        "motion-graphics",
-        "puppeteer",
-        "remotion-alternative",
-        "rendering",
-        "typescript",
-        "video-editing",
-        "video-editor",
-        "video-generation"
-      ],
-      "trendingScore": 0.2,
-      "updatedAt": "2026-12-30T07:43:42Z",
-      "url": "https://github.com/heygen-com/hyperframes",
-      "useCases": [
-        "Editing existing footage",
-        "Creating new videos",
-        "Remaking videos",
-        "Rendering HTML-based video outputs as MP4"
-      ]
-    },
-    {
-      "activity": {
-        "issues": 12.0,
-        "prs": 67.0,
-        "pushes": 2.0,
-        "releases": 0.0,
-        "score": 0.6080000000000001
-      },
-      "activityScore": null,
-      "capturedAt": "2026-12-30T15:38:30+08:00",
+      "capturedAt": "2026-12-31T15:43:22+08:00",
       "dataComplete": false,
       "description": "The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Share work, exchange feedback, and iterate together in one workspace.",
       "forkDelta": null,
-      "forks": 12731,
+      "forks": 12740,
       "highlights": [
         "Local-first",
         "Open source",
-        "Collaborative workspace",
-        "Supports AI agents",
-        "Integrated sharing, feedback, and iteration"
+        "Collaborative AI design workspace",
+        "Supports sharing, feedback, and iteration",
+        "Works with AI agents"
       ],
       "language": "TypeScript",
-      "pushedAt": "2026-12-30T07:44:37Z",
-      "rank": 6,
-      "readmeExcerpt": "<h1 align=\"center\">OpenDesign: The 1st Collaborative AI Design Agent Workspace</h1> > [!TIP] > **☁️ Prefer zero local setup? Try [OpenDesign Cloud](https://open-design.ai/?utm_source=github&utm_medium=referral&utm_campaign=repo_to_cloud&utm_content=open_design_top_en) directly in your browser.** > Build websites, prototypes, slides, motion videos, and games with AI agents — no CLI install or API keys needed. **[Launch Studio →](https://open-design.ai/?utm_source=github&utm_medium=referral&utm_c…",
+      "pushedAt": "2026-12-31T07:50:19Z",
+      "rank": 7,
+      "readmeExcerpt": "<h1 align=\"center\">OpenDesign: The 1st Collaborative AI Design Agent Workspace</h1> > [!TIP] > **☁️ Prefer zero local setup? Launch [OpenDesign Cloud Studio](https://open-design.ai/studio?utm_source=github&utm_medium=referral&utm_campaign=repo_to_cloud&utm_content=open_design_top_studio_en) directly in your browser.** > Build playable games, motion videos, short dramas, websites, and prototypes with AI agents — no CLI install or API keys needed. **[Launch Studio →](https://open-design.ai/studio…",
       "repository": "nexu-io/open-design",
       "score": 0.2,
       "source": "GitHub description/README",
       "starDelta": null,
-      "stars": 114067,
+      "stars": 114193,
       "summary": {
-        "cacheKey": "fa3422353d83caca40899064",
+        "cacheKey": "d0bc0df71e36e8eb5964b93a",
         "cacheNamespace": "llm:gpt-6.3-astra",
-        "en": "open-design is a local-first, open-source collaborative AI design agent workspace. Teams can create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with AI agents, while sharing work, exchanging feedback, and iterating in one workspace.",
+        "en": "An open-source, local-first collaborative AI design agent workspace. Teams can create motion designs, prototypes, websites, apps, dashboards, presentations, images, and videos with AI agents, while sharing work, exchanging feedback, and iterating in one workspace.",
         "generatedBy": "llm",
         "highlights": [
           "Local-first",
           "Open source",
-          "Collaborative workspace",
-          "Supports AI agents",
-          "Integrated sharing, feedback, and iteration"
+          "Collaborative AI design workspace",
+          "Supports sharing, feedback, and iteration",
+          "Works with AI agents"
         ],
         "source": "GitHub description/README",
         "translationAvailable": true,
         "useCases": [
-          "Creating motion designs",
-          "Building prototypes",
-          "Designing websites and apps",
-          "Creating dashboards and presentations",
-          "Producing images and videos",
-          "Collaborating with teams and AI agents"
+          "Create motion designs",
+          "Build prototypes",
+          "Design websites and apps",
+          "Create dashboards and presentations",
+          "Produce images and videos",
+          "Collaborate with teams and AI agents"
         ],
-        "zh": "open-design 是一个本地优先、开源的协作式 AI 设计代理工作区。团队可以与 AI 代理共同创建动效、原型、网站、应用、仪表板、演示文稿、图像和视频，并在同一工作区中分享成果、交流反馈和迭代。"
+        "zh": "一个本地优先、开源的协作式 AI 设计代理工作区。团队可以与 AI 代理共同创建动效、原型、网站、应用、仪表板、演示文稿、图像和视频，并在同一工作区中分享、反馈和迭代。"
       },
       "topics": [
         "agent-skills",
@@ -530,356 +601,219 @@
         "vibe-coding"
       ],
       "trendingScore": 0.2,
-      "updatedAt": "2026-12-30T07:41:46Z",
+      "updatedAt": "2026-12-31T07:44:39Z",
       "url": "https://github.com/nexu-io/open-design",
       "useCases": [
-        "Creating motion designs",
-        "Building prototypes",
-        "Designing websites and apps",
-        "Creating dashboards and presentations",
-        "Producing images and videos",
-        "Collaborating with teams and AI agents"
+        "Create motion designs",
+        "Build prototypes",
+        "Design websites and apps",
+        "Create dashboards and presentations",
+        "Produce images and videos",
+        "Collaborate with teams and AI agents"
       ]
     },
     {
       "activity": {
-        "issues": 26.0,
-        "prs": 54.0,
-        "pushes": 0.0,
+        "issues": 0.0,
+        "prs": 77.0,
+        "pushes": 10.0,
         "releases": 0.0,
-        "score": 0.61
+        "score": 0.6040000000000001
       },
       "activityScore": null,
-      "capturedAt": "2026-12-30T15:38:30+08:00",
+      "capturedAt": "2026-12-31T15:43:22+08:00",
       "dataComplete": false,
-      "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+      "description": "A platform for community discussion. Free, open, simple.",
       "forkDelta": null,
-      "forks": 11879,
+      "forks": 9066,
       "highlights": [
-        "深度文档理解",
-        "可控且可解释的文本切片",
-        "知识编译",
-        "多步 Agentic Retrieval",
-        "引用快照与溯源",
-        "支持多种异构数据源",
-        "可配置的 LLM 与向量模型",
-        "多路召回与融合重排序",
-        "提供企业集成 API",
-        "支持 Docker 和源码部署"
+        "社区讨论平台",
+        "免费",
+        "开源",
+        "简单"
       ],
-      "language": "Go",
-      "pushedAt": "2026-12-30T07:42:28Z",
-      "rank": 7,
-      "readmeExcerpt": "<div align=\"center\"> <a href=\"https://cloud.ragflow.io/\"> <img src=\"https://raw.githubusercontent.com/infiniflow/ragflow/main/web/src/assets/logo-with-text.svg\" width=\"520\" alt=\"ragflow logo\"> </a> </div> <p align=\"center\"> <a href=\"./README.md\"><img alt=\"README in English\" src=\"https://img.shields.io/badge/English-DBEDFA\"></a> <a href=\"./README_zh.md\"><img alt=\"简体中文版自述文件\" src=\"https://img.shields.io/badge/简体中文-DFE0E5\"></a> <a href=\"./README_tzh.md\"><img alt=\"繁體版中文自述文件\" src=\"https://img.shields…",
-      "repository": "infiniflow/ragflow",
-      "score": 0.2,
-      "source": "GitHub description/README",
-      "starDelta": null,
-      "stars": 96869,
-      "summary": {
-        "cacheKey": "fe96d2a4fc4c2962108ee1b5",
-        "cacheNamespace": "llm:gpt-6.3-astra",
-        "en": "RAGFlow is an open-source agent-native database and Retrieval-Augmented Generation (RAG) engine that provides context infrastructure for large language models. It offers deep document understanding, controllable chunking, knowledge compilation, agentic retrieval, citation traceability, and end-to-end RAG workflows for heterogeneous data sources.",
-        "generatedBy": "llm",
-        "highlights": [
-          "深度文档理解",
-          "可控且可解释的文本切片",
-          "知识编译",
-          "多步 Agentic Retrieval",
-          "引用快照与溯源",
-          "支持多种异构数据源",
-          "可配置的 LLM 与向量模型",
-          "多路召回与融合重排序",
-          "提供企业集成 API",
-          "支持 Docker 和源码部署"
-        ],
-        "source": "GitHub description/README",
-        "translationAvailable": true,
-        "useCases": [
-          "构建企业级 RAG 应用",
-          "将复杂文档转化为可检索知识",
-          "基于多步检索回答复杂问题",
-          "生成 Wiki、知识图谱和思维导图等知识产物",
-          "处理 Word、PPT、Excel、PDF、图片和网页",
-          "集成到企业内部系统",
-          "本地部署 RAG 服务",
-          "开发和调试 RAG 工作流"
-        ],
-        "zh": "RAGFlow 是一个开源的、面向 Agent 的数据库与检索增强生成（RAG）引擎，为大型语言模型提供上下文基础设施。它支持深度文档理解、可控文本切片、知识编译、多步智能检索、引用溯源以及端到端 RAG 工作流，并兼容多种异构数据源。"
-      },
-      "topics": [
-        "agent-harness",
-        "agent-native-database",
-        "agentic-ai",
-        "agentic-retrieval",
-        "agentic-search",
-        "ai",
-        "ai-agents",
-        "context-engine",
-        "context-engineering",
-        "context-management",
-        "harness-engineering",
-        "knowledge-compilation",
-        "rag",
-        "retrieval-augmented-generation",
-        "retrieval-harness",
-        "search-harness"
-      ],
-      "trendingScore": 0.2,
-      "updatedAt": "2026-12-30T07:42:44Z",
-      "url": "https://github.com/infiniflow/ragflow",
-      "useCases": [
-        "构建企业级 RAG 应用",
-        "将复杂文档转化为可检索知识",
-        "基于多步检索回答复杂问题",
-        "生成 Wiki、知识图谱和思维导图等知识产物",
-        "处理 Word、PPT、Excel、PDF、图片和网页",
-        "集成到企业内部系统",
-        "本地部署 RAG 服务",
-        "开发和调试 RAG 工作流"
-      ]
-    },
-    {
-      "activity": {
-        "issues": 19.0,
-        "prs": 28.0,
-        "pushes": 5.0,
-        "releases": 0.0,
-        "score": 0.544
-      },
-      "activityScore": null,
-      "capturedAt": "2026-12-30T15:38:30+08:00",
-      "dataComplete": false,
-      "description": "Open-source AI job search agent and job finder with a shared map of who's hiring: millions of job postings from tens of thousands of companies. Scores each job 1-5 against your CV, tailors an ATS-friendly resume and cover letter, preps interviews and tracks applications. You press Submit. Runs locally in Claude Code, Codex and other AI CLIs.",
-      "forkDelta": null,
-      "forks": 16497,
-      "highlights": [
-        "Shared map of millions of job postings",
-        "Listings from tens of thousands of companies",
-        "1–5 job-fit scoring against your CV",
-        "ATS-friendly resume and cover-letter tailoring",
-        "Interview preparation and application tracking",
-        "Runs locally in AI command-line tools",
-        "Your resume is not sent to the Map"
-      ],
-      "language": "JavaScript",
-      "pushedAt": "2026-12-30T07:40:37Z",
+      "language": "Ruby",
+      "pushedAt": "2026-12-31T07:47:15Z",
       "rank": 8,
-      "readmeExcerpt": "<p align=\"center\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"docs/wordmark-dark.svg\"><img src=\"docs/wordmark-light.svg\" alt=\"career-ops\" width=\"250\" height=\"56\"></picture></p> <p align=\"center\">The open-source AI job search agent.</p> <p align=\"center\"> <a href=\"README.md\">English</a> | <a href=\"README.es.md\">Español</a> | <a href=\"README.de.md\">Deutsch</a> | <a href=\"README.fr.md\">Français</a> | <a href=\"README.pt-BR.md\">Português (Brasil)</a> | <a href=\"README.ko-KR.md\">한국어…",
-      "repository": "career-ops-hq/career-ops",
+      "readmeExcerpt": "<a href=\"https://www.discourse.org/\"> <img src=\"images/discourse-readme-logo.png\" width=\"300px\"> </a> The online home for your community. <img width=\"1920\" height=\"1135\" alt=\"github-readme\" src=\"https://github.com/user-attachments/assets/abaaf30f-0cfb-4505-a530-6f8e5a43d24b\" /> > You can self-host Discourse on your own infrastructure. But if you'd rather skip the setup, maintenance, and server management, we offer official Discourse hosting. > > 👉 Learn more about [Discourse hosting](https://di…",
+      "repository": "discourse/discourse",
       "score": 0.2,
       "source": "GitHub description/README",
       "starDelta": null,
-      "stars": 91640,
+      "stars": 48242,
       "summary": {
-        "cacheKey": "77802e203b478e8b6fec8f94",
+        "cacheKey": "fd0e26ca200dd346add4c682",
         "cacheNamespace": "llm:gpt-6.3-astra",
-        "en": "career-ops is an open-source AI job-search agent that runs locally in Claude Code, Codex, and other AI CLIs. It finds jobs through a shared map of postings, scores them from 1–5 against your CV, tailors ATS-friendly resumes and cover letters, prepares interviews, and tracks applications while leaving submission to you.",
+        "en": "Discourse is a platform for community discussion. It is free, open source, and simple.",
         "generatedBy": "llm",
         "highlights": [
-          "Shared map of millions of job postings",
-          "Listings from tens of thousands of companies",
-          "1–5 job-fit scoring against your CV",
-          "ATS-friendly resume and cover-letter tailoring",
-          "Interview preparation and application tracking",
-          "Runs locally in AI command-line tools",
-          "Your resume is not sent to the Map"
+          "社区讨论平台",
+          "免费",
+          "开源",
+          "简单"
         ],
         "source": "GitHub description/README",
         "translationAvailable": true,
         "useCases": [
-          "Discover relevant job openings",
-          "Evaluate job fit against a CV",
-          "Customize application materials",
-          "Prepare for interviews",
-          "Track submitted applications",
-          "Review jobs before submitting applications"
+          "社区讨论"
         ],
-        "zh": "career-ops 是一个开源 AI 求职智能体，可在本地的 Claude Code、Codex 及其他 AI CLI 中运行。它从共享的招聘职位地图中发现职位，依据你的简历以 1–5 分评分，并定制 ATS 友好的简历、求职信和面试准备材料；最终由你点击提交。"
+        "zh": "Discourse 是一个用于社区讨论的平台。它免费、开源且简单易用。"
       },
       "topics": [
-        "agent-skills",
-        "ai-agent",
-        "ai-job-search",
-        "ats",
-        "career-ops",
-        "claude-code",
-        "claude-code-plugin",
-        "claude-plugin",
-        "cover-letter",
-        "gemini-cli-extension",
-        "good-first-issue",
-        "interview-preparation",
-        "job-application",
-        "job-board",
-        "job-hunting",
-        "job-search",
-        "job-search-tools",
-        "mcp",
-        "open-source",
-        "resume"
+        "discourse",
+        "ember",
+        "forum",
+        "javascript",
+        "postgresql",
+        "rails",
+        "ruby"
       ],
       "trendingScore": 0.2,
-      "updatedAt": "2026-12-30T07:36:47Z",
-      "url": "https://github.com/career-ops-hq/career-ops",
+      "updatedAt": "2026-12-31T07:47:03Z",
+      "url": "https://github.com/discourse/discourse",
       "useCases": [
-        "Discover relevant job openings",
-        "Evaluate job fit against a CV",
-        "Customize application materials",
-        "Prepare for interviews",
-        "Track submitted applications",
-        "Review jobs before submitting applications"
+        "社区讨论"
       ]
     },
     {
       "activity": {
-        "issues": 27.0,
-        "prs": 39.0,
-        "pushes": 1.0,
-        "releases": 0.0,
-        "score": 0.5820000000000001
-      },
-      "activityScore": null,
-      "capturedAt": "2026-12-30T15:38:30+08:00",
-      "dataComplete": false,
-      "description": "PhotoCraft: An open-source photo editor written from scratch in pure Rust",
-      "forkDelta": null,
-      "forks": 14914,
-      "highlights": [
-        "开源项目",
-        "纯 Rust 实现",
-        "从头编写"
-      ],
-      "language": "Rust",
-      "pushedAt": "2026-12-30T07:45:31Z",
-      "rank": 9,
-      "readmeExcerpt": "<p align=\"center\"> <a href=\"https://getartcraft.com/\"> <picture> <source media=\"(prefers-color-scheme: dark)\" srcset=\"docs/brand/artcraft-logo-white.svg\"> <img alt=\"ArtCraft\" src=\"docs/brand/artcraft-logo.svg\" width=\"200\"> </picture> </a> </p> <p align=\"center\"> <img src=\"assets/app-icon/hicolor/256x256/apps/ai.storyteller.photocraft.png\" width=\"128\" height=\"128\" alt=\"PhotoCraft icon: an engraved nine-tailed fox on a blue tile\"> </p> <h1 align=\"center\">PhotoCraft</h1> <p align=\"center\"> <b>Imag…",
-      "repository": "storytold/photocraft",
-      "score": 0.2,
-      "source": "GitHub description/README",
-      "starDelta": null,
-      "stars": 86822,
-      "summary": {
-        "cacheKey": "0b6b9dfa0d258366280de92e",
-        "cacheNamespace": "llm:gpt-6.3-astra",
-        "en": "PhotoCraft is an open-source photo editor. It is written from scratch entirely in Rust.",
-        "generatedBy": "llm",
-        "highlights": [
-          "开源项目",
-          "纯 Rust 实现",
-          "从头编写"
-        ],
-        "source": "GitHub description/README",
-        "translationAvailable": true,
-        "useCases": [
-          "照片编辑"
-        ],
-        "zh": "PhotoCraft 是一个开源照片编辑器。它完全使用 Rust 从头编写。"
-      },
-      "topics": [
-        "art",
-        "image-editing",
-        "image-editing-software",
-        "image-editor",
-        "images",
-        "photo-editing",
-        "rust"
-      ],
-      "trendingScore": 0.2,
-      "updatedAt": "2026-12-30T07:45:38Z",
-      "url": "https://github.com/storytold/photocraft",
-      "useCases": [
-        "照片编辑"
-      ]
-    },
-    {
-      "activity": {
-        "issues": 34.0,
-        "prs": 42.0,
+        "issues": 24.0,
+        "prs": 66.0,
         "pushes": 5.0,
         "releases": 0.0,
-        "score": 0.602
+        "score": 0.63
       },
       "activityScore": null,
-      "capturedAt": "2026-12-30T15:38:30+08:00",
+      "capturedAt": "2026-12-31T15:43:22+08:00",
       "dataComplete": false,
-      "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
+      "description": "Simple, fast, safe, compiled language for developing maintainable software. Compiles itself in <1s with zero library dependencies. Supports automatic C => V translation. https://vlang.io",
       "forkDelta": null,
-      "forks": 8059,
+      "forks": 2350,
       "highlights": [
-        "本地运行模型",
-        "本地训练模型",
-        "支持大语言模型",
-        "支持扩散模型",
-        "支持 GGUF 和 MLX",
-        "支持 Qwen4、DeepSeek-V4.1、Gemma 4 和 FLUX"
+        "简单、快速、安全",
+        "编译型语言",
+        "面向可维护软件开发",
+        "自编译耗时不到 1 秒",
+        "零库依赖",
+        "支持自动 C 到 V 转换"
+      ],
+      "language": "V",
+      "pushedAt": "2026-12-31T07:47:55Z",
+      "rank": 9,
+      "readmeExcerpt": "<div align=\"center\" style=\"display:grid;place-items:center;\"> <p> <a href=\"https://vlang.io/\" target=\"_blank\"><img width=\"80\" src=\"https://raw.githubusercontent.com/vlang/v-logo/master/dist/v-logo.svg?sanitize=true\" alt=\"V logo\"></a> </p> <h1>The V Programming Language</h1> [vlang.io](https://vlang.io) | [Docs](https://github.com/vlang/v/blob/master/doc/docs.md) | [Changelog](https://github.com/vlang/v/blob/master/CHANGELOG.md) | [Speed](https://fast.vlang.io/) | [Contributing & compiler design…",
+      "repository": "vlang/v",
+      "score": 0.2,
+      "source": "GitHub description/README",
+      "starDelta": null,
+      "stars": 38333,
+      "summary": {
+        "cacheKey": "986dfba63d30f9933498ae4f",
+        "cacheNamespace": "llm:gpt-6.3-astra",
+        "en": "V is a simple, fast, safe, compiled programming language for developing maintainable software. It compiles itself in under one second with zero library dependencies and supports automatic C-to-V translation.",
+        "generatedBy": "llm",
+        "highlights": [
+          "简单、快速、安全",
+          "编译型语言",
+          "面向可维护软件开发",
+          "自编译耗时不到 1 秒",
+          "零库依赖",
+          "支持自动 C 到 V 转换"
+        ],
+        "source": "GitHub description/README",
+        "translationAvailable": true,
+        "useCases": [
+          "开发易于维护的软件",
+          "将 C 代码自动转换为 V",
+          "使用编译型语言进行软件开发"
+        ],
+        "zh": "V 是一种简单、快速、安全的编译型编程语言，旨在开发易于维护的软件。它可在不到 1 秒内完成自身编译，且无需库依赖，并支持将 C 代码自动转换为 V。"
+      },
+      "topics": [
+        "compiler",
+        "language",
+        "programming-language",
+        "v"
+      ],
+      "trendingScore": 0.2,
+      "updatedAt": "2026-12-31T07:47:59Z",
+      "url": "https://github.com/vlang/v",
+      "useCases": [
+        "开发易于维护的软件",
+        "将 C 代码自动转换为 V",
+        "使用编译型语言进行软件开发"
+      ]
+    },
+    {
+      "activity": {
+        "issues": 2.0,
+        "prs": 5.0,
+        "pushes": 10.0,
+        "releases": 0.0,
+        "score": 0.464
+      },
+      "activityScore": null,
+      "capturedAt": "2026-12-31T15:43:22+08:00",
+      "dataComplete": false,
+      "description": "Autonomous Hacking Agent for Red Team",
+      "forkDelta": null,
+      "forks": 5715,
+      "highlights": [
+        "自主化黑客代理",
+        "面向红队行动",
+        "开源项目"
       ],
       "language": "Python",
-      "pushedAt": "2026-12-30T07:42:30Z",
+      "pushedAt": "2026-12-31T07:46:26Z",
       "rank": 10,
-      "readmeExcerpt": "<h1 align=\"center\" style=\"margin:0;\"> <a href=\"https://unsloth.ai/docs#gh-light-mode-only\"><img alt=\"Unsloth logo\" src=\"https://raw.githubusercontent.com/unslothai/unsloth/main/images/unsloth%20logo%20black%20text.png\" height=\"76\" style=\"max-width:100%;\"></a> <a href=\"https://unsloth.ai/docs#gh-dark-mode-only\"><img alt=\"Unsloth logo\" src=\"https://raw.githubusercontent.com/unslothai/unsloth/main/images/unsloth%20logo%20white%20text.png\" height=\"76\" style=\"max-width:100%;\"></a> </h1> <h3 align=\"c…",
-      "repository": "unslothai/unsloth",
+      "readmeExcerpt": "<!-- One drawing in adjoining slices, made by art/decepticon.js in BitterSecurity/.github. The README stats workflow draws the live numbers. Keep the tags touching: whitespace between slices shows up as gaps. --> <p align=\"center\" ><a href=\"https://decepticon.red\"><picture><source media=\"(max-width: 760px)\" srcset=\"assets/readme/decepticon-hero-compact.webp\"><img align=\"top\" src=\"assets/readme/decepticon-hero.webp\" width=\"100%\" alt=\"Decepticon by Bitter Security — autonomous red team agent. Run…",
+      "repository": "BitterSecurity/Decepticon",
       "score": 0.2,
       "source": "GitHub description/README",
       "starDelta": null,
-      "stars": 85797,
+      "stars": 32509,
       "summary": {
-        "cacheKey": "257d3e918f1f8d809a8dc1ee",
+        "cacheKey": "6b1cba23ac668459ecd72872",
         "cacheNamespace": "llm:gpt-6.3-astra",
-        "en": "Unsloth is designed to run and train large language models (LLMs) and diffusion models locally. It supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX, and more.",
+        "en": "Decepticon is an open-source autonomous hacking agent for red-team operations. It is intended to support autonomous security testing activities.",
         "generatedBy": "llm",
         "highlights": [
-          "本地运行模型",
-          "本地训练模型",
-          "支持大语言模型",
-          "支持扩散模型",
-          "支持 GGUF 和 MLX",
-          "支持 Qwen4、DeepSeek-V4.1、Gemma 4 和 FLUX"
+          "自主化黑客代理",
+          "面向红队行动",
+          "开源项目"
         ],
         "source": "GitHub description/README",
         "translationAvailable": true,
         "useCases": [
-          "本地运行大语言模型",
-          "本地训练大语言模型",
-          "本地运行扩散模型",
-          "本地训练扩散模型"
+          "红队安全测试",
+          "自主化攻击模拟"
         ],
-        "zh": "Unsloth 用于在本地运行和训练大语言模型（LLM）与扩散模型。项目支持 GGUF、MLX、Qwen4、DeepSeek-V4.1、Gemma 4、FLUX 等模型或格式。"
+        "zh": "Decepticon 是一个面向红队行动的自主化黑客代理开源项目。其目标是支持红队开展自主化的安全测试活动。"
       },
       "topics": [
         "agent",
         "ai",
-        "chatgpt",
-        "deepseek",
-        "fine-tuning",
-        "gemma",
-        "image-generation",
-        "llama",
+        "ai-penetration-testing",
+        "aof",
+        "autonomous-exploit-testing",
+        "cybersecurity",
+        "generative-ai",
+        "hacking",
+        "langchain",
+        "langgraph",
         "llm",
-        "llms",
-        "openai",
-        "python",
-        "qwen",
-        "reinforcement-learning",
-        "self-hosted",
-        "stable-diffusion",
-        "text-to-speech",
-        "tts",
-        "ui",
-        "unsloth"
+        "pentest",
+        "pentesting"
       ],
       "trendingScore": 0.2,
-      "updatedAt": "2026-12-30T07:42:02Z",
-      "url": "https://github.com/unslothai/unsloth",
+      "updatedAt": "2026-12-31T07:49:04Z",
+      "url": "https://github.com/BitterSecurity/Decepticon",
       "useCases": [
-        "本地运行大语言模型",
-        "本地训练大语言模型",
-        "本地运行扩散模型",
-        "本地训练扩散模型"
+        "红队安全测试",
+        "自主化攻击模拟"
       ]
     }
   ],
-  "generatedAt": "2026-12-30T15:38:30+08:00",
+  "generatedAt": "2026-12-31T15:43:22+08:00",
   "period": "monthly",
   "ranking": {
     "approximate": true,

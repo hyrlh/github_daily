@@ -1,0 +1,17 @@
+{
+  "cacheKey": "9d7c3d5ddecdda524e14d10f",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "airbnb/javascript is a JavaScript style guide. It describes JavaScript code style.",
+  "generatedBy": "llm",
+  "highlights": [
+    "JavaScript 风格指南",
+    "JavaScript style guide"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "作为 JavaScript 编码风格参考",
+    "Use as a reference for JavaScript coding style"
+  ],
+  "zh": "这是 airbnb/javascript 项目，提供一份 JavaScript 风格指南。它用于说明 JavaScript 代码风格。"
+}

@@ -1,0 +1,20 @@
+{
+  "cacheKey": "f534c80c3f1e765d1f19290a",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "Flutter is designed to make it easy and fast to build beautiful applications. It targets mobile and beyond.",
+  "generatedBy": "llm",
+  "highlights": [
+    "易于开发",
+    "开发速度快",
+    "支持构建美观应用",
+    "面向移动端及更多平台"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "构建移动应用",
+    "构建面向其他平台的应用",
+    "开发注重视觉效果的应用"
+  ],
+  "zh": "Flutter 旨在帮助开发者轻松、快速地构建美观的应用。它面向移动端及更多平台。"
+}

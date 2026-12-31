@@ -1,0 +1,20 @@
+{
+  "cacheKey": "ad5b9e9afb3d5dae5f4e64af",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "MoneyPrinterTurbo uses large AI models and an automated workflow to generate HD short videos from a topic or keyword. It is designed for automated short-video creation.",
+  "generatedBy": "llm",
+  "highlights": [
+    "AI large-model integration",
+    "Automated workflow",
+    "Topic- or keyword-based generation",
+    "HD short-video output"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "Generate short videos from topics",
+    "Generate short videos from keywords",
+    "Automate short-video production"
+  ],
+  "zh": "MoneyPrinterTurbo 利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清视频。该项目面向短视频生成场景，强调自动化制作流程。"
+}

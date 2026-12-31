@@ -1,0 +1,21 @@
+{
+  "cacheKey": "83a724ec7e99f8fe940dcdb8",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "This open-source project is a list of SaaS, PaaS, and IaaS offerings with free tiers. It focuses on services of interest to DevOps and infrastructure development (infradev).",
+  "generatedBy": "llm",
+  "highlights": [
+    "SaaS free-tier offerings",
+    "PaaS free-tier offerings",
+    "IaaS free-tier offerings",
+    "Focused on DevOps and infradev"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "Discover free-tier SaaS services",
+    "Find free-tier PaaS services",
+    "Find free-tier IaaS services",
+    "Explore options for DevOps and infradev"
+  ],
+  "zh": "这是一个开源项目，整理了提供免费层的 SaaS、PaaS 和 IaaS 服务。内容主要面向 DevOps 和基础设施开发（infradev）场景。"
+}

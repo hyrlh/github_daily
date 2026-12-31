@@ -1,0 +1,21 @@
+{
+  "cacheKey": "0c413f90dc7faa571d87a6eb",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "Legatum is a free historical 4X strategy game played on a 3D hex map. It supports solo play and online multiplayer with friends in a browser.",
+  "generatedBy": "llm",
+  "highlights": [
+    "免费游玩",
+    "历史题材 4X 策略",
+    "3D 六边形地图",
+    "支持单人和在线多人",
+    "基于浏览器"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "单人进行历史题材策略游戏",
+    "在浏览器中与朋友在线游玩",
+    "体验 3D 六边形地图上的 4X 游戏"
+  ],
+  "zh": "Legatum 是一款免费的历史题材 4X 策略游戏，采用 3D 六边形地图。玩家可以在浏览器中单人游玩，也可以与朋友在线对战。"
+}

@@ -1,0 +1,21 @@
+{
+  "cacheKey": "0d68a86c21365c9a93000df2",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "t3code is an open-source GitHub project designed to let users control Claude Code, Codex, and more from any computer or phone. It focuses on cross-device remote control.",
+  "generatedBy": "llm",
+  "highlights": [
+    "开源项目",
+    "支持 Claude Code",
+    "支持 Codex",
+    "可从电脑或手机控制",
+    "支持更多工具"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "从手机控制 Claude Code",
+    "从电脑控制 Codex",
+    "跨设备使用相关工具"
+  ],
+  "zh": "t3code 是一个开源 GitHub 项目，旨在让用户从任意电脑或手机控制 Claude Code、Codex 及更多工具。项目强调跨设备远程控制体验。"
+}

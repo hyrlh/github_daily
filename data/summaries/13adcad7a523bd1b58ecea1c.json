@@ -1,0 +1,28 @@
+{
+  "cacheKey": "13adcad7a523bd1b58ecea1c",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "AlphaPilot is an open-source quantitative trading engine with free financial data for cryptocurrencies, US stocks, and Chinese A-shares. It supports workflows from research and backtesting to live trading, with data available without registration or an API key, including delisted securities, historical index constituents, and filing-availability timestamps.",
+  "generatedBy": "llm",
+  "highlights": [
+    "Free financial data without registration or API keys",
+    "Coverage of crypto, US stocks and ETFs, and Chinese stocks and ETFs",
+    "Historical data for delisted securities",
+    "Historical S&P 500, Nasdaq 100, CSI 300, CSI 500, and CSI 1000 constituents",
+    "Financial statements distinguish reporting periods from disclosure dates",
+    "Python package with Parquet data downloads",
+    "Supports factor testing and LightGBM model training",
+    "Requires Python 3.12 or newer"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "Quantitative strategy research",
+    "Backtesting stock, ETF, and crypto strategies",
+    "Survivorship-bias-aware portfolio analysis",
+    "Crypto multi-factor long-short research",
+    "Machine-learning-based return ranking",
+    "Downloading and analyzing market data with DuckDB, Polars, or R",
+    "Developing workflows from research to live trading"
+  ],
+  "zh": "AlphaPilot 是一个开源量化交易引擎，提供覆盖加密货币、美股和 A 股的免费金融数据，支持从研究、回测到实盘交易。数据无需注册或 API Key，包含退市标的、历史指数成分股，以及按披露时间处理的财报数据。"
+}

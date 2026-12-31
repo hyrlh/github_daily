@@ -1,0 +1,26 @@
+{
+  "cacheKey": "a754b717afa9a5815e74b4f4",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "Droidmony runs the original Huawei HarmonyOS 7 on ARM64 Android phones as an ordinary app, without root or a virtual machine. Its runtime and adapters connect HarmonyOS processes to Android hardware and services; the project is still under development and currently focuses on Snapdragon devices.",
+  "generatedBy": "llm",
+  "highlights": [
+    "Runs HarmonyOS 7 in Android containers",
+    "No root or virtual machine required",
+    "Supports phone and desktop HarmonyOS containers",
+    "GPU rendering through Turnip or PanVK",
+    "Access to selected Android hardware services",
+    "Installs unsigned .hap packages by signing them on-device",
+    "Requires Android 12 or later",
+    "Licensed under AGPL-3.0"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "Running HarmonyOS applications on supported Android phones",
+    "Testing phone and desktop HarmonyOS environments",
+    "Installing local, unsigned .hap packages",
+    "Using HarmonyOS with Android-connected audio, camera, sensors, and location",
+    "Experimenting with HarmonyOS system settings and recovery features"
+  ],
+  "zh": "Droidmony 可在搭载 ARM64 的 Android 手机上直接运行华为原版 HarmonyOS 7，无需 root 或虚拟机。它通过运行时和专用适配层连接 Android 内核、GPU、声音、相机、传感器与网络；项目仍在开发中，目前主要支持 Snapdragon 设备。"
+}

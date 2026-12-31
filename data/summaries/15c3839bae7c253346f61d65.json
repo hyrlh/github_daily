@@ -1,0 +1,24 @@
+{
+  "cacheKey": "15c3839bae7c253346f61d65",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "This project is a battle-options plugin for FINAL FANTASY Pixel Remaster. Using BepInEx, it adds pause battle mode, cast bars, and enemy ATB gauges to the game’s own Config menu, and works alongside other mods.",
+  "generatedBy": "llm",
+  "highlights": [
+    "暂停战斗模式",
+    "施法条显示",
+    "敌人 ATB 槽显示",
+    "集成游戏自带 Config 菜单",
+    "BepInEx 插件",
+    "支持与其他模组共存"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "在战斗中使用暂停模式",
+    "查看施法进度",
+    "查看敌人 ATB 进度",
+    "通过 Config 菜单调整战斗选项",
+    "与其他模组同时使用"
+  ],
+  "zh": "该项目是用于《FINAL FANTASY Pixel Remaster》的战斗选项插件。它通过 BepInEx 在游戏自带的 Config 菜单中提供暂停战斗模式、施法条和敌人 ATB 槽显示，并可与其他模组一起使用。"
+}

@@ -1,7 +1,7 @@
 {
   "board": "trending",
   "coverage": {
-    "candidateCount": 478,
+    "candidateCount": 481,
     "dataLimitations": "Period deltas are unavailable until a prior snapshot exists.",
     "historyAvailable": true,
     "limitations": "Candidate set is bounded by configured searches and GitHub Search result limits.",
@@ -9,26 +9,26 @@
       {
         "days": 365,
         "filters": [
-          "pushed:>=2025-12-30",
-          "created:>=2025-12-30"
+          "pushed:>=2025-12-31",
+          "created:>=2025-12-31"
         ],
-        "startDate": "2025-12-30"
+        "startDate": "2025-12-31"
       },
       {
         "days": 30,
         "filters": [
-          "pushed:>=2026-11-30",
-          "created:>=2026-11-30"
+          "pushed:>=2026-12-01",
+          "created:>=2026-12-01"
         ],
-        "startDate": "2026-11-30"
+        "startDate": "2026-12-01"
       },
       {
         "days": 7,
         "filters": [
-          "pushed:>=2026-12-23",
-          "created:>=2026-12-23"
+          "pushed:>=2026-12-24",
+          "created:>=2026-12-24"
         ],
-        "startDate": "2026-12-23"
+        "startDate": "2026-12-24"
       }
     ],
     "pages": 1,
@@ -36,12 +36,12 @@
     "queries": [
       "is:public fork:false archived:false",
       "is:public fork:false archived:false stars:>=100",
-      "is:public fork:false archived:false pushed:>=2025-12-30",
-      "is:public fork:false archived:false created:>=2025-12-30",
-      "is:public fork:false archived:false pushed:>=2026-11-30",
-      "is:public fork:false archived:false created:>=2026-11-30",
-      "is:public fork:false archived:false pushed:>=2026-12-23",
-      "is:public fork:false archived:false created:>=2026-12-23"
+      "is:public fork:false archived:false pushed:>=2025-12-31",
+      "is:public fork:false archived:false created:>=2025-12-31",
+      "is:public fork:false archived:false pushed:>=2026-12-01",
+      "is:public fork:false archived:false created:>=2026-12-01",
+      "is:public fork:false archived:false pushed:>=2026-12-24",
+      "is:public fork:false archived:false created:>=2026-12-24"
     ],
     "querySorts": {
       "is:public fork:false archived:false": [
@@ -49,22 +49,22 @@
         "forks",
         "updated"
       ],
-      "is:public fork:false archived:false created:>=2025-12-30": [
+      "is:public fork:false archived:false created:>=2025-12-31": [
         "stars"
       ],
-      "is:public fork:false archived:false created:>=2026-11-30": [
+      "is:public fork:false archived:false created:>=2026-12-01": [
         "stars"
       ],
-      "is:public fork:false archived:false created:>=2026-12-23": [
+      "is:public fork:false archived:false created:>=2026-12-24": [
         "stars"
       ],
-      "is:public fork:false archived:false pushed:>=2025-12-30": [
+      "is:public fork:false archived:false pushed:>=2025-12-31": [
         "updated"
       ],
-      "is:public fork:false archived:false pushed:>=2026-11-30": [
+      "is:public fork:false archived:false pushed:>=2026-12-01": [
         "updated"
       ],
-      "is:public fork:false archived:false pushed:>=2026-12-23": [
+      "is:public fork:false archived:false pushed:>=2026-12-24": [
         "updated"
       ],
       "is:public fork:false archived:false stars:>=100": [
@@ -73,7 +73,7 @@
         "updated"
       ]
     },
-    "rankedCount": 478,
+    "rankedCount": 481,
     "sorts": [
       "stars",
       "forks",
@@ -86,48 +86,48 @@
   "entries": [
     {
       "activity": {
-        "issues": 20.0,
-        "prs": 33.0,
-        "pushes": 11.0,
+        "issues": 28.0,
+        "prs": 27.0,
+        "pushes": 7.0,
         "releases": 0.0,
-        "score": 0.556
+        "score": 0.56
       },
       "activityScore": null,
-      "capturedAt": "2026-12-30T15:38:30+08:00",
+      "capturedAt": "2026-12-31T15:43:22+08:00",
       "dataComplete": true,
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-      "forkDelta": 592,
-      "forks": 14662,
+      "forkDelta": 752,
+      "forks": 14822,
       "highlights": [
-        "Runs a fleet of bots",
-        "Uses your own subscriptions",
-        "Supports desktop, mobile, and remote runtime",
-        "Supports Claude Code, Grok, Agy, and Codex"
+        "Run a fleet of bots",
+        "Use your own subscriptions",
+        "Supports Claude Code, Grok, Agy, and Codex",
+        "Available on desktop, mobile, and remote runtime"
       ],
       "language": "TypeScript",
-      "pushedAt": "2026-12-30T07:42:13Z",
+      "pushedAt": "2026-12-31T07:43:54Z",
       "rank": 1,
       "readmeExcerpt": "<h1 align=\"center\"> <a href=\"https://orca.dev\"><img src=\"resources/build/icon.png\" alt=\"Orca\" width=\"64\" valign=\"middle\" /></a> Orca </h1> <p align=\"center\"> <a href=\"https://github.com/stablyai/orca\"><img src=\"https://img.shields.io/github/stars/stablyai/orca?style=flat&amp;label=%E2%98%85&amp;color=08C\" alt=\"GitHub stars\" /></a> <a href=\"https://github.com/stablyai/orca/releases\"><img src=\"docs/assets/readme-downloads.svg\" alt=\"Total downloads across all releases\" /></a> <img src=\"https://img…",
       "repository": "stablyai/orca",
       "score": 1.0,
       "source": "GitHub description/README",
-      "starDelta": 8561,
-      "stars": 224176,
+      "starDelta": 11365,
+      "stars": 226980,
       "summary": {
-        "cacheKey": "15d97dd02015f2d9567cf7aa",
+        "cacheKey": "e30106156d3caffeef61594b",
         "cacheNamespace": "llm:gpt-6.3-astra",
         "en": "Orca lets you run a fleet of bots using your own subscriptions, such as Claude Code, Grok, Agy, and Codex. It is available on desktop, mobile, and remote runtimes.",
         "generatedBy": "llm",
         "highlights": [
-          "Runs a fleet of bots",
-          "Uses your own subscriptions",
-          "Supports desktop, mobile, and remote runtime",
-          "Supports Claude Code, Grok, Agy, and Codex"
+          "Run a fleet of bots",
+          "Use your own subscriptions",
+          "Supports Claude Code, Grok, Agy, and Codex",
+          "Available on desktop, mobile, and remote runtime"
         ],
         "source": "GitHub description/README",
         "translationAvailable": true,
         "useCases": [
-          "Running multiple bots with personal subscriptions",
+          "Running multiple subscription-based bots",
           "Using bots across desktop and mobile",
           "Running bots in a remote environment"
         ],
@@ -156,60 +156,64 @@
         "yc-backed"
       ],
       "trendingScore": 1.0,
-      "updatedAt": "2026-12-30T07:42:11Z",
+      "updatedAt": "2026-12-31T07:43:51Z",
       "url": "https://github.com/stablyai/orca",
       "useCases": [
-        "Running multiple bots with personal subscriptions",
+        "Running multiple subscription-based bots",
         "Using bots across desktop and mobile",
         "Running bots in a remote environment"
       ]
     },
     {
       "activity": {
-        "issues": 10.0,
-        "prs": 49.0,
-        "pushes": 9.0,
+        "issues": 14.0,
+        "prs": 45.0,
+        "pushes": 3.0,
         "releases": 0.0,
         "score": 0.5680000000000001
       },
       "activityScore": null,
-      "capturedAt": "2026-12-30T15:38:30+08:00",
+      "capturedAt": "2026-12-31T15:43:22+08:00",
       "dataComplete": true,
       "description": "The best way to control Claude Code, Codex and more from any computer or phone",
-      "forkDelta": 507,
-      "forks": 19161,
+      "forkDelta": 661,
+      "forks": 19315,
       "highlights": [
+        "开源项目",
         "支持 Claude Code",
-        "支持 Codex 及更多工具",
-        "可从电脑或手机控制"
+        "支持 Codex",
+        "可从电脑或手机控制",
+        "支持更多工具"
       ],
       "language": "TypeScript",
-      "pushedAt": "2026-12-30T07:44:06Z",
+      "pushedAt": "2026-12-31T07:50:39Z",
       "rank": 2,
       "readmeExcerpt": "<p align=\"center\"> <a href=\"https://t3.codes\"> <img src=\"./assets/prod/t3-black-web-icon-192x192.png\" width=\"80\" height=\"80\" alt=\"T3 Code logo\" /> </a> </p> <h1 align=\"center\">T3 Code</h1> <p align=\"center\">The open-source control plane for coding agents.</p> <p align=\"center\"> <a href=\"https://t3.codes/download\"><strong>Download</strong></a> · <a href=\"https://apps.apple.com/us/app/t3-code-remote-claude-more/id6787819824\">iOS</a> · <a href=\"https://play.google.com/store/apps/details?id=com.t3t…",
       "repository": "pingdotgg/t3code",
       "score": 1.0,
       "source": "GitHub description/README",
-      "starDelta": 4004,
-      "stars": 117513,
+      "starDelta": 5278,
+      "stars": 118787,
       "summary": {
-        "cacheKey": "2ad83f15bf8bf10959d1c6cc",
+        "cacheKey": "0d68a86c21365c9a93000df2",
         "cacheNamespace": "llm:gpt-6.3-astra",
-        "en": "t3code is an open-source project for controlling Claude Code, Codex, and more. It is designed to let users control these tools from any computer or phone.",
+        "en": "t3code is an open-source GitHub project designed to let users control Claude Code, Codex, and more from any computer or phone. It focuses on cross-device remote control.",
         "generatedBy": "llm",
         "highlights": [
+          "开源项目",
           "支持 Claude Code",
-          "支持 Codex 及更多工具",
-          "可从电脑或手机控制"
+          "支持 Codex",
+          "可从电脑或手机控制",
+          "支持更多工具"
         ],
         "source": "GitHub description/README",
         "translationAvailable": true,
         "useCases": [
-          "从电脑控制 Claude Code",
-          "从手机控制 Codex",
-          "远程使用相关工具"
+          "从手机控制 Claude Code",
+          "从电脑控制 Codex",
+          "跨设备使用相关工具"
         ],
-        "zh": "t3code 是一个用于控制 Claude Code、Codex 等工具的开源项目。它支持从任何电脑或手机进行控制。"
+        "zh": "t3code 是一个开源 GitHub 项目，旨在让用户从任意电脑或手机控制 Claude Code、Codex 及更多工具。项目强调跨设备远程控制体验。"
       },
       "topics": [
         "agent-orchestration",
@@ -222,28 +226,318 @@
         "vibe-coding"
       ],
       "trendingScore": 1.0,
-      "updatedAt": "2026-12-30T07:43:42Z",
+      "updatedAt": "2026-12-31T07:51:02Z",
       "url": "https://github.com/pingdotgg/t3code",
       "useCases": [
-        "从电脑控制 Claude Code",
-        "从手机控制 Codex",
-        "远程使用相关工具"
+        "从手机控制 Claude Code",
+        "从电脑控制 Codex",
+        "跨设备使用相关工具"
       ]
     },
     {
       "activity": {
         "issues": 2.0,
-        "prs": 22.0,
-        "pushes": 4.0,
+        "prs": 5.0,
+        "pushes": 10.0,
         "releases": 0.0,
-        "score": 0.498
+        "score": 0.464
       },
       "activityScore": null,
-      "capturedAt": "2026-12-30T15:38:30+08:00",
+      "capturedAt": "2026-12-31T15:43:22+08:00",
+      "dataComplete": true,
+      "description": "Autonomous Hacking Agent for Red Team",
+      "forkDelta": 1459,
+      "forks": 5715,
+      "highlights": [
+        "自主化黑客代理",
+        "面向红队行动",
+        "开源项目"
+      ],
+      "language": "Python",
+      "pushedAt": "2026-12-31T07:46:26Z",
+      "rank": 3,
+      "readmeExcerpt": "<!-- One drawing in adjoining slices, made by art/decepticon.js in BitterSecurity/.github. The README stats workflow draws the live numbers. Keep the tags touching: whitespace between slices shows up as gaps. --> <p align=\"center\" ><a href=\"https://decepticon.red\"><picture><source media=\"(max-width: 760px)\" srcset=\"assets/readme/decepticon-hero-compact.webp\"><img align=\"top\" src=\"assets/readme/decepticon-hero.webp\" width=\"100%\" alt=\"Decepticon by Bitter Security — autonomous red team agent. Run…",
+      "repository": "BitterSecurity/Decepticon",
+      "score": 1.0,
+      "source": "GitHub description/README",
+      "starDelta": 7755,
+      "stars": 32509,
+      "summary": {
+        "cacheKey": "6b1cba23ac668459ecd72872",
+        "cacheNamespace": "llm:gpt-6.3-astra",
+        "en": "Decepticon is an open-source autonomous hacking agent for red-team operations. It is intended to support autonomous security testing activities.",
+        "generatedBy": "llm",
+        "highlights": [
+          "自主化黑客代理",
+          "面向红队行动",
+          "开源项目"
+        ],
+        "source": "GitHub description/README",
+        "translationAvailable": true,
+        "useCases": [
+          "红队安全测试",
+          "自主化攻击模拟"
+        ],
+        "zh": "Decepticon 是一个面向红队行动的自主化黑客代理开源项目。其目标是支持红队开展自主化的安全测试活动。"
+      },
+      "topics": [
+        "agent",
+        "ai",
+        "ai-penetration-testing",
+        "aof",
+        "autonomous-exploit-testing",
+        "cybersecurity",
+        "generative-ai",
+        "hacking",
+        "langchain",
+        "langgraph",
+        "llm",
+        "pentest",
+        "pentesting"
+      ],
+      "trendingScore": 1.0,
+      "updatedAt": "2026-12-31T07:49:04Z",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "useCases": [
+        "红队安全测试",
+        "自主化攻击模拟"
+      ]
+    },
+    {
+      "activity": {
+        "issues": 58.0,
+        "prs": 5.0,
+        "pushes": 0.0,
+        "releases": 0.0,
+        "score": 0.5760000000000001
+      },
+      "activityScore": null,
+      "capturedAt": "2026-12-31T15:43:22+08:00",
+      "dataComplete": true,
+      "description": "A stupidly fast language for building anything.",
+      "forkDelta": 920,
+      "forks": 1479,
+      "highlights": [
+        "编译为原生代码和 WebAssembly",
+        "编译期所有权检查，无垃圾回收器",
+        "增量检查与测试缓存",
+        "属性测试与模型检查",
+        "结构化并发",
+        "编译期代码生成",
+        "内置原生 UI、SQL 和 HTTP 库",
+        "早期 pre-alpha 阶段"
+      ],
+      "language": "C",
+      "pushedAt": "2026-12-31T07:48:09Z",
+      "rank": 4,
+      "readmeExcerpt": "<div align=\"center\"> <img src=\"docs/assets/blood.svg\" alt=\"Blood\" width=\"320\"> **A stupidly fast language for building anything.** [Website](https://blood-lang.org) · [Get started](#get-started) · [Guide](docs/guide/README.md) · [Examples](examples/README.md) </div> <p align=\"center\"> <a href=\"README.md\">English</a> | <a href=\"README.zh.md\">简体中文</a> | <a href=\"README.zht.md\">繁體中文</a> </p> https://github.com/user-attachments/assets/57507bdd-90f0-4909-9957-9301376fa681 > [!WARNING] > **Blood is e…",
+      "repository": "anomalyco/blood",
+      "score": 1.0,
+      "source": "GitHub description/README",
+      "starDelta": 15812,
+      "stars": 29959,
+      "summary": {
+        "cacheKey": "6dc666f62e20c8f6f7b16ae2",
+        "cacheNamespace": "llm:gpt-6.3-astra",
+        "en": "Blood is a general-purpose language that compiles to native code and WebAssembly, with a focus on high performance, memory safety, structured concurrency, and incremental checking. It includes testing, property-based testing, model checking, compile-time code generation, and libraries for native UI, SQL, and HTTP, but is currently early pre-alpha software and not recommended for production use.",
+        "generatedBy": "llm",
+        "highlights": [
+          "编译为原生代码和 WebAssembly",
+          "编译期所有权检查，无垃圾回收器",
+          "增量检查与测试缓存",
+          "属性测试与模型检查",
+          "结构化并发",
+          "编译期代码生成",
+          "内置原生 UI、SQL 和 HTTP 库",
+          "早期 pre-alpha 阶段"
+        ],
+        "source": "GitHub description/README",
+        "translationAvailable": true,
+        "useCases": [
+          "构建原生应用",
+          "构建 WebAssembly 模块",
+          "开发 HTTP 和 JSON API",
+          "访问 SQLite、PostgreSQL 等数据库",
+          "编写可替换服务的测试",
+          "进行属性测试和有限模型验证"
+        ],
+        "zh": "Blood 是一门可编译为原生代码和 WebAssembly 的通用编程语言，强调高性能、内存安全、结构化并发和增量检查。它内置测试、属性测试、模型检查、编译期代码生成以及原生 UI、SQL、HTTP 等库，但目前处于早期 pre-alpha 阶段，不建议用于生产环境。"
+      },
+      "topics": [
+        "blood",
+        "cli",
+        "compiler",
+        "programming-language",
+        "refinement-types"
+      ],
+      "trendingScore": 1.0,
+      "updatedAt": "2026-12-31T07:48:17Z",
+      "url": "https://github.com/anomalyco/blood",
+      "useCases": [
+        "构建原生应用",
+        "构建 WebAssembly 模块",
+        "开发 HTTP 和 JSON API",
+        "访问 SQLite、PostgreSQL 等数据库",
+        "编写可替换服务的测试",
+        "进行属性测试和有限模型验证"
+      ]
+    },
+    {
+      "activity": {
+        "issues": 14.0,
+        "prs": 17.0,
+        "pushes": 4.0,
+        "releases": 0.0,
+        "score": 0.512
+      },
+      "activityScore": null,
+      "capturedAt": "2026-12-31T15:43:22+08:00",
+      "dataComplete": true,
+      "description": "A code-first film studio written in Blood",
+      "forkDelta": 338,
+      "forks": 484,
+      "highlights": [
+        "代码优先",
+        "使用 Blood 编写",
+        "面向电影创作"
+      ],
+      "language": "C",
+      "pushedAt": "2026-12-31T07:47:17Z",
+      "rank": 5,
+      "readmeExcerpt": "<div align=\"center\"> <picture> <source media=\"(prefers-color-scheme: dark)\" srcset=\"docs/brand/bloodshot-dark.svg\"> <img alt=\"Bloodshot\" src=\"docs/brand/bloodshot-light.svg\" width=\"400\"> </picture> **A code-first film studio written in [Blood](https://github.com/anomalyco/blood).** [Install](#install) · [Example films](docs/films.md) · [Make a film](skills/bloodshot/references/first-film.md) · [Docs](docs/) </div> > [!WARNING] > **Bloodshot is early (`0.1.0`) and will change a lot, with no back…",
+      "repository": "anomalyco/bloodshot",
+      "score": 1.0,
+      "source": "GitHub description/README",
+      "starDelta": 4670,
+      "stars": 7943,
+      "summary": {
+        "cacheKey": "1ac084f2171558b2a46d0a55",
+        "cacheNamespace": "llm:gpt-6.3-astra",
+        "en": "Bloodshot is a code-first film studio written in Blood. It is designed for creating films with code at its core.",
+        "generatedBy": "llm",
+        "highlights": [
+          "代码优先",
+          "使用 Blood 编写",
+          "面向电影创作"
+        ],
+        "source": "GitHub description/README",
+        "translationAvailable": true,
+        "useCases": [
+          "以代码为核心进行电影创作",
+          "探索 Blood 在电影工作室项目中的应用"
+        ],
+        "zh": "Bloodshot 是一个用 Blood 编写的代码优先电影工作室项目。该项目旨在以代码为核心进行电影创作。"
+      },
+      "topics": [],
+      "trendingScore": 1.0,
+      "updatedAt": "2026-12-31T07:47:58Z",
+      "url": "https://github.com/anomalyco/bloodshot",
+      "useCases": [
+        "以代码为核心进行电影创作",
+        "探索 Blood 在电影工作室项目中的应用"
+      ]
+    },
+    {
+      "activity": {
+        "issues": 33.0,
+        "prs": 49.0,
+        "pushes": 1.0,
+        "releases": 0.0,
+        "score": 0.6139802083333333
+      },
+      "activityScore": null,
+      "capturedAt": "2026-12-31T15:43:22+08:00",
+      "dataComplete": true,
+      "description": "The agent that grows with you",
+      "forkDelta": 471,
+      "forks": 63979,
+      "highlights": [
+        "Persistent memory and cross-session conversation search",
+        "Reusable skills that can improve through use",
+        "Support for multiple LLM providers and custom endpoints",
+        "CLI, desktop, mobile, and messaging-platform access",
+        "Built-in cron scheduling for unattended automation",
+        "Parallel workflows with isolated sub-agents",
+        "Local, Docker, SSH, Daytona, Singularity, and Modal backends",
+        "Batch trajectory generation and compression for research"
+      ],
+      "language": "Python",
+      "pushedAt": "2026-12-31T07:41:28Z",
+      "rank": 6,
+      "readmeExcerpt": "<p align=\"center\"> <a href=\"https://hermesagent.com/\"><img src=\"assets/banner.png\" alt=\"Hermes Agent\" width=\"100%\"></a> </p> <h1 align=\"center\">Hermes Agent ☤</h1> <p align=\"center\"> <strong>The self-improving AI agent from <a href=\"https://nousresearch.com\">Nous Research</a></strong> </p> <p align=\"center\"> <a href=\"https://hermesagent.com/\">hermesagent.com</a> · <a href=\"https://hermesagent.com/docs/\">Docs</a> · <a href=\"https://discord.gg/NousResearch\">Discord</a> · <a href=\"LICENSE\">MIT</a>…",
+      "repository": "NousResearch/hermes-agent",
+      "score": 0.999991,
+      "source": "GitHub description/README",
+      "starDelta": 1903,
+      "stars": 278399,
+      "summary": {
+        "cacheKey": "e62927b5becf26f50e6c96a6",
+        "cacheNamespace": "llm:gpt-6.3-astra",
+        "en": "Hermes Agent is an open-source self-improving AI agent from Nous Research that remembers preferences, retrieves past conversations, and turns complex tasks into reusable skills. It supports multiple model providers and interfaces, including CLI, desktop, mobile, messaging platforms, scheduled automation, delegated sub-agents, and several execution backends.",
+        "generatedBy": "llm",
+        "highlights": [
+          "Persistent memory and cross-session conversation search",
+          "Reusable skills that can improve through use",
+          "Support for multiple LLM providers and custom endpoints",
+          "CLI, desktop, mobile, and messaging-platform access",
+          "Built-in cron scheduling for unattended automation",
+          "Parallel workflows with isolated sub-agents",
+          "Local, Docker, SSH, Daytona, Singularity, and Modal backends",
+          "Batch trajectory generation and compression for research"
+        ],
+        "source": "GitHub description/README",
+        "translationAvailable": true,
+        "useCases": [
+          "Conversational assistance across devices and messaging platforms",
+          "Recurring reports, backups, and audits",
+          "Complex tasks split across parallel sub-agents",
+          "Scripted multi-step tool pipelines through RPC",
+          "Persistent personal workflows using memory and skills",
+          "Generating and compressing trajectories for tool-calling model research"
+        ],
+        "zh": "Hermes Agent 是 Nous Research 开源的可持续改进型 AI 智能体，能够记忆用户偏好、检索历史对话，并将复杂任务整理为可复用且可改进的技能。它支持多种模型提供商，可通过 CLI、桌面端、移动端及 Telegram、Discord、Slack、WhatsApp、Signal 和 Email 等渠道运行，并提供定时自动化、子代理委派和多种执行后端。"
+      },
+      "topics": [
+        "ai",
+        "ai-agent",
+        "ai-agents",
+        "anthropic",
+        "chatgpt",
+        "claude",
+        "claude-code",
+        "codex",
+        "hermes",
+        "hermes-agent",
+        "llm",
+        "nous-research",
+        "openai"
+      ],
+      "trendingScore": 0.999991,
+      "updatedAt": "2026-12-31T07:42:56Z",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "useCases": [
+        "Conversational assistance across devices and messaging platforms",
+        "Recurring reports, backups, and audits",
+        "Complex tasks split across parallel sub-agents",
+        "Scripted multi-step tool pipelines through RPC",
+        "Persistent personal workflows using memory and skills",
+        "Generating and compressing trajectories for tool-calling model research"
+      ]
+    },
+    {
+      "activity": {
+        "issues": 1.0,
+        "prs": 13.0,
+        "pushes": 3.0,
+        "releases": 0.0,
+        "score": 0.47794531250000005
+      },
+      "activityScore": null,
+      "capturedAt": "2026-12-31T15:43:22+08:00",
       "dataComplete": true,
       "description": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
-      "forkDelta": 371,
-      "forks": 11304,
+      "forkDelta": 498,
+      "forks": 11431,
       "highlights": [
         "Open-source AI video editor",
         "Supports Claude Code, Codex, and HyperFrames Studio",
@@ -251,14 +545,14 @@
         "Edit, create, and remake videos"
       ],
       "language": "TypeScript",
-      "pushedAt": "2026-12-30T07:43:27Z",
-      "rank": 3,
+      "pushedAt": "2026-12-31T07:38:07Z",
+      "rank": 7,
       "readmeExcerpt": "<p align=\"center\"> <picture> <source media=\"(prefers-color-scheme: dark)\" srcset=\"docs/logo/dark.svg\"> <source media=\"(prefers-color-scheme: light)\" srcset=\"docs/logo/light.svg\"> <img alt=\"HyperFrames\" src=\"docs/logo/light.svg\" width=\"300\"> </picture> </p> <p align=\"center\"> <a href=\"https://skills.sh/heygen-com/hyperframes\"><img src=\"https://img.shields.io/endpoint?style=flat&url=https%3A%2F%2Fskills.sh%2Fapi%2Fbadge%2Fheygen-com%2Fhyperframes\" alt=\"Skills downloads\"></a> <a href=\"https://www.…",
       "repository": "heygen-com/hyperframes",
-      "score": 1.0,
+      "score": 0.999976,
       "source": "GitHub description/README",
-      "starDelta": 2025,
-      "stars": 116561,
+      "starDelta": 2722,
+      "stars": 117258,
       "summary": {
         "cacheKey": "39795245b0663b2cf5f20648",
         "cacheNamespace": "llm:gpt-6.3-astra",
@@ -302,8 +596,8 @@
         "video-editor",
         "video-generation"
       ],
-      "trendingScore": 1.0,
-      "updatedAt": "2026-12-30T07:43:42Z",
+      "trendingScore": 0.999976,
+      "updatedAt": "2026-12-31T07:48:16Z",
       "url": "https://github.com/heygen-com/hyperframes",
       "useCases": [
         "Editing existing footage",
@@ -314,178 +608,91 @@
     },
     {
       "activity": {
-        "issues": 1.0,
-        "prs": 0.0,
-        "pushes": 0.0,
-        "releases": 0.0,
-        "score": 0.452
-      },
-      "activityScore": null,
-      "capturedAt": "2026-12-30T15:38:30+08:00",
-      "dataComplete": true,
-      "description": "Autonomous Hacking Agent for Red Team",
-      "forkDelta": 1183,
-      "forks": 5439,
-      "highlights": [
-        "Autonomous hacking agent",
-        "Designed for red-team operations"
-      ],
-      "language": "Python",
-      "pushedAt": "2026-12-30T07:40:43Z",
-      "rank": 4,
-      "readmeExcerpt": "<a href=\"README.md\"> <picture> <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://img.shields.io/badge/Language-English-blue?style=for-the-badge&amp;labelColor=30363d\"/> <img src=\"https://img.shields.io/badge/Language-English-blue?style=for-the-badge\" alt=\"English\"/> </picture> </a> <a href=\"README_KO.md\"> <picture> <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://img.shields.io/badge/Language-한국어-red?style=for-the-badge&amp;labelColor=30363d\"/> <img src=\"https://img.shiel…",
-      "repository": "BitterSecurity/Decepticon",
-      "score": 1.0,
-      "source": "GitHub description/README",
-      "starDelta": 6179,
-      "stars": 30933,
-      "summary": {
-        "cacheKey": "4faced5d0fe89ee56f856e2a",
-        "cacheNamespace": "llm:gpt-6.3-astra",
-        "en": "Decepticon is an autonomous hacking agent for red-team operations. The repository description provides no further implementation or feature details.",
-        "generatedBy": "llm",
-        "highlights": [
-          "Autonomous hacking agent",
-          "Designed for red-team operations"
-        ],
-        "source": "GitHub description/README",
-        "translationAvailable": true,
-        "useCases": [
-          "Red-team security testing"
-        ],
-        "zh": "Decepticon 是一个面向红队行动的自主黑客代理项目。仓库描述未提供更多功能或实现细节。"
-      },
-      "topics": [
-        "agent",
-        "ai",
-        "ai-penetration-testing",
-        "aof",
-        "autonomous-exploit-testing",
-        "cybersecurity",
-        "generative-ai",
-        "hacking",
-        "langchain",
-        "langgraph",
-        "llm",
-        "pentest",
-        "pentesting"
-      ],
-      "trendingScore": 1.0,
-      "updatedAt": "2026-12-30T07:43:08Z",
-      "url": "https://github.com/BitterSecurity/Decepticon",
-      "useCases": [
-        "Red-team security testing"
-      ]
-    },
-    {
-      "activity": {
-        "issues": 4.0,
-        "prs": 15.0,
-        "pushes": 2.0,
-        "releases": 0.0,
-        "score": 0.488
-      },
-      "activityScore": null,
-      "capturedAt": "2026-12-30T15:38:30+08:00",
-      "dataComplete": true,
-      "description": "A stupidly fast language for building anything.",
-      "forkDelta": 605,
-      "forks": 1164,
-      "highlights": [
-        "Compiles to native code and WebAssembly",
-        "Compile-time ownership checking without garbage collection or lifetime parameters",
-        "Incremental checking and test skipping",
-        "Structured concurrency with racing, parallelism, and time limits",
-        "Property-based testing with input shrinking",
-        "Model checking for finite models",
-        "Compile-time code generation via derive features",
-        "Built-in native UI, SQL, HTTP, and other libraries",
-        "Early pre-alpha stage with no pre-1.0 backward-compatibility guarantee"
-      ],
-      "language": "C",
-      "pushedAt": "2026-12-30T07:42:12Z",
-      "rank": 5,
-      "readmeExcerpt": "<div align=\"center\"> <img src=\"docs/assets/blood.svg\" alt=\"Blood\" width=\"320\"> **A stupidly fast language for building anything.** [Website](https://blood-lang.org) · [Get started](#get-started) · [Guide](docs/guide/README.md) · [Examples](examples/README.md) </div> <p align=\"center\"> <a href=\"README.md\">English</a> | <a href=\"README.zh.md\">简体中文</a> | <a href=\"README.zht.md\">繁體中文</a> </p> https://github.com/user-attachments/assets/57507bdd-90f0-4909-9957-9301376fa681 > [!WARNING] > **Blood is e…",
-      "repository": "anomalyco/blood",
-      "score": 1.0,
-      "source": "GitHub description/README",
-      "starDelta": 10728,
-      "stars": 24875,
-      "summary": {
-        "cacheKey": "2a11ec87018345bfccc37cd8",
-        "cacheNamespace": "llm:gpt-6.3-astra",
-        "en": "Blood is a general-purpose language that compiles to native code and WebAssembly, emphasizing performance, memory safety, and fast incremental checking. It is in early pre-alpha and includes structured concurrency, replaceable services for testing, property-based testing, model checking, and built-in UI, SQL, and HTTP libraries; it is not recommended for production use.",
-        "generatedBy": "llm",
-        "highlights": [
-          "Compiles to native code and WebAssembly",
-          "Compile-time ownership checking without garbage collection or lifetime parameters",
-          "Incremental checking and test skipping",
-          "Structured concurrency with racing, parallelism, and time limits",
-          "Property-based testing with input shrinking",
-          "Model checking for finite models",
-          "Compile-time code generation via derive features",
-          "Built-in native UI, SQL, HTTP, and other libraries",
-          "Early pre-alpha stage with no pre-1.0 backward-compatibility guarantee"
-        ],
-        "source": "GitHub description/README",
-        "translationAvailable": true,
-        "useCases": [
-          "Native application development",
-          "WebAssembly modules",
-          "HTTP and JSON APIs",
-          "SQL-backed applications",
-          "Concurrent programs",
-          "Property-based and model-checked testing"
-        ],
-        "zh": "Blood 是一门可编译为原生代码和 WebAssembly 的通用编程语言，主打高性能、内存安全和快速增量检查。它处于早期 pre-alpha 阶段，包含结构化并发、服务替换测试、属性测试、模型检查及原生 UI、SQL、HTTP 等库，不建议用于生产环境。"
-      },
-      "topics": [
-        "blood",
-        "cli",
-        "compiler",
-        "programming-language",
-        "refinement-types"
-      ],
-      "trendingScore": 1.0,
-      "updatedAt": "2026-12-30T07:43:04Z",
-      "url": "https://github.com/anomalyco/blood",
-      "useCases": [
-        "Native application development",
-        "WebAssembly modules",
-        "HTTP and JSON APIs",
-        "SQL-backed applications",
-        "Concurrent programs",
-        "Property-based and model-checked testing"
-      ]
-    },
-    {
-      "activity": {
-        "issues": 17.0,
-        "prs": 32.0,
+        "issues": 35.0,
+        "prs": 11.0,
         "pushes": 5.0,
         "releases": 0.0,
-        "score": 0.5479932291666667
+        "score": 0.5419194444444445
       },
       "activityScore": null,
-      "capturedAt": "2026-12-30T15:38:30+08:00",
+      "capturedAt": "2026-12-31T15:43:22+08:00",
+      "dataComplete": true,
+      "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+      "forkDelta": 345,
+      "forks": 1345,
+      "highlights": [
+        "AI agent harness",
+        "herdr GUI client",
+        "Cross-platform support",
+        "Supports macOS, Windows, Linux, iPhone, and Android"
+      ],
+      "language": "Go",
+      "pushedAt": "2026-12-31T07:35:38Z",
+      "rank": 8,
+      "readmeExcerpt": "# Alma Alma is an AI agent harness and the GUI client for [herdr](https://herdr.dev) on macOS, Windows, Linux, iPhone and Android. It shows every Claude Code, Codex and pi agent as a chat, tells you which one needs you, and lets you answer from your desk or your phone. It also has its own agent with every major model provider, skills, MCP, a built-in browser and local memory. **Download**: installers for macOS, Windows and Linux, the Android APK and the iPhone beta (TestFlight) are at [alma.now…",
+      "repository": "yetone/alma",
+      "score": 0.999964,
+      "source": "GitHub description/README",
+      "starDelta": 2083,
+      "stars": 8367,
+      "summary": {
+        "cacheKey": "ff76d0a28316c3d21c15fc04",
+        "cacheNamespace": "llm:gpt-6.3-astra",
+        "en": "alma is an AI agent harness and GUI client for herdr. It supports macOS, Windows, Linux, iPhone, and Android.",
+        "generatedBy": "llm",
+        "highlights": [
+          "AI agent harness",
+          "herdr GUI client",
+          "Cross-platform support",
+          "Supports macOS, Windows, Linux, iPhone, and Android"
+        ],
+        "source": "GitHub description/README",
+        "translationAvailable": true,
+        "useCases": [
+          "Use as an AI agent harness",
+          "Access herdr through a graphical interface",
+          "Use across desktop and mobile platforms"
+        ],
+        "zh": "alma 是 herdr 的 AI agent harness 和 GUI 客户端。它支持 macOS、Windows、Linux、iPhone 和 Android。"
+      },
+      "topics": [],
+      "trendingScore": 0.999964,
+      "updatedAt": "2026-12-31T07:49:49Z",
+      "url": "https://github.com/yetone/alma",
+      "useCases": [
+        "Use as an AI agent harness",
+        "Access herdr through a graphical interface",
+        "Use across desktop and mobile platforms"
+      ]
+    },
+    {
+      "activity": {
+        "issues": 8.0,
+        "prs": 11.0,
+        "pushes": 10.0,
+        "releases": 0.0,
+        "score": 0.47908767361111115
+      },
+      "activityScore": null,
+      "capturedAt": "2026-12-31T15:43:22+08:00",
       "dataComplete": true,
       "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
-      "forkDelta": 534,
-      "forks": 122101,
+      "forkDelta": 746,
+      "forks": 122313,
       "highlights": [
         "支持从应用行为到原生二进制文件的逆向分析",
         "强调重新构想分析对象",
         "提供 Discord 社区"
       ],
       "language": "TypeScript",
-      "pushedAt": "2026-12-30T07:37:51Z",
-      "rank": 6,
+      "pushedAt": "2026-12-30T17:27:47Z",
+      "rank": 9,
       "readmeExcerpt": "<div align=\"center\"> <img src=\"docs/assets/rea-logo.png\" alt=\"REA: Reverse Engineer Anything logo\" width=\"200\"> # REA: Reverse Engineer Anything **See a feature you like. Understand how it works, down to the binary level.** Ask your coding agent about an app, a game or a website. REA lets it look inside,<br /> explain how a feature works, show the evidence, and build a version for your project. [![GitHub stars](https://img.shields.io/github/stars/morluto/rea?style=flat-square&logo=github)](http…",
       "repository": "morluto/rea",
-      "score": 0.999997,
+      "score": 0.996039,
       "source": "GitHub description/README",
-      "starDelta": 4265,
-      "stars": 516178,
+      "starDelta": 5711,
+      "stars": 517624,
       "summary": {
         "cacheKey": "4b6f71b8bb73fb9cc514297d",
         "cacheNamespace": "llm:gpt-6.3-astra",
@@ -527,8 +734,8 @@
         "touhou",
         "typescript"
       ],
-      "trendingScore": 0.999997,
-      "updatedAt": "2026-12-30T07:38:31Z",
+      "trendingScore": 0.996039,
+      "updatedAt": "2026-12-31T07:43:45Z",
       "url": "https://github.com/morluto/rea",
       "useCases": [
         "逆向分析应用行为",
@@ -538,141 +745,56 @@
     },
     {
       "activity": {
-        "issues": 41.0,
-        "prs": 47.0,
-        "pushes": 1.0,
-        "releases": 0.0,
-        "score": 0.6259520833333333
-      },
-      "activityScore": null,
-      "capturedAt": "2026-12-30T15:38:30+08:00",
-      "dataComplete": true,
-      "description": "The agent that grows with you",
-      "forkDelta": 360,
-      "forks": 63868,
-      "highlights": [
-        "Persistent memory and cross-session conversation search",
-        "Reusable skills that can improve through use",
-        "Support for multiple LLM providers and custom endpoints",
-        "CLI, desktop, mobile, and messaging-platform access",
-        "Built-in cron scheduling for unattended automation",
-        "Parallel workflows with isolated sub-agents",
-        "Local, Docker, SSH, Daytona, Singularity, and Modal backends",
-        "Batch trajectory generation and compression for research"
-      ],
-      "language": "Python",
-      "pushedAt": "2026-12-30T07:33:54Z",
-      "rank": 7,
-      "readmeExcerpt": "<p align=\"center\"> <a href=\"https://hermesagent.com/\"><img src=\"assets/banner.png\" alt=\"Hermes Agent\" width=\"100%\"></a> </p> <h1 align=\"center\">Hermes Agent ☤</h1> <p align=\"center\"> <strong>The self-improving AI agent from <a href=\"https://nousresearch.com\">Nous Research</a></strong> </p> <p align=\"center\"> <a href=\"https://hermesagent.com/\">hermesagent.com</a> · <a href=\"https://hermesagent.com/docs/\">Docs</a> · <a href=\"https://discord.gg/NousResearch\">Discord</a> · <a href=\"LICENSE\">MIT</a>…",
-      "repository": "NousResearch/hermes-agent",
-      "score": 0.999979,
-      "source": "GitHub description/README",
-      "starDelta": 1246,
-      "stars": 277742,
-      "summary": {
-        "cacheKey": "e62927b5becf26f50e6c96a6",
-        "cacheNamespace": "llm:gpt-6.3-astra",
-        "en": "Hermes Agent is an open-source self-improving AI agent from Nous Research that remembers preferences, retrieves past conversations, and turns complex tasks into reusable skills. It supports multiple model providers and interfaces, including CLI, desktop, mobile, messaging platforms, scheduled automation, delegated sub-agents, and several execution backends.",
-        "generatedBy": "llm",
-        "highlights": [
-          "Persistent memory and cross-session conversation search",
-          "Reusable skills that can improve through use",
-          "Support for multiple LLM providers and custom endpoints",
-          "CLI, desktop, mobile, and messaging-platform access",
-          "Built-in cron scheduling for unattended automation",
-          "Parallel workflows with isolated sub-agents",
-          "Local, Docker, SSH, Daytona, Singularity, and Modal backends",
-          "Batch trajectory generation and compression for research"
-        ],
-        "source": "GitHub description/README",
-        "translationAvailable": true,
-        "useCases": [
-          "Conversational assistance across devices and messaging platforms",
-          "Recurring reports, backups, and audits",
-          "Complex tasks split across parallel sub-agents",
-          "Scripted multi-step tool pipelines through RPC",
-          "Persistent personal workflows using memory and skills",
-          "Generating and compressing trajectories for tool-calling model research"
-        ],
-        "zh": "Hermes Agent 是 Nous Research 开源的可持续改进型 AI 智能体，能够记忆用户偏好、检索历史对话，并将复杂任务整理为可复用且可改进的技能。它支持多种模型提供商，可通过 CLI、桌面端、移动端及 Telegram、Discord、Slack、WhatsApp、Signal 和 Email 等渠道运行，并提供定时自动化、子代理委派和多种执行后端。"
-      },
-      "topics": [
-        "ai",
-        "ai-agent",
-        "ai-agents",
-        "anthropic",
-        "chatgpt",
-        "claude",
-        "claude-code",
-        "codex",
-        "hermes",
-        "hermes-agent",
-        "llm",
-        "nous-research",
-        "openai"
-      ],
-      "trendingScore": 0.999979,
-      "updatedAt": "2026-12-30T07:40:04Z",
-      "url": "https://github.com/NousResearch/hermes-agent",
-      "useCases": [
-        "Conversational assistance across devices and messaging platforms",
-        "Recurring reports, backups, and audits",
-        "Complex tasks split across parallel sub-agents",
-        "Scripted multi-step tool pipelines through RPC",
-        "Persistent personal workflows using memory and skills",
-        "Generating and compressing trajectories for tool-calling model research"
-      ]
-    },
-    {
-      "activity": {
-        "issues": 17.0,
-        "prs": 15.0,
+        "issues": 14.0,
+        "prs": 3.0,
         "pushes": 0.0,
-        "releases": 1.0,
-        "score": 0.5210876736111111
+        "releases": 0.0,
+        "score": 0.4750602430555556
       },
       "activityScore": null,
-      "capturedAt": "2026-12-30T15:38:30+08:00",
+      "capturedAt": "2026-12-31T15:43:22+08:00",
       "dataComplete": true,
       "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-      "forkDelta": 332,
-      "forks": 7726,
+      "forkDelta": 428,
+      "forks": 7822,
       "highlights": [
-        "Open-source project",
-        "Voice and screen agent",
-        "Designed for macOS",
-        "Works with any model",
-        "Alternative to OpenAI Skydive"
+        "开源项目",
+        "面向 macOS",
+        "支持语音交互",
+        "支持屏幕交互",
+        "兼容任何模型",
+        "OpenAI Skydive 的替代方案"
       ],
       "language": "Python",
-      "pushedAt": "2026-12-30T06:58:55Z",
-      "rank": 8,
+      "pushedAt": "2026-12-30T17:25:09Z",
+      "rank": 10,
       "readmeExcerpt": "<h1 align=\"center\"> <picture> <source media=\"(prefers-color-scheme: dark)\" srcset=\"assets/freefall-logo-dark.png\"> <source media=\"(prefers-color-scheme: light)\" srcset=\"assets/freefall-logo-light.png\"> <img src=\"assets/freefall-logo-light.png\" alt=\"Freefall\" width=\"320\"> </picture> </h1> <p align=\"center\"> <a href=\"https://github.com/walidboulanouar/freefall/actions/workflows/ci.yml?query=branch%3Amain+event%3Apush\"><img src=\"https://github.com/walidboulanouar/freefall/actions/workflows/ci.yml/…",
       "repository": "walidboulanouar/freefall",
-      "score": 0.999817,
+      "score": 0.996027,
       "source": "GitHub description/README",
-      "starDelta": 2511,
-      "stars": 47261,
+      "starDelta": 3190,
+      "stars": 47940,
       "summary": {
-        "cacheKey": "1bf0ef9aa60064ceea1172bb",
+        "cacheKey": "70c4ff1ed5fa96cc0aa55523",
         "cacheNamespace": "llm:gpt-6.3-astra",
-        "en": "Freefall is an open-source voice and screen agent for macOS. It is positioned as an alternative to OpenAI Skydive and works with any model.",
+        "en": "freefall is an open-source voice and screen agent for macOS. It is positioned as an alternative to OpenAI Skydive and works with any model.",
         "generatedBy": "llm",
         "highlights": [
-          "Open-source project",
-          "Voice and screen agent",
-          "Designed for macOS",
-          "Works with any model",
-          "Alternative to OpenAI Skydive"
+          "开源项目",
+          "面向 macOS",
+          "支持语音交互",
+          "支持屏幕交互",
+          "兼容任何模型",
+          "OpenAI Skydive 的替代方案"
         ],
         "source": "GitHub description/README",
         "translationAvailable": true,
         "useCases": [
-          "Voice-based interaction on macOS",
-          "Screen-based agent workflows",
-          "Using different models with a desktop agent"
+          "在 macOS 上使用语音代理",
+          "通过屏幕与代理交互",
+          "结合不同模型使用代理"
         ],
-        "zh": "Freefall 是一个开源的 macOS 语音与屏幕智能代理，定位为 OpenAI Skydive 的替代方案。它支持使用任意模型，并通过语音和屏幕交互完成操作。"
+        "zh": "freefall 是一个开源的 macOS 语音与屏幕代理项目，也是 OpenAI Skydive 的替代方案。它支持与任何模型协作，通过语音和屏幕进行交互。"
       },
       "topics": [
         "ai-agent",
@@ -694,137 +816,17 @@
         "voice-control",
         "windows"
       ],
-      "trendingScore": 0.999817,
-      "updatedAt": "2026-12-30T07:46:42Z",
+      "trendingScore": 0.996027,
+      "updatedAt": "2026-12-31T07:52:37Z",
       "url": "https://github.com/walidboulanouar/freefall",
       "useCases": [
-        "Voice-based interaction on macOS",
-        "Screen-based agent workflows",
-        "Using different models with a desktop agent"
-      ]
-    },
-    {
-      "activity": {
-        "issues": 23.0,
-        "prs": 12.0,
-        "pushes": 7.0,
-        "releases": 0.0,
-        "score": 0.5161256944444444
-      },
-      "activityScore": null,
-      "capturedAt": "2026-12-30T15:38:30+08:00",
-      "dataComplete": true,
-      "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
-      "forkDelta": 299,
-      "forks": 1299,
-      "highlights": [
-        "AI agent harness",
-        "GUI client for herdr",
-        "Cross-platform support"
-      ],
-      "language": "Go",
-      "pushedAt": "2026-12-30T01:26:34Z",
-      "rank": 9,
-      "readmeExcerpt": "# Alma Alma is an AI agent harness and the GUI client for [herdr](https://herdr.dev) on macOS, Windows, Linux, iPhone and Android. It shows every Claude Code, Codex and pi agent as a chat, tells you which one needs you, and lets you answer from your desk or your phone. It also has its own agent with every major model provider, skills, MCP, a built-in browser and local memory. **Download**: installers for macOS, Windows and Linux, the Android APK and the iPhone beta (TestFlight) are at [alma.now…",
-      "repository": "yetone/alma",
-      "score": 0.997445,
-      "source": "GitHub description/README",
-      "starDelta": 1869,
-      "stars": 8153,
-      "summary": {
-        "cacheKey": "9b8aadbe5ec49c1abe204db5",
-        "cacheNamespace": "llm:gpt-6.3-astra",
-        "en": "alma is an AI agent harness and GUI client for herdr. It supports macOS, Windows, Linux, iPhone, and Android.",
-        "generatedBy": "llm",
-        "highlights": [
-          "AI agent harness",
-          "GUI client for herdr",
-          "Cross-platform support"
-        ],
-        "source": "GitHub description/README",
-        "translationAvailable": true,
-        "useCases": [
-          "使用 herdr 的 AI agent",
-          "在桌面和移动设备上使用图形界面客户端"
-        ],
-        "zh": "alma 是 herdr 的 AI agent harness 和图形界面客户端。它支持 macOS、Windows、Linux、iPhone 和 Android。"
-      },
-      "topics": [],
-      "trendingScore": 0.997445,
-      "updatedAt": "2026-12-30T07:46:32Z",
-      "url": "https://github.com/yetone/alma",
-      "useCases": [
-        "使用 herdr 的 AI agent",
-        "在桌面和移动设备上使用图形界面客户端"
-      ]
-    },
-    {
-      "activity": {
-        "issues": 15.0,
-        "prs": 8.0,
-        "pushes": 2.0,
-        "releases": 0.0,
-        "score": 0.48593593749999997
-      },
-      "activityScore": null,
-      "capturedAt": "2026-12-30T15:38:30+08:00",
-      "dataComplete": true,
-      "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
-      "forkDelta": 697,
-      "forks": 1370,
-      "highlights": [
-        "面向 Windows 11",
-        "提供任务栏",
-        "提供主页面板",
-        "提供开始菜单",
-        "提供窗口切换器",
-        "使用 Rust 编写"
-      ],
-      "language": "Rust",
-      "pushedAt": "2026-12-29T15:32:21Z",
-      "rank": 10,
-      "readmeExcerpt": "<p align=\"center\"><img src=\"docs/images/banner.webp\" width=\"100%\" alt=\"The bar over three wallpapers: its glass takes their colours while the pill shows music, a message and the volume\"></p> <h1 align=\"center\">Smooth</h1> <p align=\"center\">A shell for Windows 11: a floating bar of glass islands, and one pill that grows into whatever you need.</p> <p align=\"center\"><a href=\"https://github.com/fursonek/smooth/releases/latest\">Download</a> · <a href=\"https://discord.gg/ypYdthMUR6\">Discord</a> · <a…",
-      "repository": "fursonek/smooth",
-      "score": 0.995527,
-      "source": "GitHub description/README",
-      "starDelta": 5767,
-      "stars": 12475,
-      "summary": {
-        "cacheKey": "dc37948b7aab262ed1e99e6a",
-        "cacheNamespace": "llm:gpt-6.3-astra",
-        "en": "smooth is a Windows 11 desktop tool that provides a bar, home panel, Start menu, and window switcher. It is written in Rust.",
-        "generatedBy": "llm",
-        "highlights": [
-          "面向 Windows 11",
-          "提供任务栏",
-          "提供主页面板",
-          "提供开始菜单",
-          "提供窗口切换器",
-          "使用 Rust 编写"
-        ],
-        "source": "GitHub description/README",
-        "translationAvailable": true,
-        "useCases": [
-          "替代或补充 Windows 11 任务栏",
-          "访问桌面主页面板",
-          "打开开始菜单",
-          "在窗口之间切换"
-        ],
-        "zh": "smooth 是一个面向 Windows 11 的桌面工具，提供任务栏、主页面板、开始菜单和窗口切换器功能。项目使用 Rust 编写。"
-      },
-      "topics": [],
-      "trendingScore": 0.995527,
-      "updatedAt": "2026-12-30T07:47:17Z",
-      "url": "https://github.com/fursonek/smooth",
-      "useCases": [
-        "替代或补充 Windows 11 任务栏",
-        "访问桌面主页面板",
-        "打开开始菜单",
-        "在窗口之间切换"
+        "在 macOS 上使用语音代理",
+        "通过屏幕与代理交互",
+        "结合不同模型使用代理"
       ]
     }
   ],
-  "generatedAt": "2026-12-30T15:38:30+08:00",
+  "generatedAt": "2026-12-31T15:43:22+08:00",
   "period": "weekly",
   "ranking": {
     "approximate": true,

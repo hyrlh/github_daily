@@ -1,7 +1,7 @@
 {
   "board": "trending",
   "coverage": {
-    "candidateCount": 478,
+    "candidateCount": 481,
     "dataLimitations": "Period deltas are unavailable until a prior snapshot exists.",
     "historyAvailable": true,
     "limitations": "Candidate set is bounded by configured searches and GitHub Search result limits.",
@@ -9,26 +9,26 @@
       {
         "days": 365,
         "filters": [
-          "pushed:>=2025-12-30",
-          "created:>=2025-12-30"
+          "pushed:>=2025-12-31",
+          "created:>=2025-12-31"
         ],
-        "startDate": "2025-12-30"
+        "startDate": "2025-12-31"
       },
       {
         "days": 30,
         "filters": [
-          "pushed:>=2026-11-30",
-          "created:>=2026-11-30"
+          "pushed:>=2026-12-01",
+          "created:>=2026-12-01"
         ],
-        "startDate": "2026-11-30"
+        "startDate": "2026-12-01"
       },
       {
         "days": 7,
         "filters": [
-          "pushed:>=2026-12-23",
-          "created:>=2026-12-23"
+          "pushed:>=2026-12-24",
+          "created:>=2026-12-24"
         ],
-        "startDate": "2026-12-23"
+        "startDate": "2026-12-24"
       }
     ],
     "pages": 1,
@@ -36,12 +36,12 @@
     "queries": [
       "is:public fork:false archived:false",
       "is:public fork:false archived:false stars:>=100",
-      "is:public fork:false archived:false pushed:>=2025-12-30",
-      "is:public fork:false archived:false created:>=2025-12-30",
-      "is:public fork:false archived:false pushed:>=2026-11-30",
-      "is:public fork:false archived:false created:>=2026-11-30",
-      "is:public fork:false archived:false pushed:>=2026-12-23",
-      "is:public fork:false archived:false created:>=2026-12-23"
+      "is:public fork:false archived:false pushed:>=2025-12-31",
+      "is:public fork:false archived:false created:>=2025-12-31",
+      "is:public fork:false archived:false pushed:>=2026-12-01",
+      "is:public fork:false archived:false created:>=2026-12-01",
+      "is:public fork:false archived:false pushed:>=2026-12-24",
+      "is:public fork:false archived:false created:>=2026-12-24"
     ],
     "querySorts": {
       "is:public fork:false archived:false": [
@@ -49,22 +49,22 @@
         "forks",
         "updated"
       ],
-      "is:public fork:false archived:false created:>=2025-12-30": [
+      "is:public fork:false archived:false created:>=2025-12-31": [
         "stars"
       ],
-      "is:public fork:false archived:false created:>=2026-11-30": [
+      "is:public fork:false archived:false created:>=2026-12-01": [
         "stars"
       ],
-      "is:public fork:false archived:false created:>=2026-12-23": [
+      "is:public fork:false archived:false created:>=2026-12-24": [
         "stars"
       ],
-      "is:public fork:false archived:false pushed:>=2025-12-30": [
+      "is:public fork:false archived:false pushed:>=2025-12-31": [
         "updated"
       ],
-      "is:public fork:false archived:false pushed:>=2026-11-30": [
+      "is:public fork:false archived:false pushed:>=2026-12-01": [
         "updated"
       ],
-      "is:public fork:false archived:false pushed:>=2026-12-23": [
+      "is:public fork:false archived:false pushed:>=2026-12-24": [
         "updated"
       ],
       "is:public fork:false archived:false stars:>=100": [
@@ -73,7 +73,7 @@
         "updated"
       ]
     },
-    "rankedCount": 478,
+    "rankedCount": 481,
     "sorts": [
       "stars",
       "forks",
@@ -82,50 +82,132 @@
     "source": "GitHub REST Search API",
     "topN": 10
   },
-  "endDate": "2026-12-30",
+  "endDate": "2026-12-31",
   "entries": [
     {
       "activity": {
-        "issues": 1.0,
-        "prs": 0.0,
+        "issues": 58.0,
+        "prs": 5.0,
         "pushes": 0.0,
         "releases": 0.0,
-        "score": 0.452
+        "score": 0.5760000000000001
       },
       "activityScore": null,
-      "capturedAt": "2026-12-30T15:38:30+08:00",
+      "capturedAt": "2026-12-31T15:43:22+08:00",
       "dataComplete": true,
-      "description": "Autonomous Hacking Agent for Red Team",
-      "forkDelta": 428,
-      "forks": 5439,
+      "description": "A stupidly fast language for building anything.",
+      "forkDelta": 315,
+      "forks": 1479,
       "highlights": [
-        "Autonomous hacking agent",
-        "Designed for red-team operations"
+        "编译为原生代码和 WebAssembly",
+        "编译期所有权检查，无垃圾回收器",
+        "增量检查与测试缓存",
+        "属性测试与模型检查",
+        "结构化并发",
+        "编译期代码生成",
+        "内置原生 UI、SQL 和 HTTP 库",
+        "早期 pre-alpha 阶段"
       ],
-      "language": "Python",
-      "pushedAt": "2026-12-30T07:40:43Z",
+      "language": "C",
+      "pushedAt": "2026-12-31T07:48:09Z",
       "rank": 1,
-      "readmeExcerpt": "<a href=\"README.md\"> <picture> <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://img.shields.io/badge/Language-English-blue?style=for-the-badge&amp;labelColor=30363d\"/> <img src=\"https://img.shields.io/badge/Language-English-blue?style=for-the-badge\" alt=\"English\"/> </picture> </a> <a href=\"README_KO.md\"> <picture> <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://img.shields.io/badge/Language-한국어-red?style=for-the-badge&amp;labelColor=30363d\"/> <img src=\"https://img.shiel…",
-      "repository": "BitterSecurity/Decepticon",
+      "readmeExcerpt": "<div align=\"center\"> <img src=\"docs/assets/blood.svg\" alt=\"Blood\" width=\"320\"> **A stupidly fast language for building anything.** [Website](https://blood-lang.org) · [Get started](#get-started) · [Guide](docs/guide/README.md) · [Examples](examples/README.md) </div> <p align=\"center\"> <a href=\"README.md\">English</a> | <a href=\"README.zh.md\">简体中文</a> | <a href=\"README.zht.md\">繁體中文</a> </p> https://github.com/user-attachments/assets/57507bdd-90f0-4909-9957-9301376fa681 > [!WARNING] > **Blood is e…",
+      "repository": "anomalyco/blood",
       "score": 1.0,
       "source": "GitHub description/README",
-      "starDelta": 2384,
-      "stars": 30933,
+      "starDelta": 5084,
+      "stars": 29959,
       "summary": {
-        "cacheKey": "4faced5d0fe89ee56f856e2a",
+        "cacheKey": "6dc666f62e20c8f6f7b16ae2",
         "cacheNamespace": "llm:gpt-6.3-astra",
-        "en": "Decepticon is an autonomous hacking agent for red-team operations. The repository description provides no further implementation or feature details.",
+        "en": "Blood is a general-purpose language that compiles to native code and WebAssembly, with a focus on high performance, memory safety, structured concurrency, and incremental checking. It includes testing, property-based testing, model checking, compile-time code generation, and libraries for native UI, SQL, and HTTP, but is currently early pre-alpha software and not recommended for production use.",
         "generatedBy": "llm",
         "highlights": [
-          "Autonomous hacking agent",
-          "Designed for red-team operations"
+          "编译为原生代码和 WebAssembly",
+          "编译期所有权检查，无垃圾回收器",
+          "增量检查与测试缓存",
+          "属性测试与模型检查",
+          "结构化并发",
+          "编译期代码生成",
+          "内置原生 UI、SQL 和 HTTP 库",
+          "早期 pre-alpha 阶段"
         ],
         "source": "GitHub description/README",
         "translationAvailable": true,
         "useCases": [
-          "Red-team security testing"
+          "构建原生应用",
+          "构建 WebAssembly 模块",
+          "开发 HTTP 和 JSON API",
+          "访问 SQLite、PostgreSQL 等数据库",
+          "编写可替换服务的测试",
+          "进行属性测试和有限模型验证"
         ],
-        "zh": "Decepticon 是一个面向红队行动的自主黑客代理项目。仓库描述未提供更多功能或实现细节。"
+        "zh": "Blood 是一门可编译为原生代码和 WebAssembly 的通用编程语言，强调高性能、内存安全、结构化并发和增量检查。它内置测试、属性测试、模型检查、编译期代码生成以及原生 UI、SQL、HTTP 等库，但目前处于早期 pre-alpha 阶段，不建议用于生产环境。"
+      },
+      "topics": [
+        "blood",
+        "cli",
+        "compiler",
+        "programming-language",
+        "refinement-types"
+      ],
+      "trendingScore": 1.0,
+      "updatedAt": "2026-12-31T07:48:17Z",
+      "url": "https://github.com/anomalyco/blood",
+      "useCases": [
+        "构建原生应用",
+        "构建 WebAssembly 模块",
+        "开发 HTTP 和 JSON API",
+        "访问 SQLite、PostgreSQL 等数据库",
+        "编写可替换服务的测试",
+        "进行属性测试和有限模型验证"
+      ]
+    },
+    {
+      "activity": {
+        "issues": 2.0,
+        "prs": 5.0,
+        "pushes": 10.0,
+        "releases": 0.0,
+        "score": 0.464
+      },
+      "activityScore": null,
+      "capturedAt": "2026-12-31T15:43:22+08:00",
+      "dataComplete": true,
+      "description": "Autonomous Hacking Agent for Red Team",
+      "forkDelta": 276,
+      "forks": 5715,
+      "highlights": [
+        "自主化黑客代理",
+        "面向红队行动",
+        "开源项目"
+      ],
+      "language": "Python",
+      "pushedAt": "2026-12-31T07:46:26Z",
+      "rank": 2,
+      "readmeExcerpt": "<!-- One drawing in adjoining slices, made by art/decepticon.js in BitterSecurity/.github. The README stats workflow draws the live numbers. Keep the tags touching: whitespace between slices shows up as gaps. --> <p align=\"center\" ><a href=\"https://decepticon.red\"><picture><source media=\"(max-width: 760px)\" srcset=\"assets/readme/decepticon-hero-compact.webp\"><img align=\"top\" src=\"assets/readme/decepticon-hero.webp\" width=\"100%\" alt=\"Decepticon by Bitter Security — autonomous red team agent. Run…",
+      "repository": "BitterSecurity/Decepticon",
+      "score": 0.98,
+      "source": "GitHub description/README",
+      "starDelta": 1576,
+      "stars": 32509,
+      "summary": {
+        "cacheKey": "6b1cba23ac668459ecd72872",
+        "cacheNamespace": "llm:gpt-6.3-astra",
+        "en": "Decepticon is an open-source autonomous hacking agent for red-team operations. It is intended to support autonomous security testing activities.",
+        "generatedBy": "llm",
+        "highlights": [
+          "自主化黑客代理",
+          "面向红队行动",
+          "开源项目"
+        ],
+        "source": "GitHub description/README",
+        "translationAvailable": true,
+        "useCases": [
+          "红队安全测试",
+          "自主化攻击模拟"
+        ],
+        "zh": "Decepticon 是一个面向红队行动的自主化黑客代理开源项目。其目标是支持红队开展自主化的安全测试活动。"
       },
       "topics": [
         "agent",
@@ -142,202 +224,42 @@
         "pentest",
         "pentesting"
       ],
-      "trendingScore": 1.0,
-      "updatedAt": "2026-12-30T07:43:08Z",
+      "trendingScore": 0.98,
+      "updatedAt": "2026-12-31T07:49:04Z",
       "url": "https://github.com/BitterSecurity/Decepticon",
       "useCases": [
-        "Red-team security testing"
+        "红队安全测试",
+        "自主化攻击模拟"
       ]
     },
     {
       "activity": {
-        "issues": 4.0,
-        "prs": 15.0,
-        "pushes": 2.0,
+        "issues": 8.0,
+        "prs": 11.0,
+        "pushes": 10.0,
         "releases": 0.0,
-        "score": 0.488
+        "score": 0.47908767361111115
       },
       "activityScore": null,
-      "capturedAt": "2026-12-30T15:38:30+08:00",
-      "dataComplete": true,
-      "description": "A stupidly fast language for building anything.",
-      "forkDelta": 300,
-      "forks": 1164,
-      "highlights": [
-        "Compiles to native code and WebAssembly",
-        "Compile-time ownership checking without garbage collection or lifetime parameters",
-        "Incremental checking and test skipping",
-        "Structured concurrency with racing, parallelism, and time limits",
-        "Property-based testing with input shrinking",
-        "Model checking for finite models",
-        "Compile-time code generation via derive features",
-        "Built-in native UI, SQL, HTTP, and other libraries",
-        "Early pre-alpha stage with no pre-1.0 backward-compatibility guarantee"
-      ],
-      "language": "C",
-      "pushedAt": "2026-12-30T07:42:12Z",
-      "rank": 2,
-      "readmeExcerpt": "<div align=\"center\"> <img src=\"docs/assets/blood.svg\" alt=\"Blood\" width=\"320\"> **A stupidly fast language for building anything.** [Website](https://blood-lang.org) · [Get started](#get-started) · [Guide](docs/guide/README.md) · [Examples](examples/README.md) </div> <p align=\"center\"> <a href=\"README.md\">English</a> | <a href=\"README.zh.md\">简体中文</a> | <a href=\"README.zht.md\">繁體中文</a> </p> https://github.com/user-attachments/assets/57507bdd-90f0-4909-9957-9301376fa681 > [!WARNING] > **Blood is e…",
-      "repository": "anomalyco/blood",
-      "score": 1.0,
-      "source": "GitHub description/README",
-      "starDelta": 4454,
-      "stars": 24875,
-      "summary": {
-        "cacheKey": "2a11ec87018345bfccc37cd8",
-        "cacheNamespace": "llm:gpt-6.3-astra",
-        "en": "Blood is a general-purpose language that compiles to native code and WebAssembly, emphasizing performance, memory safety, and fast incremental checking. It is in early pre-alpha and includes structured concurrency, replaceable services for testing, property-based testing, model checking, and built-in UI, SQL, and HTTP libraries; it is not recommended for production use.",
-        "generatedBy": "llm",
-        "highlights": [
-          "Compiles to native code and WebAssembly",
-          "Compile-time ownership checking without garbage collection or lifetime parameters",
-          "Incremental checking and test skipping",
-          "Structured concurrency with racing, parallelism, and time limits",
-          "Property-based testing with input shrinking",
-          "Model checking for finite models",
-          "Compile-time code generation via derive features",
-          "Built-in native UI, SQL, HTTP, and other libraries",
-          "Early pre-alpha stage with no pre-1.0 backward-compatibility guarantee"
-        ],
-        "source": "GitHub description/README",
-        "translationAvailable": true,
-        "useCases": [
-          "Native application development",
-          "WebAssembly modules",
-          "HTTP and JSON APIs",
-          "SQL-backed applications",
-          "Concurrent programs",
-          "Property-based and model-checked testing"
-        ],
-        "zh": "Blood 是一门可编译为原生代码和 WebAssembly 的通用编程语言，主打高性能、内存安全和快速增量检查。它处于早期 pre-alpha 阶段，包含结构化并发、服务替换测试、属性测试、模型检查及原生 UI、SQL、HTTP 等库，不建议用于生产环境。"
-      },
-      "topics": [
-        "blood",
-        "cli",
-        "compiler",
-        "programming-language",
-        "refinement-types"
-      ],
-      "trendingScore": 1.0,
-      "updatedAt": "2026-12-30T07:43:04Z",
-      "url": "https://github.com/anomalyco/blood",
-      "useCases": [
-        "Native application development",
-        "WebAssembly modules",
-        "HTTP and JSON APIs",
-        "SQL-backed applications",
-        "Concurrent programs",
-        "Property-based and model-checked testing"
-      ]
-    },
-    {
-      "activity": {
-        "issues": 20.0,
-        "prs": 33.0,
-        "pushes": 11.0,
-        "releases": 0.0,
-        "score": 0.556
-      },
-      "activityScore": null,
-      "capturedAt": "2026-12-30T15:38:30+08:00",
-      "dataComplete": true,
-      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-      "forkDelta": 285,
-      "forks": 14662,
-      "highlights": [
-        "Runs a fleet of bots",
-        "Uses your own subscriptions",
-        "Supports desktop, mobile, and remote runtime",
-        "Supports Claude Code, Grok, Agy, and Codex"
-      ],
-      "language": "TypeScript",
-      "pushedAt": "2026-12-30T07:42:13Z",
-      "rank": 3,
-      "readmeExcerpt": "<h1 align=\"center\"> <a href=\"https://orca.dev\"><img src=\"resources/build/icon.png\" alt=\"Orca\" width=\"64\" valign=\"middle\" /></a> Orca </h1> <p align=\"center\"> <a href=\"https://github.com/stablyai/orca\"><img src=\"https://img.shields.io/github/stars/stablyai/orca?style=flat&amp;label=%E2%98%85&amp;color=08C\" alt=\"GitHub stars\" /></a> <a href=\"https://github.com/stablyai/orca/releases\"><img src=\"docs/assets/readme-downloads.svg\" alt=\"Total downloads across all releases\" /></a> <img src=\"https://img…",
-      "repository": "stablyai/orca",
-      "score": 0.9875,
-      "source": "GitHub description/README",
-      "starDelta": 3532,
-      "stars": 224176,
-      "summary": {
-        "cacheKey": "15d97dd02015f2d9567cf7aa",
-        "cacheNamespace": "llm:gpt-6.3-astra",
-        "en": "Orca lets you run a fleet of bots using your own subscriptions, such as Claude Code, Grok, Agy, and Codex. It is available on desktop, mobile, and remote runtimes.",
-        "generatedBy": "llm",
-        "highlights": [
-          "Runs a fleet of bots",
-          "Uses your own subscriptions",
-          "Supports desktop, mobile, and remote runtime",
-          "Supports Claude Code, Grok, Agy, and Codex"
-        ],
-        "source": "GitHub description/README",
-        "translationAvailable": true,
-        "useCases": [
-          "Running multiple bots with personal subscriptions",
-          "Using bots across desktop and mobile",
-          "Running bots in a remote environment"
-        ],
-        "zh": "Orca 让你使用自己的订阅来运行一组机器人，例如 Claude Code、Grok、Agy 和 Codex。它支持桌面端、移动端和远程运行环境。"
-      },
-      "topics": [
-        "ade",
-        "agent-ide",
-        "ai-agents",
-        "automation",
-        "bot",
-        "claude-code",
-        "codex",
-        "ghostty",
-        "grok-bot",
-        "hermes-agent",
-        "mobile-app",
-        "openclaw",
-        "opencode",
-        "orchestration",
-        "pi",
-        "runtime",
-        "swarm",
-        "terminal",
-        "worktrees",
-        "yc-backed"
-      ],
-      "trendingScore": 0.9875,
-      "updatedAt": "2026-12-30T07:42:11Z",
-      "url": "https://github.com/stablyai/orca",
-      "useCases": [
-        "Running multiple bots with personal subscriptions",
-        "Using bots across desktop and mobile",
-        "Running bots in a remote environment"
-      ]
-    },
-    {
-      "activity": {
-        "issues": 17.0,
-        "prs": 32.0,
-        "pushes": 5.0,
-        "releases": 0.0,
-        "score": 0.5479932291666667
-      },
-      "activityScore": null,
-      "capturedAt": "2026-12-30T15:38:30+08:00",
+      "capturedAt": "2026-12-31T15:43:22+08:00",
       "dataComplete": true,
       "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
-      "forkDelta": 251,
-      "forks": 122101,
+      "forkDelta": 212,
+      "forks": 122313,
       "highlights": [
         "支持从应用行为到原生二进制文件的逆向分析",
         "强调重新构想分析对象",
         "提供 Discord 社区"
       ],
       "language": "TypeScript",
-      "pushedAt": "2026-12-30T07:37:51Z",
-      "rank": 4,
+      "pushedAt": "2026-12-30T17:27:47Z",
+      "rank": 3,
       "readmeExcerpt": "<div align=\"center\"> <img src=\"docs/assets/rea-logo.png\" alt=\"REA: Reverse Engineer Anything logo\" width=\"200\"> # REA: Reverse Engineer Anything **See a feature you like. Understand how it works, down to the binary level.** Ask your coding agent about an app, a game or a website. REA lets it look inside,<br /> explain how a feature works, show the evidence, and build a version for your project. [![GitHub stars](https://img.shields.io/github/stars/morluto/rea?style=flat-square&logo=github)](http…",
       "repository": "morluto/rea",
-      "score": 0.959164,
+      "score": 0.922706,
       "source": "GitHub description/README",
-      "starDelta": 1867,
-      "stars": 516178,
+      "starDelta": 1446,
+      "stars": 517624,
       "summary": {
         "cacheKey": "4b6f71b8bb73fb9cc514297d",
         "cacheNamespace": "llm:gpt-6.3-astra",
@@ -379,8 +301,8 @@
         "touhou",
         "typescript"
       ],
-      "trendingScore": 0.959164,
-      "updatedAt": "2026-12-30T07:38:31Z",
+      "trendingScore": 0.922706,
+      "updatedAt": "2026-12-31T07:43:45Z",
       "url": "https://github.com/morluto/rea",
       "useCases": [
         "逆向分析应用行为",
@@ -390,54 +312,270 @@
     },
     {
       "activity": {
-        "issues": 1.0,
-        "prs": 2.0,
-        "pushes": 0.0,
+        "issues": 28.0,
+        "prs": 27.0,
+        "pushes": 7.0,
         "releases": 0.0,
-        "score": 0.4554638888888889
+        "score": 0.56
       },
       "activityScore": null,
-      "capturedAt": "2026-12-30T15:38:30+08:00",
+      "capturedAt": "2026-12-31T15:43:22+08:00",
+      "dataComplete": true,
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "forkDelta": 160,
+      "forks": 14822,
+      "highlights": [
+        "Run a fleet of bots",
+        "Use your own subscriptions",
+        "Supports Claude Code, Grok, Agy, and Codex",
+        "Available on desktop, mobile, and remote runtime"
+      ],
+      "language": "TypeScript",
+      "pushedAt": "2026-12-31T07:43:54Z",
+      "rank": 4,
+      "readmeExcerpt": "<h1 align=\"center\"> <a href=\"https://orca.dev\"><img src=\"resources/build/icon.png\" alt=\"Orca\" width=\"64\" valign=\"middle\" /></a> Orca </h1> <p align=\"center\"> <a href=\"https://github.com/stablyai/orca\"><img src=\"https://img.shields.io/github/stars/stablyai/orca?style=flat&amp;label=%E2%98%85&amp;color=08C\" alt=\"GitHub stars\" /></a> <a href=\"https://github.com/stablyai/orca/releases\"><img src=\"docs/assets/readme-downloads.svg\" alt=\"Total downloads across all releases\" /></a> <img src=\"https://img…",
+      "repository": "stablyai/orca",
+      "score": 0.883333,
+      "source": "GitHub description/README",
+      "starDelta": 2804,
+      "stars": 226980,
+      "summary": {
+        "cacheKey": "e30106156d3caffeef61594b",
+        "cacheNamespace": "llm:gpt-6.3-astra",
+        "en": "Orca lets you run a fleet of bots using your own subscriptions, such as Claude Code, Grok, Agy, and Codex. It is available on desktop, mobile, and remote runtimes.",
+        "generatedBy": "llm",
+        "highlights": [
+          "Run a fleet of bots",
+          "Use your own subscriptions",
+          "Supports Claude Code, Grok, Agy, and Codex",
+          "Available on desktop, mobile, and remote runtime"
+        ],
+        "source": "GitHub description/README",
+        "translationAvailable": true,
+        "useCases": [
+          "Running multiple subscription-based bots",
+          "Using bots across desktop and mobile",
+          "Running bots in a remote environment"
+        ],
+        "zh": "Orca 让你使用自己的订阅来运行一组机器人，例如 Claude Code、Grok、Agy 和 Codex。它支持桌面端、移动端和远程运行环境。"
+      },
+      "topics": [
+        "ade",
+        "agent-ide",
+        "ai-agents",
+        "automation",
+        "bot",
+        "claude-code",
+        "codex",
+        "ghostty",
+        "grok-bot",
+        "hermes-agent",
+        "mobile-app",
+        "openclaw",
+        "opencode",
+        "orchestration",
+        "pi",
+        "runtime",
+        "swarm",
+        "terminal",
+        "worktrees",
+        "yc-backed"
+      ],
+      "trendingScore": 0.883333,
+      "updatedAt": "2026-12-31T07:43:51Z",
+      "url": "https://github.com/stablyai/orca",
+      "useCases": [
+        "Running multiple subscription-based bots",
+        "Using bots across desktop and mobile",
+        "Running bots in a remote environment"
+      ]
+    },
+    {
+      "activity": {
+        "issues": 14.0,
+        "prs": 45.0,
+        "pushes": 3.0,
+        "releases": 0.0,
+        "score": 0.5680000000000001
+      },
+      "activityScore": null,
+      "capturedAt": "2026-12-31T15:43:22+08:00",
+      "dataComplete": true,
+      "description": "The best way to control Claude Code, Codex and more from any computer or phone",
+      "forkDelta": 154,
+      "forks": 19315,
+      "highlights": [
+        "开源项目",
+        "支持 Claude Code",
+        "支持 Codex",
+        "可从电脑或手机控制",
+        "支持更多工具"
+      ],
+      "language": "TypeScript",
+      "pushedAt": "2026-12-31T07:50:39Z",
+      "rank": 5,
+      "readmeExcerpt": "<p align=\"center\"> <a href=\"https://t3.codes\"> <img src=\"./assets/prod/t3-black-web-icon-192x192.png\" width=\"80\" height=\"80\" alt=\"T3 Code logo\" /> </a> </p> <h1 align=\"center\">T3 Code</h1> <p align=\"center\">The open-source control plane for coding agents.</p> <p align=\"center\"> <a href=\"https://t3.codes/download\"><strong>Download</strong></a> · <a href=\"https://apps.apple.com/us/app/t3-code-remote-claude-more/id6787819824\">iOS</a> · <a href=\"https://play.google.com/store/apps/details?id=com.t3t…",
+      "repository": "pingdotgg/t3code",
+      "score": 0.878333,
+      "source": "GitHub description/README",
+      "starDelta": 1274,
+      "stars": 118787,
+      "summary": {
+        "cacheKey": "0d68a86c21365c9a93000df2",
+        "cacheNamespace": "llm:gpt-6.3-astra",
+        "en": "t3code is an open-source GitHub project designed to let users control Claude Code, Codex, and more from any computer or phone. It focuses on cross-device remote control.",
+        "generatedBy": "llm",
+        "highlights": [
+          "开源项目",
+          "支持 Claude Code",
+          "支持 Codex",
+          "可从电脑或手机控制",
+          "支持更多工具"
+        ],
+        "source": "GitHub description/README",
+        "translationAvailable": true,
+        "useCases": [
+          "从手机控制 Claude Code",
+          "从电脑控制 Codex",
+          "跨设备使用相关工具"
+        ],
+        "zh": "t3code 是一个开源 GitHub 项目，旨在让用户从任意电脑或手机控制 Claude Code、Codex 及更多工具。项目强调跨设备远程控制体验。"
+      },
+      "topics": [
+        "agent-orchestration",
+        "agents",
+        "ai",
+        "chatgpt",
+        "claude",
+        "claude-code",
+        "code",
+        "vibe-coding"
+      ],
+      "trendingScore": 0.878333,
+      "updatedAt": "2026-12-31T07:51:02Z",
+      "url": "https://github.com/pingdotgg/t3code",
+      "useCases": [
+        "从手机控制 Claude Code",
+        "从电脑控制 Codex",
+        "跨设备使用相关工具"
+      ]
+    },
+    {
+      "activity": {
+        "issues": 22.0,
+        "prs": 0.0,
+        "pushes": 0.0,
+        "releases": 0.0,
+        "score": 0.4634390625
+      },
+      "activityScore": null,
+      "capturedAt": "2026-12-31T15:43:22+08:00",
+      "dataComplete": true,
+      "description": "",
+      "forkDelta": 228,
+      "forks": 554,
+      "highlights": [
+        "Langlands reciprocity for GL_n over number fields",
+        "Ramanujan and Selberg topics",
+        "Algebraicity of λ = 1/4 Maass forms",
+        "Riemann hypothesis and automorphy for motives",
+        "Fontaine–Mazur for abelian varieties",
+        "Cusp forms as covers",
+        "Anabelian reciprocity"
+      ],
+      "language": "Lean",
+      "pushedAt": "2026-12-29T06:49:31Z",
+      "rank": 6,
+      "readmeExcerpt": "12/25/66–12/25/26,\\ anonymous,\\ Langlands reciprocity, Ramanujan, Selberg, etc. for $\\mathrm{GL}_n$ over number fields, algebraicity of $\\lambda = 1/4$ Maass forms, grand Riemann, Riemann and automorphy for motives, Fontaine–Mazur for abelian varieties, etc. may be found in [`Challenge.lean`](Challenge.lean). Eclectic fun, too: cusp forms as covers, and play with anabelian reciprocity.",
+      "repository": "constantterm/gln",
+      "score": 0.842267,
+      "source": "GitHub description/README",
+      "starDelta": 847,
+      "stars": 2658,
+      "summary": {
+        "cacheKey": "5b284627724eff46d020e7d8",
+        "cacheNamespace": "llm:gpt-6.3-astra",
+        "en": "This project collects challenges in `Challenge.lean` related to number theory and the Langlands program, including Langlands reciprocity for GL_n, Ramanujan, and Selberg. It also covers Maass forms, the Riemann hypothesis and automorphy for motives, Fontaine–Mazur for abelian varieties, cusp forms as covers, and anabelian reciprocity.",
+        "generatedBy": "llm",
+        "highlights": [
+          "Langlands reciprocity for GL_n over number fields",
+          "Ramanujan and Selberg topics",
+          "Algebraicity of λ = 1/4 Maass forms",
+          "Riemann hypothesis and automorphy for motives",
+          "Fontaine–Mazur for abelian varieties",
+          "Cusp forms as covers",
+          "Anabelian reciprocity"
+        ],
+        "source": "GitHub description/README",
+        "translationAvailable": true,
+        "useCases": [
+          "Exploring formalization challenges in number theory",
+          "Studying topics related to the Langlands program",
+          "Investigating automorphy and motives",
+          "Exploring anabelian reciprocity"
+        ],
+        "zh": "该项目在 `Challenge.lean` 中汇集了与数论和朗兰兹纲领相关的挑战，涵盖 GL_n 上的朗兰兹互反、Ramanujan 猜想、Selberg 猜想等主题。还涉及 Maass 形式、黎曼猜想与自守性、动机、Fontaine–Mazur 猜想，以及尖点形式作为覆盖和非阿贝尔互反等内容。"
+      },
+      "topics": [],
+      "trendingScore": 0.842267,
+      "updatedAt": "2026-12-31T07:54:49Z",
+      "url": "https://github.com/constantterm/gln",
+      "useCases": [
+        "Exploring formalization challenges in number theory",
+        "Studying topics related to the Langlands program",
+        "Investigating automorphy and motives",
+        "Exploring anabelian reciprocity"
+      ]
+    },
+    {
+      "activity": {
+        "issues": 10.0,
+        "prs": 9.0,
+        "pushes": 6.0,
+        "releases": 0.0,
+        "score": 0.48791215277777783
+      },
+      "activityScore": null,
+      "capturedAt": "2026-12-31T15:43:22+08:00",
       "dataComplete": true,
       "description": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
-      "forkDelta": 224,
-      "forks": 331,
+      "forkDelta": 105,
+      "forks": 436,
       "highlights": [
         "约 50 MB 内存占用",
         "支持 Android 11 应用",
-        "无需虚拟机",
         "单进程运行",
+        "无需虚拟机",
         "支持 Windows、Linux 和浏览器"
       ],
-      "language": "C",
-      "pushedAt": "2026-12-30T06:47:02Z",
-      "rank": 5,
+      "language": "Rust",
+      "pushedAt": "2026-12-31T07:34:56Z",
+      "rank": 7,
       "readmeExcerpt": "<p align=\"center\"> <img src=\"assets/banner.svg\" alt=\"Tinydroid: an entire Android emulator in 50 MB of RAM\" width=\"100%\"> </p> <p align=\"center\"> <a href=\"LICENSE\"><img src=\"https://img.shields.io/badge/license-free%20for%20personal%20use-2747FF\" alt=\"License: free for personal use\"></a> <img src=\"https://img.shields.io/badge/runs%20on-Windows%20%C2%B7%20Linux%20%C2%B7%20browser-2747FF\" alt=\"Runs on Windows, Linux and in the browser\"> <img src=\"https://img.shields.io/badge/Android-11%20(API%203…",
       "repository": "zhinea/tinydroid",
-      "score": 0.936428,
+      "score": 0.837461,
       "source": "GitHub description/README",
-      "starDelta": 2005,
-      "stars": 2816,
+      "starDelta": 1149,
+      "stars": 3965,
       "summary": {
-        "cacheKey": "b2751b2209a47148d2bc5cd0",
+        "cacheKey": "5f582e7a39f36e552166fde8",
         "cacheNamespace": "llm:gpt-6.3-astra",
-        "en": "tinydroid is a complete Android emulator designed to use about 50 MB of RAM. It runs Android 11 apps in a single process without a virtual machine on Windows, Linux, and in the browser.",
+        "en": "tinydroid is a complete Android emulator that runs Android 11 apps using 50 MB of RAM. It operates in a single process without a virtual machine and supports Windows, Linux, and the browser.",
         "generatedBy": "llm",
         "highlights": [
           "约 50 MB 内存占用",
           "支持 Android 11 应用",
-          "无需虚拟机",
           "单进程运行",
+          "无需虚拟机",
           "支持 Windows、Linux 和浏览器"
         ],
         "source": "GitHub description/README",
         "translationAvailable": true,
         "useCases": [
-          "在 Windows 上运行 Android 11 应用",
-          "在 Linux 上运行 Android 11 应用",
-          "在浏览器中运行 Android 11 应用"
+          "在 Windows、Linux 或浏览器中运行 Android 11 应用",
+          "在低内存环境中使用 Android 模拟器"
         ],
-        "zh": "tinydroid 是一个完整的 Android 模拟器，内存占用约为 50 MB。它无需虚拟机即可在单个进程中运行 Android 11 应用，并支持 Windows、Linux 和浏览器。"
+        "zh": "tinydroid 是一个完整的 Android 模拟器，运行 Android 11 应用时仅使用约 50 MB 内存。它无需虚拟机，以单进程方式运行，并支持 Windows、Linux 和浏览器。"
       },
       "topics": [
         "adb",
@@ -451,95 +589,28 @@
         "rust",
         "webassembly"
       ],
-      "trendingScore": 0.936428,
-      "updatedAt": "2026-12-30T07:49:16Z",
+      "trendingScore": 0.837461,
+      "updatedAt": "2026-12-31T07:53:34Z",
       "url": "https://github.com/zhinea/tinydroid",
       "useCases": [
-        "在 Windows 上运行 Android 11 应用",
-        "在 Linux 上运行 Android 11 应用",
-        "在浏览器中运行 Android 11 应用"
+        "在 Windows、Linux 或浏览器中运行 Android 11 应用",
+        "在低内存环境中使用 Android 模拟器"
       ]
     },
     {
       "activity": {
-        "issues": 10.0,
-        "prs": 49.0,
-        "pushes": 9.0,
+        "issues": 11.0,
+        "prs": 13.0,
+        "pushes": 0.0,
         "releases": 0.0,
-        "score": 0.5680000000000001
+        "score": 0.4728852430555556
       },
       "activityScore": null,
-      "capturedAt": "2026-12-30T15:38:30+08:00",
-      "dataComplete": true,
-      "description": "The best way to control Claude Code, Codex and more from any computer or phone",
-      "forkDelta": 214,
-      "forks": 19161,
-      "highlights": [
-        "支持 Claude Code",
-        "支持 Codex 及更多工具",
-        "可从电脑或手机控制"
-      ],
-      "language": "TypeScript",
-      "pushedAt": "2026-12-30T07:44:06Z",
-      "rank": 6,
-      "readmeExcerpt": "<p align=\"center\"> <a href=\"https://t3.codes\"> <img src=\"./assets/prod/t3-black-web-icon-192x192.png\" width=\"80\" height=\"80\" alt=\"T3 Code logo\" /> </a> </p> <h1 align=\"center\">T3 Code</h1> <p align=\"center\">The open-source control plane for coding agents.</p> <p align=\"center\"> <a href=\"https://t3.codes/download\"><strong>Download</strong></a> · <a href=\"https://apps.apple.com/us/app/t3-code-remote-claude-more/id6787819824\">iOS</a> · <a href=\"https://play.google.com/store/apps/details?id=com.t3t…",
-      "repository": "pingdotgg/t3code",
-      "score": 0.928333,
-      "source": "GitHub description/README",
-      "starDelta": 1733,
-      "stars": 117513,
-      "summary": {
-        "cacheKey": "2ad83f15bf8bf10959d1c6cc",
-        "cacheNamespace": "llm:gpt-6.3-astra",
-        "en": "t3code is an open-source project for controlling Claude Code, Codex, and more. It is designed to let users control these tools from any computer or phone.",
-        "generatedBy": "llm",
-        "highlights": [
-          "支持 Claude Code",
-          "支持 Codex 及更多工具",
-          "可从电脑或手机控制"
-        ],
-        "source": "GitHub description/README",
-        "translationAvailable": true,
-        "useCases": [
-          "从电脑控制 Claude Code",
-          "从手机控制 Codex",
-          "远程使用相关工具"
-        ],
-        "zh": "t3code 是一个用于控制 Claude Code、Codex 等工具的开源项目。它支持从任何电脑或手机进行控制。"
-      },
-      "topics": [
-        "agent-orchestration",
-        "agents",
-        "ai",
-        "chatgpt",
-        "claude",
-        "claude-code",
-        "code",
-        "vibe-coding"
-      ],
-      "trendingScore": 0.928333,
-      "updatedAt": "2026-12-30T07:43:42Z",
-      "url": "https://github.com/pingdotgg/t3code",
-      "useCases": [
-        "从电脑控制 Claude Code",
-        "从手机控制 Codex",
-        "远程使用相关工具"
-      ]
-    },
-    {
-      "activity": {
-        "issues": 15.0,
-        "prs": 8.0,
-        "pushes": 2.0,
-        "releases": 0.0,
-        "score": 0.48593593749999997
-      },
-      "activityScore": null,
-      "capturedAt": "2026-12-30T15:38:30+08:00",
+      "capturedAt": "2026-12-31T15:43:22+08:00",
       "dataComplete": true,
       "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
-      "forkDelta": 199,
-      "forks": 1370,
+      "forkDelta": 109,
+      "forks": 1479,
       "highlights": [
         "面向 Windows 11",
         "提供任务栏",
@@ -550,13 +621,13 @@
       ],
       "language": "Rust",
       "pushedAt": "2026-12-29T15:32:21Z",
-      "rank": 7,
+      "rank": 8,
       "readmeExcerpt": "<p align=\"center\"><img src=\"docs/images/banner.webp\" width=\"100%\" alt=\"The bar over three wallpapers: its glass takes their colours while the pill shows music, a message and the volume\"></p> <h1 align=\"center\">Smooth</h1> <p align=\"center\">A shell for Windows 11: a floating bar of glass islands, and one pill that grows into whatever you need.</p> <p align=\"center\"><a href=\"https://github.com/fursonek/smooth/releases/latest\">Download</a> · <a href=\"https://discord.gg/ypYdthMUR6\">Discord</a> · <a…",
       "repository": "fursonek/smooth",
-      "score": 0.91136,
+      "score": 0.829671,
       "source": "GitHub description/README",
-      "starDelta": 1600,
-      "stars": 12475,
+      "starDelta": 1126,
+      "stars": 13601,
       "summary": {
         "cacheKey": "dc37948b7aab262ed1e99e6a",
         "cacheNamespace": "llm:gpt-6.3-astra",
@@ -581,8 +652,8 @@
         "zh": "smooth 是一个面向 Windows 11 的桌面工具，提供任务栏、主页面板、开始菜单和窗口切换器功能。项目使用 Rust 编写。"
       },
       "topics": [],
-      "trendingScore": 0.91136,
-      "updatedAt": "2026-12-30T07:47:17Z",
+      "trendingScore": 0.829671,
+      "updatedAt": "2026-12-31T07:53:13Z",
       "url": "https://github.com/fursonek/smooth",
       "useCases": [
         "替代或补充 Windows 11 任务栏",
@@ -593,31 +664,31 @@
     },
     {
       "activity": {
-        "issues": 0.0,
+        "issues": 2.0,
         "prs": 0.0,
         "pushes": 0.0,
         "releases": 0.0,
-        "score": 0.42536701388888887
+        "score": 0.41431631944444447
       },
       "activityScore": null,
-      "capturedAt": "2026-12-30T15:38:30+08:00",
+      "capturedAt": "2026-12-31T15:43:22+08:00",
       "dataComplete": true,
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
-      "forkDelta": 140,
-      "forks": 30575,
+      "forkDelta": 101,
+      "forks": 30676,
       "highlights": [
         "面向工程师的技能集合",
         "内容源自 .agents 目录"
       ],
       "language": "Shell",
       "pushedAt": "2026-12-28T16:13:44Z",
-      "rank": 8,
+      "rank": 9,
       "readmeExcerpt": "<p> <a href=\"https://www.aihero.dev/s/skills-newsletter\"> <picture> <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://res.cloudinary.com/total-typescript/image/upload/v1777382277/skills-repo-dark_2x.png\"> <source media=\"(prefers-color-scheme: light)\" srcset=\"https://res.cloudinary.com/total-typescript/image/upload/v1777382277/skill-repo-light_2x.png\"> <img alt=\"Skills\" src=\"https://res.cloudinary.com/total-typescript/image/upload/v1777382277/skill-repo-light_2x.png\" width=\"369\"> </pi…",
       "repository": "mattpocock/skills",
-      "score": 0.855719,
+      "score": 0.816529,
       "source": "GitHub description/README",
-      "starDelta": 1743,
-      "stars": 361348,
+      "starDelta": 1470,
+      "stars": 362818,
       "summary": {
         "cacheKey": "64843f2eb6c285813594abda",
         "cacheNamespace": "llm:gpt-6.3-astra",
@@ -636,8 +707,8 @@
         "zh": "这是一个面向工程师的技能集合项目。内容直接来自其 .agents 目录。"
       },
       "topics": [],
-      "trendingScore": 0.855719,
-      "updatedAt": "2026-12-30T07:38:21Z",
+      "trendingScore": 0.816529,
+      "updatedAt": "2026-12-31T07:43:24Z",
       "url": "https://github.com/mattpocock/skills",
       "useCases": [
         "查阅工程师技能内容",
@@ -646,138 +717,77 @@
     },
     {
       "activity": {
-        "issues": 42.0,
-        "prs": 15.0,
+        "issues": 10.0,
+        "prs": 9.0,
         "pushes": 2.0,
         "releases": 0.0,
-        "score": 0.5640000000000001
+        "score": 0.48712638888888893
       },
       "activityScore": null,
-      "capturedAt": "2026-12-30T15:38:30+08:00",
+      "capturedAt": "2026-12-31T15:43:22+08:00",
       "dataComplete": true,
-      "description": "A code-first film studio written in Blood",
-      "forkDelta": 97,
-      "forks": 418,
+      "description": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root",
+      "forkDelta": 86,
+      "forks": 269,
       "highlights": [
-        "代码优先",
-        "使用 Blood 编写",
-        "面向电影创作"
+        "Runs HarmonyOS 7 in Android containers",
+        "No root or virtual machine required",
+        "Supports phone and desktop HarmonyOS containers",
+        "GPU rendering through Turnip or PanVK",
+        "Access to selected Android hardware services",
+        "Installs unsigned .hap packages by signing them on-device",
+        "Requires Android 12 or later",
+        "Licensed under AGPL-3.0"
       ],
-      "language": "C",
-      "pushedAt": "2026-12-30T07:42:15Z",
-      "rank": 9,
-      "readmeExcerpt": "<div align=\"center\"> <picture> <source media=\"(prefers-color-scheme: dark)\" srcset=\"docs/brand/bloodshot-dark.svg\"> <img alt=\"Bloodshot\" src=\"docs/brand/bloodshot-light.svg\" width=\"400\"> </picture> **A code-first film studio written in [Blood](https://github.com/anomalyco/blood).** [Install](#install) · [Example films](docs/films.md) · [Make a film](skills/bloodshot/references/first-film.md) · [Docs](docs/) </div> > [!WARNING] > **Bloodshot is early (`0.1.0`) and will change a lot, with no back…",
-      "repository": "anomalyco/bloodshot",
-      "score": 0.830833,
+      "language": "Kotlin",
+      "pushedAt": "2026-12-31T06:19:30Z",
+      "rank": 10,
+      "readmeExcerpt": "<p align=\"center\"> <img src=\"docs/header.svg\" alt=\"Droidmony\" width=\"880\"> </p> <p align=\"center\"> An app that runs HarmonyOS on Android phones, without root or a virtual machine. </p> <p align=\"center\"> <a href=\"#getting-started\">Getting started</a> · <a href=\"#how-it-works\">How it works</a> · <a href=\"docs/building.md\">Build</a> · <a href=\"README.ja.md\">日本語</a> · <a href=\"README.zh.md\">简体中文</a> </p> --- Droidmony starts HUAWEI's own HarmonyOS 7 on your Android phone. Its programs run directly…",
+      "repository": "NarYuki/Droidmony",
+      "score": 0.792678,
       "source": "GitHub description/README",
-      "starDelta": 1068,
-      "stars": 7128,
+      "starDelta": 948,
+      "stars": 2920,
       "summary": {
-        "cacheKey": "1ac084f2171558b2a46d0a55",
+        "cacheKey": "a754b717afa9a5815e74b4f4",
         "cacheNamespace": "llm:gpt-6.3-astra",
-        "en": "Bloodshot is a code-first film studio written in Blood. It is designed for creating films with code at its core.",
+        "en": "Droidmony runs the original Huawei HarmonyOS 7 on ARM64 Android phones as an ordinary app, without root or a virtual machine. Its runtime and adapters connect HarmonyOS processes to Android hardware and services; the project is still under development and currently focuses on Snapdragon devices.",
         "generatedBy": "llm",
         "highlights": [
-          "代码优先",
-          "使用 Blood 编写",
-          "面向电影创作"
+          "Runs HarmonyOS 7 in Android containers",
+          "No root or virtual machine required",
+          "Supports phone and desktop HarmonyOS containers",
+          "GPU rendering through Turnip or PanVK",
+          "Access to selected Android hardware services",
+          "Installs unsigned .hap packages by signing them on-device",
+          "Requires Android 12 or later",
+          "Licensed under AGPL-3.0"
         ],
         "source": "GitHub description/README",
         "translationAvailable": true,
         "useCases": [
-          "以代码为核心进行电影创作",
-          "探索 Blood 在电影工作室项目中的应用"
+          "Running HarmonyOS applications on supported Android phones",
+          "Testing phone and desktop HarmonyOS environments",
+          "Installing local, unsigned .hap packages",
+          "Using HarmonyOS with Android-connected audio, camera, sensors, and location",
+          "Experimenting with HarmonyOS system settings and recovery features"
         ],
-        "zh": "Bloodshot 是一个用 Blood 编写的代码优先电影工作室项目。该项目旨在以代码为核心进行电影创作。"
+        "zh": "Droidmony 可在搭载 ARM64 的 Android 手机上直接运行华为原版 HarmonyOS 7，无需 root 或虚拟机。它通过运行时和专用适配层连接 Android 内核、GPU、声音、相机、传感器与网络；项目仍在开发中，目前主要支持 Snapdragon 设备。"
       },
       "topics": [],
-      "trendingScore": 0.830833,
-      "updatedAt": "2026-12-30T07:42:19Z",
-      "url": "https://github.com/anomalyco/bloodshot",
+      "trendingScore": 0.792678,
+      "updatedAt": "2026-12-31T07:52:59Z",
+      "url": "https://github.com/NarYuki/Droidmony",
       "useCases": [
-        "以代码为核心进行电影创作",
-        "探索 Blood 在电影工作室项目中的应用"
-      ]
-    },
-    {
-      "activity": {
-        "issues": 0.0,
-        "prs": 2.0,
-        "pushes": 0.0,
-        "releases": 0.0,
-        "score": 0.4251109375
-      },
-      "activityScore": null,
-      "capturedAt": "2026-12-30T15:38:30+08:00",
-      "dataComplete": true,
-      "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
-      "forkDelta": 108,
-      "forks": 11725,
-      "highlights": [
-        "Single CLI",
-        "Read and search online content",
-        "Supports six listed platforms",
-        "No API fees claimed"
-      ],
-      "language": "Python",
-      "pushedAt": "2026-12-28T09:25:09Z",
-      "rank": 10,
-      "readmeExcerpt": "<h1 align=\"center\">👁️ Agent Reach</h1> <p align=\"center\"> <strong>让你的 AI 读懂小红书、B站、YouTube、Reddit —— 不只是搜个标题</strong> </p> <p align=\"center\"> 免费开源，本地一键装进 Claude Code、Codex、Cursor、OpenClaw、WorkBuddy 等常用 Agent<br> 用 ChatGPT、Claude App 等网页/手机端？也可以直接用 <a href=\"https://agent-reach.ai/?lang=zh&amp;utm_source=github&amp;utm_medium=readme&amp;utm_content=hero\">云端版</a>（免安装） </p> <p align=\"center\"> <a href=\"https://trendshift.io/repositories/24387\"><img src=\"https://trendshift.io/api/badge/repositories/24…",
-      "repository": "Panniantong/Agent-Reach",
-      "score": 0.82716,
-      "source": "GitHub description/README",
-      "starDelta": 1832,
-      "stars": 130749,
-      "summary": {
-        "cacheKey": "447dbef9bc3f62b872c10f8d",
-        "cacheNamespace": "llm:gpt-6.3-astra",
-        "en": "Agent-Reach aims to give AI agents the ability to read and search across the internet through a single CLI. It supports Twitter, Reddit, YouTube, GitHub, Bilibili, and XiaoHongShu, and claims to require zero API fees.",
-        "generatedBy": "llm",
-        "highlights": [
-          "Single CLI",
-          "Read and search online content",
-          "Supports six listed platforms",
-          "No API fees claimed"
-        ],
-        "source": "GitHub description/README",
-        "translationAvailable": true,
-        "useCases": [
-          "Enable AI agents to search supported platforms",
-          "Let AI agents read content from supported platforms",
-          "Access multiple platforms through one CLI"
-        ],
-        "zh": "Agent-Reach 旨在让 AI Agent 通过一个 CLI 查看、搜索整个互联网。项目支持 Twitter、Reddit、YouTube、GitHub、Bilibili 和小红书，并宣称无需 API 费用。"
-      },
-      "topics": [
-        "agent-infrastructure",
-        "ai-agent",
-        "ai-search",
-        "automation",
-        "bilibili",
-        "claude-code",
-        "cli",
-        "cursor",
-        "free-api",
-        "llm-tools",
-        "mcp",
-        "python",
-        "reddit-scraper",
-        "twitter-scraper",
-        "web-scraper",
-        "xiaohongshu",
-        "youtube-transcript"
-      ],
-      "trendingScore": 0.82716,
-      "updatedAt": "2026-12-30T07:45:10Z",
-      "url": "https://github.com/Panniantong/Agent-Reach",
-      "useCases": [
-        "Enable AI agents to search supported platforms",
-        "Let AI agents read content from supported platforms",
-        "Access multiple platforms through one CLI"
+        "Running HarmonyOS applications on supported Android phones",
+        "Testing phone and desktop HarmonyOS environments",
+        "Installing local, unsigned .hap packages",
+        "Using HarmonyOS with Android-connected audio, camera, sensors, and location",
+        "Experimenting with HarmonyOS system settings and recovery features"
       ]
     }
   ],
-  "generatedAt": "2026-12-30T15:38:30+08:00",
+  "generatedAt": "2026-12-31T15:43:22+08:00",
   "period": "daily",
   "ranking": {
     "approximate": true,
@@ -788,6 +798,6 @@
       "stars": 0.55
     }
   },
-  "startDate": "2026-12-30",
+  "startDate": "2026-12-31",
   "timezone": "Asia/Shanghai"
 }

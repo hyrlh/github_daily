@@ -1,0 +1,24 @@
+{
+  "cacheKey": "1a0b8db52aa5d0bc897d0748",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "Jazz is a database that provides tables, blobs, durable streams, collaborative rich text, permissions, and more. It runs in your existing cloud as part of your backend.",
+  "generatedBy": "llm",
+  "highlights": [
+    "表数据存储",
+    "Blob 存储",
+    "持久化流",
+    "协作式富文本",
+    "权限管理",
+    "运行于现有云后端"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "后端数据存储",
+    "文件或 Blob 管理",
+    "持久化事件或数据流",
+    "协作式富文本应用",
+    "需要权限控制的后端服务"
+  ],
+  "zh": "Jazz 是一个提供表、Blob、持久化流、协作式富文本和权限等功能的数据库。它可作为后端的一部分运行在现有云环境中。"
+}

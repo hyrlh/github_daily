@@ -1,0 +1,24 @@
+{
+  "cacheKey": "d0bc0df71e36e8eb5964b93a",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "An open-source, local-first collaborative AI design agent workspace. Teams can create motion designs, prototypes, websites, apps, dashboards, presentations, images, and videos with AI agents, while sharing work, exchanging feedback, and iterating in one workspace.",
+  "generatedBy": "llm",
+  "highlights": [
+    "Local-first",
+    "Open source",
+    "Collaborative AI design workspace",
+    "Supports sharing, feedback, and iteration",
+    "Works with AI agents"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "Create motion designs",
+    "Build prototypes",
+    "Design websites and apps",
+    "Create dashboards and presentations",
+    "Produce images and videos",
+    "Collaborate with teams and AI agents"
+  ],
+  "zh": "一个本地优先、开源的协作式 AI 设计代理工作区。团队可以与 AI 代理共同创建动效、原型、网站、应用、仪表板、演示文稿、图像和视频，并在同一工作区中分享、反馈和迭代。"
+}

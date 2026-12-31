@@ -1,0 +1,22 @@
+{
+  "cacheKey": "986dfba63d30f9933498ae4f",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "V is a simple, fast, safe, compiled programming language for developing maintainable software. It compiles itself in under one second with zero library dependencies and supports automatic C-to-V translation.",
+  "generatedBy": "llm",
+  "highlights": [
+    "简单、快速、安全",
+    "编译型语言",
+    "面向可维护软件开发",
+    "自编译耗时不到 1 秒",
+    "零库依赖",
+    "支持自动 C 到 V 转换"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "开发易于维护的软件",
+    "将 C 代码自动转换为 V",
+    "使用编译型语言进行软件开发"
+  ],
+  "zh": "V 是一种简单、快速、安全的编译型编程语言，旨在开发易于维护的软件。它可在不到 1 秒内完成自身编译，且无需库依赖，并支持将 C 代码自动转换为 V。"
+}

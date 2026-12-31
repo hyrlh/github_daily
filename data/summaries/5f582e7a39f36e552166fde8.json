@@ -1,0 +1,20 @@
+{
+  "cacheKey": "5f582e7a39f36e552166fde8",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "tinydroid is a complete Android emulator that runs Android 11 apps using 50 MB of RAM. It operates in a single process without a virtual machine and supports Windows, Linux, and the browser.",
+  "generatedBy": "llm",
+  "highlights": [
+    "约 50 MB 内存占用",
+    "支持 Android 11 应用",
+    "单进程运行",
+    "无需虚拟机",
+    "支持 Windows、Linux 和浏览器"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "在 Windows、Linux 或浏览器中运行 Android 11 应用",
+    "在低内存环境中使用 Android 模拟器"
+  ],
+  "zh": "tinydroid 是一个完整的 Android 模拟器，运行 Android 11 应用时仅使用约 50 MB 内存。它无需虚拟机，以单进程方式运行，并支持 Windows、Linux 和浏览器。"
+}

@@ -1,0 +1,24 @@
+{
+  "cacheKey": "5b284627724eff46d020e7d8",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "This project collects challenges in `Challenge.lean` related to number theory and the Langlands program, including Langlands reciprocity for GL_n, Ramanujan, and Selberg. It also covers Maass forms, the Riemann hypothesis and automorphy for motives, Fontaine–Mazur for abelian varieties, cusp forms as covers, and anabelian reciprocity.",
+  "generatedBy": "llm",
+  "highlights": [
+    "Langlands reciprocity for GL_n over number fields",
+    "Ramanujan and Selberg topics",
+    "Algebraicity of λ = 1/4 Maass forms",
+    "Riemann hypothesis and automorphy for motives",
+    "Fontaine–Mazur for abelian varieties",
+    "Cusp forms as covers",
+    "Anabelian reciprocity"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "Exploring formalization challenges in number theory",
+    "Studying topics related to the Langlands program",
+    "Investigating automorphy and motives",
+    "Exploring anabelian reciprocity"
+  ],
+  "zh": "该项目在 `Challenge.lean` 中汇集了与数论和朗兰兹纲领相关的挑战，涵盖 GL_n 上的朗兰兹互反、Ramanujan 猜想、Selberg 猜想等主题。还涉及 Maass 形式、黎曼猜想与自守性、动机、Fontaine–Mazur 猜想，以及尖点形式作为覆盖和非阿贝尔互反等内容。"
+}

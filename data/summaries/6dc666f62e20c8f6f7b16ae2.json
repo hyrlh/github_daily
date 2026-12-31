@@ -1,0 +1,27 @@
+{
+  "cacheKey": "6dc666f62e20c8f6f7b16ae2",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "Blood is a general-purpose language that compiles to native code and WebAssembly, with a focus on high performance, memory safety, structured concurrency, and incremental checking. It includes testing, property-based testing, model checking, compile-time code generation, and libraries for native UI, SQL, and HTTP, but is currently early pre-alpha software and not recommended for production use.",
+  "generatedBy": "llm",
+  "highlights": [
+    "编译为原生代码和 WebAssembly",
+    "编译期所有权检查，无垃圾回收器",
+    "增量检查与测试缓存",
+    "属性测试与模型检查",
+    "结构化并发",
+    "编译期代码生成",
+    "内置原生 UI、SQL 和 HTTP 库",
+    "早期 pre-alpha 阶段"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "构建原生应用",
+    "构建 WebAssembly 模块",
+    "开发 HTTP 和 JSON API",
+    "访问 SQLite、PostgreSQL 等数据库",
+    "编写可替换服务的测试",
+    "进行属性测试和有限模型验证"
+  ],
+  "zh": "Blood 是一门可编译为原生代码和 WebAssembly 的通用编程语言，强调高性能、内存安全、结构化并发和增量检查。它内置测试、属性测试、模型检查、编译期代码生成以及原生 UI、SQL、HTTP 等库，但目前处于早期 pre-alpha 阶段，不建议用于生产环境。"
+}

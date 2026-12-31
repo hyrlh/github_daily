@@ -1,0 +1,18 @@
+{
+  "cacheKey": "fd0e26ca200dd346add4c682",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "Discourse is a platform for community discussion. It is free, open source, and simple.",
+  "generatedBy": "llm",
+  "highlights": [
+    "社区讨论平台",
+    "免费",
+    "开源",
+    "简单"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "社区讨论"
+  ],
+  "zh": "Discourse 是一个用于社区讨论的平台。它免费、开源且简单易用。"
+}

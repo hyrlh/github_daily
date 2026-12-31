@@ -1,0 +1,20 @@
+{
+  "cacheKey": "122519a45dd28602ac941006",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "This project collects system prompts, internal tools, and AI models associated with various AI tools, including Augment Code, Claude Code, Cursor, Devin AI, Perplexity, Replit, Windsurf, and Xcode. It also includes other open-sourced materials.",
+  "generatedBy": "llm",
+  "highlights": [
+    "System prompts from multiple AI tools",
+    "Internal tools and AI models",
+    "Coverage of developer, coding, and general AI tools",
+    "Includes additional open-sourced content"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "Explore system prompts used by AI tools",
+    "Compare materials across different AI products",
+    "Study open-sourced AI tooling resources"
+  ],
+  "zh": "该项目收集了多种 AI 工具的系统提示词、内部工具和 AI 模型资料，涵盖 Augment Code、Claude Code、Cursor、Devin AI、Perplexity、Replit、Windsurf、Xcode 等。项目也包含其他已开源的相关内容。"
+}

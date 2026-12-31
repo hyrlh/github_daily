@@ -1,0 +1,20 @@
+{
+  "cacheKey": "00469372608933fe11af27fb",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "This repository is a collection of 100+ AI agents, agent skills, and RAG apps. It is free and open source.",
+  "generatedBy": "llm",
+  "highlights": [
+    "100+ AI agents",
+    "Agent skills",
+    "RAG apps",
+    "Free and open source"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "浏览 AI Agent 项目",
+    "参考 Agent Skills 实现",
+    "探索 RAG 应用"
+  ],
+  "zh": "这是一个开源项目集合，包含 100 多个 AI Agent、Agent Skills 和 RAG 应用。项目免费提供这些示例和应用。"
+}

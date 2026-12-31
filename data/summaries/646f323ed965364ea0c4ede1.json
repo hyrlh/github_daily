@@ -1,0 +1,17 @@
+{
+  "cacheKey": "646f323ed965364ea0c4ede1",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "This project contains configuration files for macOS and a software installer. It centralizes macOS configuration and software installation resources.",
+  "generatedBy": "llm",
+  "highlights": [
+    "macOS configuration files",
+    "Software installer"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "Manage macOS configuration",
+    "Install software on macOS"
+  ],
+  "zh": "这是一个用于 macOS 的配置文件和软件安装器项目。它集中管理 macOS 配置及软件安装相关内容。"
+}

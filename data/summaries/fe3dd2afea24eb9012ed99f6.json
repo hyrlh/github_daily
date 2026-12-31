@@ -1,0 +1,24 @@
+{
+  "cacheKey": "fe3dd2afea24eb9012ed99f6",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "leapmotor-mate is a self-hosted companion for Leapmotor vehicles, providing trip tracking, charge logging, and remote control. It supports the B05, B10, C10, and T03 battery-electric and range-extender models, and can run as a Home Assistant add-on or standalone Docker container.",
+  "generatedBy": "llm",
+  "highlights": [
+    "Trip tracking",
+    "Charge logging",
+    "Remote vehicle control",
+    "Home Assistant add-on",
+    "Standalone Docker deployment",
+    "Supports B05, B10, C10, and T03"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "Track Leapmotor vehicle trips",
+    "Record charging activity",
+    "Control supported vehicles remotely",
+    "Integrate vehicle data with Home Assistant",
+    "Run a self-hosted TeslaMate-like companion"
+  ],
+  "zh": "leapmotor-mate 是一个面向零跑汽车的自托管伴侣应用，用于行程追踪、充电记录和远程控制。它支持 B05、B10、C10 和 T03 等纯电及增程式车型，可作为 Home Assistant 插件或独立 Docker 容器运行。"
+}
