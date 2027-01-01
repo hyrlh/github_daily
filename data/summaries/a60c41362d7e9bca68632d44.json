@@ -1,0 +1,22 @@
+{
+  "cacheKey": "a60c41362d7e9bca68632d44",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "This open-source project provides a collection of specialized AI agents, covering roles such as frontend experts, Reddit community specialists, whimsy injectors, and reality checkers. Each agent has a distinct personality, process, and set of proven deliverables.",
+  "generatedBy": "llm",
+  "highlights": [
+    "Specialized AI agents",
+    "Distinct agent personalities",
+    "Defined processes",
+    "Proven deliverables",
+    "Broad role coverage"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "Frontend development assistance",
+    "Reddit community work",
+    "Adding creative whimsy",
+    "Reality checking"
+  ],
+  "zh": "这是一个由多个专业化 AI agent 组成的开源项目，覆盖前端开发、Reddit 社区运营、创意表达和现实检验等角色。每个 agent 都具有专门的个性、工作流程和经过验证的交付成果。"
+}

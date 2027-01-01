@@ -1,0 +1,17 @@
+{
+  "cacheKey": "04addf233866fa67fc14a2a3",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "FTLC is a compiler project written in C and C++. It is intended for compiling C and C++ code.",
+  "generatedBy": "llm",
+  "highlights": [
+    "C/C++ 编译器",
+    "使用 C 和 C++ 开发"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "编译 C 代码",
+    "编译 C++ 代码"
+  ],
+  "zh": "FTLC 是一个用 C 和 C++ 编写的编译器项目。该项目用于编译 C 和 C++ 代码。"
+}

@@ -1,0 +1,22 @@
+{
+  "cacheKey": "4a1872caf2a9a0860b5d7001",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "NatuPy is a pure-Python library that uses a lightweight model fitted to finite-deformation finite element (FEM) simulations to reproduce breast motion in adult 3D characters. It takes ribcage motion as input and computes displacements at 19 breast-surface points in about 1 ms per frame. The library is experimental and has been compared against FEM simulations, not real-world human measurements.",
+  "generatedBy": "llm",
+  "highlights": [
+    "Python 3.9+ with no third-party dependencies",
+    "9 per-side volumes from 100 to 984.55 mL",
+    "4 clothing conditions: none, bra, sports bra, and bikini",
+    "Adjustable softness and damping for visual tuning",
+    "MIT-licensed code, coefficients, and FEM displacement data"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "Add breast motion to adult 3D character animations",
+    "Update character mesh vertices during animation playback",
+    "Convert CSV motion inputs to displacement outputs from the command line",
+    "Reproduce model comparisons against the included FEM data"
+  ],
+  "zh": "NatuPy 是一个纯 Python 库，使用基于有限变形有限元分析（FEM）结果拟合的轻量模型，模拟成年 3D 角色的胸部运动。它以胸廓运动为输入，每帧约用 1 毫秒计算胸部表面 19 个点的位移。项目处于实验阶段，仅与 FEM 模拟结果对比，未使用真人实测数据验证。"
+}

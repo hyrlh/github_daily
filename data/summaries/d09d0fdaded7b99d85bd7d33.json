@@ -1,0 +1,22 @@
+{
+  "cacheKey": "d09d0fdaded7b99d85bd7d33",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "CC Switch is a cross-platform desktop tool for managing Claude Code, Codex, Gemini CLI, OpenCode, DeepSeek Harness, and other AI coding and agent tools. It lets users switch API providers and manage MCP, Skills, and prompts in one place without manually editing JSON, TOML, or YAML configuration files.",
+  "generatedBy": "llm",
+  "highlights": [
+    "Cross-platform desktop application",
+    "Supports multiple AI coding and agent tools",
+    "One-click API provider switching",
+    "Centralized MCP, Skills, and prompt management",
+    "Built with Tauri 2"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "Switching between API providers",
+    "Managing configurations for multiple AI tools",
+    "Organizing MCP servers, Skills, and prompts",
+    "Avoiding manual edits to JSON, TOML, and YAML files"
+  ],
+  "zh": "CC Switch 是一款跨平台桌面工具，用于统一管理 Claude Code、Codex、Gemini CLI、OpenCode、DeepSeek Harness 等多种 AI 编程与智能体工具。它支持一键切换 API 供应商，并集中管理 MCP、Skills 和提示词，减少手动修改 JSON、TOML 或 YAML 配置文件的需要。"
+}

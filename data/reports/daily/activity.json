@@ -1,7 +1,7 @@
 {
   "board": "activity",
   "coverage": {
-    "candidateCount": 481,
+    "candidateCount": 478,
     "dataLimitations": "Period deltas are unavailable until a prior snapshot exists.",
     "historyAvailable": true,
     "limitations": "Candidate set is bounded by configured searches and GitHub Search result limits.",
@@ -9,26 +9,26 @@
       {
         "days": 365,
         "filters": [
-          "pushed:>=2025-12-31",
-          "created:>=2025-12-31"
+          "pushed:>=2026-01-01",
+          "created:>=2026-01-01"
         ],
-        "startDate": "2025-12-31"
+        "startDate": "2026-01-01"
       },
       {
         "days": 30,
         "filters": [
-          "pushed:>=2026-12-01",
-          "created:>=2026-12-01"
+          "pushed:>=2026-12-02",
+          "created:>=2026-12-02"
         ],
-        "startDate": "2026-12-01"
+        "startDate": "2026-12-02"
       },
       {
         "days": 7,
         "filters": [
-          "pushed:>=2026-12-24",
-          "created:>=2026-12-24"
+          "pushed:>=2026-12-25",
+          "created:>=2026-12-25"
         ],
-        "startDate": "2026-12-24"
+        "startDate": "2026-12-25"
       }
     ],
     "pages": 1,
@@ -36,12 +36,12 @@
     "queries": [
       "is:public fork:false archived:false",
       "is:public fork:false archived:false stars:>=100",
-      "is:public fork:false archived:false pushed:>=2025-12-31",
-      "is:public fork:false archived:false created:>=2025-12-31",
-      "is:public fork:false archived:false pushed:>=2026-12-01",
-      "is:public fork:false archived:false created:>=2026-12-01",
-      "is:public fork:false archived:false pushed:>=2026-12-24",
-      "is:public fork:false archived:false created:>=2026-12-24"
+      "is:public fork:false archived:false pushed:>=2026-01-01",
+      "is:public fork:false archived:false created:>=2026-01-01",
+      "is:public fork:false archived:false pushed:>=2026-12-02",
+      "is:public fork:false archived:false created:>=2026-12-02",
+      "is:public fork:false archived:false pushed:>=2026-12-25",
+      "is:public fork:false archived:false created:>=2026-12-25"
     ],
     "querySorts": {
       "is:public fork:false archived:false": [
@@ -49,22 +49,22 @@
         "forks",
         "updated"
       ],
-      "is:public fork:false archived:false created:>=2025-12-31": [
+      "is:public fork:false archived:false created:>=2026-01-01": [
         "stars"
       ],
-      "is:public fork:false archived:false created:>=2026-12-01": [
+      "is:public fork:false archived:false created:>=2026-12-02": [
         "stars"
       ],
-      "is:public fork:false archived:false created:>=2026-12-24": [
+      "is:public fork:false archived:false created:>=2026-12-25": [
         "stars"
       ],
-      "is:public fork:false archived:false pushed:>=2025-12-31": [
+      "is:public fork:false archived:false pushed:>=2026-01-01": [
         "updated"
       ],
-      "is:public fork:false archived:false pushed:>=2026-12-01": [
+      "is:public fork:false archived:false pushed:>=2026-12-02": [
         "updated"
       ],
-      "is:public fork:false archived:false pushed:>=2026-12-24": [
+      "is:public fork:false archived:false pushed:>=2026-12-25": [
         "updated"
       ],
       "is:public fork:false archived:false stars:>=100": [
@@ -73,7 +73,7 @@
         "updated"
       ]
     },
-    "rankedCount": 481,
+    "rankedCount": 478,
     "sorts": [
       "stars",
       "forks",
@@ -82,302 +82,385 @@
     "source": "GitHub REST Search API",
     "topN": 10
   },
-  "endDate": "2026-12-31",
+  "endDate": "2027-01-01",
   "entries": [
     {
       "activity": {
-        "issues": 0.0,
-        "prs": 62.0,
-        "pushes": 11.0,
-        "releases": 19.0,
-        "score": 0.7165
-      },
-      "activityScore": 0.7165,
-      "capturedAt": "2026-12-31T15:43:22+08:00",
-      "dataComplete": false,
-      "description": "Battle Options for the FINAL FANTASY Pixel Remaster:a Pause battle mode, cast bars and enemy ATB gauges n the game's own Config menu (BepInEx plugin, works eside other mods).",
-      "forkDelta": null,
-      "forks": 0,
-      "highlights": [
-        "暂停战斗模式",
-        "施法条显示",
-        "敌人 ATB 槽显示",
-        "集成游戏自带 Config 菜单",
-        "BepInEx 插件",
-        "支持与其他模组共存"
-      ],
-      "language": "C#",
-      "pushedAt": "2026-12-31T07:54:35Z",
-      "rank": 1,
-      "readmeExcerpt": "# Extra Options for the FINAL FANTASY Pixel Remaster Battle and interface settings in the game's own **Config** menu for the FINAL FANTASY Pixel Remasters on Steam: choose **Extra Options**, the first row of Configuration, to open them, sorted into submenus (Back returns a level). Font Style stays among the game's own rows. The available options depend on the game. Extra Options installs beside the unmodded game or other mods and changes no game data. Extra Options was called **Battle Options**…",
-      "repository": "thomasjteachey/ffpr-battle-options",
-      "score": 0.7165,
-      "source": "GitHub description/README",
-      "starDelta": null,
-      "stars": 2,
-      "summary": {
-        "cacheKey": "15c3839bae7c253346f61d65",
-        "cacheNamespace": "llm:gpt-6.3-astra",
-        "en": "This project is a battle-options plugin for FINAL FANTASY Pixel Remaster. Using BepInEx, it adds pause battle mode, cast bars, and enemy ATB gauges to the game’s own Config menu, and works alongside other mods.",
-        "generatedBy": "llm",
-        "highlights": [
-          "暂停战斗模式",
-          "施法条显示",
-          "敌人 ATB 槽显示",
-          "集成游戏自带 Config 菜单",
-          "BepInEx 插件",
-          "支持与其他模组共存"
-        ],
-        "source": "GitHub description/README",
-        "translationAvailable": true,
-        "useCases": [
-          "在战斗中使用暂停模式",
-          "查看施法进度",
-          "查看敌人 ATB 进度",
-          "通过 Config 菜单调整战斗选项",
-          "与其他模组同时使用"
-        ],
-        "zh": "该项目是用于《FINAL FANTASY Pixel Remaster》的战斗选项插件。它通过 BepInEx 在游戏自带的 Config 菜单中提供暂停战斗模式、施法条和敌人 ATB 槽显示，并可与其他模组一起使用。"
-      },
-      "topics": [],
-      "trendingScore": null,
-      "updatedAt": "2026-12-29T02:32:23Z",
-      "url": "https://github.com/thomasjteachey/ffpr-battle-options",
-      "useCases": [
-        "在战斗中使用暂停模式",
-        "查看施法进度",
-        "查看敌人 ATB 进度",
-        "通过 Config 菜单调整战斗选项",
-        "与其他模组同时使用"
-      ]
-    },
-    {
-      "activity": {
-        "issues": 59.0,
-        "prs": 15.0,
-        "pushes": 11.0,
-        "releases": 8.0,
-        "score": 0.6580000000000001
-      },
-      "activityScore": 0.658,
-      "capturedAt": "2026-12-31T15:43:22+08:00",
-      "dataComplete": false,
-      "description": "My MacOS configuration files and software installer",
-      "forkDelta": null,
-      "forks": 0,
-      "highlights": [
-        "macOS configuration files",
-        "Software installer"
-      ],
-      "language": "Nushell",
-      "pushedAt": "2026-12-31T07:46:57Z",
-      "rank": 2,
-      "readmeExcerpt": "# Dot files Bootstrap and manage a macOS developer workstation from scratch. ## Quick Start 1. Clone this repository into `~/Development/Personal/dot-files`. 2. Configure optional environment variables in `.env` (see `.env.sample`, e.g. `GIT_USER_NAME`, `GIT_USER_EMAIL`, `GIT_SIGNING_KEY`, `DOTFILES_PROFILE`). 3. Run the default setup: ```bash make ``` This runs `bootstrap.sh` to link configurations and install packages from `Brewfile`, `CaskBrewfile`, `VscodeBrewfile`, optional `ProfessionalBr…",
-      "repository": "jeremyjousse/dot-files",
-      "score": 0.658,
-      "source": "GitHub description/README",
-      "starDelta": null,
-      "stars": 4,
-      "summary": {
-        "cacheKey": "646f323ed965364ea0c4ede1",
-        "cacheNamespace": "llm:gpt-6.3-astra",
-        "en": "This project contains configuration files for macOS and a software installer. It centralizes macOS configuration and software installation resources.",
-        "generatedBy": "llm",
-        "highlights": [
-          "macOS configuration files",
-          "Software installer"
-        ],
-        "source": "GitHub description/README",
-        "translationAvailable": true,
-        "useCases": [
-          "Manage macOS configuration",
-          "Install software on macOS"
-        ],
-        "zh": "这是一个用于 macOS 的配置文件和软件安装器项目。它集中管理 macOS 配置及软件安装相关内容。"
-      },
-      "topics": [],
-      "trendingScore": null,
-      "updatedAt": "2026-11-30T20:28:19Z",
-      "url": "https://github.com/jeremyjousse/dot-files",
-      "useCases": [
-        "Manage macOS configuration",
-        "Install software on macOS"
-      ]
-    },
-    {
-      "activity": {
-        "issues": 56.0,
-        "prs": 15.0,
-        "pushes": 10.0,
-        "releases": 8.0,
-        "score": 0.6520000000000001
-      },
-      "activityScore": 0.652,
-      "capturedAt": "2026-12-31T15:43:22+08:00",
-      "dataComplete": false,
-      "description": "Trip tracking, charge logging and remote control for Leapmotor vehicles (B05/B10/C10/T03 — battery-electric and REEV range-extender) — Home Assistant add-on or standalone Docker. A self-hosted TeslaMate-like companion.",
-      "forkDelta": null,
-      "forks": 37,
-      "highlights": [
-        "Trip tracking",
-        "Charge logging",
-        "Remote vehicle control",
-        "Home Assistant add-on",
-        "Standalone Docker deployment",
-        "Supports B05, B10, C10, and T03"
-      ],
-      "language": "Python",
-      "pushedAt": "2026-12-31T07:46:50Z",
-      "rank": 3,
-      "readmeExcerpt": "# LeapMotor Mate **v5.16.0:** a light theme beside the dark one, chosen at the bottom of the menu, and the menu in groups, which folds to its icons on a wide screen ([#562](https://github.com/ProtossBlaster/leapmotor-mate/pull/562), @m4rt0s). See [release notes and upgrade impact](docs/releases/v5.16.0.md). [![CI](https://github.com/ProtossBlaster/leapmotor-mate/actions/workflows/ci.yml/badge.svg)](https://github.com/ProtossBlaster/leapmotor-mate/actions/workflows/ci.yml) [![Docker](https://git…",
-      "repository": "ProtossBlaster/leapmotor-mate",
-      "score": 0.652,
-      "source": "GitHub description/README",
-      "starDelta": null,
-      "stars": 164,
-      "summary": {
-        "cacheKey": "fe3dd2afea24eb9012ed99f6",
-        "cacheNamespace": "llm:gpt-6.3-astra",
-        "en": "leapmotor-mate is a self-hosted companion for Leapmotor vehicles, providing trip tracking, charge logging, and remote control. It supports the B05, B10, C10, and T03 battery-electric and range-extender models, and can run as a Home Assistant add-on or standalone Docker container.",
-        "generatedBy": "llm",
-        "highlights": [
-          "Trip tracking",
-          "Charge logging",
-          "Remote vehicle control",
-          "Home Assistant add-on",
-          "Standalone Docker deployment",
-          "Supports B05, B10, C10, and T03"
-        ],
-        "source": "GitHub description/README",
-        "translationAvailable": true,
-        "useCases": [
-          "Track Leapmotor vehicle trips",
-          "Record charging activity",
-          "Control supported vehicles remotely",
-          "Integrate vehicle data with Home Assistant",
-          "Run a self-hosted TeslaMate-like companion"
-        ],
-        "zh": "leapmotor-mate 是一个面向零跑汽车的自托管伴侣应用，用于行程追踪、充电记录和远程控制。它支持 B05、B10、C10 和 T03 等纯电及增程式车型，可作为 Home Assistant 插件或独立 Docker 容器运行。"
-      },
-      "topics": [],
-      "trendingScore": null,
-      "updatedAt": "2026-12-30T13:46:21Z",
-      "url": "https://github.com/ProtossBlaster/leapmotor-mate",
-      "useCases": [
-        "Track Leapmotor vehicle trips",
-        "Record charging activity",
-        "Control supported vehicles remotely",
-        "Integrate vehicle data with Home Assistant",
-        "Run a self-hosted TeslaMate-like companion"
-      ]
-    },
-    {
-      "activity": {
-        "issues": 69.0,
-        "prs": 30.0,
-        "pushes": 0.0,
-        "releases": 0.0,
-        "score": 0.6479999999999999
+        "issues": 1.0,
+        "prs": 38.0,
+        "pushes": 25.0,
+        "releases": 16.0,
+        "score": 0.648
       },
       "activityScore": 0.648,
-      "capturedAt": "2026-12-31T15:43:22+08:00",
+      "capturedAt": "2027-01-01T15:52:51+08:00",
       "dataComplete": false,
-      "description": "Jazz is a database with tables, blobs, durable streams, collaborative rich text, permissions and more. It runs in your existing cloud as part of your backend.",
+      "description": "Open .kdna Container 0.6.0 specification, schemas, conformance suites, Core admission/crypto SDK, Selective Read SDK, and Python SDK.",
       "forkDelta": null,
-      "forks": 30,
+      "forks": 1,
       "highlights": [
-        "表数据存储",
-        "Blob 存储",
-        "持久化流",
-        "协作式富文本",
-        "权限管理",
-        "运行于现有云后端"
+        ".kdna Container 0.6.0 specification",
+        "Schemas and conformance suites",
+        "Core admission and cryptography SDK",
+        "Selective Read SDK",
+        "Python SDK",
+        "Apache-2.0 license"
       ],
-      "language": "Rust",
-      "pushedAt": "2026-12-31T07:47:06Z",
-      "rank": 4,
-      "readmeExcerpt": "<picture> <source media=\"(prefers-color-scheme: dark)\" srcset=\"docs/public/jazz-logo-dark.svg\"> <source media=\"(prefers-color-scheme: light)\" srcset=\"docs/public/jazz-logo-light.svg\"> <img src=\"docs/public/jazz-logo-light.svg\" alt=\"Jazz\" width=\"100\"> </picture> **The data layer that you own.** Jazz is a relational database with tables, blobs, durable streams, collaborative rich text and more, all protected by declarative permissions. It runs in your existing cloud as part of your backend. Use l…",
-      "repository": "garden-co/jazz",
+      "language": "JavaScript",
+      "pushedAt": "2027-01-01T07:55:58Z",
+      "rank": 1,
+      "readmeExcerpt": "<div align=\"center\"> <picture> <source media=\"(prefers-color-scheme: dark)\" srcset=\"./docs/assets/kdna-hero-dark.svg\" /> <source media=\"(prefers-color-scheme: light)\" srcset=\"./docs/assets/kdna-hero-light.svg\" /> <img src=\"./docs/assets/kdna-hero-light.svg\" width=\"960\" alt=\"KDNA — Your choices, taste, and judgment deserve a file of their own.\" /> </picture> <p> <a href=\"./LICENSE\"><img src=\"https://img.shields.io/badge/License-Apache--2.0-0F38C4.svg\" alt=\"License: Apache-2.0\" /></a> <a href=\"./…",
+      "repository": "aikdna/kdna",
       "score": 0.648,
       "source": "GitHub description/README",
       "starDelta": null,
-      "stars": 288,
+      "stars": 29,
       "summary": {
-        "cacheKey": "1a0b8db52aa5d0bc897d0748",
+        "cacheKey": "283f09db174f2e819a99ede6",
         "cacheNamespace": "llm:gpt-6.3-astra",
-        "en": "Jazz is a database that provides tables, blobs, durable streams, collaborative rich text, permissions, and more. It runs in your existing cloud as part of your backend.",
+        "en": "KDNA is an open, portable, account-free file format for representing human choices, taste, and judgment in .kdna containers (Container 0.6.0). This repository provides the specification, schemas, conformance suites, Core admission and cryptography SDK, Selective Read SDK, and Python SDK.",
         "generatedBy": "llm",
         "highlights": [
-          "表数据存储",
-          "Blob 存储",
-          "持久化流",
-          "协作式富文本",
-          "权限管理",
-          "运行于现有云后端"
+          ".kdna Container 0.6.0 specification",
+          "Schemas and conformance suites",
+          "Core admission and cryptography SDK",
+          "Selective Read SDK",
+          "Python SDK",
+          "Apache-2.0 license"
         ],
         "source": "GitHub description/README",
         "translationAvailable": true,
         "useCases": [
-          "后端数据存储",
-          "文件或 Blob 管理",
-          "持久化事件或数据流",
-          "协作式富文本应用",
-          "需要权限控制的后端服务"
+          "Package structured judgments and decision criteria",
+          "Inspect a lightweight catalog before loading selected entries",
+          "Read relevant judgments with supporting premises and boundaries",
+          "Validate container structure and relationship closure",
+          "Protect private files with offline password encryption",
+          "Use KDNA files across tools and models"
         ],
-        "zh": "Jazz 是一个提供表、Blob、持久化流、协作式富文本和权限等功能的数据库。它可作为后端的一部分运行在现有云环境中。"
+        "zh": "KDNA 是面向人类选择、品味与判断的开放、可迁移、永久免账号文件格式，使用 .kdna 容器（Container 0.6.0）分层组织判断内容。该仓库提供规范、模式、一致性测试套件、Core 接纳与加密 SDK、Selective Read SDK 以及 Python SDK。"
       },
       "topics": [
-        "collaboration",
-        "database",
-        "embedded-database",
+        "agent-skills",
+        "agents-md",
+        "ai-agents",
+        "aikdna",
+        "claude-code",
+        "codex",
+        "cursor",
+        "file-format",
+        "judgment-assets",
+        "kdna",
         "local-first",
-        "react",
-        "react-native",
-        "relational-databases",
-        "rich-text",
-        "svelte",
-        "sync",
-        "vue"
+        "mcp-server",
+        "model-context-protocol",
+        "open-protocol",
+        "runtime-contract",
+        "selective-read"
       ],
       "trendingScore": null,
-      "updatedAt": "2026-12-30T14:10:46Z",
-      "url": "https://github.com/garden-co/jazz",
+      "updatedAt": "2027-01-01T07:46:58Z",
+      "url": "https://github.com/aikdna/kdna",
       "useCases": [
-        "后端数据存储",
-        "文件或 Blob 管理",
-        "持久化事件或数据流",
-        "协作式富文本应用",
-        "需要权限控制的后端服务"
+        "Package structured judgments and decision criteria",
+        "Inspect a lightweight catalog before loading selected entries",
+        "Read relevant judgments with supporting premises and boundaries",
+        "Validate container structure and relationship closure",
+        "Protect private files with offline password encryption",
+        "Use KDNA files across tools and models"
       ]
     },
     {
       "activity": {
-        "issues": 26.0,
-        "prs": 69.0,
+        "issues": 91.0,
+        "prs": 0.0,
+        "pushes": 0.0,
+        "releases": 2.0,
+        "score": 0.6466074652777778
+      },
+      "activityScore": 0.646607,
+      "capturedAt": "2027-01-01T15:52:51+08:00",
+      "dataComplete": true,
+      "description": "FTLC is a C and C++ compiler",
+      "forkDelta": 13,
+      "forks": 159,
+      "highlights": [
+        "C/C++ 编译器",
+        "使用 C 和 C++ 开发"
+      ],
+      "language": "C++",
+      "pushedAt": "2027-01-01T07:15:10Z",
+      "rank": 2,
+      "readmeExcerpt": "# FTLC FTLC is a fast C23 and C++23 compiler with its own runtime and library. - Tested against GCC and Clang on tens of millions of programs and real-world projects. - Zero dependencies; static executables for x86-64 Linux (best support), arm64 Linux, macOS, Windows and WebAssembly (WASI). - Optimizes by default and compiles on all cores, direct to machine code. - Clear diagnostics with auto-fixes, built-in lints, and JSON form for tools. - Make it your own: [plugins](docs/plugins.md) run your…",
+      "repository": "rysana-os/ftlc",
+      "score": 0.646607,
+      "source": "GitHub description/README",
+      "starDelta": 86,
+      "stars": 2279,
+      "summary": {
+        "cacheKey": "04addf233866fa67fc14a2a3",
+        "cacheNamespace": "llm:gpt-6.3-astra",
+        "en": "FTLC is a compiler project written in C and C++. It is intended for compiling C and C++ code.",
+        "generatedBy": "llm",
+        "highlights": [
+          "C/C++ 编译器",
+          "使用 C 和 C++ 开发"
+        ],
+        "source": "GitHub description/README",
+        "translationAvailable": true,
+        "useCases": [
+          "编译 C 代码",
+          "编译 C++ 代码"
+        ],
+        "zh": "FTLC 是一个用 C 和 C++ 编写的编译器项目。该项目用于编译 C 和 C++ 代码。"
+      },
+      "topics": [],
+      "trendingScore": null,
+      "updatedAt": "2027-01-01T07:48:02Z",
+      "url": "https://github.com/rysana-os/ftlc",
+      "useCases": [
+        "编译 C 代码",
+        "编译 C++ 代码"
+      ]
+    },
+    {
+      "activity": {
+        "issues": 14.0,
+        "prs": 71.0,
+        "pushes": 2.0,
+        "releases": 3.0,
+        "score": 0.6425
+      },
+      "activityScore": 0.6425,
+      "capturedAt": "2027-01-01T15:52:51+08:00",
+      "dataComplete": false,
+      "description": "High performance ordinary differential equation (ODE) and differential-algebraic equation (DAE) solvers, including neural ordinary differential equations (neural ODEs) and scientific machine learning (SciML)",
+      "forkDelta": null,
+      "forks": 313,
+      "highlights": [
+        "High-performance ODE solvers",
+        "DAE solver support",
+        "Neural ODE support",
+        "Scientific machine learning (SciML)"
+      ],
+      "language": "Julia",
+      "pushedAt": "2027-01-01T07:57:58Z",
+      "rank": 3,
+      "readmeExcerpt": "# OrdinaryDiffEq.jl [![Join the chat at https://julialang.zulipchat.com #sciml-bridged](https://img.shields.io/static/v1?label=Zulip&message=chat&color=9558b2&labelColor=389826)](https://julialang.zulipchat.com/#narrow/stream/279055-sciml-bridged) [![Global Docs](https://img.shields.io/badge/docs-SciML-blue.svg)](https://docs.sciml.ai/OrdinaryDiffEq/stable/) [![codecov](https://codecov.io/gh/SciML/OrdinaryDiffEq.jl/branch/master/graph/badge.svg)](https://app.codecov.io/gh/SciML/OrdinaryDiffEq.j…",
+      "repository": "SciML/OrdinaryDiffEq.jl",
+      "score": 0.6425,
+      "source": "GitHub description/README",
+      "starDelta": null,
+      "stars": 708,
+      "summary": {
+        "cacheKey": "e7f749b36cd3f51dcb919e9c",
+        "cacheNamespace": "llm:gpt-6.3-astra",
+        "en": "OrdinaryDiffEq.jl is a high-performance open-source library for solving ordinary differential equations (ODEs) and differential-algebraic equations (DAEs). It also supports neural ordinary differential equations (neural ODEs) and scientific machine learning (SciML).",
+        "generatedBy": "llm",
+        "highlights": [
+          "High-performance ODE solvers",
+          "DAE solver support",
+          "Neural ODE support",
+          "Scientific machine learning (SciML)"
+        ],
+        "source": "GitHub description/README",
+        "translationAvailable": true,
+        "useCases": [
+          "Solving ordinary differential equations",
+          "Solving differential-algebraic equations",
+          "Developing neural ODEs",
+          "Scientific machine learning"
+        ],
+        "zh": "OrdinaryDiffEq.jl 是一个用于求解常微分方程（ODE）和微分代数方程（DAE）的高性能开源库。它还支持神经常微分方程（Neural ODE）和科学机器学习（SciML）。"
+      },
+      "topics": [
+        "adaptive",
+        "differential-equations",
+        "differentialequations",
+        "event-handling",
+        "hacktoberfest",
+        "high-performance",
+        "julia",
+        "ode",
+        "ordinary-differential-equations",
+        "scientific-machine-learning",
+        "sciml"
+      ],
+      "trendingScore": null,
+      "updatedAt": "2026-12-31T13:38:03Z",
+      "url": "https://github.com/SciML/OrdinaryDiffEq.jl",
+      "useCases": [
+        "Solving ordinary differential equations",
+        "Solving differential-algebraic equations",
+        "Developing neural ODEs",
+        "Scientific machine learning"
+      ]
+    },
+    {
+      "activity": {
+        "issues": 41.0,
+        "prs": 55.0,
         "pushes": 2.0,
         "releases": 0.0,
-        "score": 0.64
+        "score": 0.63985
       },
-      "activityScore": 0.64,
-      "capturedAt": "2026-12-31T15:43:22+08:00",
+      "activityScore": 0.63985,
+      "capturedAt": "2027-01-01T15:52:51+08:00",
+      "dataComplete": false,
+      "description": "Métodos, listas de arquivos e ajuda para pesquisar a história da sua família no Brasil. Mande o link no Claude e converse. Cresce com quem usa e contribui.",
+      "forkDelta": null,
+      "forks": 223,
+      "highlights": [
+        "巴西家族史研究",
+        "提供研究方法",
+        "提供文件列表",
+        "包含帮助信息",
+        "支持与 Claude 对话",
+        "可通过使用和贡献发展"
+      ],
+      "language": "Python",
+      "pushedAt": "2027-01-01T04:26:27Z",
+      "rank": 4,
+      "readmeExcerpt": "# Genealogia Brasil ![Genealogia Brasil. Sua família deixou rastro nos papéis. Mande um link no Claude e vá atrás dela. Ao lado, um mapa liga Manaus, Ouro Preto, Curitiba, Caxias do Sul e o outro lado do mar até você: são os lugares de uma família inventada.](docs/capa.png) **Quem eram os pais da sua bisavó?** Você conta o que lembra. O Claude procura, lê o papel antigo, compara e mostra a prova. [<img src=\"docs/botoes/comecar.png\" height=\"42\" alt=\"Começar agora\">](#como-usar-mande-o-link-no-cl…",
+      "repository": "jotage0410/genealogia-brasil",
+      "score": 0.63985,
+      "source": "GitHub description/README",
+      "starDelta": null,
+      "stars": 600,
+      "summary": {
+        "cacheKey": "b40de9d46d1965c3325cb71b",
+        "cacheNamespace": "llm:gpt-6.3-astra",
+        "en": "An open-source project that provides methods, file lists, and help for researching family history in Brazil. Users can send the project link to Claude and converse with it; the project grows through use and contributions.",
+        "generatedBy": "llm",
+        "highlights": [
+          "巴西家族史研究",
+          "提供研究方法",
+          "提供文件列表",
+          "包含帮助信息",
+          "支持与 Claude 对话",
+          "可通过使用和贡献发展"
+        ],
+        "source": "GitHub description/README",
+        "translationAvailable": true,
+        "useCases": [
+          "研究巴西家族历史",
+          "查阅相关文件列表",
+          "获取家族史研究帮助",
+          "将项目链接提供给 Claude 进行对话"
+        ],
+        "zh": "这是一个用于研究巴西家族历史的开源项目，提供方法、文件列表和帮助信息。用户可以将项目链接发送给 Claude 并进行交流；项目也会随着使用和贡献不断发展。"
+      },
+      "topics": [
+        "arquivos-publicos",
+        "brasil",
+        "brazil",
+        "claude",
+        "claude-code",
+        "family-history",
+        "familysearch",
+        "genealogia",
+        "genealogy",
+        "historia"
+      ],
+      "trendingScore": null,
+      "updatedAt": "2027-01-01T05:01:31Z",
+      "url": "https://github.com/jotage0410/genealogia-brasil",
+      "useCases": [
+        "研究巴西家族历史",
+        "查阅相关文件列表",
+        "获取家族史研究帮助",
+        "将项目链接提供给 Claude 进行对话"
+      ]
+    },
+    {
+      "activity": {
+        "issues": 0.0,
+        "prs": 37.0,
+        "pushes": 24.0,
+        "releases": 15.0,
+        "score": 0.6365000000000001
+      },
+      "activityScore": 0.6365,
+      "capturedAt": "2027-01-01T15:52:51+08:00",
+      "dataComplete": false,
+      "description": "",
+      "forkDelta": null,
+      "forks": 0,
+      "highlights": [
+        "Runs the existing test command in a sandbox before planning",
+        "Runs parallel reviews for safety, security, correctness, and user behavior",
+        "Updates pull request descriptions after repairs",
+        "Reports GitHub check results in the pull request",
+        "Turns run failures into regression tests or local notes"
+      ],
+      "language": "Rust",
+      "pushedAt": "2027-01-01T08:04:47Z",
+      "rank": 5,
+      "readmeExcerpt": "# Codeumbrella Codeumbrella is a software factory. You give it a task. It gives the task to workers (AI sessions). They plan, write and check the code. Code goes into `main` only after two things. First, the code agrees with the tests that you gave approval for. Second, you gave approval for the PR. The factory stops two times for you. First, you look at the tests. Second, you give approval for the `pull request` (PR). A goal with the block `conductor` stops for its list and for its PR. A PR is…",
+      "repository": "blueman82/codeumbrella",
+      "score": 0.6365,
+      "source": "GitHub description/README",
+      "starDelta": null,
+      "stars": 0,
+      "summary": {
+        "cacheKey": "c3b096e664e8bf9de9388fa9",
+        "cacheNamespace": "llm:gpt-6.3-astra",
+        "en": "Codeumbrella is a software development tool that assigns AI sessions to plan, write, and check code. It pauses for human approval of the tests and later of the pull request; code can merge into main only after it passes the approved tests and the pull request is approved.",
+        "generatedBy": "llm",
+        "highlights": [
+          "Runs the existing test command in a sandbox before planning",
+          "Runs parallel reviews for safety, security, correctness, and user behavior",
+          "Updates pull request descriptions after repairs",
+          "Reports GitHub check results in the pull request",
+          "Turns run failures into regression tests or local notes"
+        ],
+        "source": "GitHub description/README",
+        "translationAvailable": true,
+        "useCases": [
+          "Delegate code changes while retaining control over tests and merges",
+          "Validate specification examples in a scratch environment",
+          "Capture recurring failures as regression tests"
+        ],
+        "zh": "Codeumbrella 是一个由多个 AI 会话协作的软件开发工具，负责规划、编写和检查代码。流程设置两个人工审批点：先批准测试，再批准拉取请求（PR）；只有代码通过已批准的测试且 PR 获批后，才能合并到 main。"
+      },
+      "topics": [],
+      "trendingScore": null,
+      "updatedAt": "2026-11-16T23:27:34Z",
+      "url": "https://github.com/blueman82/codeumbrella",
+      "useCases": [
+        "Delegate code changes while retaining control over tests and merges",
+        "Validate specification examples in a scratch environment",
+        "Capture recurring failures as regression tests"
+      ]
+    },
+    {
+      "activity": {
+        "issues": 33.0,
+        "prs": 58.0,
+        "pushes": 4.0,
+        "releases": 0.0,
+        "score": 0.632
+      },
+      "activityScore": 0.632,
+      "capturedAt": "2027-01-01T15:52:51+08:00",
       "dataComplete": true,
       "description": "The Microsoft community Windows Package Manager manifest repository",
-      "forkDelta": 105,
-      "forks": 16479,
+      "forkDelta": 101,
+      "forks": 16580,
       "highlights": [
         "Microsoft community repository",
         "Windows Package Manager manifests",
         "Community-maintained package metadata"
       ],
       "language": null,
-      "pushedAt": "2026-12-31T07:48:16Z",
-      "rank": 5,
+      "pushedAt": "2027-01-01T07:58:11Z",
+      "rank": 6,
       "readmeExcerpt": "# Windows Package Manager Community Repository [![Gitter](https://img.shields.io/gitter/room/Microsoft/winget-pkgs)](https://gitter.im/Microsoft/winget-pkgs) [![Validation Pipeline Badge](https://img.shields.io/endpoint?url=https://winget-validation-pme-f8gqfjhzacawbecy.z01.azurefd.net/api/GetServiceComponentStatusBadge?component=ValidationPipeline \"Validation Pipeline Badge\")](https://dev.azure.com/shine-oss/winget-pkgs/_build?definitionId=14) [![Publish Pipeline Badge](https://img.shields.io/…",
       "repository": "microsoft/winget-pkgs",
-      "score": 0.64,
+      "score": 0.632,
       "source": "GitHub description/README",
-      "starDelta": 12,
-      "stars": 11533,
+      "starDelta": 6,
+      "stars": 11539,
       "summary": {
         "cacheKey": "6695c15ec9e61bf2abd1aa7a",
         "cacheNamespace": "llm:gpt-6.3-astra",
@@ -401,7 +484,7 @@
         "hacktoberfest"
       ],
       "trendingScore": null,
-      "updatedAt": "2026-12-31T07:32:13Z",
+      "updatedAt": "2026-12-31T23:50:53Z",
       "url": "https://github.com/microsoft/winget-pkgs",
       "useCases": [
         "Store package manifests",
@@ -411,107 +494,18 @@
     },
     {
       "activity": {
-        "issues": 94.0,
-        "prs": 0.0,
-        "pushes": 5.0,
+        "issues": 40.0,
+        "prs": 48.0,
+        "pushes": 8.0,
         "releases": 0.0,
-        "score": 0.638
+        "score": 0.626
       },
-      "activityScore": 0.638,
-      "capturedAt": "2026-12-31T15:43:22+08:00",
-      "dataComplete": false,
-      "description": "Open-source quant trading engine with free financial data for crypto, US and China stocks, from research to live trading. 免费金融数据，开源量化引擎，从研究到实盘。",
-      "forkDelta": null,
-      "forks": 39,
-      "highlights": [
-        "Free financial data without registration or API keys",
-        "Coverage of crypto, US stocks and ETFs, and Chinese stocks and ETFs",
-        "Historical data for delisted securities",
-        "Historical S&P 500, Nasdaq 100, CSI 300, CSI 500, and CSI 1000 constituents",
-        "Financial statements distinguish reporting periods from disclosure dates",
-        "Python package with Parquet data downloads",
-        "Supports factor testing and LightGBM model training",
-        "Requires Python 3.12 or newer"
-      ],
-      "language": "Python",
-      "pushedAt": "2026-12-31T07:47:22Z",
-      "rank": 6,
-      "readmeExcerpt": "<div align=\"center\"> <picture> <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://raw.githubusercontent.com/AlphaPilotHQ/apilot/main/.github/assets/logo-dark.svg\"> <img alt=\"AlphaPilot\" src=\"https://raw.githubusercontent.com/AlphaPilotHQ/apilot/main/.github/assets/logo-light.svg\" width=\"150\"> </picture> **Open-source quant trading engine with free financial data.**<br> Crypto, US and China stocks, delisted ones included, from research to live trading. [![PyPI](https://img.shields.io/p…",
-      "repository": "AlphaPilotHQ/apilot",
-      "score": 0.638,
-      "source": "GitHub description/README",
-      "starDelta": null,
-      "stars": 305,
-      "summary": {
-        "cacheKey": "13adcad7a523bd1b58ecea1c",
-        "cacheNamespace": "llm:gpt-6.3-astra",
-        "en": "AlphaPilot is an open-source quantitative trading engine with free financial data for cryptocurrencies, US stocks, and Chinese A-shares. It supports workflows from research and backtesting to live trading, with data available without registration or an API key, including delisted securities, historical index constituents, and filing-availability timestamps.",
-        "generatedBy": "llm",
-        "highlights": [
-          "Free financial data without registration or API keys",
-          "Coverage of crypto, US stocks and ETFs, and Chinese stocks and ETFs",
-          "Historical data for delisted securities",
-          "Historical S&P 500, Nasdaq 100, CSI 300, CSI 500, and CSI 1000 constituents",
-          "Financial statements distinguish reporting periods from disclosure dates",
-          "Python package with Parquet data downloads",
-          "Supports factor testing and LightGBM model training",
-          "Requires Python 3.12 or newer"
-        ],
-        "source": "GitHub description/README",
-        "translationAvailable": true,
-        "useCases": [
-          "Quantitative strategy research",
-          "Backtesting stock, ETF, and crypto strategies",
-          "Survivorship-bias-aware portfolio analysis",
-          "Crypto multi-factor long-short research",
-          "Machine-learning-based return ranking",
-          "Downloading and analyzing market data with DuckDB, Polars, or R",
-          "Developing workflows from research to live trading"
-        ],
-        "zh": "AlphaPilot 是一个开源量化交易引擎，提供覆盖加密货币、美股和 A 股的免费金融数据，支持从研究、回测到实盘交易。数据无需注册或 API Key，包含退市标的、历史指数成分股，以及按披露时间处理的财报数据。"
-      },
-      "topics": [
-        "a-shares",
-        "algorithmic-trading",
-        "backtesting",
-        "crypto",
-        "factor-investing",
-        "financial-data",
-        "hyperliquid",
-        "market-data",
-        "python",
-        "quant",
-        "quantitative-finance",
-        "quantitative-trading",
-        "stock-data"
-      ],
-      "trendingScore": null,
-      "updatedAt": "2026-12-30T16:59:24Z",
-      "url": "https://github.com/AlphaPilotHQ/apilot",
-      "useCases": [
-        "Quantitative strategy research",
-        "Backtesting stock, ETF, and crypto strategies",
-        "Survivorship-bias-aware portfolio analysis",
-        "Crypto multi-factor long-short research",
-        "Machine-learning-based return ranking",
-        "Downloading and analyzing market data with DuckDB, Polars, or R",
-        "Developing workflows from research to live trading"
-      ]
-    },
-    {
-      "activity": {
-        "issues": 55.0,
-        "prs": 38.0,
-        "pushes": 0.0,
-        "releases": 0.0,
-        "score": 0.6360000000000001
-      },
-      "activityScore": 0.636,
-      "capturedAt": "2026-12-31T15:43:22+08:00",
+      "activityScore": 0.626,
+      "capturedAt": "2027-01-01T15:52:51+08:00",
       "dataComplete": true,
       "description": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
-      "forkDelta": 16,
-      "forks": 83327,
+      "forkDelta": 26,
+      "forks": 83353,
       "highlights": [
         "AI focused on doing things",
         "Claims support for any OS",
@@ -519,14 +513,14 @@
         "Lobster-themed identity"
       ],
       "language": "TypeScript",
-      "pushedAt": "2026-12-31T07:45:05Z",
+      "pushedAt": "2027-01-01T07:56:51Z",
       "rank": 7,
       "readmeExcerpt": "# OpenClaw 🦞 — Your assistant, on your devices, in your chats <p align=\"center\"> <picture> <source media=\"(prefers-color-scheme: light)\" srcset=\"https://raw.githubusercontent.com/openclaw/openclaw/main/docs/assets/openclaw-banner-light.png\"> <img src=\"https://raw.githubusercontent.com/openclaw/openclaw/main/docs/assets/openclaw-banner-dark.png\" alt=\"OpenClaw — EXFOLIATE! EXFOLIATE! Your AI assistant, running on your own devices.\"> </picture> </p> <p align=\"center\"> <a href=\"https://github.com/o…",
       "repository": "openclaw/openclaw",
-      "score": 0.636,
+      "score": 0.626,
       "source": "GitHub description/README",
-      "starDelta": 96,
-      "stars": 397166,
+      "starDelta": 57,
+      "stars": 397223,
       "summary": {
         "cacheKey": "65c65c55957d1e54a0f7c72b",
         "cacheNamespace": "llm:gpt-6.3-astra",
@@ -556,7 +550,7 @@
         "personal"
       ],
       "trendingScore": null,
-      "updatedAt": "2026-12-31T07:37:22Z",
+      "updatedAt": "2027-01-01T07:34:01Z",
       "url": "https://github.com/openclaw/openclaw",
       "useCases": [
         "Using an AI intended to perform tasks",
@@ -565,208 +559,205 @@
     },
     {
       "activity": {
-        "issues": 44.0,
-        "prs": 49.0,
-        "pushes": 6.0,
-        "releases": 0.0,
-        "score": 0.636
+        "issues": 0.0,
+        "prs": 57.0,
+        "pushes": 10.0,
+        "releases": 8.0,
+        "score": 0.6240000000000001
       },
-      "activityScore": 0.636,
-      "capturedAt": "2026-12-31T15:43:22+08:00",
+      "activityScore": 0.624,
+      "capturedAt": "2027-01-01T15:52:51+08:00",
       "dataComplete": false,
-      "description": "A free historical 4X strategy game on a 3D hex map. Play solo or online with friends in your browser.",
+      "description": "Deterministic, sensor-driven crop steering for Home Assistant: substrate vWC and EC driven P0-P3 irrigation, all set up from the UI with a few clicks!",
       "forkDelta": null,
-      "forks": 73,
+      "forks": 0,
       "highlights": [
-        "免费游玩",
-        "历史题材 4X 策略",
-        "3D 六边形地图",
-        "支持单人和在线多人",
-        "基于浏览器"
+        "Deterministic crop steering",
+        "Sensor-driven control",
+        "Uses substrate vWC and EC",
+        "Controls P0–P3 irrigation",
+        "Configured through the Home Assistant UI"
       ],
-      "language": "Rust",
-      "pushedAt": "2026-12-31T07:48:24Z",
+      "language": "HTML",
+      "pushedAt": "2027-01-01T08:04:48Z",
       "rank": 8,
-      "readmeExcerpt": "<p align=\"center\"> <img src=\"docs/media/banner.jpg\" alt=\"Legatum. Empires rise and fall. Some are remembered.\" width=\"100%\"> </p> <h3 align=\"center\">A free historical 4X strategy game on a living 3D map.</h3> <p align=\"center\"> Lead a real people from their first city to the modern age. Play solo, or online with friends.<br> Nobody waits for a turn, the race to win is always in view, and the AI gets no bonuses. </p> <p align=\"center\"><b><a href=\"https://playlegatum.com\">Play free in your browse…",
-      "repository": "samcorcos/legatum",
-      "score": 0.636,
+      "readmeExcerpt": "# PHASE Control for Home Assistant ![Release](https://img.shields.io/badge/Release-2.0.1-blue) ![Home Assistant](https://img.shields.io/badge/Home%20Assistant-2026.5+-41BDF5) [![Marketplace](https://img.shields.io/badge/Marketplace-PHASE%20Control-7C4DFF)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=Chill-Division&repository=PHASE-Control&category=integration) ![License](https://img.shields.io/badge/License-MIT-green) **PHASE** stands for **Precision Hydration And Steeri…",
+      "repository": "Chill-Division/PHASE-Control",
+      "score": 0.624,
       "source": "GitHub description/README",
       "starDelta": null,
-      "stars": 286,
+      "stars": 2,
       "summary": {
-        "cacheKey": "0c413f90dc7faa571d87a6eb",
+        "cacheKey": "64cbea53ec83a79bc6f97fcb",
         "cacheNamespace": "llm:gpt-6.3-astra",
-        "en": "Legatum is a free historical 4X strategy game played on a 3D hex map. It supports solo play and online multiplayer with friends in a browser.",
+        "en": "PHASE-Control is a deterministic, sensor-driven crop irrigation control project for Home Assistant. It uses substrate volumetric water content (vWC) and electrical conductivity (EC) to control P0–P3 irrigation, with setup available through the user interface.",
         "generatedBy": "llm",
         "highlights": [
-          "免费游玩",
-          "历史题材 4X 策略",
-          "3D 六边形地图",
-          "支持单人和在线多人",
-          "基于浏览器"
+          "Deterministic crop steering",
+          "Sensor-driven control",
+          "Uses substrate vWC and EC",
+          "Controls P0–P3 irrigation",
+          "Configured through the Home Assistant UI"
         ],
         "source": "GitHub description/README",
         "translationAvailable": true,
         "useCases": [
-          "单人进行历史题材策略游戏",
-          "在浏览器中与朋友在线游玩",
-          "体验 3D 六边形地图上的 4X 游戏"
+          "Crop irrigation control in Home Assistant",
+          "Sensor-based steering using substrate moisture and EC",
+          "UI-configured P0–P3 irrigation"
         ],
-        "zh": "Legatum 是一款免费的历史题材 4X 策略游戏，采用 3D 六边形地图。玩家可以在浏览器中单人游玩，也可以与朋友在线对战。"
+        "zh": "PHASE-Control 是一个用于 Home Assistant 的确定性、传感器驱动型作物灌溉控制项目。它基于基质体积含水量（vWC）和电导率（EC）控制 P0-P3 灌溉，并可通过用户界面完成设置。"
       },
       "topics": [
-        "4x",
-        "browser-game",
-        "hex-map",
-        "historical",
-        "multiplayer",
-        "rust",
-        "strategy-game",
-        "turn-based-strategy",
-        "typescript",
-        "webassembly"
+        "automation",
+        "crop-steering",
+        "home-assistant",
+        "hydroponics",
+        "irrigation",
+        "irrigation-strategy",
+        "open-source"
       ],
       "trendingScore": null,
-      "updatedAt": "2026-12-30T22:19:12Z",
-      "url": "https://github.com/samcorcos/legatum",
+      "updatedAt": "2026-11-09T23:18:39Z",
+      "url": "https://github.com/Chill-Division/PHASE-Control",
       "useCases": [
-        "单人进行历史题材策略游戏",
-        "在浏览器中与朋友在线游玩",
-        "体验 3D 六边形地图上的 4X 游戏"
+        "Crop irrigation control in Home Assistant",
+        "Sensor-based steering using substrate moisture and EC",
+        "UI-configured P0–P3 irrigation"
       ]
     },
     {
       "activity": {
-        "issues": 46.0,
-        "prs": 46.0,
-        "pushes": 0.0,
-        "releases": 0.0,
-        "score": 0.6338394097222222
+        "issues": 7.0,
+        "prs": 7.0,
+        "pushes": 16.0,
+        "releases": 19.0,
+        "score": 0.6205
       },
-      "activityScore": 0.633839,
-      "capturedAt": "2026-12-31T15:43:22+08:00",
-      "dataComplete": true,
-      "description": "Visual Studio Code",
-      "forkDelta": 6,
-      "forks": 43553,
+      "activityScore": 0.6205,
+      "capturedAt": "2027-01-01T15:52:51+08:00",
+      "dataComplete": false,
+      "description": "Community-curated bundles of Tizen applications. All-in-one releases for easy installation on your Tizen devices.",
+      "forkDelta": null,
+      "forks": 147,
       "highlights": [
-        "Project name: Visual Studio Code"
+        "Community-curated Tizen apps",
+        "All-in-one releases"
       ],
-      "language": "TypeScript",
-      "pushedAt": "2026-12-31T07:27:57Z",
+      "language": "Python",
+      "pushedAt": "2027-01-01T07:57:26Z",
       "rank": 9,
-      "readmeExcerpt": "# Visual Studio Code - Open Source (\"Code - OSS\") [![Feature Requests](https://img.shields.io/github/issues/microsoft/vscode/feature-request.svg)](https://github.com/microsoft/vscode/issues?q=is%3Aopen+is%3Aissue+label%3Afeature-request+sort%3Areactions-%2B1-desc) [![Bugs](https://img.shields.io/github/issues/microsoft/vscode/bug.svg)](https://github.com/microsoft/vscode/issues?utf8=✓&q=is%3Aissue+is%3Aopen+label%3Abug) ## The Repository This repository (\"`Code - OSS`\") is where we (Microsoft)…",
-      "repository": "microsoft/vscode",
-      "score": 0.633839,
+      "readmeExcerpt": "# 🌐 Tizen Community Packages [![Sync Tizen Community Packages](https://github.com/Apps2Samsung/tizen-community-packages/actions/workflows/sync-packages.yml/badge.svg)](https://github.com/Apps2Samsung/tizen-community-packages/actions/workflows/sync-packages.yml) [![Code: MIT](https://img.shields.io/badge/Code-MIT-blue.svg)](LICENSE) [![Catalog data: CC BY-SA 4.0](https://img.shields.io/badge/Catalog%20data-CC%20BY--SA%204.0-blue.svg)](LICENSE-DATA) [![Packages](https://img.shields.io/badge/packa…",
+      "repository": "Apps2Samsung/tizen-community-packages",
+      "score": 0.6205,
       "source": "GitHub description/README",
-      "starDelta": 31,
-      "stars": 194892,
+      "starDelta": null,
+      "stars": 458,
       "summary": {
-        "cacheKey": "d00de34fe0bfb7548d706900",
+        "cacheKey": "11a72d065efd12b8db13f6d2",
         "cacheNamespace": "llm:gpt-6.3-astra",
-        "en": "This project is named Visual Studio Code. The provided information does not include further details about its features or usage.",
+        "en": "This project offers community-curated bundles of Tizen applications. Its all-in-one releases make it easier to install the bundled apps on Tizen devices.",
         "generatedBy": "llm",
         "highlights": [
-          "Project name: Visual Studio Code"
-        ],
-        "source": "GitHub description/README",
-        "translationAvailable": true,
-        "useCases": [],
-        "zh": "该项目名为 Visual Studio Code。提供的信息未包含更多功能、特性或使用方式说明。"
-      },
-      "topics": [
-        "editor",
-        "electron",
-        "microsoft",
-        "typescript",
-        "visual-studio-code"
-      ],
-      "trendingScore": null,
-      "updatedAt": "2026-12-31T07:37:11Z",
-      "url": "https://github.com/microsoft/vscode",
-      "useCases": []
-    },
-    {
-      "activity": {
-        "issues": 33.0,
-        "prs": 61.0,
-        "pushes": 1.0,
-        "releases": 0.0,
-        "score": 0.6317362847222222
-      },
-      "activityScore": 0.631736,
-      "capturedAt": "2026-12-31T15:43:22+08:00",
-      "dataComplete": true,
-      "description": "Flutter makes it easy and fast to build beautiful apps for mobile and beyond",
-      "forkDelta": 4,
-      "forks": 31546,
-      "highlights": [
-        "易于开发",
-        "开发速度快",
-        "支持构建美观应用",
-        "面向移动端及更多平台"
-      ],
-      "language": "Dart",
-      "pushedAt": "2026-12-30T21:42:03Z",
-      "rank": 10,
-      "readmeExcerpt": "<a href=\"https://flutter.dev/\"> <h1 align=\"center\"> <picture> <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://docs.flutter.dev/logo_dark.png\"> <img alt=\"Flutter\" src=\"https://docs.flutter.dev/logo.png\"> </picture> </h1> </a> [![Flutter CI Status](https://flutter-dashboard.appspot.com/api/public/build-status-badge?repo=flutter)](https://flutter-dashboard.appspot.com/#/build?repo=flutter) [![Discord badge][]][Discord instructions] [![Twitter handle][]][Twitter badge] [![BlueSky badge…",
-      "repository": "flutter/flutter",
-      "score": 0.631736,
-      "source": "GitHub description/README",
-      "starDelta": 23,
-      "stars": 181940,
-      "summary": {
-        "cacheKey": "f534c80c3f1e765d1f19290a",
-        "cacheNamespace": "llm:gpt-6.3-astra",
-        "en": "Flutter is designed to make it easy and fast to build beautiful applications. It targets mobile and beyond.",
-        "generatedBy": "llm",
-        "highlights": [
-          "易于开发",
-          "开发速度快",
-          "支持构建美观应用",
-          "面向移动端及更多平台"
+          "Community-curated Tizen apps",
+          "All-in-one releases"
         ],
         "source": "GitHub description/README",
         "translationAvailable": true,
         "useCases": [
-          "构建移动应用",
-          "构建面向其他平台的应用",
-          "开发注重视觉效果的应用"
+          "Browse community-curated Tizen app bundles",
+          "Install bundled apps on Tizen devices"
         ],
-        "zh": "Flutter 旨在帮助开发者轻松、快速地构建美观的应用。它面向移动端及更多平台。"
+        "zh": "该项目收录由社区整理的 Tizen 应用合集。应用以一体化发布包的形式提供，方便在 Tizen 设备上安装。"
       },
-      "topics": [
-        "android",
-        "app-framework",
-        "cross-platform",
-        "dart",
-        "dart-platform",
-        "desktop",
-        "flutter",
-        "flutter-package",
-        "fuchsia",
-        "ios",
-        "linux-desktop",
-        "macos",
-        "material-design",
-        "mobile",
-        "mobile-development",
-        "skia",
-        "web",
-        "web-framework",
-        "windows"
-      ],
+      "topics": [],
       "trendingScore": null,
-      "updatedAt": "2026-12-31T07:32:57Z",
-      "url": "https://github.com/flutter/flutter",
+      "updatedAt": "2026-12-31T22:58:30Z",
+      "url": "https://github.com/Apps2Samsung/tizen-community-packages",
       "useCases": [
-        "构建移动应用",
-        "构建面向其他平台的应用",
-        "开发注重视觉效果的应用"
+        "Browse community-curated Tizen app bundles",
+        "Install bundled apps on Tizen devices"
+      ]
+    },
+    {
+      "activity": {
+        "issues": 18.0,
+        "prs": 67.0,
+        "pushes": 4.0,
+        "releases": 0.0,
+        "score": 0.62
+      },
+      "activityScore": 0.62,
+      "capturedAt": "2027-01-01T15:52:51+08:00",
+      "dataComplete": true,
+      "description": "Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe.",
+      "forkDelta": 57,
+      "forks": 1372,
+      "highlights": [
+        "Rust and Win32-based",
+        "Windows 10/11 x64 support",
+        "Taskbar and shell replacement",
+        "File manager with NTFS search",
+        "Task manager and disk cleaner",
+        "No .NET or Electron",
+        "13 styles and 15 languages",
+        "Reversible installation changes",
+        "15-minute installation-free trial"
+      ],
+      "language": "Rust",
+      "pushedAt": "2027-01-01T07:55:37Z",
+      "rank": 10,
+      "readmeExcerpt": "<p align=\"center\"><img src=\"assets/logo.svg\" alt=\"WinRust\" width=\"120\"></p> <h1 align=\"center\">WinRust</h1> <p align=\"center\"><b>Your Windows, minus the bloat.</b><br>The taskbar, File Explorer, file search and Task Manager rebuilt in Rust: native, tiny and fast.</p> <p align=\"center\"> <a href=\"https://github.com/HuhDept/WinRust/releases/latest\"><img src=\"https://img.shields.io/github/v/release/HuhDept/WinRust?style=for-the-badge&logo=github&label=release&color=B7410E\" alt=\"Latest release\"></a>…",
+      "repository": "HuhDept/WinRust",
+      "score": 0.62,
+      "source": "GitHub description/README",
+      "starDelta": 666,
+      "stars": 21976,
+      "summary": {
+        "cacheKey": "802b852044891077a4a633ec",
+        "cacheNamespace": "llm:gpt-6.3-astra",
+        "en": "WinRust is a Rust-based Windows shell replacement that provides components including a taskbar, file manager, NTFS search, task manager, and disk cleaner through a single installer. It targets Windows 10/11 x64 and emphasizes native performance, low resource usage, and reversible changes; users should note that it may disable Windows Search, hide the taskbar, or replace the Explorer shell, and the executable is unsigned.",
+        "generatedBy": "llm",
+        "highlights": [
+          "Rust and Win32-based",
+          "Windows 10/11 x64 support",
+          "Taskbar and shell replacement",
+          "File manager with NTFS search",
+          "Task manager and disk cleaner",
+          "No .NET or Electron",
+          "13 styles and 15 languages",
+          "Reversible installation changes",
+          "15-minute installation-free trial"
+        ],
+        "source": "GitHub description/README",
+        "translationAvailable": true,
+        "useCases": [
+          "Replacing parts of the Windows shell",
+          "Browsing files with a custom file manager",
+          "Searching files on NTFS volumes",
+          "Monitoring system performance",
+          "Cleaning disk space",
+          "Customizing the Windows desktop appearance",
+          "Testing a lightweight shell in a virtual machine"
+        ],
+        "zh": "WinRust 是一个用 Rust 编写的 Windows shell 替代方案，提供任务栏、文件资源管理器、NTFS 文件搜索、任务管理器和磁盘清理等组件，并通过一个安装程序提供。它面向 Windows 10/11 x64，强调原生、轻量、快速和可逆；安装前应注意它可能关闭 Windows 搜索、隐藏任务栏或替换资源管理器外壳，且程序未进行代码签名。"
+      },
+      "topics": [],
+      "trendingScore": null,
+      "updatedAt": "2027-01-01T07:58:06Z",
+      "url": "https://github.com/HuhDept/WinRust",
+      "useCases": [
+        "Replacing parts of the Windows shell",
+        "Browsing files with a custom file manager",
+        "Searching files on NTFS volumes",
+        "Monitoring system performance",
+        "Cleaning disk space",
+        "Customizing the Windows desktop appearance",
+        "Testing a lightweight shell in a virtual machine"
       ]
     }
   ],
-  "generatedAt": "2026-12-31T15:43:22+08:00",
+  "generatedAt": "2027-01-01T15:52:51+08:00",
   "period": "daily",
   "ranking": {
     "approximate": false,
@@ -778,6 +769,6 @@
       "releases": 0.15
     }
   },
-  "startDate": "2026-12-31",
+  "startDate": "2027-01-01",
   "timezone": "Asia/Shanghai"
 }

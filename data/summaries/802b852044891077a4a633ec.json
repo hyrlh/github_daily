@@ -1,0 +1,29 @@
+{
+  "cacheKey": "802b852044891077a4a633ec",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "WinRust is a Rust-based Windows shell replacement that provides components including a taskbar, file manager, NTFS search, task manager, and disk cleaner through a single installer. It targets Windows 10/11 x64 and emphasizes native performance, low resource usage, and reversible changes; users should note that it may disable Windows Search, hide the taskbar, or replace the Explorer shell, and the executable is unsigned.",
+  "generatedBy": "llm",
+  "highlights": [
+    "Rust and Win32-based",
+    "Windows 10/11 x64 support",
+    "Taskbar and shell replacement",
+    "File manager with NTFS search",
+    "Task manager and disk cleaner",
+    "No .NET or Electron",
+    "13 styles and 15 languages",
+    "Reversible installation changes",
+    "15-minute installation-free trial"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "Replacing parts of the Windows shell",
+    "Browsing files with a custom file manager",
+    "Searching files on NTFS volumes",
+    "Monitoring system performance",
+    "Cleaning disk space",
+    "Customizing the Windows desktop appearance",
+    "Testing a lightweight shell in a virtual machine"
+  ],
+  "zh": "WinRust 是一个用 Rust 编写的 Windows shell 替代方案，提供任务栏、文件资源管理器、NTFS 文件搜索、任务管理器和磁盘清理等组件，并通过一个安装程序提供。它面向 Windows 10/11 x64，强调原生、轻量、快速和可逆；安装前应注意它可能关闭 Windows 搜索、隐藏任务栏或替换资源管理器外壳，且程序未进行代码签名。"
+}

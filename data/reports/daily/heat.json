@@ -1,7 +1,7 @@
 {
   "board": "heat",
   "coverage": {
-    "candidateCount": 481,
+    "candidateCount": 478,
     "dataLimitations": "Period deltas are unavailable until a prior snapshot exists.",
     "historyAvailable": true,
     "limitations": "Candidate set is bounded by configured searches and GitHub Search result limits.",
@@ -9,26 +9,26 @@
       {
         "days": 365,
         "filters": [
-          "pushed:>=2025-12-31",
-          "created:>=2025-12-31"
+          "pushed:>=2026-01-01",
+          "created:>=2026-01-01"
         ],
-        "startDate": "2025-12-31"
+        "startDate": "2026-01-01"
       },
       {
         "days": 30,
         "filters": [
-          "pushed:>=2026-12-01",
-          "created:>=2026-12-01"
+          "pushed:>=2026-12-02",
+          "created:>=2026-12-02"
         ],
-        "startDate": "2026-12-01"
+        "startDate": "2026-12-02"
       },
       {
         "days": 7,
         "filters": [
-          "pushed:>=2026-12-24",
-          "created:>=2026-12-24"
+          "pushed:>=2026-12-25",
+          "created:>=2026-12-25"
         ],
-        "startDate": "2026-12-24"
+        "startDate": "2026-12-25"
       }
     ],
     "pages": 1,
@@ -36,12 +36,12 @@
     "queries": [
       "is:public fork:false archived:false",
       "is:public fork:false archived:false stars:>=100",
-      "is:public fork:false archived:false pushed:>=2025-12-31",
-      "is:public fork:false archived:false created:>=2025-12-31",
-      "is:public fork:false archived:false pushed:>=2026-12-01",
-      "is:public fork:false archived:false created:>=2026-12-01",
-      "is:public fork:false archived:false pushed:>=2026-12-24",
-      "is:public fork:false archived:false created:>=2026-12-24"
+      "is:public fork:false archived:false pushed:>=2026-01-01",
+      "is:public fork:false archived:false created:>=2026-01-01",
+      "is:public fork:false archived:false pushed:>=2026-12-02",
+      "is:public fork:false archived:false created:>=2026-12-02",
+      "is:public fork:false archived:false pushed:>=2026-12-25",
+      "is:public fork:false archived:false created:>=2026-12-25"
     ],
     "querySorts": {
       "is:public fork:false archived:false": [
@@ -49,22 +49,22 @@
         "forks",
         "updated"
       ],
-      "is:public fork:false archived:false created:>=2025-12-31": [
+      "is:public fork:false archived:false created:>=2026-01-01": [
         "stars"
       ],
-      "is:public fork:false archived:false created:>=2026-12-01": [
+      "is:public fork:false archived:false created:>=2026-12-02": [
         "stars"
       ],
-      "is:public fork:false archived:false created:>=2026-12-24": [
+      "is:public fork:false archived:false created:>=2026-12-25": [
         "stars"
       ],
-      "is:public fork:false archived:false pushed:>=2025-12-31": [
+      "is:public fork:false archived:false pushed:>=2026-01-01": [
         "updated"
       ],
-      "is:public fork:false archived:false pushed:>=2026-12-01": [
+      "is:public fork:false archived:false pushed:>=2026-12-02": [
         "updated"
       ],
-      "is:public fork:false archived:false pushed:>=2026-12-24": [
+      "is:public fork:false archived:false pushed:>=2026-12-25": [
         "updated"
       ],
       "is:public fork:false archived:false stars:>=100": [
@@ -73,7 +73,7 @@
         "updated"
       ]
     },
-    "rankedCount": 481,
+    "rankedCount": 478,
     "sorts": [
       "stars",
       "forks",
@@ -82,697 +82,716 @@
     "source": "GitHub REST Search API",
     "topN": 10
   },
-  "endDate": "2026-12-31",
+  "endDate": "2027-01-01",
   "entries": [
     {
       "activity": {
-        "issues": 9.0,
-        "prs": 6.0,
+        "issues": 2.0,
+        "prs": 7.0,
         "pushes": 0.0,
         "releases": 0.0,
-        "score": 0.47908142361111117
+        "score": 0.46787222222222224
       },
       "activityScore": null,
-      "capturedAt": "2026-12-31T15:43:22+08:00",
+      "capturedAt": "2027-01-01T15:52:51+08:00",
       "dataComplete": false,
-      "description": "A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience. DESKTOP devices only. ",
+      "description": "A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables.",
       "forkDelta": null,
-      "forks": 12052,
+      "forks": 29306,
       "highlights": [
-        "基于 Tauri",
-        "现代图形界面",
-        "支持 Windows、macOS 和 Linux",
-        "面向桌面设备"
+        "Specialized AI agents",
+        "Distinct agent personalities",
+        "Defined processes",
+        "Proven deliverables",
+        "Broad role coverage"
       ],
-      "language": "Rust",
-      "pushedAt": "2026-12-31T06:15:11Z",
+      "language": "Shell",
+      "pushedAt": "2027-01-01T07:40:35Z",
       "rank": 1,
-      "readmeExcerpt": "<h1 align=\"center\"> <img src=\"./src-tauri/icons/icon.png\" alt=\"Clash\" width=\"128\" /> <br> Continuation of <a href=\"https://github.com/zzzgydi/clash-verge\">Clash Verge</a> <br> </h1> <h3 align=\"center\"> A Clash Meta GUI based on <a href=\"https://github.com/tauri-apps/tauri\">Tauri</a>. </h3> <p align=\"center\"> Languages: <a href=\"./docs/README_en.md\">English</a> · <a href=\"./docs/README_es.md\">Español</a> · <a href=\"./docs/README_fa.md\">فارسی</a> · <a href=\"./docs/README_ja.md\">日本語</a> · <a href=…",
-      "repository": "clash-verge-rev/clash-verge-rev",
-      "score": 169238.0,
+      "readmeExcerpt": "# 🎭 The Agency: AI Specialists Ready to Transform Your Workflow > **A complete AI agency at your fingertips** - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables. [![GitHub stars](https://img.shields.io/github/stars/msitarzewski/agency-agents?style=social)](https://github.com/msitarzewski/agency-agents) [![License: MIT](https://img.shields.io/badge/License-MIT-yello…",
+      "repository": "msitarzewski/agency-agents",
+      "score": 179346.0,
       "source": "GitHub description/README",
       "starDelta": null,
-      "stars": 169238,
+      "stars": 179346,
       "summary": {
-        "cacheKey": "73c611241bfed76a8df1f445",
+        "cacheKey": "a60c41362d7e9bca68632d44",
         "cacheNamespace": "llm:gpt-6.3-astra",
-        "en": "Clash Verge Rev is a modern GUI client built with Tauri for a tailored proxy experience. It supports Windows, macOS, and Linux, and is intended for desktop devices only.",
+        "en": "This open-source project provides a collection of specialized AI agents, covering roles such as frontend experts, Reddit community specialists, whimsy injectors, and reality checkers. Each agent has a distinct personality, process, and set of proven deliverables.",
         "generatedBy": "llm",
         "highlights": [
-          "基于 Tauri",
-          "现代图形界面",
-          "支持 Windows、macOS 和 Linux",
-          "面向桌面设备"
+          "Specialized AI agents",
+          "Distinct agent personalities",
+          "Defined processes",
+          "Proven deliverables",
+          "Broad role coverage"
         ],
         "source": "GitHub description/README",
         "translationAvailable": true,
         "useCases": [
-          "在桌面设备上使用代理",
-          "在 Windows、macOS 或 Linux 上获得定制化代理体验"
+          "Frontend development assistance",
+          "Reddit community work",
+          "Adding creative whimsy",
+          "Reality checking"
         ],
-        "zh": "Clash Verge Rev 是一款基于 Tauri 构建的现代图形化客户端，旨在提供定制化的代理体验。它支持 Windows、macOS 和 Linux，仅面向桌面设备。"
+        "zh": "这是一个由多个专业化 AI agent 组成的开源项目，覆盖前端开发、Reddit 社区运营、创意表达和现实检验等角色。每个 agent 都具有专门的个性、工作流程和经过验证的交付成果。"
       },
-      "topics": [
-        "clash",
-        "clash-meta",
-        "clash-verge",
-        "linux",
-        "mac",
-        "mihomo",
-        "tauri-app",
-        "windows"
-      ],
+      "topics": [],
       "trendingScore": null,
-      "updatedAt": "2026-12-31T07:39:23Z",
-      "url": "https://github.com/clash-verge-rev/clash-verge-rev",
+      "updatedAt": "2027-01-01T07:53:22Z",
+      "url": "https://github.com/msitarzewski/agency-agents",
       "useCases": [
-        "在桌面设备上使用代理",
-        "在 Windows、macOS 或 Linux 上获得定制化代理体验"
+        "Frontend development assistance",
+        "Reddit community work",
+        "Adding creative whimsy",
+        "Reality checking"
       ]
     },
     {
       "activity": {
-        "issues": 30.0,
-        "prs": 33.0,
-        "pushes": 13.0,
-        "releases": 0.0,
-        "score": 0.57515625
-      },
-      "activityScore": null,
-      "capturedAt": "2026-12-31T15:43:22+08:00",
-      "dataComplete": false,
-      "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows.",
-      "forkDelta": null,
-      "forks": 10594,
-      "highlights": [
-        "用于构建 AI 智能体",
-        "用于构建 AI 工作流",
-        "支持部署 AI 驱动的智能体和工作流"
-      ],
-      "language": "Python",
-      "pushedAt": "2026-12-31T06:22:22Z",
-      "rank": 2,
-      "readmeExcerpt": "<!-- markdownlint-disable MD030 --> <picture> <source media=\"(prefers-color-scheme: dark)\" srcset=\"./docs/static/img/langflow-logo-color-blue-bg.svg\"> <img src=\"./docs/static/img/langflow-logo-color-black-solid.svg\" alt=\"Langflow logo\"> </picture> [![Release Notes](https://img.shields.io/github/release/langflow-ai/langflow?style=flat-square)](https://github.com/langflow-ai/langflow/releases) [![PyPI - License](https://img.shields.io/badge/license-MIT-orange)](https://opensource.org/licenses/MIT…",
-      "repository": "langflow-ai/langflow",
-      "score": 157610.0,
-      "source": "GitHub description/README",
-      "starDelta": null,
-      "stars": 157610,
-      "summary": {
-        "cacheKey": "adf5b470957c51c0a7ff1a23",
-        "cacheNamespace": "llm:gpt-6.3-astra",
-        "en": "Langflow is a tool for building and deploying AI-powered agents and workflows. It is designed to support the development and deployment of AI-driven agents and workflows.",
-        "generatedBy": "llm",
-        "highlights": [
-          "用于构建 AI 智能体",
-          "用于构建 AI 工作流",
-          "支持部署 AI 驱动的智能体和工作流"
-        ],
-        "source": "GitHub description/README",
-        "translationAvailable": true,
-        "useCases": [
-          "构建 AI 智能体",
-          "构建 AI 工作流",
-          "部署 AI 驱动的应用流程"
-        ],
-        "zh": "Langflow 是一个用于构建和部署 AI 智能体与工作流的工具。它旨在支持 AI 驱动的智能体和工作流的开发与部署。"
-      },
-      "topics": [
-        "agents",
-        "chatgpt",
-        "generative-ai",
-        "large-language-models",
-        "multiagent",
-        "react-flow"
-      ],
-      "trendingScore": null,
-      "updatedAt": "2026-12-31T07:02:38Z",
-      "url": "https://github.com/langflow-ai/langflow",
-      "useCases": [
-        "构建 AI 智能体",
-        "构建 AI 工作流",
-        "部署 AI 驱动的应用流程"
-      ]
-    },
-    {
-      "activity": {
-        "issues": 1.0,
-        "prs": 5.0,
+        "issues": 28.0,
+        "prs": 14.0,
         "pushes": 3.0,
         "releases": 0.0,
-        "score": 0.4445253472222222
+        "score": 0.5323196180555556
       },
       "activityScore": null,
-      "capturedAt": "2026-12-31T15:43:22+08:00",
+      "capturedAt": "2027-01-01T15:52:51+08:00",
       "dataComplete": false,
-      "description": "利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow.",
+      "description": "A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io",
       "forkDelta": null,
-      "forks": 24527,
+      "forks": 10709,
       "highlights": [
-        "AI large-model integration",
-        "Automated workflow",
-        "Topic- or keyword-based generation",
-        "HD short-video output"
+        "Cross-platform desktop application",
+        "Supports multiple AI coding and agent tools",
+        "One-click API provider switching",
+        "Centralized MCP, Skills, and prompt management",
+        "Built with Tauri 2"
       ],
-      "language": "Python",
-      "pushedAt": "2026-12-30T03:45:48Z",
-      "rank": 3,
-      "readmeExcerpt": "<div align=\"center\"> # MoneyPrinterTurbo 💸 ### 一站式 AI 短视频生成工具 只需提供视频<b>主题</b>或<b>关键词</b>，即可自动生成视频脚本、匹配素材、生成字幕和背景音乐，并合成高清短视频。 [![Version](https://img.shields.io/github/v/release/harry0703/MoneyPrinterTurbo?color=blue&label=version)](https://github.com/harry0703/MoneyPrinterTurbo/releases) [![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey.svg)](https://github.com/harry0703/MoneyPrinterTurbo/releases/latest) [![Python](https://img.shields.io/badge/pyt…",
-      "repository": "harry0703/MoneyPrinterTurbo",
-      "score": 151559.0,
+      "language": "Rust",
+      "pushedAt": "2027-01-01T05:11:32Z",
+      "rank": 2,
+      "readmeExcerpt": "<div align=\"center\"> # CC Switch ### The All-in-One Manager for Claude Code, Claude Desktop, Codex, Gemini CLI, Grok Build, OpenCode, OpenClaw, Hermes Agent, Pi, MiniMax Code, Kimi Code, DeepSeek Harness, Antigravity, Oh My Pi, GitHub Copilot CLI, WorkBuddy, WorkBuddy Code, ZCode, Qoder CLI & Step Code **Switch API providers in one click and manage MCP, Skills, and Prompts in one place — no more hand-editing JSON / TOML / YAML config files.** [![Version](https://img.shields.io/github/v/release/…",
+      "repository": "farion1231/cc-switch",
+      "score": 165586.0,
       "source": "GitHub description/README",
       "starDelta": null,
-      "stars": 151559,
+      "stars": 165586,
       "summary": {
-        "cacheKey": "ad5b9e9afb3d5dae5f4e64af",
+        "cacheKey": "d09d0fdaded7b99d85bd7d33",
         "cacheNamespace": "llm:gpt-6.3-astra",
-        "en": "MoneyPrinterTurbo uses large AI models and an automated workflow to generate HD short videos from a topic or keyword. It is designed for automated short-video creation.",
+        "en": "CC Switch is a cross-platform desktop tool for managing Claude Code, Codex, Gemini CLI, OpenCode, DeepSeek Harness, and other AI coding and agent tools. It lets users switch API providers and manage MCP, Skills, and prompts in one place without manually editing JSON, TOML, or YAML configuration files.",
         "generatedBy": "llm",
         "highlights": [
-          "AI large-model integration",
-          "Automated workflow",
-          "Topic- or keyword-based generation",
-          "HD short-video output"
+          "Cross-platform desktop application",
+          "Supports multiple AI coding and agent tools",
+          "One-click API provider switching",
+          "Centralized MCP, Skills, and prompt management",
+          "Built with Tauri 2"
         ],
         "source": "GitHub description/README",
         "translationAvailable": true,
         "useCases": [
-          "Generate short videos from topics",
-          "Generate short videos from keywords",
-          "Automate short-video production"
+          "Switching between API providers",
+          "Managing configurations for multiple AI tools",
+          "Organizing MCP servers, Skills, and prompts",
+          "Avoiding manual edits to JSON, TOML, and YAML files"
         ],
-        "zh": "MoneyPrinterTurbo 利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清视频。该项目面向短视频生成场景，强调自动化制作流程。"
+        "zh": "CC Switch 是一款跨平台桌面工具，用于统一管理 Claude Code、Codex、Gemini CLI、OpenCode、DeepSeek Harness 等多种 AI 编程与智能体工具。它支持一键切换 API 供应商，并集中管理 MCP、Skills 和提示词，减少手动修改 JSON、TOML 或 YAML 配置文件的需要。"
       },
       "topics": [
-        "ai-video-generator",
-        "content-creation",
-        "ffmpeg",
-        "instagram-reels",
-        "llm",
-        "python",
-        "short-video",
-        "subtitles",
-        "text-to-speech",
-        "tiktok",
-        "video-automation",
-        "video-workflow",
-        "workflow-automation",
-        "youtube-shorts"
-      ],
-      "trendingScore": null,
-      "updatedAt": "2026-12-31T07:34:59Z",
-      "url": "https://github.com/harry0703/MoneyPrinterTurbo",
-      "useCases": [
-        "Generate short videos from topics",
-        "Generate short videos from keywords",
-        "Automate short-video production"
-      ]
-    },
-    {
-      "activity": {
-        "issues": 48.0,
-        "prs": 21.0,
-        "pushes": 0.0,
-        "releases": 0.0,
-        "score": 0.5871640625000001
-      },
-      "activityScore": null,
-      "capturedAt": "2026-12-31T15:43:22+08:00",
-      "dataComplete": false,
-      "description": "The agent engineering platform.",
-      "forkDelta": null,
-      "forks": 25423,
-      "highlights": [
-        "面向智能体工程",
-        "平台定位"
-      ],
-      "language": "Python",
-      "pushedAt": "2026-12-31T06:23:07Z",
-      "rank": 4,
-      "readmeExcerpt": "<div align=\"center\"> <a href=\"https://docs.langchain.com/oss/python/langchain/overview\"> <picture> <source media=\"(prefers-color-scheme: dark)\" srcset=\".github/images/logo-dark.svg\"> <source media=\"(prefers-color-scheme: light)\" srcset=\".github/images/logo-light.svg\"> <img alt=\"LangChain Logo\" src=\".github/images/logo-dark.svg\" width=\"50%\"> </picture> </a> </div> <div align=\"center\"> <h3>The agent engineering platform.</h3> </div> <div align=\"center\"> <a href=\"https://opensource.org/licenses/MI…",
-      "repository": "langchain-ai/langchain",
-      "score": 151386.0,
-      "source": "GitHub description/README",
-      "starDelta": null,
-      "stars": 151386,
-      "summary": {
-        "cacheKey": "3fea756066c0003bb49cc7a7",
-        "cacheNamespace": "llm:gpt-6.3-astra",
-        "en": "LangChain is a platform for agent engineering. The provided repository description does not include further feature or usage details.",
-        "generatedBy": "llm",
-        "highlights": [
-          "面向智能体工程",
-          "平台定位"
-        ],
-        "source": "GitHub description/README",
-        "translationAvailable": true,
-        "useCases": [
-          "智能体工程"
-        ],
-        "zh": "LangChain 是一个面向智能体工程的平台。该仓库的描述未提供更多功能或使用细节。"
-      },
-      "topics": [
-        "agents",
-        "ai",
-        "ai-agents",
-        "anthropic",
-        "chatgpt",
-        "deepagents",
-        "enterprise",
-        "framework",
-        "gemini",
-        "generative-ai",
-        "langchain",
-        "langgraph",
-        "llm",
-        "multiagent",
+        "ai-tools",
+        "claude-code",
+        "codex",
+        "deepseek-harness",
+        "desktop-app",
+        "grok",
+        "grokbuild",
+        "hermes",
+        "kimi-code",
+        "mcp",
         "open-source",
-        "openai",
-        "pydantic",
-        "python",
-        "rag",
-        "typescript"
+        "opencode",
+        "pi",
+        "provider-management",
+        "rust",
+        "skills",
+        "skills-management",
+        "tauri",
+        "wsl-support"
       ],
       "trendingScore": null,
-      "updatedAt": "2026-12-31T07:22:10Z",
-      "url": "https://github.com/langchain-ai/langchain",
+      "updatedAt": "2027-01-01T07:48:30Z",
+      "url": "https://github.com/farion1231/cc-switch",
       "useCases": [
-        "智能体工程"
+        "Switching between API providers",
+        "Managing configurations for multiple AI tools",
+        "Organizing MCP servers, Skills, and prompts",
+        "Avoiding manual edits to JSON, TOML, and YAML files"
       ]
     },
     {
       "activity": {
-        "issues": 9.0,
-        "prs": 33.0,
-        "pushes": 0.0,
+        "issues": 29.0,
+        "prs": 34.0,
+        "pushes": 3.0,
         "releases": 0.0,
-        "score": 0.5292720486111111
+        "score": 0.5728793402777779
       },
       "activityScore": null,
-      "capturedAt": "2026-12-31T15:43:22+08:00",
+      "capturedAt": "2027-01-01T15:52:51+08:00",
       "dataComplete": false,
-      "description": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
+      "description": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
       "forkDelta": null,
-      "forks": 22206,
+      "forks": 23551,
       "highlights": [
-        "100+ AI agents",
-        "Agent skills",
-        "RAG apps",
-        "Free and open source"
+        "Self-hosted and extensible",
+        "Supports fully offline operation",
+        "Connects to Ollama",
+        "Supports OpenAI-compatible APIs",
+        "Supports Agent Client Protocol",
+        "Available through Python and Docker"
       ],
-      "language": "Python",
-      "pushedAt": "2026-12-31T00:09:29Z",
-      "rank": 5,
-      "readmeExcerpt": "<a name=\"top\"></a> <h1 align=\"center\"> <a href=\"docs/gallery/adaptive/awesome-llm-apps-150k.svg\"><img src=\"docs/gallery/adaptive/awesome-llm-apps-150k.svg\" width=\"100%\" alt=\"Awesome LLM Apps. AI Agents, Skills &amp; RAG Apps. 150K GitHub Stars.\"></a> </h1> <div align=\"center\"> AI agents, skills, and RAG apps built with Gemini, OpenAI GPT, Claude, and open-source models. **100% free and open source.** Clone&nbsp;it,&nbsp;ship&nbsp;it,&nbsp;sell&nbsp;it. [🚀 Quick start](#-quick-start) · [📂 All te…",
-      "repository": "Shubhamsaboo/awesome-llm-apps",
-      "score": 150124.0,
+      "language": "Svelte",
+      "pushedAt": "2027-01-01T02:53:16Z",
+      "rank": 3,
+      "readmeExcerpt": "<h2>Open WebUI</h2> <p>Open WebUI is <a href=\"https://docs.openwebui.com/\"><strong>a home for AI</strong></a>: an extensible, easy-to-use, self-hosted platform built to run entirely offline. Connect local models through Ollama, use OpenAI-compatible APIs for local and cloud models, or add agents through <a href=\"https://docs.openwebui.com/features/open-terminal/agents\">Agent Client Protocol (ACP)</a>.</p> [English](README.md) | [简体中文](README.zh.md) | [繁體中文](README.zht.md) | [한국어](README.ko.md)…",
+      "repository": "open-webui/open-webui",
+      "score": 162634.0,
       "source": "GitHub description/README",
       "starDelta": null,
-      "stars": 150124,
+      "stars": 162634,
       "summary": {
-        "cacheKey": "00469372608933fe11af27fb",
+        "cacheKey": "3735bf76b4af3c7967068294",
         "cacheNamespace": "llm:gpt-6.3-astra",
-        "en": "This repository is a collection of 100+ AI agents, agent skills, and RAG apps. It is free and open source.",
+        "en": "Open WebUI is a user-friendly, extensible, self-hosted AI platform that can run fully offline. It connects to local models through Ollama, to local or cloud models through OpenAI-compatible APIs, and can add agents through the Agent Client Protocol.",
         "generatedBy": "llm",
         "highlights": [
-          "100+ AI agents",
-          "Agent skills",
-          "RAG apps",
-          "Free and open source"
+          "Self-hosted and extensible",
+          "Supports fully offline operation",
+          "Connects to Ollama",
+          "Supports OpenAI-compatible APIs",
+          "Supports Agent Client Protocol",
+          "Available through Python and Docker"
         ],
         "source": "GitHub description/README",
         "translationAvailable": true,
         "useCases": [
-          "浏览 AI Agent 项目",
-          "参考 Agent Skills 实现",
-          "探索 RAG 应用"
+          "Access local AI models through a web interface",
+          "Connect local and cloud AI services",
+          "Run an AI interface in offline environments",
+          "Add agent capabilities",
+          "Deploy through Docker or Python"
         ],
-        "zh": "这是一个开源项目集合，包含 100 多个 AI Agent、Agent Skills 和 RAG 应用。项目免费提供这些示例和应用。"
+        "zh": "Open WebUI 是一个易于使用、可扩展的自托管 AI 平台，支持完全离线运行。它可通过 Ollama 连接本地模型，通过兼容 OpenAI 的 API 连接本地或云端模型，也可通过 Agent Client Protocol 添加智能体。"
       },
       "topics": [
-        "agents",
+        "ai",
+        "llm",
+        "llm-ui",
+        "llm-webui",
         "llms",
-        "python",
-        "rag"
+        "mcp",
+        "ollama",
+        "ollama-webui",
+        "open-webui",
+        "openai",
+        "openapi",
+        "rag",
+        "self-hosted",
+        "ui",
+        "webui"
       ],
       "trendingScore": null,
-      "updatedAt": "2026-12-31T07:35:13Z",
-      "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+      "updatedAt": "2027-01-01T07:54:24Z",
+      "url": "https://github.com/open-webui/open-webui",
       "useCases": [
-        "浏览 AI Agent 项目",
-        "参考 Agent Skills 实现",
-        "探索 RAG 应用"
+        "Access local AI models through a web interface",
+        "Connect local and cloud AI services",
+        "Run an AI interface in offline environments",
+        "Add agent capabilities",
+        "Deploy through Docker or Python"
       ]
     },
     {
       "activity": {
-        "issues": 54.0,
-        "prs": 6.0,
-        "pushes": 2.0,
+        "issues": 87.0,
+        "prs": 0.0,
+        "pushes": 0.0,
         "releases": 0.0,
-        "score": 0.5700000000000001
+        "score": 0.6174631944444444
       },
       "activityScore": null,
-      "capturedAt": "2026-12-31T15:43:22+08:00",
+      "capturedAt": "2027-01-01T15:52:51+08:00",
       "dataComplete": false,
-      "description": "Collection of publicly available IPTV channels from all over the world",
+      "description": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.",
       "forkDelta": null,
-      "forks": 8845,
+      "forks": 24944,
       "highlights": [
-        "全球 IPTV 频道集合",
-        "公开可用的频道资源",
-        "开源项目"
+        "Runs in the terminal",
+        "Understands the codebase",
+        "Uses natural language commands",
+        "Executes routine coding tasks",
+        "Explains complex code",
+        "Handles Git workflows"
       ],
       "language": "TypeScript",
-      "pushedAt": "2026-12-31T07:44:25Z",
-      "rank": 6,
-      "readmeExcerpt": "# IPTV [![update](https://github.com/iptv-org/iptv/actions/workflows/update.yml/badge.svg)](https://github.com/iptv-org/iptv/actions/workflows/update.yml) <!-- @auto-generated locales:start --> **English** • [Español](docs/es/readme.md) <!-- @auto-generated locales:end --> Collection of publicly available IPTV (Internet Protocol television) channels from all over the world. ## Table of contents - 🚀 [How to use?](#how-to-use) - 📺 [Playlists](#playlists) - 🗓 [EPG](#epg) - 🗄 [Database](#database)…",
-      "repository": "iptv-org/iptv",
-      "score": 148193.0,
+      "pushedAt": "2026-12-31T21:25:19Z",
+      "rank": 4,
+      "readmeExcerpt": "# Claude Code ![](https://img.shields.io/badge/Node.js-18%2B-brightgreen?style=flat-square) [![npm]](https://www.npmjs.com/package/@anthropic-ai/claude-code) [npm]: https://img.shields.io/npm/v/@anthropic-ai/claude-code.svg?style=flat-square Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows -- all through natural language commands. Use it in your…",
+      "repository": "anthropics/claude-code",
+      "score": 161152.0,
       "source": "GitHub description/README",
       "starDelta": null,
-      "stars": 148193,
+      "stars": 161152,
       "summary": {
-        "cacheKey": "cab688889409d89be6fb5776",
+        "cacheKey": "901ecc5ce0b4f3e36662cc7b",
         "cacheNamespace": "llm:gpt-6.3-astra",
-        "en": "This open-source project is a collection of publicly available IPTV channels from around the world. It brings together IPTV channel resources from many regions.",
+        "en": "Claude Code is an agentic coding tool that runs in the terminal and understands your codebase. Through natural language commands, it helps users code faster by handling routine tasks, explaining complex code, and managing Git workflows.",
         "generatedBy": "llm",
         "highlights": [
-          "全球 IPTV 频道集合",
-          "公开可用的频道资源",
+          "Runs in the terminal",
+          "Understands the codebase",
+          "Uses natural language commands",
+          "Executes routine coding tasks",
+          "Explains complex code",
+          "Handles Git workflows"
+        ],
+        "source": "GitHub description/README",
+        "translationAvailable": true,
+        "useCases": [
+          "Speeding up coding tasks",
+          "Automating routine work",
+          "Understanding complex code",
+          "Managing Git workflows"
+        ],
+        "zh": "Claude Code 是一个运行在终端中的智能编码工具，能够理解代码库，并通过自然语言命令帮助用户更快地编程。它可以执行日常任务、解释复杂代码，并处理 Git 工作流。"
+      },
+      "topics": [],
+      "trendingScore": null,
+      "updatedAt": "2027-01-01T07:04:49Z",
+      "url": "https://github.com/anthropics/claude-code",
+      "useCases": [
+        "Speeding up coding tasks",
+        "Automating routine work",
+        "Understanding complex code",
+        "Managing Git workflows"
+      ]
+    },
+    {
+      "activity": {
+        "issues": 18.0,
+        "prs": 19.0,
+        "pushes": 26.0,
+        "releases": 1.0,
+        "score": 0.5263786458333333
+      },
+      "activityScore": null,
+      "capturedAt": "2027-01-01T15:52:51+08:00",
+      "dataComplete": false,
+      "description": "The React Framework",
+      "forkDelta": null,
+      "forks": 32179,
+      "highlights": [
+        "React 框架",
+        "开源项目"
+      ],
+      "language": "JavaScript",
+      "pushedAt": "2026-12-31T23:41:12Z",
+      "rank": 5,
+      "readmeExcerpt": "<div align=\"center\"> <a href=\"https://nextjs.org\"> <picture> <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://assets.vercel.com/image/upload/v1662130559/nextjs/Icon_dark_background.png\"> <img alt=\"Next.js logo\" src=\"https://assets.vercel.com/image/upload/v1662130559/nextjs/Icon_light_background.png\" height=\"128\"> </picture> </a> <h1>Next.js</h1> <a href=\"https://vercel.com\"><img alt=\"Vercel logo\" src=\"https://img.shields.io/badge/MADE%20BY%20Vercel-000000.svg?style=for-the-badge&log…",
+      "repository": "vercel/next.js",
+      "score": 144237.0,
+      "source": "GitHub description/README",
+      "starDelta": null,
+      "stars": 144237,
+      "summary": {
+        "cacheKey": "3e8a9174b273739a34e611dd",
+        "cacheNamespace": "llm:gpt-6.3-astra",
+        "en": "Next.js is a React framework. It is designed for building React applications.",
+        "generatedBy": "llm",
+        "highlights": [
+          "React 框架",
           "开源项目"
         ],
         "source": "GitHub description/README",
         "translationAvailable": true,
         "useCases": [
-          "整理公开可用的 IPTV 频道",
-          "探索来自世界各地的 IPTV 频道资源"
+          "构建 React 应用"
         ],
-        "zh": "这是一个收集全球公开可用 IPTV 频道的开源项目。其内容覆盖世界各地的 IPTV 频道资源。"
+        "zh": "Next.js 是一个 React 框架。该项目旨在用于构建 React 应用。"
       },
       "topics": [
-        "iptv",
-        "m3u",
-        "playlist",
-        "streams",
-        "tv"
+        "blog",
+        "browser",
+        "compiler",
+        "components",
+        "hybrid",
+        "nextjs",
+        "node",
+        "react",
+        "server-rendering",
+        "ssg",
+        "static",
+        "static-site-generator",
+        "universal",
+        "vercel"
       ],
       "trendingScore": null,
-      "updatedAt": "2026-12-31T07:42:19Z",
-      "url": "https://github.com/iptv-org/iptv",
+      "updatedAt": "2027-01-01T07:42:18Z",
+      "url": "https://github.com/vercel/next.js",
       "useCases": [
-        "整理公开可用的 IPTV 频道",
-        "探索来自世界各地的 IPTV 频道资源"
+        "构建 React 应用"
       ]
     },
     {
       "activity": {
-        "issues": 5.0,
-        "prs": 10.0,
-        "pushes": 0.0,
+        "issues": 32.0,
+        "prs": 31.0,
+        "pushes": 6.0,
         "releases": 0.0,
-        "score": 0.030000000000000006
+        "score": 0.571410763888889
       },
       "activityScore": null,
-      "capturedAt": "2026-12-31T15:43:22+08:00",
+      "capturedAt": "2027-01-01T15:52:51+08:00",
       "dataComplete": false,
-      "description": "JavaScript Style Guide",
+      "description": "Material UI: Comprehensive React component library that implements Google's Material Design. Free forever.",
       "forkDelta": null,
-      "forks": 26424,
+      "forks": 32468,
       "highlights": [
-        "JavaScript 风格指南",
-        "JavaScript style guide"
+        "全面的 React 组件库",
+        "实现 Google Material Design",
+        "永久免费"
       ],
       "language": "JavaScript",
-      "pushedAt": "2026-04-16T19:24:09Z",
+      "pushedAt": "2027-01-01T00:32:17Z",
+      "rank": 6,
+      "readmeExcerpt": "<!-- lint disable mui-first-block-heading --> <!-- #host-reference --> <p align=\"center\"> <a href=\"https://mui.com/core/\" target=\"_blank\"><img width=\"150\" height=\"133\" src=\"https://mui.com/static/logo.svg\" alt=\"Material UI logo\"></a> </p> <h1 align=\"center\">Material UI</h1> <div align=\"center\"> [![license](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE) [![npm latest package](https://img.shields.io/npm/v/@mui/material/latest.svg)](https://www.npmjs.com/package/@mui/material) [![npm…",
+      "repository": "mui/material-ui",
+      "score": 99620.0,
+      "source": "GitHub description/README",
+      "starDelta": null,
+      "stars": 99620,
+      "summary": {
+        "cacheKey": "eb4a0bdd9c1b39e77a623304",
+        "cacheNamespace": "llm:gpt-6.3-astra",
+        "en": "Material UI is a comprehensive React component library that implements Google’s Material Design. It is free forever.",
+        "generatedBy": "llm",
+        "highlights": [
+          "全面的 React 组件库",
+          "实现 Google Material Design",
+          "永久免费"
+        ],
+        "source": "GitHub description/README",
+        "translationAvailable": true,
+        "useCases": [
+          "构建基于 React 的用户界面",
+          "使用 Material Design 组件开发应用"
+        ],
+        "zh": "Material UI 是一个全面的 React 组件库，实现了 Google Material Design。该项目永久免费。"
+      },
+      "topics": [
+        "design-system",
+        "material-design",
+        "material-ui",
+        "react",
+        "react-components"
+      ],
+      "trendingScore": null,
+      "updatedAt": "2027-01-01T07:11:59Z",
+      "url": "https://github.com/mui/material-ui",
+      "useCases": [
+        "构建基于 React 的用户界面",
+        "使用 Material Design 组件开发应用"
+      ]
+    },
+    {
+      "activity": {
+        "issues": 32.0,
+        "prs": 27.0,
+        "pushes": 27.0,
+        "releases": 0.0,
+        "score": 0.5680000000000001
+      },
+      "activityScore": null,
+      "capturedAt": "2027-01-01T15:52:51+08:00",
+      "dataComplete": false,
+      "description": "Odoo. Open Source Apps To Grow Your Business.",
+      "forkDelta": null,
+      "forks": 34653,
+      "highlights": [
+        "开源",
+        "面向企业",
+        "提供业务应用"
+      ],
+      "language": "Python",
+      "pushedAt": "2027-01-01T07:55:28Z",
       "rank": 7,
-      "readmeExcerpt": "# Airbnb JavaScript Style Guide() { *A mostly reasonable approach to JavaScript* > **Note**: this guide assumes you are using [Babel](https://babeljs.io), and requires that you use [babel-preset-airbnb](https://npmjs.com/babel-preset-airbnb) or the equivalent. It also assumes you are installing shims/polyfills in your app, with [airbnb-browser-shims](https://npmjs.com/airbnb-browser-shims) or the equivalent. [![Downloads](https://img.shields.io/npm/dm/eslint-config-airbnb.svg)](https://www.npmj…",
-      "repository": "airbnb/javascript",
-      "score": 148003.0,
+      "readmeExcerpt": "# Odoo [![Build Status](https://runbot.odoo.com/runbot/badge/flat/1/master.svg)](https://runbot.odoo.com/runbot) [![Tech Doc](https://img.shields.io/badge/master-docs-875A7B.svg?style=flat&colorA=8F8F8F)](https://www.odoo.com/documentation/master) [![Help](https://img.shields.io/badge/master-help-875A7B.svg?style=flat&colorA=8F8F8F)](https://www.odoo.com/forum/help-1) [![Nightly Builds](https://img.shields.io/badge/master-nightly-875A7B.svg?style=flat&colorA=8F8F8F)](https://nightly.odoo.com/)…",
+      "repository": "odoo/odoo",
+      "score": 56795.0,
       "source": "GitHub description/README",
       "starDelta": null,
-      "stars": 148003,
+      "stars": 56795,
       "summary": {
-        "cacheKey": "9d7c3d5ddecdda524e14d10f",
+        "cacheKey": "0d4c54510f16fe90b9e82e2e",
         "cacheNamespace": "llm:gpt-6.3-astra",
-        "en": "airbnb/javascript is a JavaScript style guide. It describes JavaScript code style.",
+        "en": "Odoo is an open-source project that provides applications to help grow businesses. It is designed to support business growth.",
         "generatedBy": "llm",
         "highlights": [
-          "JavaScript 风格指南",
-          "JavaScript style guide"
+          "开源",
+          "面向企业",
+          "提供业务应用"
         ],
         "source": "GitHub description/README",
         "translationAvailable": true,
         "useCases": [
-          "作为 JavaScript 编码风格参考",
-          "Use as a reference for JavaScript coding style"
+          "支持企业发展",
+          "使用业务应用"
         ],
-        "zh": "这是 airbnb/javascript 项目，提供一份 JavaScript 风格指南。它用于说明 JavaScript 代码风格。"
+        "zh": "Odoo 是一个开源项目，提供用于帮助企业发展的应用程序。该项目旨在支持企业业务增长。"
       },
       "topics": [
-        "arrow-functions",
-        "es2015",
-        "es2016",
-        "es2017",
-        "es2018",
-        "es6",
-        "eslint",
-        "javascript",
-        "linting",
-        "naming-conventions",
-        "style-guide",
-        "style-linter",
-        "styleguide",
-        "tc39"
+        "apps",
+        "business",
+        "erp",
+        "management",
+        "odoo",
+        "odoo-apps",
+        "python"
       ],
       "trendingScore": null,
-      "updatedAt": "2026-12-31T07:04:12Z",
-      "url": "https://github.com/airbnb/javascript",
+      "updatedAt": "2027-01-01T06:25:31Z",
+      "url": "https://github.com/odoo/odoo",
       "useCases": [
-        "作为 JavaScript 编码风格参考",
-        "Use as a reference for JavaScript coding style"
+        "支持企业发展",
+        "使用业务应用"
       ]
     },
     {
       "activity": {
-        "issues": 5.0,
-        "prs": 20.0,
-        "pushes": 0.0,
+        "issues": 12.0,
+        "prs": 34.0,
+        "pushes": 22.0,
         "releases": 0.0,
-        "score": 0.4931392361111111
+        "score": 0.542
       },
       "activityScore": null,
-      "capturedAt": "2026-12-31T15:43:22+08:00",
+      "capturedAt": "2027-01-01T15:52:51+08:00",
       "dataComplete": false,
-      "description": "A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devops and infradev",
+      "description": "Open-source AI workspace for multi-model chat and workflow automation. Build AI agents with Skills, MCP, and computer use.",
       "forkDelta": null,
-      "forks": 16020,
+      "forks": 5518,
       "highlights": [
-        "SaaS free-tier offerings",
-        "PaaS free-tier offerings",
-        "IaaS free-tier offerings",
-        "Focused on DevOps and infradev"
+        "Open source",
+        "Multi-model chat",
+        "Workflow automation",
+        "Agent building with Skills, MCP, and computer use"
       ],
-      "language": "HTML",
-      "pushedAt": "2026-12-30T20:44:44Z",
+      "language": "TypeScript",
+      "pushedAt": "2027-01-01T07:57:42Z",
       "rank": 8,
-      "readmeExcerpt": "# free-for.dev Developers and open-source authors now have many services offering free tiers, but finding them all takes time to make informed decisions. This is a list of software (SaaS, PaaS, IaaS, etc.) and other offerings with free developer tiers. The scope of this particular list is limited to things that infrastructure developers (System Administrators, DevOps Practitioners, etc.) are likely to find useful. We love all the free services out there, but it would be good to keep it on topic…",
-      "repository": "ripienaar/free-for-dev",
-      "score": 146747.0,
+      "readmeExcerpt": "<h1 align=\"center\"> <a href=\"https://github.com/CherryHQ/cherry-studio/releases\"> <img src=\"https://github.com/CherryHQ/cherry-studio/blob/main/build/icon.png?raw=true\" width=\"150\" height=\"150\" alt=\"banner\" /><br> </a> </h1> <p align=\"center\">English | <a href=\"https://cherryai.com\">Official Site</a> | <a href=\"https://cherryai.com/docs/en/\">Documentation</a> | <a href=\"./docs/dev/contrib/development.md\">Development</a> | <a href=\"https://github.com/CherryHQ/cherry-studio/issues\">Feedback</a><b…",
+      "repository": "CherryHQ/cherry-studio",
+      "score": 55036.0,
       "source": "GitHub description/README",
       "starDelta": null,
-      "stars": 146747,
+      "stars": 55036,
       "summary": {
-        "cacheKey": "83a724ec7e99f8fe940dcdb8",
+        "cacheKey": "796124f0e907eb55379f4bc2",
         "cacheNamespace": "llm:gpt-6.3-astra",
-        "en": "This open-source project is a list of SaaS, PaaS, and IaaS offerings with free tiers. It focuses on services of interest to DevOps and infrastructure development (infradev).",
+        "en": "Cherry Studio is an open-source AI workspace for multi-model chat and workflow automation. It lets you build AI agents with Skills, MCP, and computer use.",
         "generatedBy": "llm",
         "highlights": [
-          "SaaS free-tier offerings",
-          "PaaS free-tier offerings",
-          "IaaS free-tier offerings",
-          "Focused on DevOps and infradev"
+          "Open source",
+          "Multi-model chat",
+          "Workflow automation",
+          "Agent building with Skills, MCP, and computer use"
         ],
         "source": "GitHub description/README",
         "translationAvailable": true,
         "useCases": [
-          "Discover free-tier SaaS services",
-          "Find free-tier PaaS services",
-          "Find free-tier IaaS services",
-          "Explore options for DevOps and infradev"
+          "Chat with different AI models",
+          "Automate workflows",
+          "Build AI agents"
         ],
-        "zh": "这是一个开源项目，整理了提供免费层的 SaaS、PaaS 和 IaaS 服务。内容主要面向 DevOps 和基础设施开发（infradev）场景。"
+        "zh": "Cherry Studio 是一个开源 AI 工作空间，支持多模型聊天和工作流自动化。你可以使用 Skills、MCP 和计算机操作能力构建 AI 智能体。"
       },
       "topics": [
-        "awesome-list",
-        "free-for-developers"
+        "agent-skills",
+        "agent-workspace",
+        "ai-assistant",
+        "ai-automation",
+        "ai-chat",
+        "ai-workspace",
+        "browser-use",
+        "computer-use",
+        "llm-client",
+        "local-ai",
+        "mcp",
+        "mcp-client",
+        "workflow-automation"
       ],
       "trendingScore": null,
-      "updatedAt": "2026-12-31T07:22:48Z",
-      "url": "https://github.com/ripienaar/free-for-dev",
+      "updatedAt": "2027-01-01T07:58:11Z",
+      "url": "https://github.com/CherryHQ/cherry-studio",
       "useCases": [
-        "Discover free-tier SaaS services",
-        "Find free-tier PaaS services",
-        "Find free-tier IaaS services",
-        "Explore options for DevOps and infradev"
+        "Chat with different AI models",
+        "Automate workflows",
+        "Build AI agents"
       ]
     },
     {
       "activity": {
-        "issues": 1.0,
-        "prs": 1.0,
-        "pushes": 0.0,
+        "issues": 15.0,
+        "prs": 30.0,
+        "pushes": 1.0,
         "releases": 0.0,
-        "score": 0.004
+        "score": 0.54
       },
       "activityScore": null,
-      "capturedAt": "2026-12-31T15:43:22+08:00",
+      "capturedAt": "2027-01-01T15:52:51+08:00",
       "dataComplete": false,
-      "description": "FULL Augment Code, Claude Code, Cluely, CodeBuddy, Comet, Cursor, Devin AI, Junie, Kiro, Leap.new, Lovable, Manus, NotionAI, Orchids.app, Perplexity, Poke, Qoder, Replit, Same.dev, Trae, Traycer AI, VSCode Agent, Warp.dev, Windsurf, Xcode, Z.ai Code, Dia & v0. (And other Open Sourced) System Prompts, Internal Tools & AI Models",
+      "description": "Visual Studio Code, rebuilt in Rust",
       "forkDelta": null,
-      "forks": 34478,
+      "forks": 1151,
       "highlights": [
-        "System prompts from multiple AI tools",
-        "Internal tools and AI models",
-        "Coverage of developer, coding, and general AI tools",
-        "Includes additional open-sourced content"
+        "使用 Rust 构建",
+        "重建 Visual Studio Code"
       ],
-      "language": null,
-      "pushedAt": "2026-10-12T15:19:01Z",
+      "language": "Rust",
+      "pushedAt": "2027-01-01T07:55:52Z",
       "rank": 9,
-      "readmeExcerpt": "<a href=\"https://discord.gg/NwzrWErdMU\" target=\"_blank\"> <img src=\"https://img.shields.io/discord/1402660735833604126?label=LeaksLab%20Discord&logo=discord&style=for-the-badge\" alt=\"LeaksLab Discord\" /> </a> <a href=\"https://trendshift.io/repositories/14084\" target=\"_blank\"><img src=\"https://trendshift.io/api/badge/repositories/14084\" alt=\"x1xhlol%2Fsystem-prompts-and-models-of-ai-tools | Trendshift\" style=\"width: 250px; height: 55px;\" width=\"250\" height=\"55\"/></a> [![Build Status](https://app.…",
-      "repository": "x1xhlol/system-prompts-and-models-of-ai-tools",
-      "score": 145322.0,
+      "readmeExcerpt": "<h1 align=\"center\"> <img src=\"port/assets/readme-banner.png\" alt=\"RSCode — Visual Studio Code, rebuilt in Rust\" width=\"100%\"> </h1> <p align=\"center\"> <a href=\"#download\"><b>Download</b></a> &nbsp;·&nbsp; <a href=\"#benchmark\">Benchmark</a> &nbsp;·&nbsp; <a href=\"#coverage\">Coverage</a> &nbsp;·&nbsp; <a href=\"#translation\">Translation</a> &nbsp;·&nbsp; <a href=\"#cost\"><b>Cost</b></a> &nbsp;·&nbsp; <a href=\"#build\">Build</a> &nbsp;·&nbsp; <a href=\"#sponsor-rscode\"><b>Sponsor RSCode</b></a> </p> <…",
+      "repository": "rokartur/rscode",
+      "score": 17331.0,
       "source": "GitHub description/README",
       "starDelta": null,
-      "stars": 145322,
+      "stars": 17331,
       "summary": {
-        "cacheKey": "122519a45dd28602ac941006",
+        "cacheKey": "5218c1003495ae28b84e67b9",
         "cacheNamespace": "llm:gpt-6.3-astra",
-        "en": "This project collects system prompts, internal tools, and AI models associated with various AI tools, including Augment Code, Claude Code, Cursor, Devin AI, Perplexity, Replit, Windsurf, and Xcode. It also includes other open-sourced materials.",
+        "en": "rscode is an open-source project that rebuilds Visual Studio Code in Rust. No additional implementation details are provided in the available information.",
         "generatedBy": "llm",
         "highlights": [
-          "System prompts from multiple AI tools",
-          "Internal tools and AI models",
-          "Coverage of developer, coding, and general AI tools",
-          "Includes additional open-sourced content"
+          "使用 Rust 构建",
+          "重建 Visual Studio Code"
         ],
         "source": "GitHub description/README",
         "translationAvailable": true,
         "useCases": [
-          "Explore system prompts used by AI tools",
-          "Compare materials across different AI products",
-          "Study open-sourced AI tooling resources"
+          "探索使用 Rust 重建代码编辑器",
+          "评估该项目作为 Visual Studio Code 重建方案的可行性"
         ],
-        "zh": "该项目收集了多种 AI 工具的系统提示词、内部工具和 AI 模型资料，涵盖 Augment Code、Claude Code、Cursor、Devin AI、Perplexity、Replit、Windsurf、Xcode 等。项目也包含其他已开源的相关内容。"
+        "zh": "rscode 是一个使用 Rust 重建 Visual Studio Code 的开源项目。当前提供的信息未包含更多实现细节。"
       },
-      "topics": [
-        "ai",
-        "bolt",
-        "cluely",
-        "copilot",
-        "cursor",
-        "cursorai",
-        "devin",
-        "github-copilot",
-        "lovable",
-        "open-source",
-        "perplexity",
-        "replit",
-        "system-prompts",
-        "trae",
-        "trae-ai",
-        "trae-ide",
-        "v0",
-        "vscode",
-        "windsurf",
-        "windsurf-ai"
-      ],
+      "topics": [],
       "trendingScore": null,
-      "updatedAt": "2026-12-31T07:02:45Z",
-      "url": "https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools",
+      "updatedAt": "2027-01-01T07:57:46Z",
+      "url": "https://github.com/rokartur/rscode",
       "useCases": [
-        "Explore system prompts used by AI tools",
-        "Compare materials across different AI products",
-        "Study open-sourced AI tooling resources"
+        "探索使用 Rust 重建代码编辑器",
+        "评估该项目作为 Visual Studio Code 重建方案的可行性"
       ]
     },
     {
       "activity": {
         "issues": 0.0,
-        "prs": 3.0,
-        "pushes": 2.0,
+        "prs": 0.0,
+        "pushes": 0.0,
         "releases": 0.0,
-        "score": 0.44182725694444447
+        "score": 0.0
       },
       "activityScore": null,
-      "capturedAt": "2026-12-31T15:43:22+08:00",
+      "capturedAt": "2027-01-01T15:52:51+08:00",
       "dataComplete": false,
-      "description": "Curated coding interview preparation materials for busy software engineers",
+      "description": "A GUI Panel providing Worker subscriptions for VLESS, Trojan and Warp configs alongside a private DoH server and chain proxies, offering full DNS, clean IP,  Fragment, Warp, Warp pro and routing settings for cross-platform clients using Amnezia, Wireguard, Sing-box, Clash/Mihomo and Xray cores.",
       "forkDelta": null,
-      "forks": 16916,
+      "forks": 31439,
       "highlights": [
-        "Curated interview preparation materials",
-        "Focused on coding interviews",
-        "Designed for busy software engineers"
+        "GUI panel",
+        "VLESS, Trojan, and Warp subscriptions",
+        "Private DoH server",
+        "Chain proxy support",
+        "DNS and routing settings",
+        "Clean IP and Fragment options",
+        "Warp and Warp Pro support",
+        "Cross-platform client compatibility"
       ],
       "language": "TypeScript",
-      "pushedAt": "2026-12-30T09:02:47Z",
+      "pushedAt": "2026-07-20T13:07:08Z",
       "rank": 10,
-      "readmeExcerpt": "<h1 align=\"center\">Tech Interview Handbook</h1> <div align=\"center\"> <a href=\"https://www.techinterviewhandbook.org/\"> <img src=\"assets/logo.svg\" alt=\"Tech Interview Handbook\" width=\"400\" /> </a> <br /> <h3> <a href=\"https://www.techinterviewhandbook.org/\">Read on the website</a> </h3> <p> Join/follow us on <a href=\"https://discord.com/invite/usMqNaPczq\" target=\"_blank\">Discord</a> | <a href=\"https://twitter.com/techinterviewhb\" target=\"_blank\">𝕏 (Twitter)</a> | <a href=\"https://t.me/techinterv…",
-      "repository": "yangshun/tech-interview-handbook",
-      "score": 144256.0,
+      "readmeExcerpt": "<h1 align=\"center\">BPB Panel</h1> ### 🌏 Readme in [Farsi](README_fa.md) <p align=\"center\"> <img src=\"docs/assets/images/panel-overview.jpg\" alt=\"Panel overview\"> </p> <br> ## Introduction This project is aimed to provide a user panel to access FREE, SECURE, PRIVATE proxies and tools including **VLESS**, **Trojan** and **Warp** configs alongside a **private DoH** server for cross-platform clients. It ensures connectivity even when domains or Warp services are blocked by ISPs, offering **Workers*…",
+      "repository": "bia-pain-bache/BPB-Worker-Panel",
+      "score": 13987.0,
       "source": "GitHub description/README",
       "starDelta": null,
-      "stars": 144256,
+      "stars": 13987,
       "summary": {
-        "cacheKey": "cee0b57f237ff3da7ec0edb7",
+        "cacheKey": "2550115997b794a34d5ce272",
         "cacheNamespace": "llm:gpt-6.3-astra",
-        "en": "A curated collection of coding interview preparation materials for busy software engineers. It is designed to help users prepare for coding interviews efficiently.",
+        "en": "BPB-Worker-Panel is a GUI panel that provides Worker subscriptions for VLESS, Trojan, and Warp configurations. It also offers a private DoH server, chain proxies, and DNS, clean IP, Fragment, Warp, Warp Pro, and routing settings for clients using Amnezia, WireGuard, Sing-box, Clash/Mihomo, and Xray cores.",
         "generatedBy": "llm",
         "highlights": [
-          "Curated interview preparation materials",
-          "Focused on coding interviews",
-          "Designed for busy software engineers"
+          "GUI panel",
+          "VLESS, Trojan, and Warp subscriptions",
+          "Private DoH server",
+          "Chain proxy support",
+          "DNS and routing settings",
+          "Clean IP and Fragment options",
+          "Warp and Warp Pro support",
+          "Cross-platform client compatibility"
         ],
         "source": "GitHub description/README",
         "translationAvailable": true,
         "useCases": [
-          "Preparing for coding interviews",
-          "Reviewing interview preparation materials",
-          "Planning efficient interview study"
+          "Managing Worker subscriptions",
+          "Configuring VLESS, Trojan, or Warp connections",
+          "Using a private DoH server",
+          "Setting up chain proxies",
+          "Customizing DNS, routing, or Fragment settings",
+          "Generating configurations for supported client cores"
         ],
-        "zh": "这是一个为忙碌的软件工程师整理的编程面试准备资料库。项目提供经过筛选的相关学习材料，帮助用户准备编程面试。"
+        "zh": "BPB-Worker-Panel 是一个图形化面板，可为 VLESS、Trojan 和 Warp 配置提供 Worker 订阅。它还提供私有 DoH 服务器、链式代理，以及适用于 Amnezia、WireGuard、Sing-box、Clash/Mihomo 和 Xray 核心的 DNS、Clean IP、Fragment、Warp、Warp Pro 与路由设置。"
       },
       "topics": [
-        "algorithm",
-        "algorithm-interview",
-        "algorithm-interview-questions",
-        "algorithms",
-        "behavioral-interviews",
-        "coding-interviews",
-        "interview-practice",
-        "interview-preparation",
-        "interview-questions",
-        "system-design"
+        "amnezia",
+        "android",
+        "chain",
+        "clash-core",
+        "doh-server",
+        "fragment",
+        "ios",
+        "linux",
+        "mihomo",
+        "proxy-chain",
+        "singbox-core",
+        "trojan",
+        "vless",
+        "warp",
+        "windows",
+        "xray-core"
       ],
       "trendingScore": null,
-      "updatedAt": "2026-12-31T07:20:41Z",
-      "url": "https://github.com/yangshun/tech-interview-handbook",
+      "updatedAt": "2027-01-01T06:27:04Z",
+      "url": "https://github.com/bia-pain-bache/BPB-Worker-Panel",
       "useCases": [
-        "Preparing for coding interviews",
-        "Reviewing interview preparation materials",
-        "Planning efficient interview study"
+        "Managing Worker subscriptions",
+        "Configuring VLESS, Trojan, or Warp connections",
+        "Using a private DoH server",
+        "Setting up chain proxies",
+        "Customizing DNS, routing, or Fragment settings",
+        "Generating configurations for supported client cores"
       ]
     }
   ],
-  "generatedAt": "2026-12-31T15:43:22+08:00",
+  "generatedAt": "2027-01-01T15:52:51+08:00",
   "period": "daily",
   "ranking": {
     "approximate": false,
     "primaryMetric": "period star delta",
     "weights": {}
   },
-  "startDate": "2026-12-31",
+  "startDate": "2027-01-01",
   "timezone": "Asia/Shanghai"
 }

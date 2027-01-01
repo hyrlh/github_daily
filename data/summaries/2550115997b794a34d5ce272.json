@@ -1,0 +1,27 @@
+{
+  "cacheKey": "2550115997b794a34d5ce272",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "BPB-Worker-Panel is a GUI panel that provides Worker subscriptions for VLESS, Trojan, and Warp configurations. It also offers a private DoH server, chain proxies, and DNS, clean IP, Fragment, Warp, Warp Pro, and routing settings for clients using Amnezia, WireGuard, Sing-box, Clash/Mihomo, and Xray cores.",
+  "generatedBy": "llm",
+  "highlights": [
+    "GUI panel",
+    "VLESS, Trojan, and Warp subscriptions",
+    "Private DoH server",
+    "Chain proxy support",
+    "DNS and routing settings",
+    "Clean IP and Fragment options",
+    "Warp and Warp Pro support",
+    "Cross-platform client compatibility"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "Managing Worker subscriptions",
+    "Configuring VLESS, Trojan, or Warp connections",
+    "Using a private DoH server",
+    "Setting up chain proxies",
+    "Customizing DNS, routing, or Fragment settings",
+    "Generating configurations for supported client cores"
+  ],
+  "zh": "BPB-Worker-Panel 是一个图形化面板，可为 VLESS、Trojan 和 Warp 配置提供 Worker 订阅。它还提供私有 DoH 服务器、链式代理，以及适用于 Amnezia、WireGuard、Sing-box、Clash/Mihomo 和 Xray 核心的 DNS、Clean IP、Fragment、Warp、Warp Pro 与路由设置。"
+}

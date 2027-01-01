@@ -1,0 +1,21 @@
+{
+  "cacheKey": "c3b096e664e8bf9de9388fa9",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "Codeumbrella is a software development tool that assigns AI sessions to plan, write, and check code. It pauses for human approval of the tests and later of the pull request; code can merge into main only after it passes the approved tests and the pull request is approved.",
+  "generatedBy": "llm",
+  "highlights": [
+    "Runs the existing test command in a sandbox before planning",
+    "Runs parallel reviews for safety, security, correctness, and user behavior",
+    "Updates pull request descriptions after repairs",
+    "Reports GitHub check results in the pull request",
+    "Turns run failures into regression tests or local notes"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "Delegate code changes while retaining control over tests and merges",
+    "Validate specification examples in a scratch environment",
+    "Capture recurring failures as regression tests"
+  ],
+  "zh": "Codeumbrella 是一个由多个 AI 会话协作的软件开发工具，负责规划、编写和检查代码。流程设置两个人工审批点：先批准测试，再批准拉取请求（PR）；只有代码通过已批准的测试且 PR 获批后，才能合并到 main。"
+}

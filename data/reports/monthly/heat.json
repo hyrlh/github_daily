@@ -1,7 +1,7 @@
 {
   "board": "heat",
   "coverage": {
-    "candidateCount": 481,
+    "candidateCount": 478,
     "dataLimitations": "Period deltas are unavailable until a prior snapshot exists.",
     "historyAvailable": true,
     "limitations": "Candidate set is bounded by configured searches and GitHub Search result limits.",
@@ -9,26 +9,26 @@
       {
         "days": 365,
         "filters": [
-          "pushed:>=2025-12-31",
-          "created:>=2025-12-31"
+          "pushed:>=2026-01-01",
+          "created:>=2026-01-01"
         ],
-        "startDate": "2025-12-31"
+        "startDate": "2026-01-01"
       },
       {
         "days": 30,
         "filters": [
-          "pushed:>=2026-12-01",
-          "created:>=2026-12-01"
+          "pushed:>=2026-12-02",
+          "created:>=2026-12-02"
         ],
-        "startDate": "2026-12-01"
+        "startDate": "2026-12-02"
       },
       {
         "days": 7,
         "filters": [
-          "pushed:>=2026-12-24",
-          "created:>=2026-12-24"
+          "pushed:>=2026-12-25",
+          "created:>=2026-12-25"
         ],
-        "startDate": "2026-12-24"
+        "startDate": "2026-12-25"
       }
     ],
     "pages": 1,
@@ -36,12 +36,12 @@
     "queries": [
       "is:public fork:false archived:false",
       "is:public fork:false archived:false stars:>=100",
-      "is:public fork:false archived:false pushed:>=2025-12-31",
-      "is:public fork:false archived:false created:>=2025-12-31",
-      "is:public fork:false archived:false pushed:>=2026-12-01",
-      "is:public fork:false archived:false created:>=2026-12-01",
-      "is:public fork:false archived:false pushed:>=2026-12-24",
-      "is:public fork:false archived:false created:>=2026-12-24"
+      "is:public fork:false archived:false pushed:>=2026-01-01",
+      "is:public fork:false archived:false created:>=2026-01-01",
+      "is:public fork:false archived:false pushed:>=2026-12-02",
+      "is:public fork:false archived:false created:>=2026-12-02",
+      "is:public fork:false archived:false pushed:>=2026-12-25",
+      "is:public fork:false archived:false created:>=2026-12-25"
     ],
     "querySorts": {
       "is:public fork:false archived:false": [
@@ -49,22 +49,22 @@
         "forks",
         "updated"
       ],
-      "is:public fork:false archived:false created:>=2025-12-31": [
+      "is:public fork:false archived:false created:>=2026-01-01": [
         "stars"
       ],
-      "is:public fork:false archived:false created:>=2026-12-01": [
+      "is:public fork:false archived:false created:>=2026-12-02": [
         "stars"
       ],
-      "is:public fork:false archived:false created:>=2026-12-24": [
+      "is:public fork:false archived:false created:>=2026-12-25": [
         "stars"
       ],
-      "is:public fork:false archived:false pushed:>=2025-12-31": [
+      "is:public fork:false archived:false pushed:>=2026-01-01": [
         "updated"
       ],
-      "is:public fork:false archived:false pushed:>=2026-12-01": [
+      "is:public fork:false archived:false pushed:>=2026-12-02": [
         "updated"
       ],
-      "is:public fork:false archived:false pushed:>=2026-12-24": [
+      "is:public fork:false archived:false pushed:>=2026-12-25": [
         "updated"
       ],
       "is:public fork:false archived:false stars:>=100": [
@@ -73,7 +73,7 @@
         "updated"
       ]
     },
-    "rankedCount": 481,
+    "rankedCount": 478,
     "sorts": [
       "stars",
       "forks",
@@ -82,646 +82,616 @@
     "source": "GitHub REST Search API",
     "topN": 10
   },
-  "endDate": "2026-12-31",
+  "endDate": "2027-01-31",
   "entries": [
     {
       "activity": {
-        "issues": 0.0,
-        "prs": 2.0,
+        "issues": 2.0,
+        "prs": 7.0,
         "pushes": 0.0,
         "releases": 0.0,
-        "score": 0.42515260416666667
+        "score": 0.46787222222222224
       },
       "activityScore": null,
-      "capturedAt": "2026-12-31T15:43:22+08:00",
+      "capturedAt": "2027-01-01T15:52:51+08:00",
       "dataComplete": false,
-      "description": "Master programming by recreating your favorite technologies from scratch.",
+      "description": "A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables.",
       "forkDelta": null,
-      "forks": 53333,
+      "forks": 29306,
       "highlights": [
-        "从零重现技术",
-        "通过实践掌握编程",
-        "面向喜爱的技术"
+        "Specialized AI agents",
+        "Distinct agent personalities",
+        "Defined processes",
+        "Proven deliverables",
+        "Broad role coverage"
       ],
-      "language": "Markdown",
-      "pushedAt": "2026-12-29T09:34:01Z",
+      "language": "Shell",
+      "pushedAt": "2027-01-01T07:40:35Z",
       "rank": 1,
-      "readmeExcerpt": "[![Banner](https://codecrafters.io/images/new-ccgithub-banner.png)](https://codecrafters.io/github-banner) ## Build your own &lt;insert-technology-here&gt; This repository is a compilation of well-written, step-by-step guides for re-creating our favorite technologies from scratch. > *What I cannot create, I do not understand — Richard Feynman.* It's a great way to learn. * [3D Renderer](#build-your-own-3d-renderer) * [AI Model](#build-your-own-ai-model) * [Augmented Reality](#build-your-own-aug…",
-      "repository": "codecrafters-io/build-your-own-x",
-      "score": 572461.0,
+      "readmeExcerpt": "# 🎭 The Agency: AI Specialists Ready to Transform Your Workflow > **A complete AI agency at your fingertips** - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables. [![GitHub stars](https://img.shields.io/github/stars/msitarzewski/agency-agents?style=social)](https://github.com/msitarzewski/agency-agents) [![License: MIT](https://img.shields.io/badge/License-MIT-yello…",
+      "repository": "msitarzewski/agency-agents",
+      "score": 179346.0,
       "source": "GitHub description/README",
       "starDelta": null,
-      "stars": 572461,
+      "stars": 179346,
       "summary": {
-        "cacheKey": "c35eabad88684d9de0bd28f6",
+        "cacheKey": "a60c41362d7e9bca68632d44",
         "cacheNamespace": "llm:gpt-6.3-astra",
-        "en": "This project aims to help people master programming by recreating their favorite technologies from scratch. It emphasizes hands-on learning through building technologies.",
+        "en": "This open-source project provides a collection of specialized AI agents, covering roles such as frontend experts, Reddit community specialists, whimsy injectors, and reality checkers. Each agent has a distinct personality, process, and set of proven deliverables.",
         "generatedBy": "llm",
         "highlights": [
-          "从零重现技术",
-          "通过实践掌握编程",
-          "面向喜爱的技术"
+          "Specialized AI agents",
+          "Distinct agent personalities",
+          "Defined processes",
+          "Proven deliverables",
+          "Broad role coverage"
         ],
         "source": "GitHub description/README",
         "translationAvailable": true,
         "useCases": [
-          "练习编程",
-          "通过构建技术进行学习",
-          "探索如何从零实现技术"
+          "Frontend development assistance",
+          "Reddit community work",
+          "Adding creative whimsy",
+          "Reality checking"
         ],
-        "zh": "该项目旨在通过从零开始重现你喜爱的技术来掌握编程。它强调以实践方式学习和构建技术。"
+        "zh": "这是一个由多个专业化 AI agent 组成的开源项目，覆盖前端开发、Reddit 社区运营、创意表达和现实检验等角色。每个 agent 都具有专门的个性、工作流程和经过验证的交付成果。"
       },
-      "topics": [
-        "awesome-list",
-        "free",
-        "programming",
-        "tutorial-code",
-        "tutorial-exercises",
-        "tutorials"
-      ],
+      "topics": [],
       "trendingScore": null,
-      "updatedAt": "2026-12-31T07:42:51Z",
-      "url": "https://github.com/codecrafters-io/build-your-own-x",
+      "updatedAt": "2027-01-01T07:53:22Z",
+      "url": "https://github.com/msitarzewski/agency-agents",
       "useCases": [
-        "练习编程",
-        "通过构建技术进行学习",
-        "探索如何从零实现技术"
+        "Frontend development assistance",
+        "Reddit community work",
+        "Adding creative whimsy",
+        "Reality checking"
       ]
     },
     {
       "activity": {
-        "issues": 0.0,
-        "prs": 2.0,
-        "pushes": 0.0,
+        "issues": 28.0,
+        "prs": 14.0,
+        "pushes": 3.0,
         "releases": 0.0,
-        "score": 0.004
+        "score": 0.5323196180555556
       },
       "activityScore": null,
-      "capturedAt": "2026-12-31T15:43:22+08:00",
+      "capturedAt": "2027-01-01T15:52:51+08:00",
       "dataComplete": false,
-      "description": "😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chance to catch up with the existing ones]",
+      "description": "A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io",
       "forkDelta": null,
-      "forks": 39453,
+      "forks": 10709,
       "highlights": [
-        "涵盖多种有趣主题",
-        "以 Awesome 列表为核心",
-        "暂时关闭 Pull Request"
+        "Cross-platform desktop application",
+        "Supports multiple AI coding and agent tools",
+        "One-click API provider switching",
+        "Centralized MCP, Skills, and prompt management",
+        "Built with Tauri 2"
       ],
-      "language": null,
-      "pushedAt": "2026-09-02T02:10:47Z",
+      "language": "Rust",
+      "pushedAt": "2027-01-01T05:11:32Z",
       "rank": 2,
-      "readmeExcerpt": "<div align=\"center\"> <img width=\"500\" height=\"350\" src=\"media/logo.svg\" alt=\"Awesome\"> <br> <br> <br> <br> <div> <sub>Check out my macOS app</sub> <br> <h2> <a href=\"https://sindresorhus.com/supercharge\">Supercharge</a> <br> <sup>Elevate your Mac experience</sup> </h2> </div> <br> <br> <br> <br> <hr> <p> <sup> <a href=\"https://github.com/sponsors/sindresorhus\">My open source work is supported by the community</a> </sup> </p> <p> <sup>Special thanks to:</sup> <br> <br> <br> <a href=\"https://depo…",
-      "repository": "sindresorhus/awesome",
-      "score": 561655.0,
+      "readmeExcerpt": "<div align=\"center\"> # CC Switch ### The All-in-One Manager for Claude Code, Claude Desktop, Codex, Gemini CLI, Grok Build, OpenCode, OpenClaw, Hermes Agent, Pi, MiniMax Code, Kimi Code, DeepSeek Harness, Antigravity, Oh My Pi, GitHub Copilot CLI, WorkBuddy, WorkBuddy Code, ZCode, Qoder CLI & Step Code **Switch API providers in one click and manage MCP, Skills, and Prompts in one place — no more hand-editing JSON / TOML / YAML config files.** [![Version](https://img.shields.io/github/v/release/…",
+      "repository": "farion1231/cc-switch",
+      "score": 165586.0,
       "source": "GitHub description/README",
       "starDelta": null,
-      "stars": 561655,
+      "stars": 165586,
       "summary": {
-        "cacheKey": "f448ee6c38d1b2c7dcaa8232",
+        "cacheKey": "d09d0fdaded7b99d85bd7d33",
         "cacheNamespace": "llm:gpt-6.3-astra",
-        "en": "This repository is a collection of Awesome lists covering many interesting topics. Pull requests are temporarily disabled while the maintainer catches up with existing submissions.",
+        "en": "CC Switch is a cross-platform desktop tool for managing Claude Code, Codex, Gemini CLI, OpenCode, DeepSeek Harness, and other AI coding and agent tools. It lets users switch API providers and manage MCP, Skills, and prompts in one place without manually editing JSON, TOML, or YAML configuration files.",
         "generatedBy": "llm",
         "highlights": [
-          "涵盖多种有趣主题",
-          "以 Awesome 列表为核心",
-          "暂时关闭 Pull Request"
+          "Cross-platform desktop application",
+          "Supports multiple AI coding and agent tools",
+          "One-click API provider switching",
+          "Centralized MCP, Skills, and prompt management",
+          "Built with Tauri 2"
         ],
         "source": "GitHub description/README",
         "translationAvailable": true,
         "useCases": [
-          "发现不同主题的精选资源",
-          "浏览和参考 Awesome 列表",
-          "查找感兴趣领域的相关内容"
+          "Switching between API providers",
+          "Managing configurations for multiple AI tools",
+          "Organizing MCP servers, Skills, and prompts",
+          "Avoiding manual edits to JSON, TOML, and YAML files"
         ],
-        "zh": "这是一个收集各类有趣主题的 Awesome 资源列表项目。仓库当前暂时关闭了 Pull Request，直到维护者处理完现有请求。"
+        "zh": "CC Switch 是一款跨平台桌面工具，用于统一管理 Claude Code、Codex、Gemini CLI、OpenCode、DeepSeek Harness 等多种 AI 编程与智能体工具。它支持一键切换 API 供应商，并集中管理 MCP、Skills 和提示词，减少手动修改 JSON、TOML 或 YAML 配置文件的需要。"
       },
       "topics": [
-        "awesome",
-        "awesome-list",
-        "lists",
-        "resources",
-        "unicorns"
-      ],
-      "trendingScore": null,
-      "updatedAt": "2026-12-31T07:42:25Z",
-      "url": "https://github.com/sindresorhus/awesome",
-      "useCases": [
-        "发现不同主题的精选资源",
-        "浏览和参考 Awesome 列表",
-        "查找感兴趣领域的相关内容"
-      ]
-    },
-    {
-      "activity": {
-        "issues": 8.0,
-        "prs": 11.0,
-        "pushes": 10.0,
-        "releases": 0.0,
-        "score": 0.47908767361111115
-      },
-      "activityScore": null,
-      "capturedAt": "2026-12-31T15:43:22+08:00",
-      "dataComplete": false,
-      "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
-      "forkDelta": null,
-      "forks": 122313,
-      "highlights": [
-        "支持从应用行为到原生二进制文件的逆向分析",
-        "强调重新构想分析对象",
-        "提供 Discord 社区"
-      ],
-      "language": "TypeScript",
-      "pushedAt": "2026-12-30T17:27:47Z",
-      "rank": 3,
-      "readmeExcerpt": "<div align=\"center\"> <img src=\"docs/assets/rea-logo.png\" alt=\"REA: Reverse Engineer Anything logo\" width=\"200\"> # REA: Reverse Engineer Anything **See a feature you like. Understand how it works, down to the binary level.** Ask your coding agent about an app, a game or a website. REA lets it look inside,<br /> explain how a feature works, show the evidence, and build a version for your project. [![GitHub stars](https://img.shields.io/github/stars/morluto/rea?style=flat-square&logo=github)](http…",
-      "repository": "morluto/rea",
-      "score": 517624.0,
-      "source": "GitHub description/README",
-      "starDelta": null,
-      "stars": 517624,
-      "summary": {
-        "cacheKey": "4b6f71b8bb73fb9cc514297d",
-        "cacheNamespace": "llm:gpt-6.3-astra",
-        "en": "RE is an open-source project for reverse engineering, covering analysis from application behavior down to native binaries. It also emphasizes reimagining what is analyzed and provides a Discord community link.",
-        "generatedBy": "llm",
-        "highlights": [
-          "支持从应用行为到原生二进制文件的逆向分析",
-          "强调重新构想分析对象",
-          "提供 Discord 社区"
-        ],
-        "source": "GitHub description/README",
-        "translationAvailable": true,
-        "useCases": [
-          "逆向分析应用行为",
-          "分析原生二进制文件",
-          "参与 RE Discord 社区"
-        ],
-        "zh": "RE 是一个用于逆向分析的开源项目，目标是从应用行为一直分析到原生二进制文件。项目也强调对分析结果进行重新构想，并提供 Discord 社区链接。"
-      },
-      "topics": [
-        "agent-skills",
-        "ai",
-        "android",
-        "blood",
+        "ai-tools",
         "claude-code",
-        "cli",
-        "cpp",
-        "dsh-plugin",
-        "html",
-        "java",
-        "javascript",
-        "linux",
+        "codex",
+        "deepseek-harness",
+        "desktop-app",
+        "grok",
+        "grokbuild",
+        "hermes",
+        "kimi-code",
         "mcp",
-        "nodejs",
-        "python",
-        "rea",
-        "react",
-        "rust",
-        "touhou",
-        "typescript"
-      ],
-      "trendingScore": null,
-      "updatedAt": "2026-12-31T07:43:45Z",
-      "url": "https://github.com/morluto/rea",
-      "useCases": [
-        "逆向分析应用行为",
-        "分析原生二进制文件",
-        "参与 RE Discord 社区"
-      ]
-    },
-    {
-      "activity": {
-        "issues": 7.0,
-        "prs": 9.0,
-        "pushes": 0.0,
-        "releases": 0.0,
-        "score": 0.42188263888888894
-      },
-      "activityScore": null,
-      "capturedAt": "2026-12-31T15:43:22+08:00",
-      "dataComplete": false,
-      "description": "A collective list of free APIs",
-      "forkDelta": null,
-      "forks": 58095,
-      "highlights": [
-        "免费 API 汇总",
-        "开源项目",
-        "集中式 API 列表"
-      ],
-      "language": "Python",
-      "pushedAt": "2026-12-27T07:32:06Z",
-      "rank": 4,
-      "readmeExcerpt": "<h1 align=\"center\">Public APIs</h1> <div align=\"center\">Sponsored by</div> <br/> <div> <p align=\"center\"><a href=\"https://apilayer.com/products?utm_source=Github&utm_medium=Referral&utm_campaign=Public-apis-repo&utm_content=sponsored\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\".github/cs1586-APILayerLogoUpdate2022-LJ_v2-HighRes.png\" width=\"220px\"><source media=\"(prefers-color-scheme: light)\" srcset=\".github/cs1586-APILayerLogoUpdate2022-LJ_v2-HighRes.png\" width=\"220px\"><img a…",
-      "repository": "public-apis/public-apis",
-      "score": 507466.0,
-      "source": "GitHub description/README",
-      "starDelta": null,
-      "stars": 507466,
-      "summary": {
-        "cacheKey": "35a2cee8e41b384b151d0970",
-        "cacheNamespace": "llm:gpt-6.3-astra",
-        "en": "Public APIs is an open-source project that maintains a collective list of free APIs. It provides a centralized resource for discovering and browsing available free APIs.",
-        "generatedBy": "llm",
-        "highlights": [
-          "免费 API 汇总",
-          "开源项目",
-          "集中式 API 列表"
-        ],
-        "source": "GitHub description/README",
-        "translationAvailable": true,
-        "useCases": [
-          "查找免费的 API",
-          "浏览可用的 API 资源",
-          "为项目寻找 API 服务"
-        ],
-        "zh": "Public APIs 是一个汇集免费 API 的开源项目。它为用户提供一个集中查找和浏览免费 API 的列表。"
-      },
-      "topics": [
-        "api",
-        "apis",
-        "dataset",
-        "development",
-        "free",
-        "list",
-        "lists",
         "open-source",
-        "public",
-        "public-api",
-        "public-apis",
-        "resources",
-        "software"
+        "opencode",
+        "pi",
+        "provider-management",
+        "rust",
+        "skills",
+        "skills-management",
+        "tauri",
+        "wsl-support"
       ],
       "trendingScore": null,
-      "updatedAt": "2026-12-31T07:35:07Z",
-      "url": "https://github.com/public-apis/public-apis",
+      "updatedAt": "2027-01-01T07:48:30Z",
+      "url": "https://github.com/farion1231/cc-switch",
       "useCases": [
-        "查找免费的 API",
-        "浏览可用的 API 资源",
-        "为项目寻找 API 服务"
+        "Switching between API providers",
+        "Managing configurations for multiple AI tools",
+        "Organizing MCP servers, Skills, and prompts",
+        "Avoiding manual edits to JSON, TOML, and YAML files"
       ]
     },
     {
       "activity": {
         "issues": 29.0,
-        "prs": 18.0,
-        "pushes": 2.0,
+        "prs": 34.0,
+        "pushes": 3.0,
         "releases": 0.0,
-        "score": 0.5362050347222223
+        "score": 0.5728793402777779
       },
       "activityScore": null,
-      "capturedAt": "2026-12-31T15:43:22+08:00",
+      "capturedAt": "2027-01-01T15:52:51+08:00",
       "dataComplete": false,
-      "description": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
+      "description": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
       "forkDelta": null,
-      "forks": 46915,
+      "forks": 23551,
       "highlights": [
-        "开源代码库",
-        "包含课程内容",
-        "覆盖数学、编程和计算机科学",
-        "免费学习"
+        "Self-hosted and extensible",
+        "Supports fully offline operation",
+        "Connects to Ollama",
+        "Supports OpenAI-compatible APIs",
+        "Supports Agent Client Protocol",
+        "Available through Python and Docker"
       ],
-      "language": "TypeScript",
-      "pushedAt": "2026-12-30T19:15:03Z",
-      "rank": 5,
-      "readmeExcerpt": "[![freeCodeCamp Social Banner](https://cdn.freecodecamp.org/platform/universal/fcc_banner_new.png)](https://www.freecodecamp.org/) [![first-timers-only Friendly](https://img.shields.io/badge/first--timers--only-friendly-blue.svg)](https://www.firsttimersonly.com/) [![Discord](https://img.shields.io/discord/692816967895220344?logo=discord&label=Discord&color=5865F2)](https://discord.gg/PRyKn3Vbay) [![LFX Active Contributors](https://insights.linuxfoundation.org/api/badge/active-contributors?proj…",
-      "repository": "freeCodeCamp/freeCodeCamp",
-      "score": 460743.0,
+      "language": "Svelte",
+      "pushedAt": "2027-01-01T02:53:16Z",
+      "rank": 3,
+      "readmeExcerpt": "<h2>Open WebUI</h2> <p>Open WebUI is <a href=\"https://docs.openwebui.com/\"><strong>a home for AI</strong></a>: an extensible, easy-to-use, self-hosted platform built to run entirely offline. Connect local models through Ollama, use OpenAI-compatible APIs for local and cloud models, or add agents through <a href=\"https://docs.openwebui.com/features/open-terminal/agents\">Agent Client Protocol (ACP)</a>.</p> [English](README.md) | [简体中文](README.zh.md) | [繁體中文](README.zht.md) | [한국어](README.ko.md)…",
+      "repository": "open-webui/open-webui",
+      "score": 162634.0,
       "source": "GitHub description/README",
       "starDelta": null,
-      "stars": 460743,
+      "stars": 162634,
       "summary": {
-        "cacheKey": "2ac9708ae6b60d7f1cc55d01",
+        "cacheKey": "3735bf76b4af3c7967068294",
         "cacheNamespace": "llm:gpt-6.3-astra",
-        "en": "The open-source codebase and curriculum for freeCodeCamp.org. It provides free learning content in mathematics, programming, and computer science.",
+        "en": "Open WebUI is a user-friendly, extensible, self-hosted AI platform that can run fully offline. It connects to local models through Ollama, to local or cloud models through OpenAI-compatible APIs, and can add agents through the Agent Client Protocol.",
         "generatedBy": "llm",
         "highlights": [
-          "开源代码库",
-          "包含课程内容",
-          "覆盖数学、编程和计算机科学",
-          "免费学习"
+          "Self-hosted and extensible",
+          "Supports fully offline operation",
+          "Connects to Ollama",
+          "Supports OpenAI-compatible APIs",
+          "Supports Agent Client Protocol",
+          "Available through Python and Docker"
         ],
         "source": "GitHub description/README",
         "translationAvailable": true,
         "useCases": [
-          "学习数学",
-          "学习编程",
-          "学习计算机科学"
+          "Access local AI models through a web interface",
+          "Connect local and cloud AI services",
+          "Run an AI interface in offline environments",
+          "Add agent capabilities",
+          "Deploy through Docker or Python"
         ],
-        "zh": "freeCodeCamp.org 的开源代码库和课程项目。它提供免费的数学、编程和计算机科学学习内容。"
-      },
-      "topics": [
-        "careers",
-        "certification",
-        "community",
-        "curriculum",
-        "d3",
-        "education",
-        "freecodecamp",
-        "javascript",
-        "learn-to-code",
-        "math",
-        "nodejs",
-        "nonprofits",
-        "programming",
-        "react",
-        "teachers"
-      ],
-      "trendingScore": null,
-      "updatedAt": "2026-12-31T07:36:15Z",
-      "url": "https://github.com/freeCodeCamp/freeCodeCamp",
-      "useCases": [
-        "学习数学",
-        "学习编程",
-        "学习计算机科学"
-      ]
-    },
-    {
-      "activity": {
-        "issues": 7.0,
-        "prs": 21.0,
-        "pushes": 1.0,
-        "releases": 0.0,
-        "score": 0.5027456597222223
-      },
-      "activityScore": null,
-      "capturedAt": "2026-12-31T15:43:22+08:00",
-      "dataComplete": false,
-      "description": ":books: Freely available programming books",
-      "forkDelta": null,
-      "forks": 67467,
-      "highlights": [
-        "免费编程书籍",
-        "开源项目",
-        "编程学习资源"
-      ],
-      "language": "Python",
-      "pushedAt": "2026-12-31T02:30:57Z",
-      "rank": 6,
-      "readmeExcerpt": "# List of Free Learning Resources In Many Languages <div align=\"center\" markdown=\"1\"> [![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome)&#160; [![License: CC BY 4.0](https://img.shields.io/github/license/EbookFoundation/free-programming-books)](https://creativecommons.org/licenses/by/4.0/)&#160; [![Hacktoberfest 2025 stats](https://img.shields.io/github/hacktoberfest/2025/EbookFoundation/fre…",
-      "repository": "EbookFoundation/free-programming-books",
-      "score": 404619.0,
-      "source": "GitHub description/README",
-      "starDelta": null,
-      "stars": 404619,
-      "summary": {
-        "cacheKey": "a527b4f915c05b1b900fa029",
-        "cacheNamespace": "llm:gpt-6.3-astra",
-        "en": "This open-source project collects freely available programming books. It provides resources for finding and learning from programming-related books.",
-        "generatedBy": "llm",
-        "highlights": [
-          "免费编程书籍",
-          "开源项目",
-          "编程学习资源"
-        ],
-        "source": "GitHub description/README",
-        "translationAvailable": true,
-        "useCases": [
-          "查找免费编程书籍",
-          "获取编程学习资源"
-        ],
-        "zh": "这是一个收集免费编程书籍的开源项目。它为学习和查找编程相关书籍提供资源。"
-      },
-      "topics": [
-        "books",
-        "education",
-        "hacktoberfest",
-        "list",
-        "resource"
-      ],
-      "trendingScore": null,
-      "updatedAt": "2026-12-31T07:32:45Z",
-      "url": "https://github.com/EbookFoundation/free-programming-books",
-      "useCases": [
-        "查找免费编程书籍",
-        "获取编程学习资源"
-      ]
-    },
-    {
-      "activity": {
-        "issues": 55.0,
-        "prs": 38.0,
-        "pushes": 0.0,
-        "releases": 0.0,
-        "score": 0.6360000000000001
-      },
-      "activityScore": null,
-      "capturedAt": "2026-12-31T15:43:22+08:00",
-      "dataComplete": false,
-      "description": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
-      "forkDelta": null,
-      "forks": 83327,
-      "highlights": [
-        "AI focused on doing things",
-        "Claims support for any OS",
-        "Claims support for any platform",
-        "Lobster-themed identity"
-      ],
-      "language": "TypeScript",
-      "pushedAt": "2026-12-31T07:45:05Z",
-      "rank": 7,
-      "readmeExcerpt": "# OpenClaw 🦞 — Your assistant, on your devices, in your chats <p align=\"center\"> <picture> <source media=\"(prefers-color-scheme: light)\" srcset=\"https://raw.githubusercontent.com/openclaw/openclaw/main/docs/assets/openclaw-banner-light.png\"> <img src=\"https://raw.githubusercontent.com/openclaw/openclaw/main/docs/assets/openclaw-banner-dark.png\" alt=\"OpenClaw — EXFOLIATE! EXFOLIATE! Your AI assistant, running on your own devices.\"> </picture> </p> <p align=\"center\"> <a href=\"https://github.com/o…",
-      "repository": "openclaw/openclaw",
-      "score": 397166.0,
-      "source": "GitHub description/README",
-      "starDelta": null,
-      "stars": 397166,
-      "summary": {
-        "cacheKey": "65c65c55957d1e54a0f7c72b",
-        "cacheNamespace": "llm:gpt-6.3-astra",
-        "en": "OpenClaw presents itself as an AI that “really does things.” Its README claims support for any operating system and platform, with “the lobster way” as its project identity.",
-        "generatedBy": "llm",
-        "highlights": [
-          "AI focused on doing things",
-          "Claims support for any OS",
-          "Claims support for any platform",
-          "Lobster-themed identity"
-        ],
-        "source": "GitHub description/README",
-        "translationAvailable": true,
-        "useCases": [
-          "Using an AI intended to perform tasks",
-          "Cross-platform AI usage"
-        ],
-        "zh": "OpenClaw 将自己定位为一个“真正做事的 AI”项目。README 声称其支持任意操作系统和平台，并以“龙虾方式”作为项目标识。"
+        "zh": "Open WebUI 是一个易于使用、可扩展的自托管 AI 平台，支持完全离线运行。它可通过 Ollama 连接本地模型，通过兼容 OpenAI 的 API 连接本地或云端模型，也可通过 Agent Client Protocol 添加智能体。"
       },
       "topics": [
         "ai",
-        "assistant",
-        "crustacean",
-        "molty",
-        "openclaw",
-        "own-your-data",
-        "personal"
+        "llm",
+        "llm-ui",
+        "llm-webui",
+        "llms",
+        "mcp",
+        "ollama",
+        "ollama-webui",
+        "open-webui",
+        "openai",
+        "openapi",
+        "rag",
+        "self-hosted",
+        "ui",
+        "webui"
       ],
       "trendingScore": null,
-      "updatedAt": "2026-12-31T07:37:22Z",
-      "url": "https://github.com/openclaw/openclaw",
+      "updatedAt": "2027-01-01T07:54:24Z",
+      "url": "https://github.com/open-webui/open-webui",
       "useCases": [
-        "Using an AI intended to perform tasks",
-        "Cross-platform AI usage"
+        "Access local AI models through a web interface",
+        "Connect local and cloud AI services",
+        "Run an AI interface in offline environments",
+        "Add agent capabilities",
+        "Deploy through Docker or Python"
       ]
     },
     {
       "activity": {
-        "issues": 0.0,
-        "prs": 1.0,
+        "issues": 87.0,
+        "prs": 0.0,
         "pushes": 0.0,
         "releases": 0.0,
-        "score": 0.002
+        "score": 0.6174631944444444
       },
       "activityScore": null,
-      "capturedAt": "2026-12-31T15:43:22+08:00",
+      "capturedAt": "2027-01-01T15:52:51+08:00",
       "dataComplete": false,
-      "description": "Learn how to design large-scale systems. Prep for the system design interview.  Includes Anki flashcards.",
+      "description": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.",
       "forkDelta": null,
-      "forks": 59698,
+      "forks": 24944,
       "highlights": [
-        "Large-scale system design fundamentals",
-        "Scalability, performance, availability, and consistency",
-        "Load balancing, caching, databases, and messaging",
-        "System design interview questions with solutions",
-        "Object-oriented design interview questions with solutions",
-        "Anki flashcard decks",
-        "Community contributions and translations"
-      ],
-      "language": "Python",
-      "pushedAt": "2026-09-15T01:10:09Z",
-      "rank": 8,
-      "readmeExcerpt": "*[English](README.md) ∙ [日本語](README-ja.md) ∙ [简体中文](README-zh-Hans.md) ∙ [繁體中文](README-zh-TW.md) | [العَرَبِيَّة‎](https://github.com/donnemartin/system-design-primer/issues/170) ∙ [বাংলা](https://github.com/donnemartin/system-design-primer/issues/220) ∙ [Português do Brasil](https://github.com/donnemartin/system-design-primer/issues/40) ∙ [Deutsch](https://github.com/donnemartin/system-design-primer/issues/186) ∙ [ελληνικά](https://github.com/donnemartin/system-design-primer/issues/130) ∙ [עב…",
-      "repository": "donnemartin/system-design-primer",
-      "score": 382341.0,
-      "source": "GitHub description/README",
-      "starDelta": null,
-      "stars": 382341,
-      "summary": {
-        "cacheKey": "aba2216c3fcefd99f717bb3e",
-        "cacheNamespace": "llm:gpt-6.3-astra",
-        "en": "An open-source collection for learning how to design large-scale, scalable systems and preparing for system design interviews. It covers topics such as scalability, caching, databases, load balancing, and communication, and includes solved system design and object-oriented design questions plus Anki flashcards.",
-        "generatedBy": "llm",
-        "highlights": [
-          "Large-scale system design fundamentals",
-          "Scalability, performance, availability, and consistency",
-          "Load balancing, caching, databases, and messaging",
-          "System design interview questions with solutions",
-          "Object-oriented design interview questions with solutions",
-          "Anki flashcard decks",
-          "Community contributions and translations"
-        ],
-        "source": "GitHub description/README",
-        "translationAvailable": true,
-        "useCases": [
-          "Prepare for system design interviews",
-          "Review scalable system design concepts",
-          "Practice system design questions",
-          "Study object-oriented design interview questions",
-          "Memorize key concepts with spaced repetition"
-        ],
-        "zh": "这是一个用于学习大型、可扩展系统设计的开源资源集合，也用于准备系统设计面试。项目涵盖可扩展性、缓存、数据库、负载均衡、通信等主题，并提供带解答的系统设计和面向对象设计面试题及 Anki 抽认卡。"
-      },
-      "topics": [
-        "design",
-        "design-patterns",
-        "design-system",
-        "development",
-        "interview",
-        "interview-practice",
-        "interview-questions",
-        "programming",
-        "python",
-        "system",
-        "web",
-        "web-application",
-        "webapp"
-      ],
-      "trendingScore": null,
-      "updatedAt": "2026-12-31T07:20:48Z",
-      "url": "https://github.com/donnemartin/system-design-primer",
-      "useCases": [
-        "Prepare for system design interviews",
-        "Review scalable system design concepts",
-        "Practice system design questions",
-        "Study object-oriented design interview questions",
-        "Memorize key concepts with spaced repetition"
-      ]
-    },
-    {
-      "activity": {
-        "issues": 0.0,
-        "prs": 4.0,
-        "pushes": 0.0,
-        "releases": 0.0,
-        "score": 0.41793819444444447
-      },
-      "activityScore": null,
-      "capturedAt": "2026-12-31T15:43:22+08:00",
-      "dataComplete": false,
-      "description": "Interactive roadmaps, guides and other educational content to help developers grow in their careers.",
-      "forkDelta": null,
-      "forks": 45557,
-      "highlights": [
-        "Interactive roadmaps",
-        "Developer guides",
-        "Educational content",
-        "Career growth support"
+        "Runs in the terminal",
+        "Understands the codebase",
+        "Uses natural language commands",
+        "Executes routine coding tasks",
+        "Explains complex code",
+        "Handles Git workflows"
       ],
       "language": "TypeScript",
-      "pushedAt": "2026-12-28T15:37:26Z",
-      "rank": 9,
-      "readmeExcerpt": "<p align=\"center\"> <a href=\"https://roadmap.sh/\"><img src=\"https://roadmap.sh/img/brand.png\" height=\"70\"></a> <h2 align=\"center\"><a href=\"https://roadmap.sh\">roadmap.sh</a></h2> <p align=\"center\">Community-driven roadmaps, articles and resources for developers</p> <p align=\"center\"> <a href=\"https://roadmap.sh/roadmaps\"> <img src=\"https://img.shields.io/badge/%E2%9C%A8-Roadmaps%20-0a0a0a.svg?style=flat&colorA=0a0a0a\" alt=\"roadmaps\" /> </a> <a href=\"https://roadmap.sh/best-practices\"> <img src=\"…",
-      "repository": "nilbuild/developer-roadmap",
-      "score": 374840.0,
+      "pushedAt": "2026-12-31T21:25:19Z",
+      "rank": 4,
+      "readmeExcerpt": "# Claude Code ![](https://img.shields.io/badge/Node.js-18%2B-brightgreen?style=flat-square) [![npm]](https://www.npmjs.com/package/@anthropic-ai/claude-code) [npm]: https://img.shields.io/npm/v/@anthropic-ai/claude-code.svg?style=flat-square Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows -- all through natural language commands. Use it in your…",
+      "repository": "anthropics/claude-code",
+      "score": 161152.0,
       "source": "GitHub description/README",
       "starDelta": null,
-      "stars": 374840,
+      "stars": 161152,
       "summary": {
-        "cacheKey": "3c882167a8efb8c33646aec9",
+        "cacheKey": "901ecc5ce0b4f3e36662cc7b",
         "cacheNamespace": "llm:gpt-6.3-astra",
-        "en": "This open-source project provides interactive roadmaps, guides, and other educational content for developers. It aims to help developers grow in their careers.",
+        "en": "Claude Code is an agentic coding tool that runs in the terminal and understands your codebase. Through natural language commands, it helps users code faster by handling routine tasks, explaining complex code, and managing Git workflows.",
         "generatedBy": "llm",
         "highlights": [
-          "Interactive roadmaps",
-          "Developer guides",
-          "Educational content",
-          "Career growth support"
+          "Runs in the terminal",
+          "Understands the codebase",
+          "Uses natural language commands",
+          "Executes routine coding tasks",
+          "Explains complex code",
+          "Handles Git workflows"
         ],
         "source": "GitHub description/README",
         "translationAvailable": true,
         "useCases": [
-          "规划开发者成长路径",
-          "查阅开发指南",
-          "学习相关教育内容",
-          "支持职业发展"
+          "Speeding up coding tasks",
+          "Automating routine work",
+          "Understanding complex code",
+          "Managing Git workflows"
         ],
-        "zh": "这是一个面向开发者的开源项目，提供交互式路线图、指南及其他教育内容。其目标是帮助开发者在职业发展中持续成长。"
+        "zh": "Claude Code 是一个运行在终端中的智能编码工具，能够理解代码库，并通过自然语言命令帮助用户更快地编程。它可以执行日常任务、解释复杂代码，并处理 Git 工作流。"
+      },
+      "topics": [],
+      "trendingScore": null,
+      "updatedAt": "2027-01-01T07:04:49Z",
+      "url": "https://github.com/anthropics/claude-code",
+      "useCases": [
+        "Speeding up coding tasks",
+        "Automating routine work",
+        "Understanding complex code",
+        "Managing Git workflows"
+      ]
+    },
+    {
+      "activity": {
+        "issues": 18.0,
+        "prs": 19.0,
+        "pushes": 26.0,
+        "releases": 1.0,
+        "score": 0.5263786458333333
+      },
+      "activityScore": null,
+      "capturedAt": "2027-01-01T15:52:51+08:00",
+      "dataComplete": false,
+      "description": "The React Framework",
+      "forkDelta": null,
+      "forks": 32179,
+      "highlights": [
+        "React 框架",
+        "开源项目"
+      ],
+      "language": "JavaScript",
+      "pushedAt": "2026-12-31T23:41:12Z",
+      "rank": 5,
+      "readmeExcerpt": "<div align=\"center\"> <a href=\"https://nextjs.org\"> <picture> <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://assets.vercel.com/image/upload/v1662130559/nextjs/Icon_dark_background.png\"> <img alt=\"Next.js logo\" src=\"https://assets.vercel.com/image/upload/v1662130559/nextjs/Icon_light_background.png\" height=\"128\"> </picture> </a> <h1>Next.js</h1> <a href=\"https://vercel.com\"><img alt=\"Vercel logo\" src=\"https://img.shields.io/badge/MADE%20BY%20Vercel-000000.svg?style=for-the-badge&log…",
+      "repository": "vercel/next.js",
+      "score": 144237.0,
+      "source": "GitHub description/README",
+      "starDelta": null,
+      "stars": 144237,
+      "summary": {
+        "cacheKey": "3e8a9174b273739a34e611dd",
+        "cacheNamespace": "llm:gpt-6.3-astra",
+        "en": "Next.js is a React framework. It is designed for building React applications.",
+        "generatedBy": "llm",
+        "highlights": [
+          "React 框架",
+          "开源项目"
+        ],
+        "source": "GitHub description/README",
+        "translationAvailable": true,
+        "useCases": [
+          "构建 React 应用"
+        ],
+        "zh": "Next.js 是一个 React 框架。该项目旨在用于构建 React 应用。"
       },
       "topics": [
-        "angular-roadmap",
-        "backend-roadmap",
-        "blockchain-roadmap",
-        "computer-science",
-        "dba-roadmap",
-        "developer-roadmap",
-        "devops-roadmap",
-        "frontend-roadmap",
-        "go-roadmap",
-        "java-roadmap",
-        "javascript-roadmap",
-        "nodejs-roadmap",
-        "python-roadmap",
-        "qa-roadmap",
-        "react-roadmap",
-        "roadmap",
-        "software-architect-roadmap",
-        "vue-roadmap"
+        "blog",
+        "browser",
+        "compiler",
+        "components",
+        "hybrid",
+        "nextjs",
+        "node",
+        "react",
+        "server-rendering",
+        "ssg",
+        "static",
+        "static-site-generator",
+        "universal",
+        "vercel"
       ],
       "trendingScore": null,
-      "updatedAt": "2026-12-31T07:41:05Z",
-      "url": "https://github.com/nilbuild/developer-roadmap",
+      "updatedAt": "2027-01-01T07:42:18Z",
+      "url": "https://github.com/vercel/next.js",
       "useCases": [
-        "规划开发者成长路径",
-        "查阅开发指南",
-        "学习相关教育内容",
-        "支持职业发展"
+        "构建 React 应用"
+      ]
+    },
+    {
+      "activity": {
+        "issues": 32.0,
+        "prs": 31.0,
+        "pushes": 6.0,
+        "releases": 0.0,
+        "score": 0.571410763888889
+      },
+      "activityScore": null,
+      "capturedAt": "2027-01-01T15:52:51+08:00",
+      "dataComplete": false,
+      "description": "Material UI: Comprehensive React component library that implements Google's Material Design. Free forever.",
+      "forkDelta": null,
+      "forks": 32468,
+      "highlights": [
+        "全面的 React 组件库",
+        "实现 Google Material Design",
+        "永久免费"
+      ],
+      "language": "JavaScript",
+      "pushedAt": "2027-01-01T00:32:17Z",
+      "rank": 6,
+      "readmeExcerpt": "<!-- lint disable mui-first-block-heading --> <!-- #host-reference --> <p align=\"center\"> <a href=\"https://mui.com/core/\" target=\"_blank\"><img width=\"150\" height=\"133\" src=\"https://mui.com/static/logo.svg\" alt=\"Material UI logo\"></a> </p> <h1 align=\"center\">Material UI</h1> <div align=\"center\"> [![license](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE) [![npm latest package](https://img.shields.io/npm/v/@mui/material/latest.svg)](https://www.npmjs.com/package/@mui/material) [![npm…",
+      "repository": "mui/material-ui",
+      "score": 99620.0,
+      "source": "GitHub description/README",
+      "starDelta": null,
+      "stars": 99620,
+      "summary": {
+        "cacheKey": "eb4a0bdd9c1b39e77a623304",
+        "cacheNamespace": "llm:gpt-6.3-astra",
+        "en": "Material UI is a comprehensive React component library that implements Google’s Material Design. It is free forever.",
+        "generatedBy": "llm",
+        "highlights": [
+          "全面的 React 组件库",
+          "实现 Google Material Design",
+          "永久免费"
+        ],
+        "source": "GitHub description/README",
+        "translationAvailable": true,
+        "useCases": [
+          "构建基于 React 的用户界面",
+          "使用 Material Design 组件开发应用"
+        ],
+        "zh": "Material UI 是一个全面的 React 组件库，实现了 Google Material Design。该项目永久免费。"
+      },
+      "topics": [
+        "design-system",
+        "material-design",
+        "material-ui",
+        "react",
+        "react-components"
+      ],
+      "trendingScore": null,
+      "updatedAt": "2027-01-01T07:11:59Z",
+      "url": "https://github.com/mui/material-ui",
+      "useCases": [
+        "构建基于 React 的用户界面",
+        "使用 Material Design 组件开发应用"
+      ]
+    },
+    {
+      "activity": {
+        "issues": 32.0,
+        "prs": 27.0,
+        "pushes": 27.0,
+        "releases": 0.0,
+        "score": 0.5680000000000001
+      },
+      "activityScore": null,
+      "capturedAt": "2027-01-01T15:52:51+08:00",
+      "dataComplete": false,
+      "description": "Odoo. Open Source Apps To Grow Your Business.",
+      "forkDelta": null,
+      "forks": 34653,
+      "highlights": [
+        "开源",
+        "面向企业",
+        "提供业务应用"
+      ],
+      "language": "Python",
+      "pushedAt": "2027-01-01T07:55:28Z",
+      "rank": 7,
+      "readmeExcerpt": "# Odoo [![Build Status](https://runbot.odoo.com/runbot/badge/flat/1/master.svg)](https://runbot.odoo.com/runbot) [![Tech Doc](https://img.shields.io/badge/master-docs-875A7B.svg?style=flat&colorA=8F8F8F)](https://www.odoo.com/documentation/master) [![Help](https://img.shields.io/badge/master-help-875A7B.svg?style=flat&colorA=8F8F8F)](https://www.odoo.com/forum/help-1) [![Nightly Builds](https://img.shields.io/badge/master-nightly-875A7B.svg?style=flat&colorA=8F8F8F)](https://nightly.odoo.com/)…",
+      "repository": "odoo/odoo",
+      "score": 56795.0,
+      "source": "GitHub description/README",
+      "starDelta": null,
+      "stars": 56795,
+      "summary": {
+        "cacheKey": "0d4c54510f16fe90b9e82e2e",
+        "cacheNamespace": "llm:gpt-6.3-astra",
+        "en": "Odoo is an open-source project that provides applications to help grow businesses. It is designed to support business growth.",
+        "generatedBy": "llm",
+        "highlights": [
+          "开源",
+          "面向企业",
+          "提供业务应用"
+        ],
+        "source": "GitHub description/README",
+        "translationAvailable": true,
+        "useCases": [
+          "支持企业发展",
+          "使用业务应用"
+        ],
+        "zh": "Odoo 是一个开源项目，提供用于帮助企业发展的应用程序。该项目旨在支持企业业务增长。"
+      },
+      "topics": [
+        "apps",
+        "business",
+        "erp",
+        "management",
+        "odoo",
+        "odoo-apps",
+        "python"
+      ],
+      "trendingScore": null,
+      "updatedAt": "2027-01-01T06:25:31Z",
+      "url": "https://github.com/odoo/odoo",
+      "useCases": [
+        "支持企业发展",
+        "使用业务应用"
+      ]
+    },
+    {
+      "activity": {
+        "issues": 12.0,
+        "prs": 34.0,
+        "pushes": 22.0,
+        "releases": 0.0,
+        "score": 0.542
+      },
+      "activityScore": null,
+      "capturedAt": "2027-01-01T15:52:51+08:00",
+      "dataComplete": false,
+      "description": "Open-source AI workspace for multi-model chat and workflow automation. Build AI agents with Skills, MCP, and computer use.",
+      "forkDelta": null,
+      "forks": 5518,
+      "highlights": [
+        "Open source",
+        "Multi-model chat",
+        "Workflow automation",
+        "Agent building with Skills, MCP, and computer use"
+      ],
+      "language": "TypeScript",
+      "pushedAt": "2027-01-01T07:57:42Z",
+      "rank": 8,
+      "readmeExcerpt": "<h1 align=\"center\"> <a href=\"https://github.com/CherryHQ/cherry-studio/releases\"> <img src=\"https://github.com/CherryHQ/cherry-studio/blob/main/build/icon.png?raw=true\" width=\"150\" height=\"150\" alt=\"banner\" /><br> </a> </h1> <p align=\"center\">English | <a href=\"https://cherryai.com\">Official Site</a> | <a href=\"https://cherryai.com/docs/en/\">Documentation</a> | <a href=\"./docs/dev/contrib/development.md\">Development</a> | <a href=\"https://github.com/CherryHQ/cherry-studio/issues\">Feedback</a><b…",
+      "repository": "CherryHQ/cherry-studio",
+      "score": 55036.0,
+      "source": "GitHub description/README",
+      "starDelta": null,
+      "stars": 55036,
+      "summary": {
+        "cacheKey": "796124f0e907eb55379f4bc2",
+        "cacheNamespace": "llm:gpt-6.3-astra",
+        "en": "Cherry Studio is an open-source AI workspace for multi-model chat and workflow automation. It lets you build AI agents with Skills, MCP, and computer use.",
+        "generatedBy": "llm",
+        "highlights": [
+          "Open source",
+          "Multi-model chat",
+          "Workflow automation",
+          "Agent building with Skills, MCP, and computer use"
+        ],
+        "source": "GitHub description/README",
+        "translationAvailable": true,
+        "useCases": [
+          "Chat with different AI models",
+          "Automate workflows",
+          "Build AI agents"
+        ],
+        "zh": "Cherry Studio 是一个开源 AI 工作空间，支持多模型聊天和工作流自动化。你可以使用 Skills、MCP 和计算机操作能力构建 AI 智能体。"
+      },
+      "topics": [
+        "agent-skills",
+        "agent-workspace",
+        "ai-assistant",
+        "ai-automation",
+        "ai-chat",
+        "ai-workspace",
+        "browser-use",
+        "computer-use",
+        "llm-client",
+        "local-ai",
+        "mcp",
+        "mcp-client",
+        "workflow-automation"
+      ],
+      "trendingScore": null,
+      "updatedAt": "2027-01-01T07:58:11Z",
+      "url": "https://github.com/CherryHQ/cherry-studio",
+      "useCases": [
+        "Chat with different AI models",
+        "Automate workflows",
+        "Build AI agents"
+      ]
+    },
+    {
+      "activity": {
+        "issues": 15.0,
+        "prs": 30.0,
+        "pushes": 1.0,
+        "releases": 0.0,
+        "score": 0.54
+      },
+      "activityScore": null,
+      "capturedAt": "2027-01-01T15:52:51+08:00",
+      "dataComplete": false,
+      "description": "Visual Studio Code, rebuilt in Rust",
+      "forkDelta": null,
+      "forks": 1151,
+      "highlights": [
+        "使用 Rust 构建",
+        "重建 Visual Studio Code"
+      ],
+      "language": "Rust",
+      "pushedAt": "2027-01-01T07:55:52Z",
+      "rank": 9,
+      "readmeExcerpt": "<h1 align=\"center\"> <img src=\"port/assets/readme-banner.png\" alt=\"RSCode — Visual Studio Code, rebuilt in Rust\" width=\"100%\"> </h1> <p align=\"center\"> <a href=\"#download\"><b>Download</b></a> &nbsp;·&nbsp; <a href=\"#benchmark\">Benchmark</a> &nbsp;·&nbsp; <a href=\"#coverage\">Coverage</a> &nbsp;·&nbsp; <a href=\"#translation\">Translation</a> &nbsp;·&nbsp; <a href=\"#cost\"><b>Cost</b></a> &nbsp;·&nbsp; <a href=\"#build\">Build</a> &nbsp;·&nbsp; <a href=\"#sponsor-rscode\"><b>Sponsor RSCode</b></a> </p> <…",
+      "repository": "rokartur/rscode",
+      "score": 17331.0,
+      "source": "GitHub description/README",
+      "starDelta": null,
+      "stars": 17331,
+      "summary": {
+        "cacheKey": "5218c1003495ae28b84e67b9",
+        "cacheNamespace": "llm:gpt-6.3-astra",
+        "en": "rscode is an open-source project that rebuilds Visual Studio Code in Rust. No additional implementation details are provided in the available information.",
+        "generatedBy": "llm",
+        "highlights": [
+          "使用 Rust 构建",
+          "重建 Visual Studio Code"
+        ],
+        "source": "GitHub description/README",
+        "translationAvailable": true,
+        "useCases": [
+          "探索使用 Rust 重建代码编辑器",
+          "评估该项目作为 Visual Studio Code 重建方案的可行性"
+        ],
+        "zh": "rscode 是一个使用 Rust 重建 Visual Studio Code 的开源项目。当前提供的信息未包含更多实现细节。"
+      },
+      "topics": [],
+      "trendingScore": null,
+      "updatedAt": "2027-01-01T07:57:46Z",
+      "url": "https://github.com/rokartur/rscode",
+      "useCases": [
+        "探索使用 Rust 重建代码编辑器",
+        "评估该项目作为 Visual Studio Code 重建方案的可行性"
       ]
     },
     {
@@ -733,75 +703,95 @@
         "score": 0.0
       },
       "activityScore": null,
-      "capturedAt": "2026-12-31T15:43:22+08:00",
+      "capturedAt": "2027-01-01T15:52:51+08:00",
       "dataComplete": false,
-      "description": "A complete computer science study plan to become a software engineer.",
+      "description": "A GUI Panel providing Worker subscriptions for VLESS, Trojan and Warp configs alongside a private DoH server and chain proxies, offering full DNS, clean IP,  Fragment, Warp, Warp pro and routing settings for cross-platform clients using Amnezia, Wireguard, Sing-box, Clash/Mihomo and Xray cores.",
       "forkDelta": null,
-      "forks": 85216,
+      "forks": 31439,
       "highlights": [
-        "完整的计算机科学学习计划",
-        "面向软件工程师成长",
-        "系统化学习内容"
+        "GUI panel",
+        "VLESS, Trojan, and Warp subscriptions",
+        "Private DoH server",
+        "Chain proxy support",
+        "DNS and routing settings",
+        "Clean IP and Fragment options",
+        "Warp and Warp Pro support",
+        "Cross-platform client compatibility"
       ],
-      "language": null,
-      "pushedAt": "2026-11-07T16:03:02Z",
+      "language": "TypeScript",
+      "pushedAt": "2026-07-20T13:07:08Z",
       "rank": 10,
-      "readmeExcerpt": "# Coding Interview University > I originally created this as a short to-do list of study topics for becoming a software engineer, > but it grew to the large list you see today. After going through this study plan, [I got hired > as a Software Development Engineer at Amazon](https://startupnextdoor.com/ive-been-acquired-by-amazon/?src=ciu)! > You probably won't have to study as much as I did. Anyway, everything you need is here. > > I studied about 8-12 hours a day, for several months. This is m…",
-      "repository": "jwasham/coding-interview-university",
-      "score": 366352.0,
+      "readmeExcerpt": "<h1 align=\"center\">BPB Panel</h1> ### 🌏 Readme in [Farsi](README_fa.md) <p align=\"center\"> <img src=\"docs/assets/images/panel-overview.jpg\" alt=\"Panel overview\"> </p> <br> ## Introduction This project is aimed to provide a user panel to access FREE, SECURE, PRIVATE proxies and tools including **VLESS**, **Trojan** and **Warp** configs alongside a **private DoH** server for cross-platform clients. It ensures connectivity even when domains or Warp services are blocked by ISPs, offering **Workers*…",
+      "repository": "bia-pain-bache/BPB-Worker-Panel",
+      "score": 13987.0,
       "source": "GitHub description/README",
       "starDelta": null,
-      "stars": 366352,
+      "stars": 13987,
       "summary": {
-        "cacheKey": "2934ad5e34ef0f1a8a743d97",
+        "cacheKey": "2550115997b794a34d5ce272",
         "cacheNamespace": "llm:gpt-6.3-astra",
-        "en": "This project is a complete computer science study plan designed to help learners become software engineers. It provides a structured approach to studying computer science.",
+        "en": "BPB-Worker-Panel is a GUI panel that provides Worker subscriptions for VLESS, Trojan, and Warp configurations. It also offers a private DoH server, chain proxies, and DNS, clean IP, Fragment, Warp, Warp Pro, and routing settings for clients using Amnezia, WireGuard, Sing-box, Clash/Mihomo, and Xray cores.",
         "generatedBy": "llm",
         "highlights": [
-          "完整的计算机科学学习计划",
-          "面向软件工程师成长",
-          "系统化学习内容"
+          "GUI panel",
+          "VLESS, Trojan, and Warp subscriptions",
+          "Private DoH server",
+          "Chain proxy support",
+          "DNS and routing settings",
+          "Clean IP and Fragment options",
+          "Warp and Warp Pro support",
+          "Cross-platform client compatibility"
         ],
         "source": "GitHub description/README",
         "translationAvailable": true,
         "useCases": [
-          "规划计算机科学学习路径",
-          "准备软件工程师学习",
-          "系统复习计算机科学知识"
+          "Managing Worker subscriptions",
+          "Configuring VLESS, Trojan, or Warp connections",
+          "Using a private DoH server",
+          "Setting up chain proxies",
+          "Customizing DNS, routing, or Fragment settings",
+          "Generating configurations for supported client cores"
         ],
-        "zh": "这是一个完整的计算机科学学习计划，旨在帮助学习者成为软件工程师。项目提供系统化的学习内容。"
+        "zh": "BPB-Worker-Panel 是一个图形化面板，可为 VLESS、Trojan 和 Warp 配置提供 Worker 订阅。它还提供私有 DoH 服务器、链式代理，以及适用于 Amnezia、WireGuard、Sing-box、Clash/Mihomo 和 Xray 核心的 DNS、Clean IP、Fragment、Warp、Warp Pro 与路由设置。"
       },
       "topics": [
-        "algorithm",
-        "algorithms",
-        "coding-interview",
-        "coding-interviews",
-        "computer-science",
-        "data-structures",
-        "interview",
-        "interview-prep",
-        "interview-preparation",
-        "programming-interviews",
-        "software-engineering",
-        "study-plan"
+        "amnezia",
+        "android",
+        "chain",
+        "clash-core",
+        "doh-server",
+        "fragment",
+        "ios",
+        "linux",
+        "mihomo",
+        "proxy-chain",
+        "singbox-core",
+        "trojan",
+        "vless",
+        "warp",
+        "windows",
+        "xray-core"
       ],
       "trendingScore": null,
-      "updatedAt": "2026-12-31T07:33:38Z",
-      "url": "https://github.com/jwasham/coding-interview-university",
+      "updatedAt": "2027-01-01T06:27:04Z",
+      "url": "https://github.com/bia-pain-bache/BPB-Worker-Panel",
       "useCases": [
-        "规划计算机科学学习路径",
-        "准备软件工程师学习",
-        "系统复习计算机科学知识"
+        "Managing Worker subscriptions",
+        "Configuring VLESS, Trojan, or Warp connections",
+        "Using a private DoH server",
+        "Setting up chain proxies",
+        "Customizing DNS, routing, or Fragment settings",
+        "Generating configurations for supported client cores"
       ]
     }
   ],
-  "generatedAt": "2026-12-31T15:43:22+08:00",
+  "generatedAt": "2027-01-01T15:52:51+08:00",
   "period": "monthly",
   "ranking": {
     "approximate": false,
     "primaryMetric": "period star delta",
     "weights": {}
   },
-  "startDate": "2026-12-01",
+  "startDate": "2027-01-01",
   "timezone": "Asia/Shanghai"
 }

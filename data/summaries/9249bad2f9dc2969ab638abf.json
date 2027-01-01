@@ -1,0 +1,27 @@
+{
+  "cacheKey": "9249bad2f9dc2969ab638abf",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "Hermes Agent is a self-improving AI agent from Nous Research that remembers user preferences, retrieves past conversations, and turns complex tasks into reusable skills. It supports multiple model providers and can be used through the CLI, desktop and mobile apps, or messaging platforms, with scheduled automation, delegated sub-agents, and multiple execution backends.",
+  "generatedBy": "llm",
+  "highlights": [
+    "Persistent memory and cross-session conversation retrieval",
+    "Reusable skills that can improve through use",
+    "Support for multiple LLM providers and custom endpoints",
+    "CLI, desktop, mobile, and messaging-platform interfaces",
+    "Built-in cron scheduling for unattended tasks",
+    "Isolated sub-agents for parallel workflows",
+    "Local, Docker, SSH, Daytona, Singularity, and Modal backends",
+    "MIT-licensed open-source project"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "Conversational assistance across devices and messaging platforms",
+    "Automating recurring reports, backups, and audits",
+    "Running complex workflows in parallel with delegated agents",
+    "Building reusable procedures for recurring tasks",
+    "Searching and summarizing previous conversations",
+    "Generating batches of agent trajectories for tool-calling research"
+  ],
+  "zh": "Hermes Agent 是 Nous Research 开发的可持续改进型 AI 智能体，能够记住用户偏好、检索历史对话，并将复杂任务整理为可复用且可改进的技能。它支持多种模型提供商，可通过 CLI、桌面端、移动端以及 Telegram、Discord、Slack、WhatsApp、Signal 和 Email 使用，并提供定时自动化、子代理委派和多种运行后端。"
+}

@@ -1,0 +1,17 @@
+{
+  "cacheKey": "5218c1003495ae28b84e67b9",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "rscode is an open-source project that rebuilds Visual Studio Code in Rust. No additional implementation details are provided in the available information.",
+  "generatedBy": "llm",
+  "highlights": [
+    "使用 Rust 构建",
+    "重建 Visual Studio Code"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "探索使用 Rust 重建代码编辑器",
+    "评估该项目作为 Visual Studio Code 重建方案的可行性"
+  ],
+  "zh": "rscode 是一个使用 Rust 重建 Visual Studio Code 的开源项目。当前提供的信息未包含更多实现细节。"
+}

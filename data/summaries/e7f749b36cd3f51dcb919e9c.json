@@ -1,0 +1,21 @@
+{
+  "cacheKey": "e7f749b36cd3f51dcb919e9c",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "OrdinaryDiffEq.jl is a high-performance open-source library for solving ordinary differential equations (ODEs) and differential-algebraic equations (DAEs). It also supports neural ordinary differential equations (neural ODEs) and scientific machine learning (SciML).",
+  "generatedBy": "llm",
+  "highlights": [
+    "High-performance ODE solvers",
+    "DAE solver support",
+    "Neural ODE support",
+    "Scientific machine learning (SciML)"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "Solving ordinary differential equations",
+    "Solving differential-algebraic equations",
+    "Developing neural ODEs",
+    "Scientific machine learning"
+  ],
+  "zh": "OrdinaryDiffEq.jl 是一个用于求解常微分方程（ODE）和微分代数方程（DAE）的高性能开源库。它还支持神经常微分方程（Neural ODE）和科学机器学习（SciML）。"
+}

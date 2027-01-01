@@ -1,0 +1,20 @@
+{
+  "cacheKey": "796124f0e907eb55379f4bc2",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "Cherry Studio is an open-source AI workspace for multi-model chat and workflow automation. It lets you build AI agents with Skills, MCP, and computer use.",
+  "generatedBy": "llm",
+  "highlights": [
+    "Open source",
+    "Multi-model chat",
+    "Workflow automation",
+    "Agent building with Skills, MCP, and computer use"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "Chat with different AI models",
+    "Automate workflows",
+    "Build AI agents"
+  ],
+  "zh": "Cherry Studio 是一个开源 AI 工作空间，支持多模型聊天和工作流自动化。你可以使用 Skills、MCP 和计算机操作能力构建 AI 智能体。"
+}

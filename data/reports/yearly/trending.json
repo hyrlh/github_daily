@@ -1,7 +1,7 @@
 {
   "board": "trending",
   "coverage": {
-    "candidateCount": 481,
+    "candidateCount": 478,
     "dataLimitations": "Period deltas are unavailable until a prior snapshot exists.",
     "historyAvailable": true,
     "limitations": "Candidate set is bounded by configured searches and GitHub Search result limits.",
@@ -9,26 +9,26 @@
       {
         "days": 365,
         "filters": [
-          "pushed:>=2025-12-31",
-          "created:>=2025-12-31"
+          "pushed:>=2026-01-01",
+          "created:>=2026-01-01"
         ],
-        "startDate": "2025-12-31"
+        "startDate": "2026-01-01"
       },
       {
         "days": 30,
         "filters": [
-          "pushed:>=2026-12-01",
-          "created:>=2026-12-01"
+          "pushed:>=2026-12-02",
+          "created:>=2026-12-02"
         ],
-        "startDate": "2026-12-01"
+        "startDate": "2026-12-02"
       },
       {
         "days": 7,
         "filters": [
-          "pushed:>=2026-12-24",
-          "created:>=2026-12-24"
+          "pushed:>=2026-12-25",
+          "created:>=2026-12-25"
         ],
-        "startDate": "2026-12-24"
+        "startDate": "2026-12-25"
       }
     ],
     "pages": 1,
@@ -36,12 +36,12 @@
     "queries": [
       "is:public fork:false archived:false",
       "is:public fork:false archived:false stars:>=100",
-      "is:public fork:false archived:false pushed:>=2025-12-31",
-      "is:public fork:false archived:false created:>=2025-12-31",
-      "is:public fork:false archived:false pushed:>=2026-12-01",
-      "is:public fork:false archived:false created:>=2026-12-01",
-      "is:public fork:false archived:false pushed:>=2026-12-24",
-      "is:public fork:false archived:false created:>=2026-12-24"
+      "is:public fork:false archived:false pushed:>=2026-01-01",
+      "is:public fork:false archived:false created:>=2026-01-01",
+      "is:public fork:false archived:false pushed:>=2026-12-02",
+      "is:public fork:false archived:false created:>=2026-12-02",
+      "is:public fork:false archived:false pushed:>=2026-12-25",
+      "is:public fork:false archived:false created:>=2026-12-25"
     ],
     "querySorts": {
       "is:public fork:false archived:false": [
@@ -49,22 +49,22 @@
         "forks",
         "updated"
       ],
-      "is:public fork:false archived:false created:>=2025-12-31": [
+      "is:public fork:false archived:false created:>=2026-01-01": [
         "stars"
       ],
-      "is:public fork:false archived:false created:>=2026-12-01": [
+      "is:public fork:false archived:false created:>=2026-12-02": [
         "stars"
       ],
-      "is:public fork:false archived:false created:>=2026-12-24": [
+      "is:public fork:false archived:false created:>=2026-12-25": [
         "stars"
       ],
-      "is:public fork:false archived:false pushed:>=2025-12-31": [
+      "is:public fork:false archived:false pushed:>=2026-01-01": [
         "updated"
       ],
-      "is:public fork:false archived:false pushed:>=2026-12-01": [
+      "is:public fork:false archived:false pushed:>=2026-12-02": [
         "updated"
       ],
-      "is:public fork:false archived:false pushed:>=2026-12-24": [
+      "is:public fork:false archived:false pushed:>=2026-12-25": [
         "updated"
       ],
       "is:public fork:false archived:false stars:>=100": [
@@ -73,7 +73,7 @@
         "updated"
       ]
     },
-    "rankedCount": 481,
+    "rankedCount": 478,
     "sorts": [
       "stars",
       "forks",
@@ -82,87 +82,109 @@
     "source": "GitHub REST Search API",
     "topN": 10
   },
-  "endDate": "2026-12-31",
+  "endDate": "2027-12-31",
   "entries": [
     {
       "activity": {
-        "issues": 55.0,
-        "prs": 38.0,
-        "pushes": 0.0,
+        "issues": 4.0,
+        "prs": 17.0,
+        "pushes": 12.0,
         "releases": 0.0,
-        "score": 0.6360000000000001
+        "score": 0.492
       },
       "activityScore": null,
-      "capturedAt": "2026-12-31T15:43:22+08:00",
-      "dataComplete": false,
-      "description": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
-      "forkDelta": null,
-      "forks": 83327,
+      "capturedAt": "2027-01-01T15:52:51+08:00",
+      "dataComplete": true,
+      "description": "A stupidly fast language for building anything.",
+      "forkDelta": 215,
+      "forks": 1694,
       "highlights": [
-        "AI focused on doing things",
-        "Claims support for any OS",
-        "Claims support for any platform",
-        "Lobster-themed identity"
+        "Native and WebAssembly compilation",
+        "Fast incremental checking and test skipping",
+        "Compile-time ownership checking without garbage collection",
+        "Structured concurrency",
+        "Property-based testing with failure shrinking",
+        "Model checking for finite models",
+        "Compile-time code generation via @derive",
+        "Built-in UI, SQL, HTTP, and other libraries",
+        "Small WebAssembly output in the documented benchmark",
+        "Early pre-alpha status"
       ],
-      "language": "TypeScript",
-      "pushedAt": "2026-12-31T07:45:05Z",
+      "language": "C",
+      "pushedAt": "2027-01-01T07:57:51Z",
       "rank": 1,
-      "readmeExcerpt": "# OpenClaw 🦞 — Your assistant, on your devices, in your chats <p align=\"center\"> <picture> <source media=\"(prefers-color-scheme: light)\" srcset=\"https://raw.githubusercontent.com/openclaw/openclaw/main/docs/assets/openclaw-banner-light.png\"> <img src=\"https://raw.githubusercontent.com/openclaw/openclaw/main/docs/assets/openclaw-banner-dark.png\" alt=\"OpenClaw — EXFOLIATE! EXFOLIATE! Your AI assistant, running on your own devices.\"> </picture> </p> <p align=\"center\"> <a href=\"https://github.com/o…",
-      "repository": "openclaw/openclaw",
-      "score": 0.2,
+      "readmeExcerpt": "<div align=\"center\"> <img src=\"docs/assets/blood.svg\" alt=\"Blood\" width=\"320\"> **A stupidly fast language for building anything.** [Website](https://blood-lang.org) · [Get started](#get-started) · [Guide](docs/guide/README.md) · [Examples](examples/README.md) </div> <p align=\"center\"> <a href=\"README.md\">English</a> | <a href=\"README.zh.md\">简体中文</a> | <a href=\"README.zht.md\">繁體中文</a> </p> https://github.com/user-attachments/assets/57507bdd-90f0-4909-9957-9301376fa681 > [!WARNING] > **Blood is e…",
+      "repository": "anomalyco/blood",
+      "score": 0.929167,
       "source": "GitHub description/README",
-      "starDelta": null,
-      "stars": 397166,
+      "starDelta": 3286,
+      "stars": 33245,
       "summary": {
-        "cacheKey": "65c65c55957d1e54a0f7c72b",
+        "cacheKey": "1b6074f01c488d7d0841f546",
         "cacheNamespace": "llm:gpt-6.3-astra",
-        "en": "OpenClaw presents itself as an AI that “really does things.” Its README claims support for any operating system and platform, with “the lobster way” as its project identity.",
+        "en": "Blood is a general-purpose programming language that compiles to native code and WebAssembly, with a focus on fast incremental checking, memory safety, structured concurrency, and compile-time code generation. It includes libraries for native UI, SQL, HTTP, and more, along with property-based testing and model checking. It is currently in early pre-alpha, with no backward-compatibility guarantees before 1.0; its cryptography and TLS implementations are unaudited and should not be used in production.",
         "generatedBy": "llm",
         "highlights": [
-          "AI focused on doing things",
-          "Claims support for any OS",
-          "Claims support for any platform",
-          "Lobster-themed identity"
+          "Native and WebAssembly compilation",
+          "Fast incremental checking and test skipping",
+          "Compile-time ownership checking without garbage collection",
+          "Structured concurrency",
+          "Property-based testing with failure shrinking",
+          "Model checking for finite models",
+          "Compile-time code generation via @derive",
+          "Built-in UI, SQL, HTTP, and other libraries",
+          "Small WebAssembly output in the documented benchmark",
+          "Early pre-alpha status"
         ],
         "source": "GitHub description/README",
         "translationAvailable": true,
         "useCases": [
-          "Using an AI intended to perform tasks",
-          "Cross-platform AI usage"
+          "Native application development",
+          "WebAssembly applications",
+          "HTTP and JSON APIs",
+          "SQL-backed applications",
+          "Terminal and UI tools",
+          "Concurrent programs",
+          "Property-based testing",
+          "Finite-model verification"
         ],
-        "zh": "OpenClaw 将自己定位为一个“真正做事的 AI”项目。README 声称其支持任意操作系统和平台，并以“龙虾方式”作为项目标识。"
+        "zh": "Blood 是一门可编译为原生代码和 WebAssembly 的通用编程语言，强调快速增量检查、内存安全、结构化并发和编译期代码生成。它内置原生 UI、SQL、HTTP 等库，并支持属性测试和模型检查。目前处于早期 pre-alpha 阶段，尚不保证向后兼容，密码学与 TLS 实现未经审计，不应用于生产环境。"
       },
       "topics": [
-        "ai",
-        "assistant",
-        "crustacean",
-        "molty",
-        "openclaw",
-        "own-your-data",
-        "personal"
+        "blood",
+        "cli",
+        "compiler",
+        "programming-language",
+        "refinement-types"
       ],
-      "trendingScore": 0.2,
-      "updatedAt": "2026-12-31T07:37:22Z",
-      "url": "https://github.com/openclaw/openclaw",
+      "trendingScore": 0.929167,
+      "updatedAt": "2027-01-01T07:57:45Z",
+      "url": "https://github.com/anomalyco/blood",
       "useCases": [
-        "Using an AI intended to perform tasks",
-        "Cross-platform AI usage"
+        "Native application development",
+        "WebAssembly applications",
+        "HTTP and JSON APIs",
+        "SQL-backed applications",
+        "Terminal and UI tools",
+        "Concurrent programs",
+        "Property-based testing",
+        "Finite-model verification"
       ]
     },
     {
       "activity": {
-        "issues": 28.0,
-        "prs": 27.0,
-        "pushes": 7.0,
+        "issues": 40.0,
+        "prs": 29.0,
+        "pushes": 8.0,
         "releases": 0.0,
-        "score": 0.56
+        "score": 0.5880000000000001
       },
       "activityScore": null,
-      "capturedAt": "2026-12-31T15:43:22+08:00",
-      "dataComplete": false,
+      "capturedAt": "2027-01-01T15:52:51+08:00",
+      "dataComplete": true,
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-      "forkDelta": null,
-      "forks": 14822,
+      "forkDelta": 158,
+      "forks": 14980,
       "highlights": [
         "Run a fleet of bots",
         "Use your own subscriptions",
@@ -170,14 +192,14 @@
         "Available on desktop, mobile, and remote runtime"
       ],
       "language": "TypeScript",
-      "pushedAt": "2026-12-31T07:43:54Z",
+      "pushedAt": "2027-01-01T07:53:11Z",
       "rank": 2,
       "readmeExcerpt": "<h1 align=\"center\"> <a href=\"https://orca.dev\"><img src=\"resources/build/icon.png\" alt=\"Orca\" width=\"64\" valign=\"middle\" /></a> Orca </h1> <p align=\"center\"> <a href=\"https://github.com/stablyai/orca\"><img src=\"https://img.shields.io/github/stars/stablyai/orca?style=flat&amp;label=%E2%98%85&amp;color=08C\" alt=\"GitHub stars\" /></a> <a href=\"https://github.com/stablyai/orca/releases\"><img src=\"docs/assets/readme-downloads.svg\" alt=\"Total downloads across all releases\" /></a> <img src=\"https://img…",
       "repository": "stablyai/orca",
-      "score": 0.2,
+      "score": 0.881667,
       "source": "GitHub description/README",
-      "starDelta": null,
-      "stars": 226980,
+      "starDelta": 1770,
+      "stars": 228750,
       "summary": {
         "cacheKey": "e30106156d3caffeef61594b",
         "cacheNamespace": "llm:gpt-6.3-astra",
@@ -220,8 +242,8 @@
         "worktrees",
         "yc-backed"
       ],
-      "trendingScore": 0.2,
-      "updatedAt": "2026-12-31T07:43:51Z",
+      "trendingScore": 0.881667,
+      "updatedAt": "2027-01-01T07:53:18Z",
       "url": "https://github.com/stablyai/orca",
       "useCases": [
         "Running multiple subscription-based bots",
@@ -231,243 +253,18 @@
     },
     {
       "activity": {
-        "issues": 17.0,
-        "prs": 45.0,
-        "pushes": 2.0,
-        "releases": 0.0,
-        "score": 0.574
-      },
-      "activityScore": null,
-      "capturedAt": "2026-12-31T15:43:22+08:00",
-      "dataComplete": false,
-      "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
-      "forkDelta": null,
-      "forks": 45745,
-      "highlights": [
-        "AI experts for research, content, sales, and operations",
-        "Natural-language task delegation",
-        "Multi-expert coordination through Otto",
-        "Custom experts with instructions, context, skills, and apps",
-        "Managed platform or self-hosted deployment",
-        "Visual workflow builder and marketplace",
-        "Integrations plus API and MCP servers"
-      ],
-      "language": "Python",
-      "pushedAt": "2026-12-31T07:46:32Z",
-      "rank": 3,
-      "readmeExcerpt": "<p align=\"center\"> <a href=\"https://platform.agpt.co/signup?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=autogpt_readme&amp;utm_content=hero_banner\"> <img src=\"docs/content/imgs/readme/experts-team.webp\" alt=\"AutoGPT: Your ambition. An AI team behind it. Meet Otto, Maria, Max, and Frankie.\" width=\"100%\" /> </a> </p> <h1 align=\"center\">AutoGPT — Your team of AI Experts</h1> <!-- Keep these links. The zdoc.app translations update automatically with the README. --> <p align=\"center\">…",
-      "repository": "Significant-Gravitas/AutoGPT",
-      "score": 0.2,
-      "source": "GitHub description/README",
-      "starDelta": null,
-      "stars": 188839,
-      "summary": {
-        "cacheKey": "1e1b7bced2aee42e1346989b",
-        "cacheNamespace": "llm:gpt-6.3-astra",
-        "en": "AutoGPT is an AI expert-team platform for research, content, sales, and operations. It supports a managed platform or self-hosting, with natural-language task delegation, customizable experts, connected applications, workflows, and API/MCP access.",
-        "generatedBy": "llm",
-        "highlights": [
-          "AI experts for research, content, sales, and operations",
-          "Natural-language task delegation",
-          "Multi-expert coordination through Otto",
-          "Custom experts with instructions, context, skills, and apps",
-          "Managed platform or self-hosted deployment",
-          "Visual workflow builder and marketplace",
-          "Integrations plus API and MCP servers"
-        ],
-        "source": "GitHub description/README",
-        "translationAvailable": true,
-        "useCases": [
-          "SEO content briefs and article drafts",
-          "Prospect research and outreach drafts",
-          "Meeting preparation and email drafting",
-          "Coordinating multi-step team tasks",
-          "Creating repeatable workflows",
-          "Reviewing and refining generated work"
-        ],
-        "zh": "AutoGPT 是一个面向调研、内容、销售和运营工作的 AI 专家团队平台，可使用托管服务，也可在自有基础设施上自托管。用户可以通过自然语言协调多个专家、创建自定义专家、连接应用，并审阅和完善工作成果。"
-      },
-      "topics": [
-        "agentic-ai",
-        "agentic-workflow",
-        "agents",
-        "ai",
-        "ai-agent-builder",
-        "ai-agents",
-        "artificial-intelligence",
-        "automation",
-        "autonomous-agents",
-        "claude",
-        "gpt",
-        "llm",
-        "mcp",
-        "mcp-client",
-        "n8n-alternative",
-        "no-code",
-        "openai",
-        "python",
-        "self-hosted",
-        "workflow-automation"
-      ],
-      "trendingScore": 0.2,
-      "updatedAt": "2026-12-31T07:19:08Z",
-      "url": "https://github.com/Significant-Gravitas/AutoGPT",
-      "useCases": [
-        "SEO content briefs and article drafts",
-        "Prospect research and outreach drafts",
-        "Meeting preparation and email drafting",
-        "Coordinating multi-step team tasks",
-        "Creating repeatable workflows",
-        "Reviewing and refining generated work"
-      ]
-    },
-    {
-      "activity": {
-        "issues": 54.0,
-        "prs": 6.0,
-        "pushes": 2.0,
-        "releases": 0.0,
-        "score": 0.5700000000000001
-      },
-      "activityScore": null,
-      "capturedAt": "2026-12-31T15:43:22+08:00",
-      "dataComplete": false,
-      "description": "Collection of publicly available IPTV channels from all over the world",
-      "forkDelta": null,
-      "forks": 8845,
-      "highlights": [
-        "全球 IPTV 频道集合",
-        "公开可用的频道资源",
-        "开源项目"
-      ],
-      "language": "TypeScript",
-      "pushedAt": "2026-12-31T07:44:25Z",
-      "rank": 4,
-      "readmeExcerpt": "# IPTV [![update](https://github.com/iptv-org/iptv/actions/workflows/update.yml/badge.svg)](https://github.com/iptv-org/iptv/actions/workflows/update.yml) <!-- @auto-generated locales:start --> **English** • [Español](docs/es/readme.md) <!-- @auto-generated locales:end --> Collection of publicly available IPTV (Internet Protocol television) channels from all over the world. ## Table of contents - 🚀 [How to use?](#how-to-use) - 📺 [Playlists](#playlists) - 🗓 [EPG](#epg) - 🗄 [Database](#database)…",
-      "repository": "iptv-org/iptv",
-      "score": 0.2,
-      "source": "GitHub description/README",
-      "starDelta": null,
-      "stars": 148193,
-      "summary": {
-        "cacheKey": "cab688889409d89be6fb5776",
-        "cacheNamespace": "llm:gpt-6.3-astra",
-        "en": "This open-source project is a collection of publicly available IPTV channels from around the world. It brings together IPTV channel resources from many regions.",
-        "generatedBy": "llm",
-        "highlights": [
-          "全球 IPTV 频道集合",
-          "公开可用的频道资源",
-          "开源项目"
-        ],
-        "source": "GitHub description/README",
-        "translationAvailable": true,
-        "useCases": [
-          "整理公开可用的 IPTV 频道",
-          "探索来自世界各地的 IPTV 频道资源"
-        ],
-        "zh": "这是一个收集全球公开可用 IPTV 频道的开源项目。其内容覆盖世界各地的 IPTV 频道资源。"
-      },
-      "topics": [
-        "iptv",
-        "m3u",
-        "playlist",
-        "streams",
-        "tv"
-      ],
-      "trendingScore": 0.2,
-      "updatedAt": "2026-12-31T07:42:19Z",
-      "url": "https://github.com/iptv-org/iptv",
-      "useCases": [
-        "整理公开可用的 IPTV 频道",
-        "探索来自世界各地的 IPTV 频道资源"
-      ]
-    },
-    {
-      "activity": {
         "issues": 22.0,
-        "prs": 23.0,
-        "pushes": 13.0,
+        "prs": 50.0,
+        "pushes": 2.0,
         "releases": 0.0,
-        "score": 0.54
+        "score": 0.594
       },
       "activityScore": null,
-      "capturedAt": "2026-12-31T15:43:22+08:00",
-      "dataComplete": false,
-      "description": "The open-source app everyone uses to manage agents at work",
-      "forkDelta": null,
-      "forks": 20930,
-      "highlights": [
-        "开源应用",
-        "用于管理工作中的代理"
-      ],
-      "language": "TypeScript",
-      "pushedAt": "2026-12-31T07:50:50Z",
-      "rank": 5,
-      "readmeExcerpt": "<p align=\"center\"> <img src=\"doc/assets/banner.jpg\" alt=\"Paperclip is the app people use to manage AI agents for work.\" width=\"720\" /> </p> <p align=\"center\"> <a href=\"#quickstart\"><strong>Quickstart</strong></a> &middot; <a href=\"https://docs.paperclip.ing\"><strong>Docs</strong></a> &middot; <a href=\"https://github.com/paperclipai/paperclip\"><strong>GitHub</strong></a> &middot; <a href=\"https://discord.gg/paperclipai\"><strong>Discord</strong></a> &middot; <a href=\"https://x.com/papercliping\"><…",
-      "repository": "paperclipai/paperclip",
-      "score": 0.2,
-      "source": "GitHub description/README",
-      "starDelta": null,
-      "stars": 125803,
-      "summary": {
-        "cacheKey": "df60fa0b047b8f19a93ea32c",
-        "cacheNamespace": "llm:gpt-6.3-astra",
-        "en": "paperclipai/paperclip is an open-source app for managing agents at work. The provided README does not include further feature details.",
-        "generatedBy": "llm",
-        "highlights": [
-          "开源应用",
-          "用于管理工作中的代理"
-        ],
-        "source": "GitHub description/README",
-        "translationAvailable": true,
-        "useCases": [
-          "在工作场景中管理代理"
-        ],
-        "zh": "paperclipai/paperclip 是一个用于在工作中管理代理的开源应用。提供的 README 未包含更多功能细节。"
-      },
-      "topics": [
-        "acpx",
-        "agent-orchestration",
-        "agent-skills",
-        "agentic-ai",
-        "ai-agents",
-        "ai-engineering",
-        "ai-governance",
-        "ai-tools",
-        "autonomous-agents",
-        "claude",
-        "claude-code",
-        "claude-skills",
-        "codex",
-        "hermes",
-        "llm",
-        "mcp",
-        "multi-agent",
-        "openclaw",
-        "project-management",
-        "workflow-automation"
-      ],
-      "trendingScore": 0.2,
-      "updatedAt": "2026-12-31T07:35:38Z",
-      "url": "https://github.com/paperclipai/paperclip",
-      "useCases": [
-        "在工作场景中管理代理"
-      ]
-    },
-    {
-      "activity": {
-        "issues": 14.0,
-        "prs": 45.0,
-        "pushes": 3.0,
-        "releases": 0.0,
-        "score": 0.5680000000000001
-      },
-      "activityScore": null,
-      "capturedAt": "2026-12-31T15:43:22+08:00",
-      "dataComplete": false,
+      "capturedAt": "2027-01-01T15:52:51+08:00",
+      "dataComplete": true,
       "description": "The best way to control Claude Code, Codex and more from any computer or phone",
-      "forkDelta": null,
-      "forks": 19315,
+      "forkDelta": 132,
+      "forks": 19447,
       "highlights": [
         "开源项目",
         "支持 Claude Code",
@@ -476,14 +273,14 @@
         "支持更多工具"
       ],
       "language": "TypeScript",
-      "pushedAt": "2026-12-31T07:50:39Z",
-      "rank": 6,
+      "pushedAt": "2027-01-01T07:58:18Z",
+      "rank": 3,
       "readmeExcerpt": "<p align=\"center\"> <a href=\"https://t3.codes\"> <img src=\"./assets/prod/t3-black-web-icon-192x192.png\" width=\"80\" height=\"80\" alt=\"T3 Code logo\" /> </a> </p> <h1 align=\"center\">T3 Code</h1> <p align=\"center\">The open-source control plane for coding agents.</p> <p align=\"center\"> <a href=\"https://t3.codes/download\"><strong>Download</strong></a> · <a href=\"https://apps.apple.com/us/app/t3-code-remote-claude-more/id6787819824\">iOS</a> · <a href=\"https://play.google.com/store/apps/details?id=com.t3t…",
       "repository": "pingdotgg/t3code",
-      "score": 0.2,
+      "score": 0.8534,
       "source": "GitHub description/README",
-      "starDelta": null,
-      "stars": 118787,
+      "starDelta": 988,
+      "stars": 119775,
       "summary": {
         "cacheKey": "0d68a86c21365c9a93000df2",
         "cacheNamespace": "llm:gpt-6.3-astra",
@@ -515,8 +312,8 @@
         "code",
         "vibe-coding"
       ],
-      "trendingScore": 0.2,
-      "updatedAt": "2026-12-31T07:51:02Z",
+      "trendingScore": 0.8534,
+      "updatedAt": "2027-01-01T07:58:14Z",
       "url": "https://github.com/pingdotgg/t3code",
       "useCases": [
         "从手机控制 Claude Code",
@@ -526,268 +323,124 @@
     },
     {
       "activity": {
-        "issues": 26.0,
-        "prs": 49.0,
-        "pushes": 10.0,
+        "issues": 11.0,
+        "prs": 16.0,
+        "pushes": 0.0,
         "releases": 0.0,
-        "score": 0.6
+        "score": 0.4799888888888889
       },
       "activityScore": null,
-      "capturedAt": "2026-12-31T15:43:22+08:00",
-      "dataComplete": false,
-      "description": "The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Share work, exchange feedback, and iterate together in one workspace.",
-      "forkDelta": null,
-      "forks": 12740,
+      "capturedAt": "2027-01-01T15:52:51+08:00",
+      "dataComplete": true,
+      "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
+      "forkDelta": 133,
+      "forks": 122446,
       "highlights": [
-        "Local-first",
-        "Open source",
-        "Collaborative AI design workspace",
-        "Supports sharing, feedback, and iteration",
-        "Works with AI agents"
+        "支持从应用行为到原生二进制文件的逆向分析",
+        "强调重新构想分析对象",
+        "提供 Discord 社区"
       ],
       "language": "TypeScript",
-      "pushedAt": "2026-12-31T07:50:19Z",
-      "rank": 7,
-      "readmeExcerpt": "<h1 align=\"center\">OpenDesign: The 1st Collaborative AI Design Agent Workspace</h1> > [!TIP] > **☁️ Prefer zero local setup? Launch [OpenDesign Cloud Studio](https://open-design.ai/studio?utm_source=github&utm_medium=referral&utm_campaign=repo_to_cloud&utm_content=open_design_top_studio_en) directly in your browser.** > Build playable games, motion videos, short dramas, websites, and prototypes with AI agents — no CLI install or API keys needed. **[Launch Studio →](https://open-design.ai/studio…",
-      "repository": "nexu-io/open-design",
-      "score": 0.2,
+      "pushedAt": "2026-12-30T17:27:47Z",
+      "rank": 4,
+      "readmeExcerpt": "<div align=\"center\"> <img src=\"docs/assets/rea-logo.png\" alt=\"REA: Reverse Engineer Anything logo\" width=\"200\"> # REA: Reverse Engineer Anything **See a feature you like. Understand how it works, down to the binary level.** Ask your coding agent about an app, a game or a website. REA lets it look inside,<br /> explain how a feature works, show the evidence, and build a version for your project. [![GitHub stars](https://img.shields.io/github/stars/morluto/rea?style=flat-square&logo=github)](http…",
+      "repository": "morluto/rea",
+      "score": 0.848512,
       "source": "GitHub description/README",
-      "starDelta": null,
-      "stars": 114193,
+      "starDelta": 997,
+      "stars": 518621,
       "summary": {
-        "cacheKey": "d0bc0df71e36e8eb5964b93a",
+        "cacheKey": "4b6f71b8bb73fb9cc514297d",
         "cacheNamespace": "llm:gpt-6.3-astra",
-        "en": "An open-source, local-first collaborative AI design agent workspace. Teams can create motion designs, prototypes, websites, apps, dashboards, presentations, images, and videos with AI agents, while sharing work, exchanging feedback, and iterating in one workspace.",
+        "en": "RE is an open-source project for reverse engineering, covering analysis from application behavior down to native binaries. It also emphasizes reimagining what is analyzed and provides a Discord community link.",
         "generatedBy": "llm",
         "highlights": [
-          "Local-first",
-          "Open source",
-          "Collaborative AI design workspace",
-          "Supports sharing, feedback, and iteration",
-          "Works with AI agents"
+          "支持从应用行为到原生二进制文件的逆向分析",
+          "强调重新构想分析对象",
+          "提供 Discord 社区"
         ],
         "source": "GitHub description/README",
         "translationAvailable": true,
         "useCases": [
-          "Create motion designs",
-          "Build prototypes",
-          "Design websites and apps",
-          "Create dashboards and presentations",
-          "Produce images and videos",
-          "Collaborate with teams and AI agents"
+          "逆向分析应用行为",
+          "分析原生二进制文件",
+          "参与 RE Discord 社区"
         ],
-        "zh": "一个本地优先、开源的协作式 AI 设计代理工作区。团队可以与 AI 代理共同创建动效、原型、网站、应用、仪表板、演示文稿、图像和视频，并在同一工作区中分享、反馈和迭代。"
+        "zh": "RE 是一个用于逆向分析的开源项目，目标是从应用行为一直分析到原生二进制文件。项目也强调对分析结果进行重新构想，并提供 Discord 社区链接。"
       },
       "topics": [
         "agent-skills",
-        "ai-design",
-        "byok",
-        "claude-code-for-design",
-        "claude-design",
-        "codex-design",
-        "cursor-design",
-        "deepseek",
-        "deepseek-harness",
-        "design-systems",
-        "desktop-app",
-        "desktop-apps",
-        "dsh",
+        "ai",
+        "android",
+        "blood",
+        "claude-code",
+        "cli",
+        "cpp",
         "dsh-plugin",
-        "figma-alternative",
-        "hermes-agent",
-        "local-first",
-        "prototyping",
-        "ui-generator",
-        "vibe-coding"
-      ],
-      "trendingScore": 0.2,
-      "updatedAt": "2026-12-31T07:44:39Z",
-      "url": "https://github.com/nexu-io/open-design",
-      "useCases": [
-        "Create motion designs",
-        "Build prototypes",
-        "Design websites and apps",
-        "Create dashboards and presentations",
-        "Produce images and videos",
-        "Collaborate with teams and AI agents"
-      ]
-    },
-    {
-      "activity": {
-        "issues": 0.0,
-        "prs": 77.0,
-        "pushes": 10.0,
-        "releases": 0.0,
-        "score": 0.6040000000000001
-      },
-      "activityScore": null,
-      "capturedAt": "2026-12-31T15:43:22+08:00",
-      "dataComplete": false,
-      "description": "A platform for community discussion. Free, open, simple.",
-      "forkDelta": null,
-      "forks": 9066,
-      "highlights": [
-        "社区讨论平台",
-        "免费",
-        "开源",
-        "简单"
-      ],
-      "language": "Ruby",
-      "pushedAt": "2026-12-31T07:47:15Z",
-      "rank": 8,
-      "readmeExcerpt": "<a href=\"https://www.discourse.org/\"> <img src=\"images/discourse-readme-logo.png\" width=\"300px\"> </a> The online home for your community. <img width=\"1920\" height=\"1135\" alt=\"github-readme\" src=\"https://github.com/user-attachments/assets/abaaf30f-0cfb-4505-a530-6f8e5a43d24b\" /> > You can self-host Discourse on your own infrastructure. But if you'd rather skip the setup, maintenance, and server management, we offer official Discourse hosting. > > 👉 Learn more about [Discourse hosting](https://di…",
-      "repository": "discourse/discourse",
-      "score": 0.2,
-      "source": "GitHub description/README",
-      "starDelta": null,
-      "stars": 48242,
-      "summary": {
-        "cacheKey": "fd0e26ca200dd346add4c682",
-        "cacheNamespace": "llm:gpt-6.3-astra",
-        "en": "Discourse is a platform for community discussion. It is free, open source, and simple.",
-        "generatedBy": "llm",
-        "highlights": [
-          "社区讨论平台",
-          "免费",
-          "开源",
-          "简单"
-        ],
-        "source": "GitHub description/README",
-        "translationAvailable": true,
-        "useCases": [
-          "社区讨论"
-        ],
-        "zh": "Discourse 是一个用于社区讨论的平台。它免费、开源且简单易用。"
-      },
-      "topics": [
-        "discourse",
-        "ember",
-        "forum",
+        "html",
+        "java",
         "javascript",
-        "postgresql",
-        "rails",
-        "ruby"
+        "linux",
+        "mcp",
+        "nodejs",
+        "python",
+        "rea",
+        "react",
+        "rust",
+        "touhou",
+        "typescript"
       ],
-      "trendingScore": 0.2,
-      "updatedAt": "2026-12-31T07:47:03Z",
-      "url": "https://github.com/discourse/discourse",
+      "trendingScore": 0.848512,
+      "updatedAt": "2027-01-01T07:50:54Z",
+      "url": "https://github.com/morluto/rea",
       "useCases": [
-        "社区讨论"
+        "逆向分析应用行为",
+        "分析原生二进制文件",
+        "参与 RE Discord 社区"
       ]
     },
     {
       "activity": {
-        "issues": 24.0,
-        "prs": 66.0,
-        "pushes": 5.0,
+        "issues": 14.0,
+        "prs": 15.0,
+        "pushes": 31.0,
         "releases": 0.0,
-        "score": 0.63
+        "score": 0.508
       },
       "activityScore": null,
-      "capturedAt": "2026-12-31T15:43:22+08:00",
-      "dataComplete": false,
-      "description": "Simple, fast, safe, compiled language for developing maintainable software. Compiles itself in <1s with zero library dependencies. Supports automatic C => V translation. https://vlang.io",
-      "forkDelta": null,
-      "forks": 2350,
-      "highlights": [
-        "简单、快速、安全",
-        "编译型语言",
-        "面向可维护软件开发",
-        "自编译耗时不到 1 秒",
-        "零库依赖",
-        "支持自动 C 到 V 转换"
-      ],
-      "language": "V",
-      "pushedAt": "2026-12-31T07:47:55Z",
-      "rank": 9,
-      "readmeExcerpt": "<div align=\"center\" style=\"display:grid;place-items:center;\"> <p> <a href=\"https://vlang.io/\" target=\"_blank\"><img width=\"80\" src=\"https://raw.githubusercontent.com/vlang/v-logo/master/dist/v-logo.svg?sanitize=true\" alt=\"V logo\"></a> </p> <h1>The V Programming Language</h1> [vlang.io](https://vlang.io) | [Docs](https://github.com/vlang/v/blob/master/doc/docs.md) | [Changelog](https://github.com/vlang/v/blob/master/CHANGELOG.md) | [Speed](https://fast.vlang.io/) | [Contributing & compiler design…",
-      "repository": "vlang/v",
-      "score": 0.2,
-      "source": "GitHub description/README",
-      "starDelta": null,
-      "stars": 38333,
-      "summary": {
-        "cacheKey": "986dfba63d30f9933498ae4f",
-        "cacheNamespace": "llm:gpt-6.3-astra",
-        "en": "V is a simple, fast, safe, compiled programming language for developing maintainable software. It compiles itself in under one second with zero library dependencies and supports automatic C-to-V translation.",
-        "generatedBy": "llm",
-        "highlights": [
-          "简单、快速、安全",
-          "编译型语言",
-          "面向可维护软件开发",
-          "自编译耗时不到 1 秒",
-          "零库依赖",
-          "支持自动 C 到 V 转换"
-        ],
-        "source": "GitHub description/README",
-        "translationAvailable": true,
-        "useCases": [
-          "开发易于维护的软件",
-          "将 C 代码自动转换为 V",
-          "使用编译型语言进行软件开发"
-        ],
-        "zh": "V 是一种简单、快速、安全的编译型编程语言，旨在开发易于维护的软件。它可在不到 1 秒内完成自身编译，且无需库依赖，并支持将 C 代码自动转换为 V。"
-      },
-      "topics": [
-        "compiler",
-        "language",
-        "programming-language",
-        "v"
-      ],
-      "trendingScore": 0.2,
-      "updatedAt": "2026-12-31T07:47:59Z",
-      "url": "https://github.com/vlang/v",
-      "useCases": [
-        "开发易于维护的软件",
-        "将 C 代码自动转换为 V",
-        "使用编译型语言进行软件开发"
-      ]
-    },
-    {
-      "activity": {
-        "issues": 2.0,
-        "prs": 5.0,
-        "pushes": 10.0,
-        "releases": 0.0,
-        "score": 0.464
-      },
-      "activityScore": null,
-      "capturedAt": "2026-12-31T15:43:22+08:00",
-      "dataComplete": false,
+      "capturedAt": "2027-01-01T15:52:51+08:00",
+      "dataComplete": true,
       "description": "Autonomous Hacking Agent for Red Team",
-      "forkDelta": null,
-      "forks": 5715,
+      "forkDelta": 193,
+      "forks": 5908,
       "highlights": [
         "自主化黑客代理",
-        "面向红队行动",
-        "开源项目"
+        "面向红队行动"
       ],
       "language": "Python",
-      "pushedAt": "2026-12-31T07:46:26Z",
-      "rank": 10,
-      "readmeExcerpt": "<!-- One drawing in adjoining slices, made by art/decepticon.js in BitterSecurity/.github. The README stats workflow draws the live numbers. Keep the tags touching: whitespace between slices shows up as gaps. --> <p align=\"center\" ><a href=\"https://decepticon.red\"><picture><source media=\"(max-width: 760px)\" srcset=\"assets/readme/decepticon-hero-compact.webp\"><img align=\"top\" src=\"assets/readme/decepticon-hero.webp\" width=\"100%\" alt=\"Decepticon by Bitter Security — autonomous red team agent. Run…",
+      "pushedAt": "2027-01-01T07:56:37Z",
+      "rank": 5,
+      "readmeExcerpt": "<p align=\"center\"> <a href=\"https://decepticon.red\"><picture><source media=\"(max-width: 760px)\" srcset=\"assets/readme/decepticon-hero-compact.webp\"><img align=\"top\" src=\"assets/readme/decepticon-hero.webp\" width=\"100%\" alt=\"Decepticon by Bitter Security — autonomous red team agent\"></picture></a> </p> <p align=\"center\"> <a href=\"https://github.com/BitterSecurity/Decepticon/stargazers\"><picture><source media=\"(max-width: 760px)\" srcset=\"https://raw.githubusercontent.com/BitterSecurity/Decepticon…",
       "repository": "BitterSecurity/Decepticon",
-      "score": 0.2,
+      "score": 0.844833,
       "source": "GitHub description/README",
-      "starDelta": null,
-      "stars": 32509,
+      "starDelta": 880,
+      "stars": 33389,
       "summary": {
-        "cacheKey": "6b1cba23ac668459ecd72872",
+        "cacheKey": "a0b10906a7dcd49ad8f84582",
         "cacheNamespace": "llm:gpt-6.3-astra",
-        "en": "Decepticon is an open-source autonomous hacking agent for red-team operations. It is intended to support autonomous security testing activities.",
+        "en": "Decepticon is an autonomous hacking agent intended for red-team operations. The repository description does not provide further implementation details or feature information.",
         "generatedBy": "llm",
         "highlights": [
           "自主化黑客代理",
-          "面向红队行动",
-          "开源项目"
+          "面向红队行动"
         ],
         "source": "GitHub description/README",
         "translationAvailable": true,
         "useCases": [
-          "红队安全测试",
-          "自主化攻击模拟"
+          "红队安全测试"
         ],
-        "zh": "Decepticon 是一个面向红队行动的自主化黑客代理开源项目。其目标是支持红队开展自主化的安全测试活动。"
+        "zh": "Decepticon 是一个面向红队行动的自主化黑客代理项目。仓库描述未提供更多实现细节或功能说明。"
       },
       "topics": [
         "agent",
@@ -804,16 +457,379 @@
         "pentest",
         "pentesting"
       ],
-      "trendingScore": 0.2,
-      "updatedAt": "2026-12-31T07:49:04Z",
+      "trendingScore": 0.844833,
+      "updatedAt": "2027-01-01T07:56:01Z",
       "url": "https://github.com/BitterSecurity/Decepticon",
       "useCases": [
-        "红队安全测试",
-        "自主化攻击模拟"
+        "红队安全测试"
+      ]
+    },
+    {
+      "activity": {
+        "issues": 52.0,
+        "prs": 2.0,
+        "pushes": 0.0,
+        "releases": 1.0,
+        "score": 0.5654923611111111
+      },
+      "activityScore": null,
+      "capturedAt": "2027-01-01T15:52:51+08:00",
+      "dataComplete": true,
+      "description": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.",
+      "forkDelta": 110,
+      "forks": 343,
+      "highlights": [
+        "在 Android 上运行 Windows 程序",
+        "无需虚拟机",
+        "原生支持 ARM64",
+        "支持 x64 和 32 位 x86",
+        "用户态 NT 内核"
+      ],
+      "language": "C++",
+      "pushedAt": "2027-01-01T07:52:07Z",
+      "rank": 6,
+      "readmeExcerpt": "<img src=\"site/static/icon.svg\" width=\"96\" height=\"96\" alt=\"The PocketNT icon: the Android robot with a window in its body\"> # PocketNT **Run Windows programs on Android, and in beta on Linux and macOS: ARM64 natively, x64 and 32-bit x86 too.** PocketNT is a user-mode NT kernel. It loads unmodified Windows programs and Microsoft's own DLLs into ordinary processes, where ARM64 code runs directly on the phone's CPU, and it answers the system calls they make. There is no virtual machine; only a Ma…",
+      "repository": "everettjf/PocketNT",
+      "score": 0.841663,
+      "source": "GitHub description/README",
+      "starDelta": 1002,
+      "stars": 4649,
+      "summary": {
+        "cacheKey": "fe536c1c970a540e97ba5436",
+        "cacheNamespace": "llm:gpt-6.3-astra",
+        "en": "PocketNT runs Windows programs on Android without a virtual machine. It runs ARM64 programs natively and supports x64 and 32-bit x86 programs using Windows' own translator, with a user-mode NT kernel.",
+        "generatedBy": "llm",
+        "highlights": [
+          "在 Android 上运行 Windows 程序",
+          "无需虚拟机",
+          "原生支持 ARM64",
+          "支持 x64 和 32 位 x86",
+          "用户态 NT 内核"
+        ],
+        "source": "GitHub description/README",
+        "translationAvailable": true,
+        "useCases": [
+          "在 Android 设备上运行 Windows 程序",
+          "运行 ARM64 Windows 程序",
+          "运行 x64 Windows 程序",
+          "运行 32 位 x86 Windows 程序"
+        ],
+        "zh": "PocketNT 让 Windows 程序可以在 Android 上运行，无需虚拟机。它在 ARM64 上原生运行，并使用 Windows 自带的转换器支持 x64 和 32 位 x86 程序；其核心是一个用户态 NT 内核。"
+      },
+      "topics": [
+        "android",
+        "arm64",
+        "compatibility-layer",
+        "direct3d",
+        "emulation",
+        "kernel",
+        "nt-kernel",
+        "vulkan",
+        "windows",
+        "windows-11",
+        "windows-on-arm",
+        "x64",
+        "x86"
+      ],
+      "trendingScore": 0.841663,
+      "updatedAt": "2027-01-01T08:03:31Z",
+      "url": "https://github.com/everettjf/PocketNT",
+      "useCases": [
+        "在 Android 设备上运行 Windows 程序",
+        "运行 ARM64 Windows 程序",
+        "运行 x64 Windows 程序",
+        "运行 32 位 x86 Windows 程序"
+      ]
+    },
+    {
+      "activity": {
+        "issues": 0.0,
+        "prs": 0.0,
+        "pushes": 0.0,
+        "releases": 0.0,
+        "score": 0.4353414930555556
+      },
+      "activityScore": null,
+      "capturedAt": "2027-01-01T15:52:51+08:00",
+      "dataComplete": true,
+      "description": "自然な乳揺れを、科学する。Natural Breast Motion Physics in Python",
+      "forkDelta": 103,
+      "forks": 177,
+      "highlights": [
+        "Python 3.9+ with no third-party dependencies",
+        "9 per-side volumes from 100 to 984.55 mL",
+        "4 clothing conditions: none, bra, sports bra, and bikini",
+        "Adjustable softness and damping for visual tuning",
+        "MIT-licensed code, coefficients, and FEM displacement data"
+      ],
+      "language": "Python",
+      "pushedAt": "2026-12-31T08:25:38Z",
+      "rank": 7,
+      "readmeExcerpt": "# NatuPy **Natural Breast Motion Physics in Python** The science of natural breast motion. NatuPy is a Python library that reproduces the natural breast motion of 3D avatars with lightweight equations, based on finite-deformation finite element analysis (FEM). ![FEM displacement in running as a colour contour, with the 19 points of NatuPy as white dots](docs/banner.png) Give it the motion of the thorax; it returns the displacement of 19 points on the breast surface. It replaces minutes of FEM w…",
+      "repository": "mino-minomushi/NatuPy",
+      "score": 0.829318,
+      "source": "GitHub description/README",
+      "starDelta": 1107,
+      "stars": 1848,
+      "summary": {
+        "cacheKey": "4a1872caf2a9a0860b5d7001",
+        "cacheNamespace": "llm:gpt-6.3-astra",
+        "en": "NatuPy is a pure-Python library that uses a lightweight model fitted to finite-deformation finite element (FEM) simulations to reproduce breast motion in adult 3D characters. It takes ribcage motion as input and computes displacements at 19 breast-surface points in about 1 ms per frame. The library is experimental and has been compared against FEM simulations, not real-world human measurements.",
+        "generatedBy": "llm",
+        "highlights": [
+          "Python 3.9+ with no third-party dependencies",
+          "9 per-side volumes from 100 to 984.55 mL",
+          "4 clothing conditions: none, bra, sports bra, and bikini",
+          "Adjustable softness and damping for visual tuning",
+          "MIT-licensed code, coefficients, and FEM displacement data"
+        ],
+        "source": "GitHub description/README",
+        "translationAvailable": true,
+        "useCases": [
+          "Add breast motion to adult 3D character animations",
+          "Update character mesh vertices during animation playback",
+          "Convert CSV motion inputs to displacement outputs from the command line",
+          "Reproduce model comparisons against the included FEM data"
+        ],
+        "zh": "NatuPy 是一个纯 Python 库，使用基于有限变形有限元分析（FEM）结果拟合的轻量模型，模拟成年 3D 角色的胸部运动。它以胸廓运动为输入，每帧约用 1 毫秒计算胸部表面 19 个点的位移。项目处于实验阶段，仅与 FEM 模拟结果对比，未使用真人实测数据验证。"
+      },
+      "topics": [],
+      "trendingScore": 0.829318,
+      "updatedAt": "2027-01-01T08:06:07Z",
+      "url": "https://github.com/mino-minomushi/NatuPy",
+      "useCases": [
+        "Add breast motion to adult 3D character animations",
+        "Update character mesh vertices during animation playback",
+        "Convert CSV motion inputs to displacement outputs from the command line",
+        "Reproduce model comparisons against the included FEM data"
+      ]
+    },
+    {
+      "activity": {
+        "issues": 9.0,
+        "prs": 0.0,
+        "pushes": 0.0,
+        "releases": 0.0,
+        "score": 0.4132175347222222
+      },
+      "activityScore": null,
+      "capturedAt": "2027-01-01T15:52:51+08:00",
+      "dataComplete": true,
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "forkDelta": 99,
+      "forks": 30775,
+      "highlights": [
+        "面向工程师的技能集合",
+        "内容源自 .agents 目录"
+      ],
+      "language": "Shell",
+      "pushedAt": "2026-12-28T16:13:44Z",
+      "rank": 8,
+      "readmeExcerpt": "<p> <a href=\"https://www.aihero.dev/s/skills-newsletter\"> <picture> <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://res.cloudinary.com/total-typescript/image/upload/v1777382277/skills-repo-dark_2x.png\"> <source media=\"(prefers-color-scheme: light)\" srcset=\"https://res.cloudinary.com/total-typescript/image/upload/v1777382277/skill-repo-light_2x.png\"> <img alt=\"Skills\" src=\"https://res.cloudinary.com/total-typescript/image/upload/v1777382277/skill-repo-light_2x.png\" width=\"369\"> </pi…",
+      "repository": "mattpocock/skills",
+      "score": 0.808152,
+      "source": "GitHub description/README",
+      "starDelta": 1054,
+      "stars": 363872,
+      "summary": {
+        "cacheKey": "64843f2eb6c285813594abda",
+        "cacheNamespace": "llm:gpt-6.3-astra",
+        "en": "This project is a collection of skills for engineers. Its content comes directly from the project's .agents directory.",
+        "generatedBy": "llm",
+        "highlights": [
+          "面向工程师的技能集合",
+          "内容源自 .agents 目录"
+        ],
+        "source": "GitHub description/README",
+        "translationAvailable": true,
+        "useCases": [
+          "查阅工程师技能内容",
+          "使用 .agents 目录中的技能"
+        ],
+        "zh": "这是一个面向工程师的技能集合项目。内容直接来自其 .agents 目录。"
+      },
+      "topics": [],
+      "trendingScore": 0.808152,
+      "updatedAt": "2027-01-01T07:52:30Z",
+      "url": "https://github.com/mattpocock/skills",
+      "useCases": [
+        "查阅工程师技能内容",
+        "使用 .agents 目录中的技能"
+      ]
+    },
+    {
+      "activity": {
+        "issues": 4.0,
+        "prs": 5.0,
+        "pushes": 1.0,
+        "releases": 0.0,
+        "score": 0.46798611111111116
+      },
+      "activityScore": null,
+      "capturedAt": "2027-01-01T15:52:51+08:00",
+      "dataComplete": true,
+      "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+      "forkDelta": 42,
+      "forks": 3616,
+      "highlights": [
+        "Multi-platform support",
+        "Integration with multiple coding agents",
+        "SSH access to remote agent hosts",
+        "Cross-device multi-agent Hive collaboration",
+        "Shared API keys for compatible backends",
+        "Live2D companions and local memory",
+        "Themes, desktop pets, and simplified mode"
+      ],
+      "language": "Dart",
+      "pushedAt": "2027-01-01T07:51:31Z",
+      "rank": 9,
+      "readmeExcerpt": "<p align=\"center\"> <b>English</b> · <a href=\"README.zh.md\">简体中文</a> · <a href=\"README.ja.md\">日本語</a> · <a href=\"README.ru.md\">Русский</a> · <a href=\"README.ko.md\">한국어</a> · <a href=\"README.es.md\">Español</a> </p> <p align=\"center\"> <picture> <source media=\"(prefers-color-scheme: dark)\" srcset=\"docs/assets/hero-en-dark.webp\"> <img src=\"docs/assets/hero-en-light.webp\" alt=\"DSH Go: Your AI agents, in your pocket\" width=\"100%\"> </picture> </p> <p align=\"center\"> A community client for DeepSeek Harn…",
+      "repository": "ccch1mneyyy/dsh-Go",
+      "score": 0.784994,
+      "source": "GitHub description/README",
+      "starDelta": 1281,
+      "stars": 87795,
+      "summary": {
+        "cacheKey": "5324805e72cc586b0bdbbf4b",
+        "cacheNamespace": "llm:gpt-6.3-astra",
+        "en": "dsh-go is a community client based on DeepSeek Harness that runs on Android, iOS, HarmonyOS, Windows, macOS, and Linux, while also supporting coding agents such as Claude Code, Codex, Antigravity, and Gemini CLI. It can be used directly on a phone, connect to independent agent hosts over SSH, and coordinate multiple agents across devices through its “Hive” feature.",
+        "generatedBy": "llm",
+        "highlights": [
+          "Multi-platform support",
+          "Integration with multiple coding agents",
+          "SSH access to remote agent hosts",
+          "Cross-device multi-agent Hive collaboration",
+          "Shared API keys for compatible backends",
+          "Live2D companions and local memory",
+          "Themes, desktop pets, and simplified mode"
+        ],
+        "source": "GitHub description/README",
+        "translationAvailable": true,
+        "useCases": [
+          "Use coding agents from a phone",
+          "Remotely operate agents on a computer",
+          "Coordinate agents across phones and desktop hosts",
+          "Split work through shared task boards",
+          "Collect independent agent responses and summarize them",
+          "Centralize approval of commands that require user decisions"
+        ],
+        "zh": "dsh-go 是一个基于 DeepSeek Harness 的社区客户端，支持在 Android、iOS、鸿蒙、Windows、macOS 和 Linux 上运行，并可接入 Claude Code、Codex、Antigravity、Gemini CLI 等编码 Agent。它既能在手机上直接使用，也能通过 SSH 连接电脑上的独立 Agent 主机，并提供跨设备、多 Agent 协作的“蜂巢”功能。"
+      },
+      "topics": [
+        "ai-agent",
+        "android",
+        "android-app",
+        "coding-agent",
+        "deepseek",
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin",
+        "dsh-tui",
+        "flutter",
+        "llm"
+      ],
+      "trendingScore": 0.784994,
+      "updatedAt": "2027-01-01T08:01:10Z",
+      "url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "useCases": [
+        "Use coding agents from a phone",
+        "Remotely operate agents on a computer",
+        "Coordinate agents across phones and desktop hosts",
+        "Split work through shared task boards",
+        "Collect independent agent responses and summarize them",
+        "Centralize approval of commands that require user decisions"
+      ]
+    },
+    {
+      "activity": {
+        "issues": 0.0,
+        "prs": 0.0,
+        "pushes": 0.0,
+        "releases": 0.0,
+        "score": 0.4449192708333334
+      },
+      "activityScore": null,
+      "capturedAt": "2027-01-01T15:52:51+08:00",
+      "dataComplete": true,
+      "description": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
+      "forkDelta": 29,
+      "forks": 236,
+      "highlights": [
+        "Pixel art toolkit",
+        "Dynamic lighting",
+        "AI agent skill",
+        "Python toolkit",
+        "Real-time 3D lighting in Godot",
+        "Weather in Godot"
+      ],
+      "language": "Python",
+      "pushedAt": "2026-12-31T23:45:06Z",
+      "rank": 10,
+      "readmeExcerpt": "<!-- Built with github-readmes. The pictures are generated files, edit the spec and build again. --> <a id=\"top\"></a> <p align=\"center\"> <picture> <source media=\"(prefers-reduced-motion: reduce) and (min-width: 760px)\" srcset=\"docs/img/readme/wet-pixels.lg.still.svg\"> <source media=\"(prefers-reduced-motion: reduce)\" srcset=\"docs/img/readme/wet-pixels.sm.still.svg\"> <source media=\"(min-width: 760px)\" srcset=\"docs/img/readme/wet-pixels.lg.svg\"> <img src=\"docs/img/readme/wet-pixels.sm.svg\" width=\"…",
+      "repository": "DeadInternetStudios/wet-pixels",
+      "score": 0.771909,
+      "source": "GitHub description/README",
+      "starDelta": 1507,
+      "stars": 4332,
+      "summary": {
+        "cacheKey": "24cc1f9e749ea8507d4ef85e",
+        "cacheNamespace": "llm:gpt-6.3-astra",
+        "en": "wet-pixels is an open-source project for pixel art that provides an AI agent skill and Python toolkit. It supports dynamic lighting and real-time 3D lighting and weather in Godot.",
+        "generatedBy": "llm",
+        "highlights": [
+          "Pixel art toolkit",
+          "Dynamic lighting",
+          "AI agent skill",
+          "Python toolkit",
+          "Real-time 3D lighting in Godot",
+          "Weather in Godot"
+        ],
+        "source": "GitHub description/README",
+        "translationAvailable": true,
+        "useCases": [
+          "Creating pixel-art visuals",
+          "Adding dynamic lighting to games",
+          "Implementing real-time 3D lighting in Godot",
+          "Adding weather effects in Godot",
+          "Using the toolkit with a game engine"
+        ],
+        "zh": "wet-pixels 是一个用于像素艺术的开源项目，提供 AI agent skill 和 Python 工具包。它支持动态光照，并可在 Godot 中实现实时 3D 光照与天气效果。"
+      },
+      "topics": [
+        "2d-graphics",
+        "agent-skills",
+        "ai-agents",
+        "aseprite",
+        "claude-code",
+        "codex",
+        "dynamic-lighting",
+        "game-art",
+        "game-development",
+        "gamedev",
+        "godot",
+        "godot4",
+        "normal-mapping",
+        "pillow",
+        "pixel-art",
+        "python",
+        "sprite-animation",
+        "sprite-sheet",
+        "sprites",
+        "weather-effects"
+      ],
+      "trendingScore": 0.771909,
+      "updatedAt": "2027-01-01T08:02:45Z",
+      "url": "https://github.com/DeadInternetStudios/wet-pixels",
+      "useCases": [
+        "Creating pixel-art visuals",
+        "Adding dynamic lighting to games",
+        "Implementing real-time 3D lighting in Godot",
+        "Adding weather effects in Godot",
+        "Using the toolkit with a game engine"
       ]
     }
   ],
-  "generatedAt": "2026-12-31T15:43:22+08:00",
+  "generatedAt": "2027-01-01T15:52:51+08:00",
   "period": "yearly",
   "ranking": {
     "approximate": true,
@@ -824,6 +840,6 @@
       "stars": 0.55
     }
   },
-  "startDate": "2026-01-01",
+  "startDate": "2027-01-01",
   "timezone": "Asia/Shanghai"
 }

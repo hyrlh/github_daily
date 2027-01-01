@@ -1,0 +1,23 @@
+{
+  "cacheKey": "b40de9d46d1965c3325cb71b",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "An open-source project that provides methods, file lists, and help for researching family history in Brazil. Users can send the project link to Claude and converse with it; the project grows through use and contributions.",
+  "generatedBy": "llm",
+  "highlights": [
+    "巴西家族史研究",
+    "提供研究方法",
+    "提供文件列表",
+    "包含帮助信息",
+    "支持与 Claude 对话",
+    "可通过使用和贡献发展"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "研究巴西家族历史",
+    "查阅相关文件列表",
+    "获取家族史研究帮助",
+    "将项目链接提供给 Claude 进行对话"
+  ],
+  "zh": "这是一个用于研究巴西家族历史的开源项目，提供方法、文件列表和帮助信息。用户可以将项目链接发送给 Claude 并进行交流；项目也会随着使用和贡献不断发展。"
+}

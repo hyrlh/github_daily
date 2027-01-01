@@ -1,0 +1,25 @@
+{
+  "cacheKey": "283f09db174f2e819a99ede6",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "KDNA is an open, portable, account-free file format for representing human choices, taste, and judgment in .kdna containers (Container 0.6.0). This repository provides the specification, schemas, conformance suites, Core admission and cryptography SDK, Selective Read SDK, and Python SDK.",
+  "generatedBy": "llm",
+  "highlights": [
+    ".kdna Container 0.6.0 specification",
+    "Schemas and conformance suites",
+    "Core admission and cryptography SDK",
+    "Selective Read SDK",
+    "Python SDK",
+    "Apache-2.0 license"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "Package structured judgments and decision criteria",
+    "Inspect a lightweight catalog before loading selected entries",
+    "Read relevant judgments with supporting premises and boundaries",
+    "Validate container structure and relationship closure",
+    "Protect private files with offline password encryption",
+    "Use KDNA files across tools and models"
+  ],
+  "zh": "KDNA 是面向人类选择、品味与判断的开放、可迁移、永久免账号文件格式，使用 .kdna 容器（Container 0.6.0）分层组织判断内容。该仓库提供规范、模式、一致性测试套件、Core 接纳与加密 SDK、Selective Read SDK 以及 Python SDK。"
+}

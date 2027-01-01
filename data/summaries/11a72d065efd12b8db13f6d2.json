@@ -1,0 +1,17 @@
+{
+  "cacheKey": "11a72d065efd12b8db13f6d2",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "This project offers community-curated bundles of Tizen applications. Its all-in-one releases make it easier to install the bundled apps on Tizen devices.",
+  "generatedBy": "llm",
+  "highlights": [
+    "Community-curated Tizen apps",
+    "All-in-one releases"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "Browse community-curated Tizen app bundles",
+    "Install bundled apps on Tizen devices"
+  ],
+  "zh": "该项目收录由社区整理的 Tizen 应用合集。应用以一体化发布包的形式提供，方便在 Tizen 设备上安装。"
+}

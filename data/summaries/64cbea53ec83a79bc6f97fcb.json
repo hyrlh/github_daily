@@ -1,0 +1,21 @@
+{
+  "cacheKey": "64cbea53ec83a79bc6f97fcb",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "PHASE-Control is a deterministic, sensor-driven crop irrigation control project for Home Assistant. It uses substrate volumetric water content (vWC) and electrical conductivity (EC) to control P0–P3 irrigation, with setup available through the user interface.",
+  "generatedBy": "llm",
+  "highlights": [
+    "Deterministic crop steering",
+    "Sensor-driven control",
+    "Uses substrate vWC and EC",
+    "Controls P0–P3 irrigation",
+    "Configured through the Home Assistant UI"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "Crop irrigation control in Home Assistant",
+    "Sensor-based steering using substrate moisture and EC",
+    "UI-configured P0–P3 irrigation"
+  ],
+  "zh": "PHASE-Control 是一个用于 Home Assistant 的确定性、传感器驱动型作物灌溉控制项目。它基于基质体积含水量（vWC）和电导率（EC）控制 P0-P3 灌溉，并可通过用户界面完成设置。"
+}

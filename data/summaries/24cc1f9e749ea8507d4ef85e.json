@@ -1,0 +1,24 @@
+{
+  "cacheKey": "24cc1f9e749ea8507d4ef85e",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "wet-pixels is an open-source project for pixel art that provides an AI agent skill and Python toolkit. It supports dynamic lighting and real-time 3D lighting and weather in Godot.",
+  "generatedBy": "llm",
+  "highlights": [
+    "Pixel art toolkit",
+    "Dynamic lighting",
+    "AI agent skill",
+    "Python toolkit",
+    "Real-time 3D lighting in Godot",
+    "Weather in Godot"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "Creating pixel-art visuals",
+    "Adding dynamic lighting to games",
+    "Implementing real-time 3D lighting in Godot",
+    "Adding weather effects in Godot",
+    "Using the toolkit with a game engine"
+  ],
+  "zh": "wet-pixels 是一个用于像素艺术的开源项目，提供 AI agent skill 和 Python 工具包。它支持动态光照，并可在 Godot 中实现实时 3D 光照与天气效果。"
+}

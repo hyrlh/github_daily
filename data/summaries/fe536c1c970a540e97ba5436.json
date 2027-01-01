@@ -1,0 +1,22 @@
+{
+  "cacheKey": "fe536c1c970a540e97ba5436",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "PocketNT runs Windows programs on Android without a virtual machine. It runs ARM64 programs natively and supports x64 and 32-bit x86 programs using Windows' own translator, with a user-mode NT kernel.",
+  "generatedBy": "llm",
+  "highlights": [
+    "在 Android 上运行 Windows 程序",
+    "无需虚拟机",
+    "原生支持 ARM64",
+    "支持 x64 和 32 位 x86",
+    "用户态 NT 内核"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "在 Android 设备上运行 Windows 程序",
+    "运行 ARM64 Windows 程序",
+    "运行 x64 Windows 程序",
+    "运行 32 位 x86 Windows 程序"
+  ],
+  "zh": "PocketNT 让 Windows 程序可以在 Android 上运行，无需虚拟机。它在 ARM64 上原生运行，并使用 Windows 自带的转换器支持 x64 和 32 位 x86 程序；其核心是一个用户态 NT 内核。"
+}

@@ -1,0 +1,16 @@
+{
+  "cacheKey": "a0b10906a7dcd49ad8f84582",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "Decepticon is an autonomous hacking agent intended for red-team operations. The repository description does not provide further implementation details or feature information.",
+  "generatedBy": "llm",
+  "highlights": [
+    "自主化黑客代理",
+    "面向红队行动"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "红队安全测试"
+  ],
+  "zh": "Decepticon 是一个面向红队行动的自主化黑客代理项目。仓库描述未提供更多实现细节或功能说明。"
+}
