@@ -1,0 +1,18 @@
+{
+  "cacheKey": "5ac5c248e2f6a988923df60d",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "CPython is the reference implementation of the Python programming language. This repository contains the source code for the Python interpreter and standard library.",
+  "generatedBy": "llm",
+  "highlights": [
+    "Reference implementation of Python",
+    "Interpreter and standard library source code"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "Build Python from source",
+    "Study how Python works",
+    "Contribute to Python development"
+  ],
+  "zh": "CPython 是 Python 编程语言的参考实现。这个仓库包含 Python 解释器和标准库的源代码。"
+}

@@ -1,0 +1,17 @@
+{
+  "cacheKey": "d5b910e07ca490844c912af5",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "Decepticon is an open-source autonomous hacking agent from BitterSecurity, intended for red-team security testing. The available project description does not specify its features or supported scope.",
+  "generatedBy": "llm",
+  "highlights": [
+    "Open source",
+    "Autonomous agent",
+    "Red-team focus"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "Authorized red-team security assessments"
+  ],
+  "zh": "Decepticon 是 BitterSecurity 发布的开源自主黑客代理，面向红队安全测试。现有项目简介未说明其具体功能或支持范围。"
+}

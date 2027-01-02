@@ -1,0 +1,17 @@
+{
+  "cacheKey": "02ff99663c85181368d513fd",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "Odysseus is an open-source, self-hosted AI workspace project. The available information does not specify its detailed features or usage.",
+  "generatedBy": "llm",
+  "highlights": [
+    "开源项目",
+    "自托管 AI 工作空间"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "部署自托管 AI 工作空间",
+    "评估 AI 工作空间项目"
+  ],
+  "zh": "这是一个开源的自托管 AI 工作空间项目。当前提供的信息未说明其具体功能或使用方式。"
+}

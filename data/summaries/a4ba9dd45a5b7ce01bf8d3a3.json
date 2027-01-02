@@ -1,0 +1,18 @@
+{
+  "cacheKey": "a4ba9dd45a5b7ce01bf8d3a3",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "Lyren is a functional systems language for writing native code. It also supports proving properties of programs.",
+  "generatedBy": "llm",
+  "highlights": [
+    "函数式系统编程语言",
+    "支持原生代码开发",
+    "支持程序性质证明"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "编写原生代码",
+    "证明程序性质"
+  ],
+  "zh": "Lyren 是一种函数式系统编程语言，用于编写原生代码。它还支持证明程序的性质。"
+}

@@ -1,0 +1,17 @@
+{
+  "cacheKey": "4cae6d0c05ea944b7b925bb3",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "Angular is an open-source framework for building web applications. This repository hosts its source code.",
+  "generatedBy": "llm",
+  "highlights": [
+    "Open-source web framework",
+    "Angular source code"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "Build web applications",
+    "Contribute to Angular"
+  ],
+  "zh": "Angular 是一个用于构建 Web 应用的开源框架。该仓库托管 Angular 的源代码。"
+}

@@ -1,0 +1,19 @@
+{
+  "cacheKey": "0f47b85a1706b26050ffdc49",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "This is a collaboratively maintained list of public APIs for developers. It brings public APIs together for discovery and reference.",
+  "generatedBy": "llm",
+  "highlights": [
+    "Collaborative project",
+    "List of public APIs",
+    "Designed for developers"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "Discover public APIs",
+    "Find APIs for development projects",
+    "Reference available API resources"
+  ],
+  "zh": "这是一个由社区协作维护的公共 API 列表，面向开发者使用。它汇集公共 API，便于开发者查找和参考。"
+}

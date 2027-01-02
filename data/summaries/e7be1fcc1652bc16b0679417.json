@@ -1,0 +1,19 @@
+{
+  "cacheKey": "e7be1fcc1652bc16b0679417",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "Elasticsearch is a free and open-source distributed search engine. It provides search capabilities through RESTful APIs.",
+  "generatedBy": "llm",
+  "highlights": [
+    "免费且开源",
+    "分布式架构",
+    "RESTful 接口",
+    "搜索引擎"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "分布式搜索",
+    "通过 RESTful API 访问搜索功能"
+  ],
+  "zh": "Elasticsearch 是一个免费且开源的分布式搜索引擎。它通过 RESTful API 提供搜索能力。"
+}

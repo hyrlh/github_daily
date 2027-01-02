@@ -1,0 +1,19 @@
+{
+  "cacheKey": "658e29c4d4ddd2968a51d90a",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "Laravel is a web application framework with expressive, elegant syntax. It provides a foundation for your next big idea, freeing you from sweating the small things.",
+  "generatedBy": "llm",
+  "highlights": [
+    "Web application framework",
+    "Expressive syntax",
+    "Elegant syntax",
+    "Provides a project foundation"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "Building web applications",
+    "Starting a new application project"
+  ],
+  "zh": "Laravel 是一个采用富有表现力且优雅语法的 Web 应用框架。它为下一个大型创意项目提供基础，帮助开发者减少对细节的操心。"
+}

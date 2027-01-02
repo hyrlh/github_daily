@@ -1,0 +1,26 @@
+{
+  "cacheKey": "cd25f5866920682d98c9c4ac",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "vue-element-admin is a Vue and Element UI-based admin frontend solution for rapidly building enterprise back-office product prototypes. It includes internationalization, dynamic routing, permission control, reusable business components, and Mock.js-based request data simulation.",
+  "generatedBy": "llm",
+  "highlights": [
+    "Built with Vue and Element UI",
+    "Dynamic routing and nested routes",
+    "Page, directive, and configuration-based permissions",
+    "Internationalization support via the i18n branch for v4.1.0+",
+    "Multiple themes and responsive sidebar",
+    "Mock.js-based local or backend mock data",
+    "Login, logout, and two-step login",
+    "Based on Vue CLI and modern frontend tooling"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "Rapid prototyping of enterprise admin systems",
+    "Building Vue-based back-office applications",
+    "Learning Vue admin project architecture",
+    "Customizing routing and permission-controlled pages",
+    "Developing admin interfaces with mock APIs"
+  ],
+  "zh": "vue-element-admin 是一个基于 Vue 和 Element UI 的后台前端解决方案，面向企业级中后台产品原型开发。项目集成了国际化、动态路由、权限验证和多种业务组件，并使用 Mock.js 模拟请求数据。"
+}

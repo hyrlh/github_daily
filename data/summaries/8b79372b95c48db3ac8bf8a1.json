@@ -1,0 +1,18 @@
+{
+  "cacheKey": "8b79372b95c48db3ac8bf8a1",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "TradingAgents is an open-source GitHub project focused on agentic finance research. It explores the use of agents in financial research scenarios.",
+  "generatedBy": "llm",
+  "highlights": [
+    "面向智能体金融研究",
+    "开源 GitHub 项目",
+    "项目名为 TradingAgents"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "探索智能体在金融研究中的应用",
+    "开展智能体金融研究"
+  ],
+  "zh": "TradingAgents 是一个面向智能体金融研究的开源 GitHub 项目。其目标是探索智能体在金融研究场景中的应用。"
+}

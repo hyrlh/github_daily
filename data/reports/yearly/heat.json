@@ -1,7 +1,7 @@
 {
   "board": "heat",
   "coverage": {
-    "candidateCount": 478,
+    "candidateCount": 484,
     "dataLimitations": "Period deltas are unavailable until a prior snapshot exists.",
     "historyAvailable": true,
     "limitations": "Candidate set is bounded by configured searches and GitHub Search result limits.",
@@ -9,26 +9,26 @@
       {
         "days": 365,
         "filters": [
-          "pushed:>=2026-01-01",
-          "created:>=2026-01-01"
+          "pushed:>=2026-01-02",
+          "created:>=2026-01-02"
         ],
-        "startDate": "2026-01-01"
+        "startDate": "2026-01-02"
       },
       {
         "days": 30,
         "filters": [
-          "pushed:>=2026-12-02",
-          "created:>=2026-12-02"
+          "pushed:>=2026-12-03",
+          "created:>=2026-12-03"
         ],
-        "startDate": "2026-12-02"
+        "startDate": "2026-12-03"
       },
       {
         "days": 7,
         "filters": [
-          "pushed:>=2026-12-25",
-          "created:>=2026-12-25"
+          "pushed:>=2026-12-26",
+          "created:>=2026-12-26"
         ],
-        "startDate": "2026-12-25"
+        "startDate": "2026-12-26"
       }
     ],
     "pages": 1,
@@ -36,12 +36,12 @@
     "queries": [
       "is:public fork:false archived:false",
       "is:public fork:false archived:false stars:>=100",
-      "is:public fork:false archived:false pushed:>=2026-01-01",
-      "is:public fork:false archived:false created:>=2026-01-01",
-      "is:public fork:false archived:false pushed:>=2026-12-02",
-      "is:public fork:false archived:false created:>=2026-12-02",
-      "is:public fork:false archived:false pushed:>=2026-12-25",
-      "is:public fork:false archived:false created:>=2026-12-25"
+      "is:public fork:false archived:false pushed:>=2026-01-02",
+      "is:public fork:false archived:false created:>=2026-01-02",
+      "is:public fork:false archived:false pushed:>=2026-12-03",
+      "is:public fork:false archived:false created:>=2026-12-03",
+      "is:public fork:false archived:false pushed:>=2026-12-26",
+      "is:public fork:false archived:false created:>=2026-12-26"
     ],
     "querySorts": {
       "is:public fork:false archived:false": [
@@ -49,22 +49,22 @@
         "forks",
         "updated"
       ],
-      "is:public fork:false archived:false created:>=2026-01-01": [
+      "is:public fork:false archived:false created:>=2026-01-02": [
         "stars"
       ],
-      "is:public fork:false archived:false created:>=2026-12-02": [
+      "is:public fork:false archived:false created:>=2026-12-03": [
         "stars"
       ],
-      "is:public fork:false archived:false created:>=2026-12-25": [
+      "is:public fork:false archived:false created:>=2026-12-26": [
         "stars"
       ],
-      "is:public fork:false archived:false pushed:>=2026-01-01": [
+      "is:public fork:false archived:false pushed:>=2026-01-02": [
         "updated"
       ],
-      "is:public fork:false archived:false pushed:>=2026-12-02": [
+      "is:public fork:false archived:false pushed:>=2026-12-03": [
         "updated"
       ],
-      "is:public fork:false archived:false pushed:>=2026-12-25": [
+      "is:public fork:false archived:false pushed:>=2026-12-26": [
         "updated"
       ],
       "is:public fork:false archived:false stars:>=100": [
@@ -73,7 +73,7 @@
         "updated"
       ]
     },
-    "rankedCount": 478,
+    "rankedCount": 484,
     "sorts": [
       "stars",
       "forks",
@@ -86,18 +86,18 @@
   "entries": [
     {
       "activity": {
-        "issues": 2.0,
-        "prs": 7.0,
+        "issues": 7.0,
+        "prs": 11.0,
         "pushes": 0.0,
         "releases": 0.0,
-        "score": 0.46787222222222224
+        "score": 0.48011440972222225
       },
       "activityScore": null,
-      "capturedAt": "2027-01-01T15:52:51+08:00",
+      "capturedAt": "2027-01-02T15:31:53+08:00",
       "dataComplete": false,
       "description": "A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables.",
       "forkDelta": null,
-      "forks": 29306,
+      "forks": 29345,
       "highlights": [
         "Specialized AI agents",
         "Distinct agent personalities",
@@ -106,14 +106,14 @@
         "Broad role coverage"
       ],
       "language": "Shell",
-      "pushedAt": "2027-01-01T07:40:35Z",
+      "pushedAt": "2027-01-01T22:06:52Z",
       "rank": 1,
       "readmeExcerpt": "# 🎭 The Agency: AI Specialists Ready to Transform Your Workflow > **A complete AI agency at your fingertips** - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables. [![GitHub stars](https://img.shields.io/github/stars/msitarzewski/agency-agents?style=social)](https://github.com/msitarzewski/agency-agents) [![License: MIT](https://img.shields.io/badge/License-MIT-yello…",
       "repository": "msitarzewski/agency-agents",
-      "score": 179346.0,
+      "score": 179559.0,
       "source": "GitHub description/README",
       "starDelta": null,
-      "stars": 179346,
+      "stars": 179559,
       "summary": {
         "cacheKey": "a60c41362d7e9bca68632d44",
         "cacheNamespace": "llm:gpt-6.3-astra",
@@ -138,7 +138,7 @@
       },
       "topics": [],
       "trendingScore": null,
-      "updatedAt": "2027-01-01T07:53:22Z",
+      "updatedAt": "2027-01-02T07:33:08Z",
       "url": "https://github.com/msitarzewski/agency-agents",
       "useCases": [
         "Frontend development assistance",
@@ -149,262 +149,31 @@
     },
     {
       "activity": {
-        "issues": 28.0,
-        "prs": 14.0,
-        "pushes": 3.0,
+        "issues": 21.0,
+        "prs": 53.0,
+        "pushes": 12.0,
         "releases": 0.0,
-        "score": 0.5323196180555556
+        "score": 0.5974293402777777
       },
       "activityScore": null,
-      "capturedAt": "2027-01-01T15:52:51+08:00",
-      "dataComplete": false,
-      "description": "A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io",
-      "forkDelta": null,
-      "forks": 10709,
-      "highlights": [
-        "Cross-platform desktop application",
-        "Supports multiple AI coding and agent tools",
-        "One-click API provider switching",
-        "Centralized MCP, Skills, and prompt management",
-        "Built with Tauri 2"
-      ],
-      "language": "Rust",
-      "pushedAt": "2027-01-01T05:11:32Z",
-      "rank": 2,
-      "readmeExcerpt": "<div align=\"center\"> # CC Switch ### The All-in-One Manager for Claude Code, Claude Desktop, Codex, Gemini CLI, Grok Build, OpenCode, OpenClaw, Hermes Agent, Pi, MiniMax Code, Kimi Code, DeepSeek Harness, Antigravity, Oh My Pi, GitHub Copilot CLI, WorkBuddy, WorkBuddy Code, ZCode, Qoder CLI & Step Code **Switch API providers in one click and manage MCP, Skills, and Prompts in one place — no more hand-editing JSON / TOML / YAML config files.** [![Version](https://img.shields.io/github/v/release/…",
-      "repository": "farion1231/cc-switch",
-      "score": 165586.0,
-      "source": "GitHub description/README",
-      "starDelta": null,
-      "stars": 165586,
-      "summary": {
-        "cacheKey": "d09d0fdaded7b99d85bd7d33",
-        "cacheNamespace": "llm:gpt-6.3-astra",
-        "en": "CC Switch is a cross-platform desktop tool for managing Claude Code, Codex, Gemini CLI, OpenCode, DeepSeek Harness, and other AI coding and agent tools. It lets users switch API providers and manage MCP, Skills, and prompts in one place without manually editing JSON, TOML, or YAML configuration files.",
-        "generatedBy": "llm",
-        "highlights": [
-          "Cross-platform desktop application",
-          "Supports multiple AI coding and agent tools",
-          "One-click API provider switching",
-          "Centralized MCP, Skills, and prompt management",
-          "Built with Tauri 2"
-        ],
-        "source": "GitHub description/README",
-        "translationAvailable": true,
-        "useCases": [
-          "Switching between API providers",
-          "Managing configurations for multiple AI tools",
-          "Organizing MCP servers, Skills, and prompts",
-          "Avoiding manual edits to JSON, TOML, and YAML files"
-        ],
-        "zh": "CC Switch 是一款跨平台桌面工具，用于统一管理 Claude Code、Codex、Gemini CLI、OpenCode、DeepSeek Harness 等多种 AI 编程与智能体工具。它支持一键切换 API 供应商，并集中管理 MCP、Skills 和提示词，减少手动修改 JSON、TOML 或 YAML 配置文件的需要。"
-      },
-      "topics": [
-        "ai-tools",
-        "claude-code",
-        "codex",
-        "deepseek-harness",
-        "desktop-app",
-        "grok",
-        "grokbuild",
-        "hermes",
-        "kimi-code",
-        "mcp",
-        "open-source",
-        "opencode",
-        "pi",
-        "provider-management",
-        "rust",
-        "skills",
-        "skills-management",
-        "tauri",
-        "wsl-support"
-      ],
-      "trendingScore": null,
-      "updatedAt": "2027-01-01T07:48:30Z",
-      "url": "https://github.com/farion1231/cc-switch",
-      "useCases": [
-        "Switching between API providers",
-        "Managing configurations for multiple AI tools",
-        "Organizing MCP servers, Skills, and prompts",
-        "Avoiding manual edits to JSON, TOML, and YAML files"
-      ]
-    },
-    {
-      "activity": {
-        "issues": 29.0,
-        "prs": 34.0,
-        "pushes": 3.0,
-        "releases": 0.0,
-        "score": 0.5728793402777779
-      },
-      "activityScore": null,
-      "capturedAt": "2027-01-01T15:52:51+08:00",
-      "dataComplete": false,
-      "description": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
-      "forkDelta": null,
-      "forks": 23551,
-      "highlights": [
-        "Self-hosted and extensible",
-        "Supports fully offline operation",
-        "Connects to Ollama",
-        "Supports OpenAI-compatible APIs",
-        "Supports Agent Client Protocol",
-        "Available through Python and Docker"
-      ],
-      "language": "Svelte",
-      "pushedAt": "2027-01-01T02:53:16Z",
-      "rank": 3,
-      "readmeExcerpt": "<h2>Open WebUI</h2> <p>Open WebUI is <a href=\"https://docs.openwebui.com/\"><strong>a home for AI</strong></a>: an extensible, easy-to-use, self-hosted platform built to run entirely offline. Connect local models through Ollama, use OpenAI-compatible APIs for local and cloud models, or add agents through <a href=\"https://docs.openwebui.com/features/open-terminal/agents\">Agent Client Protocol (ACP)</a>.</p> [English](README.md) | [简体中文](README.zh.md) | [繁體中文](README.zht.md) | [한국어](README.ko.md)…",
-      "repository": "open-webui/open-webui",
-      "score": 162634.0,
-      "source": "GitHub description/README",
-      "starDelta": null,
-      "stars": 162634,
-      "summary": {
-        "cacheKey": "3735bf76b4af3c7967068294",
-        "cacheNamespace": "llm:gpt-6.3-astra",
-        "en": "Open WebUI is a user-friendly, extensible, self-hosted AI platform that can run fully offline. It connects to local models through Ollama, to local or cloud models through OpenAI-compatible APIs, and can add agents through the Agent Client Protocol.",
-        "generatedBy": "llm",
-        "highlights": [
-          "Self-hosted and extensible",
-          "Supports fully offline operation",
-          "Connects to Ollama",
-          "Supports OpenAI-compatible APIs",
-          "Supports Agent Client Protocol",
-          "Available through Python and Docker"
-        ],
-        "source": "GitHub description/README",
-        "translationAvailable": true,
-        "useCases": [
-          "Access local AI models through a web interface",
-          "Connect local and cloud AI services",
-          "Run an AI interface in offline environments",
-          "Add agent capabilities",
-          "Deploy through Docker or Python"
-        ],
-        "zh": "Open WebUI 是一个易于使用、可扩展的自托管 AI 平台，支持完全离线运行。它可通过 Ollama 连接本地模型，通过兼容 OpenAI 的 API 连接本地或云端模型，也可通过 Agent Client Protocol 添加智能体。"
-      },
-      "topics": [
-        "ai",
-        "llm",
-        "llm-ui",
-        "llm-webui",
-        "llms",
-        "mcp",
-        "ollama",
-        "ollama-webui",
-        "open-webui",
-        "openai",
-        "openapi",
-        "rag",
-        "self-hosted",
-        "ui",
-        "webui"
-      ],
-      "trendingScore": null,
-      "updatedAt": "2027-01-01T07:54:24Z",
-      "url": "https://github.com/open-webui/open-webui",
-      "useCases": [
-        "Access local AI models through a web interface",
-        "Connect local and cloud AI services",
-        "Run an AI interface in offline environments",
-        "Add agent capabilities",
-        "Deploy through Docker or Python"
-      ]
-    },
-    {
-      "activity": {
-        "issues": 87.0,
-        "prs": 0.0,
-        "pushes": 0.0,
-        "releases": 0.0,
-        "score": 0.6174631944444444
-      },
-      "activityScore": null,
-      "capturedAt": "2027-01-01T15:52:51+08:00",
-      "dataComplete": false,
-      "description": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.",
-      "forkDelta": null,
-      "forks": 24944,
-      "highlights": [
-        "Runs in the terminal",
-        "Understands the codebase",
-        "Uses natural language commands",
-        "Executes routine coding tasks",
-        "Explains complex code",
-        "Handles Git workflows"
-      ],
-      "language": "TypeScript",
-      "pushedAt": "2026-12-31T21:25:19Z",
-      "rank": 4,
-      "readmeExcerpt": "# Claude Code ![](https://img.shields.io/badge/Node.js-18%2B-brightgreen?style=flat-square) [![npm]](https://www.npmjs.com/package/@anthropic-ai/claude-code) [npm]: https://img.shields.io/npm/v/@anthropic-ai/claude-code.svg?style=flat-square Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows -- all through natural language commands. Use it in your…",
-      "repository": "anthropics/claude-code",
-      "score": 161152.0,
-      "source": "GitHub description/README",
-      "starDelta": null,
-      "stars": 161152,
-      "summary": {
-        "cacheKey": "901ecc5ce0b4f3e36662cc7b",
-        "cacheNamespace": "llm:gpt-6.3-astra",
-        "en": "Claude Code is an agentic coding tool that runs in the terminal and understands your codebase. Through natural language commands, it helps users code faster by handling routine tasks, explaining complex code, and managing Git workflows.",
-        "generatedBy": "llm",
-        "highlights": [
-          "Runs in the terminal",
-          "Understands the codebase",
-          "Uses natural language commands",
-          "Executes routine coding tasks",
-          "Explains complex code",
-          "Handles Git workflows"
-        ],
-        "source": "GitHub description/README",
-        "translationAvailable": true,
-        "useCases": [
-          "Speeding up coding tasks",
-          "Automating routine work",
-          "Understanding complex code",
-          "Managing Git workflows"
-        ],
-        "zh": "Claude Code 是一个运行在终端中的智能编码工具，能够理解代码库，并通过自然语言命令帮助用户更快地编程。它可以执行日常任务、解释复杂代码，并处理 Git 工作流。"
-      },
-      "topics": [],
-      "trendingScore": null,
-      "updatedAt": "2027-01-01T07:04:49Z",
-      "url": "https://github.com/anthropics/claude-code",
-      "useCases": [
-        "Speeding up coding tasks",
-        "Automating routine work",
-        "Understanding complex code",
-        "Managing Git workflows"
-      ]
-    },
-    {
-      "activity": {
-        "issues": 18.0,
-        "prs": 19.0,
-        "pushes": 26.0,
-        "releases": 1.0,
-        "score": 0.5263786458333333
-      },
-      "activityScore": null,
-      "capturedAt": "2027-01-01T15:52:51+08:00",
+      "capturedAt": "2027-01-02T15:31:53+08:00",
       "dataComplete": false,
       "description": "The React Framework",
       "forkDelta": null,
-      "forks": 32179,
+      "forks": 32186,
       "highlights": [
         "React 框架",
         "开源项目"
       ],
       "language": "JavaScript",
-      "pushedAt": "2026-12-31T23:41:12Z",
-      "rank": 5,
+      "pushedAt": "2027-01-02T06:37:06Z",
+      "rank": 2,
       "readmeExcerpt": "<div align=\"center\"> <a href=\"https://nextjs.org\"> <picture> <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://assets.vercel.com/image/upload/v1662130559/nextjs/Icon_dark_background.png\"> <img alt=\"Next.js logo\" src=\"https://assets.vercel.com/image/upload/v1662130559/nextjs/Icon_light_background.png\" height=\"128\"> </picture> </a> <h1>Next.js</h1> <a href=\"https://vercel.com\"><img alt=\"Vercel logo\" src=\"https://img.shields.io/badge/MADE%20BY%20Vercel-000000.svg?style=for-the-badge&log…",
       "repository": "vercel/next.js",
-      "score": 144237.0,
+      "score": 144258.0,
       "source": "GitHub description/README",
       "starDelta": null,
-      "stars": 144237,
+      "stars": 144258,
       "summary": {
         "cacheKey": "3e8a9174b273739a34e611dd",
         "cacheNamespace": "llm:gpt-6.3-astra",
@@ -438,7 +207,7 @@
         "vercel"
       ],
       "trendingScore": null,
-      "updatedAt": "2027-01-01T07:42:18Z",
+      "updatedAt": "2027-01-02T06:47:35Z",
       "url": "https://github.com/vercel/next.js",
       "useCases": [
         "构建 React 应用"
@@ -446,346 +215,578 @@
     },
     {
       "activity": {
-        "issues": 32.0,
-        "prs": 31.0,
-        "pushes": 6.0,
+        "issues": 0.0,
+        "prs": 3.0,
+        "pushes": 0.0,
         "releases": 0.0,
-        "score": 0.571410763888889
+        "score": 0.40490625
       },
       "activityScore": null,
-      "capturedAt": "2027-01-01T15:52:51+08:00",
+      "capturedAt": "2027-01-02T15:31:53+08:00",
       "dataComplete": false,
-      "description": "Material UI: Comprehensive React component library that implements Google's Material Design. Free forever.",
+      "description": "TradingAgents: Towards Agentic Finance Research",
       "forkDelta": null,
-      "forks": 32468,
+      "forks": 24365,
       "highlights": [
-        "全面的 React 组件库",
-        "实现 Google Material Design",
-        "永久免费"
-      ],
-      "language": "JavaScript",
-      "pushedAt": "2027-01-01T00:32:17Z",
-      "rank": 6,
-      "readmeExcerpt": "<!-- lint disable mui-first-block-heading --> <!-- #host-reference --> <p align=\"center\"> <a href=\"https://mui.com/core/\" target=\"_blank\"><img width=\"150\" height=\"133\" src=\"https://mui.com/static/logo.svg\" alt=\"Material UI logo\"></a> </p> <h1 align=\"center\">Material UI</h1> <div align=\"center\"> [![license](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE) [![npm latest package](https://img.shields.io/npm/v/@mui/material/latest.svg)](https://www.npmjs.com/package/@mui/material) [![npm…",
-      "repository": "mui/material-ui",
-      "score": 99620.0,
-      "source": "GitHub description/README",
-      "starDelta": null,
-      "stars": 99620,
-      "summary": {
-        "cacheKey": "eb4a0bdd9c1b39e77a623304",
-        "cacheNamespace": "llm:gpt-6.3-astra",
-        "en": "Material UI is a comprehensive React component library that implements Google’s Material Design. It is free forever.",
-        "generatedBy": "llm",
-        "highlights": [
-          "全面的 React 组件库",
-          "实现 Google Material Design",
-          "永久免费"
-        ],
-        "source": "GitHub description/README",
-        "translationAvailable": true,
-        "useCases": [
-          "构建基于 React 的用户界面",
-          "使用 Material Design 组件开发应用"
-        ],
-        "zh": "Material UI 是一个全面的 React 组件库，实现了 Google Material Design。该项目永久免费。"
-      },
-      "topics": [
-        "design-system",
-        "material-design",
-        "material-ui",
-        "react",
-        "react-components"
-      ],
-      "trendingScore": null,
-      "updatedAt": "2027-01-01T07:11:59Z",
-      "url": "https://github.com/mui/material-ui",
-      "useCases": [
-        "构建基于 React 的用户界面",
-        "使用 Material Design 组件开发应用"
-      ]
-    },
-    {
-      "activity": {
-        "issues": 32.0,
-        "prs": 27.0,
-        "pushes": 27.0,
-        "releases": 0.0,
-        "score": 0.5680000000000001
-      },
-      "activityScore": null,
-      "capturedAt": "2027-01-01T15:52:51+08:00",
-      "dataComplete": false,
-      "description": "Odoo. Open Source Apps To Grow Your Business.",
-      "forkDelta": null,
-      "forks": 34653,
-      "highlights": [
-        "开源",
-        "面向企业",
-        "提供业务应用"
-      ],
-      "language": "Python",
-      "pushedAt": "2027-01-01T07:55:28Z",
-      "rank": 7,
-      "readmeExcerpt": "# Odoo [![Build Status](https://runbot.odoo.com/runbot/badge/flat/1/master.svg)](https://runbot.odoo.com/runbot) [![Tech Doc](https://img.shields.io/badge/master-docs-875A7B.svg?style=flat&colorA=8F8F8F)](https://www.odoo.com/documentation/master) [![Help](https://img.shields.io/badge/master-help-875A7B.svg?style=flat&colorA=8F8F8F)](https://www.odoo.com/forum/help-1) [![Nightly Builds](https://img.shields.io/badge/master-nightly-875A7B.svg?style=flat&colorA=8F8F8F)](https://nightly.odoo.com/)…",
-      "repository": "odoo/odoo",
-      "score": 56795.0,
-      "source": "GitHub description/README",
-      "starDelta": null,
-      "stars": 56795,
-      "summary": {
-        "cacheKey": "0d4c54510f16fe90b9e82e2e",
-        "cacheNamespace": "llm:gpt-6.3-astra",
-        "en": "Odoo is an open-source project that provides applications to help grow businesses. It is designed to support business growth.",
-        "generatedBy": "llm",
-        "highlights": [
-          "开源",
-          "面向企业",
-          "提供业务应用"
-        ],
-        "source": "GitHub description/README",
-        "translationAvailable": true,
-        "useCases": [
-          "支持企业发展",
-          "使用业务应用"
-        ],
-        "zh": "Odoo 是一个开源项目，提供用于帮助企业发展的应用程序。该项目旨在支持企业业务增长。"
-      },
-      "topics": [
-        "apps",
-        "business",
-        "erp",
-        "management",
-        "odoo",
-        "odoo-apps",
-        "python"
-      ],
-      "trendingScore": null,
-      "updatedAt": "2027-01-01T06:25:31Z",
-      "url": "https://github.com/odoo/odoo",
-      "useCases": [
-        "支持企业发展",
-        "使用业务应用"
-      ]
-    },
-    {
-      "activity": {
-        "issues": 12.0,
-        "prs": 34.0,
-        "pushes": 22.0,
-        "releases": 0.0,
-        "score": 0.542
-      },
-      "activityScore": null,
-      "capturedAt": "2027-01-01T15:52:51+08:00",
-      "dataComplete": false,
-      "description": "Open-source AI workspace for multi-model chat and workflow automation. Build AI agents with Skills, MCP, and computer use.",
-      "forkDelta": null,
-      "forks": 5518,
-      "highlights": [
-        "Open source",
-        "Multi-model chat",
-        "Workflow automation",
-        "Agent building with Skills, MCP, and computer use"
+        "面向智能体金融研究",
+        "开源 GitHub 项目",
+        "项目名为 TradingAgents"
       ],
       "language": "TypeScript",
-      "pushedAt": "2027-01-01T07:57:42Z",
-      "rank": 8,
-      "readmeExcerpt": "<h1 align=\"center\"> <a href=\"https://github.com/CherryHQ/cherry-studio/releases\"> <img src=\"https://github.com/CherryHQ/cherry-studio/blob/main/build/icon.png?raw=true\" width=\"150\" height=\"150\" alt=\"banner\" /><br> </a> </h1> <p align=\"center\">English | <a href=\"https://cherryai.com\">Official Site</a> | <a href=\"https://cherryai.com/docs/en/\">Documentation</a> | <a href=\"./docs/dev/contrib/development.md\">Development</a> | <a href=\"https://github.com/CherryHQ/cherry-studio/issues\">Feedback</a><b…",
-      "repository": "CherryHQ/cherry-studio",
-      "score": 55036.0,
+      "pushedAt": "2026-12-29T21:46:53Z",
+      "rank": 3,
+      "readmeExcerpt": "<p align=\"center\"> <a href=\"https://tauric.ai/\"> <picture> <source media=\"(prefers-color-scheme: dark)\" srcset=\"assets/tauric-logo-dark.svg\"> <img src=\"assets/tauric-logo.svg\" alt=\"Tauric Research\" width=\"60%\"> </picture> </a> </p> <p align=\"center\"> <a href=\"https://arxiv.org/abs/2412.20138\"><img alt=\"arXiv\" src=\"https://img.shields.io/badge/arXiv-2412.20138-B31B1B?logo=arxiv\"/></a> <a href=\"https://x.com/TauricResearch\"><img alt=\"X\" src=\"https://img.shields.io/badge/X-TauricResearch-white?log…",
+      "repository": "TauricResearch/TradingAgents",
+      "score": 128236.0,
       "source": "GitHub description/README",
       "starDelta": null,
-      "stars": 55036,
+      "stars": 128236,
       "summary": {
-        "cacheKey": "796124f0e907eb55379f4bc2",
+        "cacheKey": "8b79372b95c48db3ac8bf8a1",
         "cacheNamespace": "llm:gpt-6.3-astra",
-        "en": "Cherry Studio is an open-source AI workspace for multi-model chat and workflow automation. It lets you build AI agents with Skills, MCP, and computer use.",
+        "en": "TradingAgents is an open-source GitHub project focused on agentic finance research. It explores the use of agents in financial research scenarios.",
         "generatedBy": "llm",
         "highlights": [
-          "Open source",
-          "Multi-model chat",
-          "Workflow automation",
-          "Agent building with Skills, MCP, and computer use"
+          "面向智能体金融研究",
+          "开源 GitHub 项目",
+          "项目名为 TradingAgents"
         ],
         "source": "GitHub description/README",
         "translationAvailable": true,
         "useCases": [
-          "Chat with different AI models",
-          "Automate workflows",
-          "Build AI agents"
+          "探索智能体在金融研究中的应用",
+          "开展智能体金融研究"
         ],
-        "zh": "Cherry Studio 是一个开源 AI 工作空间，支持多模型聊天和工作流自动化。你可以使用 Skills、MCP 和计算机操作能力构建 AI 智能体。"
+        "zh": "TradingAgents 是一个面向智能体金融研究的开源 GitHub 项目。其目标是探索智能体在金融研究场景中的应用。"
       },
       "topics": [
-        "agent-skills",
-        "agent-workspace",
-        "ai-assistant",
-        "ai-automation",
-        "ai-chat",
-        "ai-workspace",
-        "browser-use",
-        "computer-use",
-        "llm-client",
-        "local-ai",
-        "mcp",
-        "mcp-client",
-        "workflow-automation"
+        "agent",
+        "finance",
+        "investment",
+        "llm",
+        "multiagent",
+        "trading"
       ],
       "trendingScore": null,
-      "updatedAt": "2027-01-01T07:58:11Z",
-      "url": "https://github.com/CherryHQ/cherry-studio",
+      "updatedAt": "2027-01-02T07:28:05Z",
+      "url": "https://github.com/TauricResearch/TradingAgents",
       "useCases": [
-        "Chat with different AI models",
-        "Automate workflows",
-        "Build AI agents"
-      ]
-    },
-    {
-      "activity": {
-        "issues": 15.0,
-        "prs": 30.0,
-        "pushes": 1.0,
-        "releases": 0.0,
-        "score": 0.54
-      },
-      "activityScore": null,
-      "capturedAt": "2027-01-01T15:52:51+08:00",
-      "dataComplete": false,
-      "description": "Visual Studio Code, rebuilt in Rust",
-      "forkDelta": null,
-      "forks": 1151,
-      "highlights": [
-        "使用 Rust 构建",
-        "重建 Visual Studio Code"
-      ],
-      "language": "Rust",
-      "pushedAt": "2027-01-01T07:55:52Z",
-      "rank": 9,
-      "readmeExcerpt": "<h1 align=\"center\"> <img src=\"port/assets/readme-banner.png\" alt=\"RSCode — Visual Studio Code, rebuilt in Rust\" width=\"100%\"> </h1> <p align=\"center\"> <a href=\"#download\"><b>Download</b></a> &nbsp;·&nbsp; <a href=\"#benchmark\">Benchmark</a> &nbsp;·&nbsp; <a href=\"#coverage\">Coverage</a> &nbsp;·&nbsp; <a href=\"#translation\">Translation</a> &nbsp;·&nbsp; <a href=\"#cost\"><b>Cost</b></a> &nbsp;·&nbsp; <a href=\"#build\">Build</a> &nbsp;·&nbsp; <a href=\"#sponsor-rscode\"><b>Sponsor RSCode</b></a> </p> <…",
-      "repository": "rokartur/rscode",
-      "score": 17331.0,
-      "source": "GitHub description/README",
-      "starDelta": null,
-      "stars": 17331,
-      "summary": {
-        "cacheKey": "5218c1003495ae28b84e67b9",
-        "cacheNamespace": "llm:gpt-6.3-astra",
-        "en": "rscode is an open-source project that rebuilds Visual Studio Code in Rust. No additional implementation details are provided in the available information.",
-        "generatedBy": "llm",
-        "highlights": [
-          "使用 Rust 构建",
-          "重建 Visual Studio Code"
-        ],
-        "source": "GitHub description/README",
-        "translationAvailable": true,
-        "useCases": [
-          "探索使用 Rust 重建代码编辑器",
-          "评估该项目作为 Visual Studio Code 重建方案的可行性"
-        ],
-        "zh": "rscode 是一个使用 Rust 重建 Visual Studio Code 的开源项目。当前提供的信息未包含更多实现细节。"
-      },
-      "topics": [],
-      "trendingScore": null,
-      "updatedAt": "2027-01-01T07:57:46Z",
-      "url": "https://github.com/rokartur/rscode",
-      "useCases": [
-        "探索使用 Rust 重建代码编辑器",
-        "评估该项目作为 Visual Studio Code 重建方案的可行性"
+        "探索智能体在金融研究中的应用",
+        "开展智能体金融研究"
       ]
     },
     {
       "activity": {
         "issues": 0.0,
-        "prs": 0.0,
+        "prs": 2.0,
         "pushes": 0.0,
         "releases": 0.0,
-        "score": 0.0
+        "score": 0.004
       },
       "activityScore": null,
-      "capturedAt": "2027-01-01T15:52:51+08:00",
+      "capturedAt": "2027-01-02T15:31:53+08:00",
       "dataComplete": false,
-      "description": "A GUI Panel providing Worker subscriptions for VLESS, Trojan and Warp configs alongside a private DoH server and chain proxies, offering full DNS, clean IP,  Fragment, Warp, Warp pro and routing settings for cross-platform clients using Amnezia, Wireguard, Sing-box, Clash/Mihomo and Xray cores.",
+      "description": ":books: 免费的计算机编程类中文书籍，欢迎投稿",
       "forkDelta": null,
-      "forks": 31439,
+      "forks": 28169,
       "highlights": [
-        "GUI panel",
-        "VLESS, Trojan, and Warp subscriptions",
-        "Private DoH server",
-        "Chain proxy support",
-        "DNS and routing settings",
-        "Clean IP and Fragment options",
-        "Warp and Warp Pro support",
-        "Cross-platform client compatibility"
+        "免费中文编程书籍",
+        "欢迎社区投稿"
       ],
-      "language": "TypeScript",
-      "pushedAt": "2026-07-20T13:07:08Z",
-      "rank": 10,
-      "readmeExcerpt": "<h1 align=\"center\">BPB Panel</h1> ### 🌏 Readme in [Farsi](README_fa.md) <p align=\"center\"> <img src=\"docs/assets/images/panel-overview.jpg\" alt=\"Panel overview\"> </p> <br> ## Introduction This project is aimed to provide a user panel to access FREE, SECURE, PRIVATE proxies and tools including **VLESS**, **Trojan** and **Warp** configs alongside a **private DoH** server for cross-platform clients. It ensures connectivity even when domains or Warp services are blocked by ISPs, offering **Workers*…",
-      "repository": "bia-pain-bache/BPB-Worker-Panel",
-      "score": 13987.0,
+      "language": null,
+      "pushedAt": "2026-07-29T00:39:06Z",
+      "rank": 4,
+      "readmeExcerpt": "免费的编程中文书籍索引 ============================ [![](https://img.shields.io/github/issues/justjavac/free-programming-books-zh_CN.svg)](https://github.com/justjavac/free-programming-books-zh_CN/issues) [![](https://img.shields.io/github/forks/justjavac/free-programming-books-zh_CN.svg)](https://github.com/justjavac/free-programming-books-zh_CN/network) [![](https://img.shields.io/github/stars/justjavac/free-programming-books-zh_CN.svg)](https://github.com/justjavac/free-programming-books-zh_CN/stargaze…",
+      "repository": "justjavac/free-programming-books-zh_CN",
+      "score": 119894.0,
       "source": "GitHub description/README",
       "starDelta": null,
-      "stars": 13987,
+      "stars": 119894,
       "summary": {
-        "cacheKey": "2550115997b794a34d5ce272",
+        "cacheKey": "7b3ab2395a47772d11a00521",
         "cacheNamespace": "llm:gpt-6.3-astra",
-        "en": "BPB-Worker-Panel is a GUI panel that provides Worker subscriptions for VLESS, Trojan, and Warp configurations. It also offers a private DoH server, chain proxies, and DNS, clean IP, Fragment, Warp, Warp Pro, and routing settings for clients using Amnezia, WireGuard, Sing-box, Clash/Mihomo, and Xray cores.",
+        "en": "This repository collects free Chinese-language books on computer programming. Community contributions are welcome.",
         "generatedBy": "llm",
         "highlights": [
-          "GUI panel",
-          "VLESS, Trojan, and Warp subscriptions",
-          "Private DoH server",
-          "Chain proxy support",
-          "DNS and routing settings",
-          "Clean IP and Fragment options",
-          "Warp and Warp Pro support",
-          "Cross-platform client compatibility"
+          "免费中文编程书籍",
+          "欢迎社区投稿"
         ],
         "source": "GitHub description/README",
         "translationAvailable": true,
         "useCases": [
-          "Managing Worker subscriptions",
-          "Configuring VLESS, Trojan, or Warp connections",
-          "Using a private DoH server",
-          "Setting up chain proxies",
-          "Customizing DNS, routing, or Fragment settings",
-          "Generating configurations for supported client cores"
+          "查找中文编程学习资料",
+          "推荐免费的中文编程书籍"
         ],
-        "zh": "BPB-Worker-Panel 是一个图形化面板，可为 VLESS、Trojan 和 Warp 配置提供 Worker 订阅。它还提供私有 DoH 服务器、链式代理，以及适用于 Amnezia、WireGuard、Sing-box、Clash/Mihomo 和 Xray 核心的 DNS、Clean IP、Fragment、Warp、Warp Pro 与路由设置。"
+        "zh": "该仓库汇集免费的中文计算机编程书籍。项目欢迎社区投稿。"
       },
       "topics": [
-        "amnezia",
         "android",
-        "chain",
-        "clash-core",
-        "doh-server",
-        "fragment",
+        "angular",
+        "books",
+        "free",
         "ios",
-        "linux",
-        "mihomo",
-        "proxy-chain",
-        "singbox-core",
-        "trojan",
-        "vless",
-        "warp",
-        "windows",
-        "xray-core"
+        "javascript",
+        "kotlin",
+        "pdf",
+        "programming",
+        "python",
+        "react",
+        "react-native",
+        "swift",
+        "vue"
       ],
       "trendingScore": null,
-      "updatedAt": "2027-01-01T06:27:04Z",
-      "url": "https://github.com/bia-pain-bache/BPB-Worker-Panel",
+      "updatedAt": "2027-01-02T07:24:10Z",
+      "url": "https://github.com/justjavac/free-programming-books-zh_CN",
       "useCases": [
-        "Managing Worker subscriptions",
-        "Configuring VLESS, Trojan, or Warp connections",
-        "Using a private DoH server",
-        "Setting up chain proxies",
-        "Customizing DNS, routing, or Fragment settings",
-        "Generating configurations for supported client cores"
+        "查找中文编程学习资料",
+        "推荐免费的中文编程书籍"
+      ]
+    },
+    {
+      "activity": {
+        "issues": 7.0,
+        "prs": 58.0,
+        "pushes": 3.0,
+        "releases": 0.0,
+        "score": 0.57998125
+      },
+      "activityScore": null,
+      "capturedAt": "2027-01-02T15:31:53+08:00",
+      "dataComplete": false,
+      "description": "Tensors and Dynamic neural networks in Python with strong GPU acceleration",
+      "forkDelta": null,
+      "forks": 30457,
+      "highlights": [
+        "张量计算",
+        "动态神经网络",
+        "Python 支持",
+        "GPU 加速"
+      ],
+      "language": "Python",
+      "pushedAt": "2027-01-02T07:30:05Z",
+      "rank": 5,
+      "readmeExcerpt": "<picture> <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://github.com/pytorch/pytorch/raw/main/docs/source/_static/img/pytorch-logo-light.png\" /> <source media=\"(prefers-color-scheme: light)\" srcset=\"https://github.com/pytorch/pytorch/raw/main/docs/source/_static/img/pytorch-logo-dark.png\" /> <img src=\"https://github.com/pytorch/pytorch/raw/main/docs/source/_static/img/pytorch-logo-dark.png\" alt=\"PyTorch logo\" /> </picture> -----------------------------------------------------------…",
+      "repository": "pytorch/pytorch",
+      "score": 106637.0,
+      "source": "GitHub description/README",
+      "starDelta": null,
+      "stars": 106637,
+      "summary": {
+        "cacheKey": "1f6225c3ef0de7234cee54f0",
+        "cacheNamespace": "llm:gpt-6.3-astra",
+        "en": "PyTorch is an open-source project for tensors and dynamic neural networks. It supports Python and provides strong GPU acceleration.",
+        "generatedBy": "llm",
+        "highlights": [
+          "张量计算",
+          "动态神经网络",
+          "Python 支持",
+          "GPU 加速"
+        ],
+        "source": "GitHub description/README",
+        "translationAvailable": true,
+        "useCases": [
+          "张量处理",
+          "动态神经网络开发",
+          "GPU 加速计算"
+        ],
+        "zh": "PyTorch 是一个用于张量计算和动态神经网络的开源项目。它提供 Python 支持，并具备强大的 GPU 加速能力。"
+      },
+      "topics": [
+        "autograd",
+        "deep-learning",
+        "gpu",
+        "machine-learning",
+        "neural-network",
+        "numpy",
+        "python",
+        "tensor"
+      ],
+      "trendingScore": null,
+      "updatedAt": "2027-01-02T03:43:12Z",
+      "url": "https://github.com/pytorch/pytorch",
+      "useCases": [
+        "张量处理",
+        "动态神经网络开发",
+        "GPU 加速计算"
+      ]
+    },
+    {
+      "activity": {
+        "issues": 29.0,
+        "prs": 41.0,
+        "pushes": 5.0,
+        "releases": 0.0,
+        "score": 0.5542973958333334
+      },
+      "activityScore": null,
+      "capturedAt": "2027-01-02T15:31:53+08:00",
+      "dataComplete": false,
+      "description": "Deliver web apps with confidence 🚀",
+      "forkDelta": null,
+      "forks": 27461,
+      "highlights": [
+        "Open-source web framework",
+        "Angular source code"
+      ],
+      "language": "TypeScript",
+      "pushedAt": "2026-12-30T22:24:26Z",
+      "rank": 6,
+      "readmeExcerpt": "<h1 align=\"center\">Angular - The modern web developer's platform</h1> <p align=\"center\"> <img src=\"adev/src/assets/images/press-kit/angular_icon_gradient.gif\" alt=\"angular-logo\" width=\"120px\" height=\"120px\"/> <br> <em>Angular is a development platform for building mobile and desktop web applications <br> using TypeScript/JavaScript and other languages.</em> <br> </p> <p align=\"center\"> <a href=\"https://angular.dev/\"><strong>angular.dev</strong></a> <br> </p> <p align=\"center\"> <a href=\"CONTRIBU…",
+      "repository": "angular/angular",
+      "score": 101694.0,
+      "source": "GitHub description/README",
+      "starDelta": null,
+      "stars": 101694,
+      "summary": {
+        "cacheKey": "4cae6d0c05ea944b7b925bb3",
+        "cacheNamespace": "llm:gpt-6.3-astra",
+        "en": "Angular is an open-source framework for building web applications. This repository hosts its source code.",
+        "generatedBy": "llm",
+        "highlights": [
+          "Open-source web framework",
+          "Angular source code"
+        ],
+        "source": "GitHub description/README",
+        "translationAvailable": true,
+        "useCases": [
+          "Build web applications",
+          "Contribute to Angular"
+        ],
+        "zh": "Angular 是一个用于构建 Web 应用的开源框架。该仓库托管 Angular 的源代码。"
+      },
+      "topics": [
+        "angular",
+        "javascript",
+        "pwa",
+        "typescript",
+        "web",
+        "web-framework",
+        "web-performance"
+      ],
+      "trendingScore": null,
+      "updatedAt": "2027-01-02T01:41:33Z",
+      "url": "https://github.com/angular/angular",
+      "useCases": [
+        "Build web applications",
+        "Contribute to Angular"
+      ]
+    },
+    {
+      "activity": {
+        "issues": 29.0,
+        "prs": 59.0,
+        "pushes": 0.0,
+        "releases": 0.0,
+        "score": 0.6246842013888888
+      },
+      "activityScore": null,
+      "capturedAt": "2027-01-02T15:31:53+08:00",
+      "dataComplete": false,
+      "description": "A high-throughput and memory-efficient inference and serving engine for LLMs",
+      "forkDelta": null,
+      "forks": 27152,
+      "highlights": [
+        "High-throughput inference",
+        "Memory-efficient execution",
+        "LLM serving engine"
+      ],
+      "language": "Python",
+      "pushedAt": "2027-01-02T05:25:34Z",
+      "rank": 7,
+      "readmeExcerpt": "<!-- markdownlint-disable MD001 MD041 --> <p align=\"center\"> <picture> <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://raw.githubusercontent.com/vllm-project/vllm/main/docs/assets/logos/vllm-logo-text-dark.png\"> <img alt=\"vLLM\" src=\"https://raw.githubusercontent.com/vllm-project/vllm/main/docs/assets/logos/vllm-logo-text-light.png\" width=55%> </picture> </p> <h3 align=\"center\"> Easy, fast, and cheap LLM serving for everyone </h3> <p align=\"center\"> | <a href=\"https://docs.vllm.ai\">…",
+      "repository": "vllm-project/vllm",
+      "score": 100055.0,
+      "source": "GitHub description/README",
+      "starDelta": null,
+      "stars": 100055,
+      "summary": {
+        "cacheKey": "1df8c7f6150c623f435fad60",
+        "cacheNamespace": "llm:gpt-6.3-astra",
+        "en": "vLLM is an inference and serving engine for large language models. It focuses on high throughput and memory efficiency.",
+        "generatedBy": "llm",
+        "highlights": [
+          "High-throughput inference",
+          "Memory-efficient execution",
+          "LLM serving engine"
+        ],
+        "source": "GitHub description/README",
+        "translationAvailable": true,
+        "useCases": [
+          "Serving large language models",
+          "Running LLM inference"
+        ],
+        "zh": "vLLM 是一个用于大型语言模型推理与服务的引擎。它专注于实现高吞吐和高内存效率。"
+      },
+      "topics": [
+        "amd",
+        "blackwell",
+        "cuda",
+        "deepseek",
+        "deepseek-v3",
+        "gpt",
+        "gpt-oss",
+        "inference",
+        "kimi",
+        "llama",
+        "llm",
+        "llm-serving",
+        "model-serving",
+        "moe",
+        "openai",
+        "pytorch",
+        "qwen",
+        "qwen3",
+        "tpu",
+        "transformer"
+      ],
+      "trendingScore": null,
+      "updatedAt": "2027-01-02T07:15:08Z",
+      "url": "https://github.com/vllm-project/vllm",
+      "useCases": [
+        "Serving large language models",
+        "Running LLM inference"
+      ]
+    },
+    {
+      "activity": {
+        "issues": 21.0,
+        "prs": 64.0,
+        "pushes": 0.0,
+        "releases": 0.0,
+        "score": 0.5676723958333334
+      },
+      "activityScore": null,
+      "capturedAt": "2027-01-02T15:31:53+08:00",
+      "dataComplete": false,
+      "description": "A collection of MCP servers.",
+      "forkDelta": null,
+      "forks": 24637,
+      "highlights": [
+        "Curated MCP server directory",
+        "Organized by functional categories",
+        "Includes local and cloud services",
+        "Lists supported languages and operating systems",
+        "Links to MCP clients and tutorials",
+        "Provides community resources",
+        "Includes official implementation markers",
+        "Synced web-based directory"
+      ],
+      "language": null,
+      "pushedAt": "2026-12-29T19:48:26Z",
+      "rank": 8,
+      "readmeExcerpt": "",
+      "repository": "punkpeye/awesome-mcp-servers",
+      "score": 99823.0,
+      "source": "GitHub description/README",
+      "starDelta": null,
+      "stars": 99823,
+      "summary": {
+        "cacheKey": "077bdff5f23c1c9e021735b0",
+        "cacheNamespace": "llm:gpt-6.3-astra",
+        "en": "A curated collection of Model Context Protocol (MCP) servers for production and experimental use. It organizes servers across categories such as browser automation, databases, cloud platforms, developer tools, file systems, search, and security, and also links to clients, tutorials, and community resources.",
+        "generatedBy": "llm",
+        "highlights": [
+          "Curated MCP server directory",
+          "Organized by functional categories",
+          "Includes local and cloud services",
+          "Lists supported languages and operating systems",
+          "Links to MCP clients and tutorials",
+          "Provides community resources",
+          "Includes official implementation markers",
+          "Synced web-based directory"
+        ],
+        "source": "GitHub description/README",
+        "translationAvailable": true,
+        "useCases": [
+          "Discover MCP servers",
+          "Extend AI with file access",
+          "Connect AI to databases",
+          "Integrate remote APIs",
+          "Automate web browsers",
+          "Explore developer tools",
+          "Find search and security integrations",
+          "Learn MCP setup and usage"
+        ],
+        "zh": "这是一个精选的模型上下文协议（MCP）服务器列表，收录用于生产和实验的服务器实现。项目按浏览器自动化、数据库、云平台、开发者工具、文件系统、搜索、安全等类别组织，并提供客户端、教程、社区资源和说明。"
+      },
+      "topics": [
+        "ai",
+        "mcp"
+      ],
+      "trendingScore": null,
+      "updatedAt": "2027-01-02T07:11:48Z",
+      "url": "https://github.com/punkpeye/awesome-mcp-servers",
+      "useCases": [
+        "Discover MCP servers",
+        "Extend AI with file access",
+        "Connect AI to databases",
+        "Integrate remote APIs",
+        "Automate web browsers",
+        "Explore developer tools",
+        "Find search and security integrations",
+        "Learn MCP setup and usage"
+      ]
+    },
+    {
+      "activity": {
+        "issues": 11.0,
+        "prs": 18.0,
+        "pushes": 0.0,
+        "releases": 0.0,
+        "score": 0.057999999999999996
+      },
+      "activityScore": null,
+      "capturedAt": "2027-01-02T15:31:53+08:00",
+      "dataComplete": false,
+      "description": "Design patterns implemented in Java",
+      "forkDelta": null,
+      "forks": 27248,
+      "highlights": [
+        "Java 实现",
+        "设计模式示例",
+        "开源项目"
+      ],
+      "language": "Java",
+      "pushedAt": "2026-10-08T12:44:21Z",
+      "rank": 9,
+      "readmeExcerpt": "# Design Patterns Implemented in Java [![Java CI](https://github.com/iluwatar/java-design-patterns/workflows/Java%20CI/badge.svg)](https://github.com/iluwatar/java-design-patterns/actions/workflows/maven-ci.yml) [![License MIT](https://img.shields.io/badge/license-MIT-blue.svg)](https://raw.githubusercontent.com/iluwatar/java-design-patterns/master/LICENSE.md) [![Lines of Code](https://sonarcloud.io/api/project_badges/measure?project=iluwatar_java-design-patterns&metric=ncloc)](https://sonarclo…",
+      "repository": "iluwatar/java-design-patterns",
+      "score": 95033.0,
+      "source": "GitHub description/README",
+      "starDelta": null,
+      "stars": 95033,
+      "summary": {
+        "cacheKey": "3a4ad8d347e7448e952a404b",
+        "cacheNamespace": "llm:gpt-6.3-astra",
+        "en": "An open-source project implementing design patterns in Java. It provides Java examples for examining design pattern implementations.",
+        "generatedBy": "llm",
+        "highlights": [
+          "Java 实现",
+          "设计模式示例",
+          "开源项目"
+        ],
+        "source": "GitHub description/README",
+        "translationAvailable": true,
+        "useCases": [
+          "学习设计模式",
+          "参考 Java 实现",
+          "查看示例代码"
+        ],
+        "zh": "一个使用 Java 实现设计模式的开源项目。可用于查看设计模式的 Java 实现示例。"
+      },
+      "topics": [
+        "awesome-list",
+        "design-patterns",
+        "hacktoberfest",
+        "java",
+        "principles",
+        "snippets",
+        "snippets-collection",
+        "snippets-library"
+      ],
+      "trendingScore": null,
+      "updatedAt": "2027-01-02T06:48:33Z",
+      "url": "https://github.com/iluwatar/java-design-patterns",
+      "useCases": [
+        "学习设计模式",
+        "参考 Java 实现",
+        "查看示例代码"
+      ]
+    },
+    {
+      "activity": {
+        "issues": 0.0,
+        "prs": 5.0,
+        "pushes": 0.0,
+        "releases": 0.0,
+        "score": 0.010000000000000002
+      },
+      "activityScore": null,
+      "capturedAt": "2027-01-02T15:31:53+08:00",
+      "dataComplete": false,
+      "description": ":tada: A magical vue admin                                                                https://panjiachen.github.io/vue-element-admin",
+      "forkDelta": null,
+      "forks": 30045,
+      "highlights": [
+        "Built with Vue and Element UI",
+        "Dynamic routing and nested routes",
+        "Page, directive, and configuration-based permissions",
+        "Internationalization support via the i18n branch for v4.1.0+",
+        "Multiple themes and responsive sidebar",
+        "Mock.js-based local or backend mock data",
+        "Login, logout, and two-step login",
+        "Based on Vue CLI and modern frontend tooling"
+      ],
+      "language": "Vue",
+      "pushedAt": "2024-10-24T11:25:46Z",
+      "rank": 10,
+      "readmeExcerpt": "<p align=\"center\"> <img width=\"320\" src=\"https://wpimg.wallstcn.com/ecc53a42-d79b-42e2-8852-5126b810a4c8.svg\"> </p> <p align=\"center\"> <a href=\"https://github.com/vuejs/vue\"> <img src=\"https://img.shields.io/badge/vue-2.6.10-brightgreen.svg\" alt=\"vue\"> </a> <a href=\"https://github.com/ElemeFE/element\"> <img src=\"https://img.shields.io/badge/element--ui-2.7.0-brightgreen.svg\" alt=\"element-ui\"> </a> <a href=\"https://travis-ci.org/PanJiaChen/vue-element-admin\" rel=\"nofollow\"> <img src=\"https://tra…",
+      "repository": "PanJiaChen/vue-element-admin",
+      "score": 90006.0,
+      "source": "GitHub description/README",
+      "starDelta": null,
+      "stars": 90006,
+      "summary": {
+        "cacheKey": "cd25f5866920682d98c9c4ac",
+        "cacheNamespace": "llm:gpt-6.3-astra",
+        "en": "vue-element-admin is a Vue and Element UI-based admin frontend solution for rapidly building enterprise back-office product prototypes. It includes internationalization, dynamic routing, permission control, reusable business components, and Mock.js-based request data simulation.",
+        "generatedBy": "llm",
+        "highlights": [
+          "Built with Vue and Element UI",
+          "Dynamic routing and nested routes",
+          "Page, directive, and configuration-based permissions",
+          "Internationalization support via the i18n branch for v4.1.0+",
+          "Multiple themes and responsive sidebar",
+          "Mock.js-based local or backend mock data",
+          "Login, logout, and two-step login",
+          "Based on Vue CLI and modern frontend tooling"
+        ],
+        "source": "GitHub description/README",
+        "translationAvailable": true,
+        "useCases": [
+          "Rapid prototyping of enterprise admin systems",
+          "Building Vue-based back-office applications",
+          "Learning Vue admin project architecture",
+          "Customizing routing and permission-controlled pages",
+          "Developing admin interfaces with mock APIs"
+        ],
+        "zh": "vue-element-admin 是一个基于 Vue 和 Element UI 的后台前端解决方案，面向企业级中后台产品原型开发。项目集成了国际化、动态路由、权限验证和多种业务组件，并使用 Mock.js 模拟请求数据。"
+      },
+      "topics": [
+        "admin",
+        "admin-dashboard",
+        "admin-template",
+        "axios",
+        "dashboard",
+        "desktop",
+        "element",
+        "element-ui",
+        "i18n",
+        "management-system",
+        "mock",
+        "tinymce",
+        "vue",
+        "vue-admin",
+        "vue-cli",
+        "vuex",
+        "webpack",
+        "webpack4",
+        "xlsx"
+      ],
+      "trendingScore": null,
+      "updatedAt": "2027-01-02T05:55:59Z",
+      "url": "https://github.com/PanJiaChen/vue-element-admin",
+      "useCases": [
+        "Rapid prototyping of enterprise admin systems",
+        "Building Vue-based back-office applications",
+        "Learning Vue admin project architecture",
+        "Customizing routing and permission-controlled pages",
+        "Developing admin interfaces with mock APIs"
       ]
     }
   ],
-  "generatedAt": "2027-01-01T15:52:51+08:00",
+  "generatedAt": "2027-01-02T15:31:53+08:00",
   "period": "yearly",
   "ranking": {
     "approximate": false,

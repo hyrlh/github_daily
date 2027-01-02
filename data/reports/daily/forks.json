@@ -1,7 +1,7 @@
 {
   "board": "forks",
   "coverage": {
-    "candidateCount": 478,
+    "candidateCount": 484,
     "dataLimitations": "Period deltas are unavailable until a prior snapshot exists.",
     "historyAvailable": true,
     "limitations": "Candidate set is bounded by configured searches and GitHub Search result limits.",
@@ -9,26 +9,26 @@
       {
         "days": 365,
         "filters": [
-          "pushed:>=2026-01-01",
-          "created:>=2026-01-01"
+          "pushed:>=2026-01-02",
+          "created:>=2026-01-02"
         ],
-        "startDate": "2026-01-01"
+        "startDate": "2026-01-02"
       },
       {
         "days": 30,
         "filters": [
-          "pushed:>=2026-12-02",
-          "created:>=2026-12-02"
+          "pushed:>=2026-12-03",
+          "created:>=2026-12-03"
         ],
-        "startDate": "2026-12-02"
+        "startDate": "2026-12-03"
       },
       {
         "days": 7,
         "filters": [
-          "pushed:>=2026-12-25",
-          "created:>=2026-12-25"
+          "pushed:>=2026-12-26",
+          "created:>=2026-12-26"
         ],
-        "startDate": "2026-12-25"
+        "startDate": "2026-12-26"
       }
     ],
     "pages": 1,
@@ -36,12 +36,12 @@
     "queries": [
       "is:public fork:false archived:false",
       "is:public fork:false archived:false stars:>=100",
-      "is:public fork:false archived:false pushed:>=2026-01-01",
-      "is:public fork:false archived:false created:>=2026-01-01",
-      "is:public fork:false archived:false pushed:>=2026-12-02",
-      "is:public fork:false archived:false created:>=2026-12-02",
-      "is:public fork:false archived:false pushed:>=2026-12-25",
-      "is:public fork:false archived:false created:>=2026-12-25"
+      "is:public fork:false archived:false pushed:>=2026-01-02",
+      "is:public fork:false archived:false created:>=2026-01-02",
+      "is:public fork:false archived:false pushed:>=2026-12-03",
+      "is:public fork:false archived:false created:>=2026-12-03",
+      "is:public fork:false archived:false pushed:>=2026-12-26",
+      "is:public fork:false archived:false created:>=2026-12-26"
     ],
     "querySorts": {
       "is:public fork:false archived:false": [
@@ -49,22 +49,22 @@
         "forks",
         "updated"
       ],
-      "is:public fork:false archived:false created:>=2026-01-01": [
+      "is:public fork:false archived:false created:>=2026-01-02": [
         "stars"
       ],
-      "is:public fork:false archived:false created:>=2026-12-02": [
+      "is:public fork:false archived:false created:>=2026-12-03": [
         "stars"
       ],
-      "is:public fork:false archived:false created:>=2026-12-25": [
+      "is:public fork:false archived:false created:>=2026-12-26": [
         "stars"
       ],
-      "is:public fork:false archived:false pushed:>=2026-01-01": [
+      "is:public fork:false archived:false pushed:>=2026-01-02": [
         "updated"
       ],
-      "is:public fork:false archived:false pushed:>=2026-12-02": [
+      "is:public fork:false archived:false pushed:>=2026-12-03": [
         "updated"
       ],
-      "is:public fork:false archived:false pushed:>=2026-12-25": [
+      "is:public fork:false archived:false pushed:>=2026-12-26": [
         "updated"
       ],
       "is:public fork:false archived:false stars:>=100": [
@@ -73,7 +73,7 @@
         "updated"
       ]
     },
-    "rankedCount": 478,
+    "rankedCount": 484,
     "sorts": [
       "stars",
       "forks",
@@ -82,7 +82,7 @@
     "source": "GitHub REST Search API",
     "topN": 10
   },
-  "endDate": "2027-01-01",
+  "endDate": "2027-01-02",
   "entries": [
     {
       "activity": {
@@ -93,11 +93,11 @@
         "score": 0.0
       },
       "activityScore": null,
-      "capturedAt": "2027-01-01T15:52:51+08:00",
+      "capturedAt": "2027-01-02T15:31:53+08:00",
       "dataComplete": true,
       "description": "The Leek group guide to data sharing ",
       "forkDelta": 0,
-      "forks": 241067,
+      "forks": 241057,
       "highlights": [
         "Data-sharing guide",
         "Maintained by the Leek group"
@@ -107,7 +107,7 @@
       "rank": 1,
       "readmeExcerpt": "How to share data with a statistician =========== This is a guide for anyone who needs to share data with a statistician or data scientist. The target audiences I have in mind are: * Collaborators who need statisticians or data scientists to analyze data for them * Students or postdocs in various disciplines looking for consulting advice * Junior statistics students whose job it is to collate/clean/wrangle data sets The goals of this guide are to provide some instruction on the best way to shar…",
       "repository": "jtleek/datasharing",
-      "score": 241067.0,
+      "score": 241057.0,
       "source": "GitHub description/README",
       "starDelta": 0,
       "stars": 6812,
@@ -139,18 +139,18 @@
     },
     {
       "activity": {
-        "issues": 6.0,
-        "prs": 24.0,
+        "issues": 3.0,
+        "prs": 32.0,
         "pushes": 0.0,
         "releases": 0.0,
-        "score": 0.06
+        "score": 0.07
       },
       "activityScore": null,
-      "capturedAt": "2027-01-01T15:52:51+08:00",
+      "capturedAt": "2027-01-02T15:31:53+08:00",
       "dataComplete": true,
       "description": "This repo is for demonstration purposes only.",
-      "forkDelta": 27,
-      "forks": 162776,
+      "forkDelta": 14,
+      "forks": 162790,
       "highlights": [
         "仅用于演示",
         "README 信息有限"
@@ -160,10 +160,10 @@
       "rank": 2,
       "readmeExcerpt": "### Well hello there! This repository is meant to provide an example for *forking* a repository on GitHub. Creating a *fork* is producing a personal copy of someone else's project. Forks act as a sort of bridge between the original repository and your personal copy. You can submit *Pull Requests* to help make other people's projects better by offering your changes up to the original project. Forking is at the core of social coding at GitHub. After forking this repository, you can make some chan…",
       "repository": "octocat/Spoon-Knife",
-      "score": 162776.0,
+      "score": 162790.0,
       "source": "GitHub description/README",
-      "starDelta": 6,
-      "stars": 14400,
+      "starDelta": 3,
+      "stars": 14403,
       "summary": {
         "cacheKey": "e360b25ef28f79ca12ab320f",
         "cacheNamespace": "llm:gpt-6.3-astra",
@@ -182,7 +182,7 @@
       },
       "topics": [],
       "trendingScore": null,
-      "updatedAt": "2027-01-01T05:34:35Z",
+      "updatedAt": "2027-01-02T02:45:13Z",
       "url": "https://github.com/octocat/Spoon-Knife",
       "useCases": [
         "项目演示"
@@ -197,11 +197,11 @@
         "score": 0.0
       },
       "activityScore": null,
-      "capturedAt": "2027-01-01T15:52:51+08:00",
+      "capturedAt": "2027-01-02T15:31:53+08:00",
       "dataComplete": true,
       "description": "Repository for Programming Assignment 2 for R Programming on Coursera",
       "forkDelta": 0,
-      "forks": 142995,
+      "forks": 142991,
       "highlights": [
         "Coursera R Programming assignment repository",
         "Programming Assignment 2"
@@ -211,7 +211,7 @@
       "rank": 3,
       "readmeExcerpt": "### Introduction This second programming assignment will require you to write an R function that is able to cache potentially time-consuming computations. For example, taking the mean of a numeric vector is typically a fast operation. However, for a very long vector, it may take too long to compute the mean, especially if it has to be computed repeatedly (e.g. in a loop). If the contents of a vector are not changing, it may make sense to cache the value of the mean so that when we need it again…",
       "repository": "rdpeng/ProgrammingAssignment2",
-      "score": 142995.0,
+      "score": 142991.0,
       "source": "GitHub description/README",
       "starDelta": 0,
       "stars": 903,
@@ -243,18 +243,18 @@
     },
     {
       "activity": {
-        "issues": 11.0,
-        "prs": 16.0,
+        "issues": 14.0,
+        "prs": 26.0,
         "pushes": 0.0,
         "releases": 0.0,
-        "score": 0.4799888888888889
+        "score": 0.4912072916666667
       },
       "activityScore": null,
-      "capturedAt": "2027-01-01T15:52:51+08:00",
+      "capturedAt": "2027-01-02T15:31:53+08:00",
       "dataComplete": true,
       "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
-      "forkDelta": 133,
-      "forks": 122446,
+      "forkDelta": 153,
+      "forks": 122599,
       "highlights": [
         "支持从应用行为到原生二进制文件的逆向分析",
         "强调重新构想分析对象",
@@ -265,10 +265,10 @@
       "rank": 4,
       "readmeExcerpt": "<div align=\"center\"> <img src=\"docs/assets/rea-logo.png\" alt=\"REA: Reverse Engineer Anything logo\" width=\"200\"> # REA: Reverse Engineer Anything **See a feature you like. Understand how it works, down to the binary level.** Ask your coding agent about an app, a game or a website. REA lets it look inside,<br /> explain how a feature works, show the evidence, and build a version for your project. [![GitHub stars](https://img.shields.io/github/stars/morluto/rea?style=flat-square&logo=github)](http…",
       "repository": "morluto/rea",
-      "score": 122446.0,
+      "score": 122599.0,
       "source": "GitHub description/README",
-      "starDelta": 997,
-      "stars": 518621,
+      "starDelta": 1237,
+      "stars": 519858,
       "summary": {
         "cacheKey": "4b6f71b8bb73fb9cc514297d",
         "cacheNamespace": "llm:gpt-6.3-astra",
@@ -311,7 +311,7 @@
         "typescript"
       ],
       "trendingScore": null,
-      "updatedAt": "2027-01-01T07:50:54Z",
+      "updatedAt": "2027-01-02T07:31:54Z",
       "url": "https://github.com/morluto/rea",
       "useCases": [
         "逆向分析应用行为",
@@ -321,32 +321,32 @@
     },
     {
       "activity": {
-        "issues": 20.0,
-        "prs": 36.0,
-        "pushes": 16.0,
+        "issues": 22.0,
+        "prs": 41.0,
+        "pushes": 6.0,
         "releases": 0.0,
-        "score": 0.5618524305555556
+        "score": 0.5758989583333333
       },
       "activityScore": null,
-      "capturedAt": "2027-01-01T15:52:51+08:00",
+      "capturedAt": "2027-01-02T15:31:53+08:00",
       "dataComplete": true,
       "description": "🚀✨ Help beginners to contribute to open source projects",
-      "forkDelta": 47,
-      "forks": 115002,
+      "forkDelta": 84,
+      "forks": 115086,
       "highlights": [
         "面向开源新手",
         "帮助进行首次贡献",
         "开源项目"
       ],
       "language": null,
-      "pushedAt": "2027-01-01T07:38:41Z",
+      "pushedAt": "2027-01-02T07:22:11Z",
       "rank": 5,
       "readmeExcerpt": "[![Open Source Love](https://firstcontributions.github.io/open-source-badges/badges/open-source-v1/open-source.svg)](https://github.com/firstcontributions/open-source-badges) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://opensource.org/licenses/MIT) [![Open Source Helpers](https://www.codetriage.com/roshanjossey/first-contributions/badges/users.svg)](https://www.codetriage.com/roshanjossey/first-contributions) #### _Read this in [other languages](docs/translation…",
       "repository": "firstcontributions/first-contributions",
-      "score": 115002.0,
+      "score": 115086.0,
       "source": "GitHub description/README",
-      "starDelta": 10,
-      "stars": 57405,
+      "starDelta": 19,
+      "stars": 57424,
       "summary": {
         "cacheKey": "a567cb54692023104af4a6bd",
         "cacheNamespace": "llm:gpt-6.3-astra",
@@ -379,7 +379,7 @@
         "tutorial"
       ],
       "trendingScore": null,
-      "updatedAt": "2027-01-01T06:29:55Z",
+      "updatedAt": "2027-01-02T06:57:11Z",
       "url": "https://github.com/firstcontributions/first-contributions",
       "useCases": [
         "学习如何参与开源项目",
@@ -389,18 +389,18 @@
     },
     {
       "activity": {
-        "issues": 1.0,
-        "prs": 50.0,
-        "pushes": 13.0,
-        "releases": 9.0,
-        "score": 0.6189348958333334
+        "issues": 0.0,
+        "prs": 46.0,
+        "pushes": 14.0,
+        "releases": 6.0,
+        "score": 0.586676388888889
       },
       "activityScore": null,
-      "capturedAt": "2027-01-01T15:52:51+08:00",
+      "capturedAt": "2027-01-02T15:31:53+08:00",
       "dataComplete": true,
       "description": "An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex — developed and maintained with no human intervention.",
       "forkDelta": 0,
-      "forks": 106252,
+      "forks": 106224,
       "highlights": [
         "Public Rust implementation of the `claw` CLI agent",
         "Canonical implementation in the `rust/` workspace",
@@ -409,14 +409,14 @@
         "ACP/Zed support is still tracked on the roadmap"
       ],
       "language": "Rust",
-      "pushedAt": "2027-01-01T06:58:36Z",
+      "pushedAt": "2027-01-02T07:00:49Z",
       "rank": 6,
       "readmeExcerpt": "# Claw Code <p align=\"center\"> <a href=\"https://github.com/code-yeongyu/lazycodex\"> <img src=\"https://img.shields.io/badge/LazyCodex-codex%20for%20no--brainers-111111?style=for-the-badge&logo=github&logoColor=white\" alt=\"LazyCodex banner\" /> </a> <a href=\"https://github.com/Yeachan-Heo/gajae-code\"> <img src=\"https://img.shields.io/badge/Gajae--Code-red--claw%20agent%20harness-B22222?style=for-the-badge&logo=github&logoColor=white\" alt=\"Gajae-Code banner\" /> </a> <a href=\"https://github.com/Yeac…",
       "repository": "ultraworkers/claw-code",
-      "score": 106252.0,
+      "score": 106224.0,
       "source": "GitHub description/README",
       "starDelta": 0,
-      "stars": 194022,
+      "stars": 194011,
       "summary": {
         "cacheKey": "48e3166ed8787775aeef3421",
         "cacheNamespace": "llm:gpt-6.3-astra",
@@ -442,7 +442,7 @@
       },
       "topics": [],
       "trendingScore": null,
-      "updatedAt": "2027-01-01T07:19:11Z",
+      "updatedAt": "2027-01-02T07:25:01Z",
       "url": "https://github.com/ultraworkers/claw-code",
       "useCases": [
         "Study the Claw Code agent-managed artifact",
@@ -461,11 +461,11 @@
         "score": 0.0
       },
       "activityScore": null,
-      "capturedAt": "2027-01-01T15:52:51+08:00",
+      "capturedAt": "2027-01-02T15:31:53+08:00",
       "dataComplete": true,
       "description": "",
-      "forkDelta": 1,
-      "forks": 94910,
+      "forkDelta": 0,
+      "forks": 94902,
       "highlights": [
         "A series of CSS-related practice tasks",
         "Each exercise includes a README and self-check list",
@@ -480,10 +480,10 @@
       "rank": 7,
       "readmeExcerpt": "# CSS Exercises These exercises consist of a series of CSS-related tasks intended to complement the HTML and CSS content on The Odin Project (TOP). They should only be completed when instructed during the course of the curriculum. When doing these exercises, please use all documentation and resources you need to accomplish them. You are _not_ intended to have any of this stuff memorized at this point. Check the docs, use Google, and do what you need to do (besides checking the solutions) to get…",
       "repository": "TheOdinProject/css-exercises",
-      "score": 94910.0,
+      "score": 94902.0,
       "source": "GitHub description/README",
-      "starDelta": 0,
-      "stars": 2759,
+      "starDelta": 2,
+      "stars": 2761,
       "summary": {
         "cacheKey": "0a80ca20a803e32464fee1ca",
         "cacheNamespace": "llm:gpt-6.3-astra",
@@ -511,7 +511,7 @@
       },
       "topics": [],
       "trendingScore": null,
-      "updatedAt": "2026-12-30T21:40:38Z",
+      "updatedAt": "2027-01-01T17:29:28Z",
       "url": "https://github.com/TheOdinProject/css-exercises",
       "useCases": [
         "Practice CSS concepts alongside The Odin Project curriculum",
@@ -524,17 +524,17 @@
     {
       "activity": {
         "issues": 0.0,
-        "prs": 0.0,
+        "prs": 1.0,
         "pushes": 0.0,
         "releases": 0.0,
-        "score": 0.0
+        "score": 0.002
       },
       "activityScore": null,
-      "capturedAt": "2027-01-01T15:52:51+08:00",
+      "capturedAt": "2027-01-02T15:31:53+08:00",
       "dataComplete": true,
       "description": "Course Files for Complete Python 3 Bootcamp Course on Udemy",
       "forkDelta": 0,
-      "forks": 86849,
+      "forks": 86844,
       "highlights": [
         "Udemy Complete Python 3 Bootcamp course files",
         "Python 3 learning materials",
@@ -545,9 +545,9 @@
       "rank": 8,
       "readmeExcerpt": "# Complete-Python-3-Bootcamp Course Files for Complete Python 3 Bootcamp Course on Udemy Copyright(©) by Pierian Data Inc. Get it now for 95% off with the link: https://www.udemy.com/complete-python-bootcamp/?couponCode=COMPLETE_GITHUB Thanks!",
       "repository": "Pierian-Data/Complete-Python-3-Bootcamp",
-      "score": 86849.0,
+      "score": 86844.0,
       "source": "GitHub description/README",
-      "starDelta": 1,
+      "starDelta": 0,
       "stars": 29864,
       "summary": {
         "cacheKey": "57998ec89b0424ac1cd3b38c",
@@ -570,7 +570,7 @@
       },
       "topics": [],
       "trendingScore": null,
-      "updatedAt": "2026-12-31T16:13:05Z",
+      "updatedAt": "2027-01-02T03:13:42Z",
       "url": "https://github.com/Pierian-Data/Complete-Python-3-Bootcamp",
       "useCases": [
         "Support learning alongside the Udemy course",
@@ -580,18 +580,18 @@
     },
     {
       "activity": {
-        "issues": 1.0,
+        "issues": 0.0,
         "prs": 0.0,
         "pushes": 0.0,
         "releases": 0.0,
-        "score": 0.002
+        "score": 0.0
       },
       "activityScore": null,
-      "capturedAt": "2027-01-01T15:52:51+08:00",
+      "capturedAt": "2027-01-02T15:31:53+08:00",
       "dataComplete": true,
       "description": "SmartThings open-source DeviceType Handlers and SmartApps code",
       "forkDelta": 0,
-      "forks": 85451,
+      "forks": 85440,
       "highlights": [
         "Open-source SmartThings code",
         "DeviceType Handlers",
@@ -602,7 +602,7 @@
       "rank": 9,
       "readmeExcerpt": "# Welcome to the SmartThings Public GitHub Repo This repo contains development code for SmartApps and Groovy DTHs (Dynamic Type Handlers). Here are some links to help you get started: * [Developer Documentation](https://developer-preview.smartthings.com) * [Developer Workspace](https://smartthings.developer.samsung.com/workspace) * [Community Forums](http://community.smartthings.com) > SmartThings Edge Device Drivers are the new method for integrating Hub Connected Devices into the SmartThings…",
       "repository": "SmartThingsCommunity/SmartThingsPublic",
-      "score": 85451.0,
+      "score": 85440.0,
       "source": "GitHub description/README",
       "starDelta": 0,
       "stars": 2673,
@@ -653,11 +653,11 @@
         "score": 0.004
       },
       "activityScore": null,
-      "capturedAt": "2027-01-01T15:52:51+08:00",
+      "capturedAt": "2027-01-02T15:31:53+08:00",
       "dataComplete": true,
       "description": "A complete computer science study plan to become a software engineer.",
       "forkDelta": 0,
-      "forks": 85215,
+      "forks": 85211,
       "highlights": [
         "完整的计算机科学学习计划",
         "面向软件工程师成长",
@@ -668,10 +668,10 @@
       "rank": 10,
       "readmeExcerpt": "# Coding Interview University > I originally created this as a short to-do list of study topics for becoming a software engineer, > but it grew to the large list you see today. After going through this study plan, [I got hired > as a Software Development Engineer at Amazon](https://startupnextdoor.com/ive-been-acquired-by-amazon/?src=ciu)! > You probably won't have to study as much as I did. Anyway, everything you need is here. > > I studied about 8-12 hours a day, for several months. This is m…",
       "repository": "jwasham/coding-interview-university",
-      "score": 85215.0,
+      "score": 85211.0,
       "source": "GitHub description/README",
-      "starDelta": 47,
-      "stars": 366399,
+      "starDelta": 39,
+      "stars": 366438,
       "summary": {
         "cacheKey": "2934ad5e34ef0f1a8a743d97",
         "cacheNamespace": "llm:gpt-6.3-astra",
@@ -706,7 +706,7 @@
         "study-plan"
       ],
       "trendingScore": null,
-      "updatedAt": "2027-01-01T07:49:05Z",
+      "updatedAt": "2027-01-02T07:30:50Z",
       "url": "https://github.com/jwasham/coding-interview-university",
       "useCases": [
         "规划计算机科学学习路径",
@@ -715,13 +715,13 @@
       ]
     }
   ],
-  "generatedAt": "2027-01-01T15:52:51+08:00",
+  "generatedAt": "2027-01-02T15:31:53+08:00",
   "period": "daily",
   "ranking": {
     "approximate": false,
     "primaryMetric": "total forks",
     "weights": {}
   },
-  "startDate": "2027-01-01",
+  "startDate": "2027-01-02",
   "timezone": "Asia/Shanghai"
 }

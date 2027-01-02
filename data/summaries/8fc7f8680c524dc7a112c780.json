@@ -1,0 +1,21 @@
+{
+  "cacheKey": "8fc7f8680c524dc7a112c780",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "Morphite is a free, open-source Windows tool written in Rust that converts, compresses, merges, and edits images, video, audio, PDFs, and other documents offline. It focuses on privacy and includes editors for PDFs, video, and audio.",
+  "generatedBy": "llm",
+  "highlights": [
+    "Offline processing on Windows",
+    "Free and open source",
+    "Written in Rust",
+    "Built-in PDF, video, and audio editors"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "Convert image formats",
+    "Compress media files",
+    "Merge PDFs",
+    "Edit video and audio offline"
+  ],
+  "zh": "Morphite 是一款用 Rust 编写的免费开源 Windows 工具，可离线转换、压缩、合并和编辑图片、视频、音频、PDF 及其他文档。它注重隐私，并内置 PDF、视频和音频编辑器。"
+}

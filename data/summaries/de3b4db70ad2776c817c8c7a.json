@@ -1,0 +1,17 @@
+{
+  "cacheKey": "de3b4db70ad2776c817c8c7a",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "Trapman is an endless honeypot maze designed for AI attack agents. It provides a continuously extending honeypot environment for such agents.",
+  "generatedBy": "llm",
+  "highlights": [
+    "Endless honeypot maze",
+    "Designed for AI attack agents"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "Attracting AI attack agents",
+    "Providing a honeypot environment for AI attack agents"
+  ],
+  "zh": "Trapman 是一个面向 AI 攻击代理的无尽蜜罐迷宫项目。它旨在构建持续延伸的蜜罐环境，以吸引和容纳这类攻击代理。"
+}

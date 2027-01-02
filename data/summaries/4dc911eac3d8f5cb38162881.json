@@ -1,0 +1,24 @@
+{
+  "cacheKey": "4dc911eac3d8f5cb38162881",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "markitfast is an open-source project that converts PDFs, Word, Excel, PowerPoint, HTML, and more into Markdown for LLMs. It provides a Rust CLI, a drop-in Python package, and an MCP server, and is described as 15–115× faster than MarkItDown.",
+  "generatedBy": "llm",
+  "highlights": [
+    "Converts multiple document formats to Markdown",
+    "Designed for LLM workflows",
+    "Rust command-line interface",
+    "Drop-in Python package",
+    "MCP server",
+    "Reported 15–115× speed advantage over MarkItDown"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "Preparing documents for LLM processing",
+    "Batch conversion of office files and PDFs to Markdown",
+    "Integrating document conversion into Python applications",
+    "Using document conversion through an MCP server",
+    "Running conversion from the command line"
+  ],
+  "zh": "markitfast 是一个将 PDF、Word、Excel、PowerPoint、HTML 等文件转换为适合大型语言模型处理的 Markdown 的开源项目。它提供 Rust CLI、可替代使用的 Python 包和 MCP 服务器，项目描述称其速度比 MarkItDown 快 15–115 倍。"
+}

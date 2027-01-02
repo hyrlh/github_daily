@@ -1,0 +1,17 @@
+{
+  "cacheKey": "7b3ab2395a47772d11a00521",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "This repository collects free Chinese-language books on computer programming. Community contributions are welcome.",
+  "generatedBy": "llm",
+  "highlights": [
+    "免费中文编程书籍",
+    "欢迎社区投稿"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "查找中文编程学习资料",
+    "推荐免费的中文编程书籍"
+  ],
+  "zh": "该仓库汇集免费的中文计算机编程书籍。项目欢迎社区投稿。"
+}

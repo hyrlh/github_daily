@@ -1,7 +1,7 @@
 {
   "board": "heat",
   "coverage": {
-    "candidateCount": 478,
+    "candidateCount": 484,
     "dataLimitations": "Period deltas are unavailable until a prior snapshot exists.",
     "historyAvailable": true,
     "limitations": "Candidate set is bounded by configured searches and GitHub Search result limits.",
@@ -9,26 +9,26 @@
       {
         "days": 365,
         "filters": [
-          "pushed:>=2026-01-01",
-          "created:>=2026-01-01"
+          "pushed:>=2026-01-02",
+          "created:>=2026-01-02"
         ],
-        "startDate": "2026-01-01"
+        "startDate": "2026-01-02"
       },
       {
         "days": 30,
         "filters": [
-          "pushed:>=2026-12-02",
-          "created:>=2026-12-02"
+          "pushed:>=2026-12-03",
+          "created:>=2026-12-03"
         ],
-        "startDate": "2026-12-02"
+        "startDate": "2026-12-03"
       },
       {
         "days": 7,
         "filters": [
-          "pushed:>=2026-12-25",
-          "created:>=2026-12-25"
+          "pushed:>=2026-12-26",
+          "created:>=2026-12-26"
         ],
-        "startDate": "2026-12-25"
+        "startDate": "2026-12-26"
       }
     ],
     "pages": 1,
@@ -36,12 +36,12 @@
     "queries": [
       "is:public fork:false archived:false",
       "is:public fork:false archived:false stars:>=100",
-      "is:public fork:false archived:false pushed:>=2026-01-01",
-      "is:public fork:false archived:false created:>=2026-01-01",
-      "is:public fork:false archived:false pushed:>=2026-12-02",
-      "is:public fork:false archived:false created:>=2026-12-02",
-      "is:public fork:false archived:false pushed:>=2026-12-25",
-      "is:public fork:false archived:false created:>=2026-12-25"
+      "is:public fork:false archived:false pushed:>=2026-01-02",
+      "is:public fork:false archived:false created:>=2026-01-02",
+      "is:public fork:false archived:false pushed:>=2026-12-03",
+      "is:public fork:false archived:false created:>=2026-12-03",
+      "is:public fork:false archived:false pushed:>=2026-12-26",
+      "is:public fork:false archived:false created:>=2026-12-26"
     ],
     "querySorts": {
       "is:public fork:false archived:false": [
@@ -49,22 +49,22 @@
         "forks",
         "updated"
       ],
-      "is:public fork:false archived:false created:>=2026-01-01": [
+      "is:public fork:false archived:false created:>=2026-01-02": [
         "stars"
       ],
-      "is:public fork:false archived:false created:>=2026-12-02": [
+      "is:public fork:false archived:false created:>=2026-12-03": [
         "stars"
       ],
-      "is:public fork:false archived:false created:>=2026-12-25": [
+      "is:public fork:false archived:false created:>=2026-12-26": [
         "stars"
       ],
-      "is:public fork:false archived:false pushed:>=2026-01-01": [
+      "is:public fork:false archived:false pushed:>=2026-01-02": [
         "updated"
       ],
-      "is:public fork:false archived:false pushed:>=2026-12-02": [
+      "is:public fork:false archived:false pushed:>=2026-12-03": [
         "updated"
       ],
-      "is:public fork:false archived:false pushed:>=2026-12-25": [
+      "is:public fork:false archived:false pushed:>=2026-12-26": [
         "updated"
       ],
       "is:public fork:false archived:false stars:>=100": [
@@ -73,7 +73,7 @@
         "updated"
       ]
     },
-    "rankedCount": 478,
+    "rankedCount": 484,
     "sorts": [
       "stars",
       "forks",
@@ -86,18 +86,18 @@
   "entries": [
     {
       "activity": {
-        "issues": 2.0,
-        "prs": 7.0,
+        "issues": 7.0,
+        "prs": 11.0,
         "pushes": 0.0,
         "releases": 0.0,
-        "score": 0.46787222222222224
+        "score": 0.48011440972222225
       },
       "activityScore": null,
-      "capturedAt": "2027-01-01T15:52:51+08:00",
+      "capturedAt": "2027-01-02T15:31:53+08:00",
       "dataComplete": false,
       "description": "A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables.",
       "forkDelta": null,
-      "forks": 29306,
+      "forks": 29345,
       "highlights": [
         "Specialized AI agents",
         "Distinct agent personalities",
@@ -106,14 +106,14 @@
         "Broad role coverage"
       ],
       "language": "Shell",
-      "pushedAt": "2027-01-01T07:40:35Z",
+      "pushedAt": "2027-01-01T22:06:52Z",
       "rank": 1,
       "readmeExcerpt": "# 🎭 The Agency: AI Specialists Ready to Transform Your Workflow > **A complete AI agency at your fingertips** - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables. [![GitHub stars](https://img.shields.io/github/stars/msitarzewski/agency-agents?style=social)](https://github.com/msitarzewski/agency-agents) [![License: MIT](https://img.shields.io/badge/License-MIT-yello…",
       "repository": "msitarzewski/agency-agents",
-      "score": 179346.0,
+      "score": 179559.0,
       "source": "GitHub description/README",
       "starDelta": null,
-      "stars": 179346,
+      "stars": 179559,
       "summary": {
         "cacheKey": "a60c41362d7e9bca68632d44",
         "cacheNamespace": "llm:gpt-6.3-astra",
@@ -138,7 +138,7 @@
       },
       "topics": [],
       "trendingScore": null,
-      "updatedAt": "2027-01-01T07:53:22Z",
+      "updatedAt": "2027-01-02T07:33:08Z",
       "url": "https://github.com/msitarzewski/agency-agents",
       "useCases": [
         "Frontend development assistance",
@@ -149,18 +149,18 @@
     },
     {
       "activity": {
-        "issues": 5.0,
-        "prs": 15.0,
+        "issues": 3.0,
+        "prs": 6.0,
         "pushes": 0.0,
         "releases": 0.0,
-        "score": 0.44264600694444445
+        "score": 0.4677171875
       },
       "activityScore": null,
-      "capturedAt": "2027-01-01T15:52:51+08:00",
+      "capturedAt": "2027-01-02T15:31:53+08:00",
       "dataComplete": false,
       "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
       "forkDelta": null,
-      "forks": 18322,
+      "forks": 18385,
       "highlights": [
         "AI-powered design system generation",
         "194 reasoning rules",
@@ -170,14 +170,14 @@
         "Includes accessibility and responsive design checks"
       ],
       "language": "Python",
-      "pushedAt": "2026-12-29T04:06:52Z",
+      "pushedAt": "2027-01-02T07:04:44Z",
       "rank": 2,
       "readmeExcerpt": "# [UI UX Pro Max](https://uupm.cc) <p align=\"center\"> <a href=\"https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/README.az.md\">🇦🇿 Azərbaycanca</a> | <a href=\"https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/README.ar.md\">🇸🇦 العربية</a> | <a href=\"https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/README.id.md\">🇮🇩 Bahasa Indonesia</a> | <a href=\"https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/README.ja.md\">🇯🇵 日本語</a> | <a href=\"ht…",
       "repository": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "score": 177525.0,
+      "score": 178142.0,
       "source": "GitHub description/README",
       "starDelta": null,
-      "stars": 177525,
+      "stars": 178142,
       "summary": {
         "cacheKey": "c64ead8bab30c8a01cd399dc",
         "cacheNamespace": "llm:gpt-6.3-astra",
@@ -224,7 +224,7 @@
         "windsurf-ai"
       ],
       "trendingScore": null,
-      "updatedAt": "2027-01-01T07:53:12Z",
+      "updatedAt": "2027-01-02T07:29:25Z",
       "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
       "useCases": [
         "Generate a design system for a landing page",
@@ -236,103 +236,18 @@
     },
     {
       "activity": {
-        "issues": 29.0,
-        "prs": 10.0,
-        "pushes": 8.0,
-        "releases": 0.0,
-        "score": 0.5229736111111112
-      },
-      "activityScore": null,
-      "capturedAt": "2027-01-01T15:52:51+08:00",
-      "dataComplete": false,
-      "description": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. ",
-      "forkDelta": null,
-      "forks": 35677,
-      "highlights": [
-        "支持文本模型",
-        "支持视觉模型",
-        "支持音频模型",
-        "支持多模态模型",
-        "支持推理与训练"
-      ],
-      "language": "Python",
-      "pushedAt": "2026-12-31T23:50:19Z",
-      "rank": 3,
-      "readmeExcerpt": "<!--- Copyright 2020 The HuggingFace Team. All rights reserved. Licensed under the Apache License, Version 2.0 (the \"License\"); you may not use this file except in compliance with the License. You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0 Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License…",
-      "repository": "huggingface/transformers",
-      "score": 170583.0,
-      "source": "GitHub description/README",
-      "starDelta": null,
-      "stars": 170583,
-      "summary": {
-        "cacheKey": "9a7a1fac88f6b6e274e1b72d",
-        "cacheNamespace": "llm:gpt-6.3-astra",
-        "en": "🤗 Transformers is a model-definition framework for state-of-the-art machine learning models across text, vision, audio, and multimodal domains. It supports both inference and training.",
-        "generatedBy": "llm",
-        "highlights": [
-          "支持文本模型",
-          "支持视觉模型",
-          "支持音频模型",
-          "支持多模态模型",
-          "支持推理与训练"
-        ],
-        "source": "GitHub description/README",
-        "translationAvailable": true,
-        "useCases": [
-          "文本模型推理",
-          "视觉模型推理",
-          "音频模型推理",
-          "多模态模型推理",
-          "机器学习模型训练"
-        ],
-        "zh": "🤗 Transformers 是一个用于定义先进机器学习模型的框架，支持文本、视觉、音频和多模态模型。它可用于模型推理和训练。"
-      },
-      "topics": [
-        "audio",
-        "deep-learning",
-        "deepseek",
-        "gemma",
-        "glm",
-        "hacktoberfest",
-        "llm",
-        "machine-learning",
-        "model-hub",
-        "natural-language-processing",
-        "nlp",
-        "pretrained-models",
-        "python",
-        "pytorch",
-        "pytorch-transformers",
-        "qwen",
-        "speech-recognition",
-        "transformer",
-        "vlm"
-      ],
-      "trendingScore": null,
-      "updatedAt": "2027-01-01T07:53:30Z",
-      "url": "https://github.com/huggingface/transformers",
-      "useCases": [
-        "文本模型推理",
-        "视觉模型推理",
-        "音频模型推理",
-        "多模态模型推理",
-        "机器学习模型训练"
-      ]
-    },
-    {
-      "activity": {
-        "issues": 3.0,
-        "prs": 9.0,
+        "issues": 8.0,
+        "prs": 5.0,
         "pushes": 1.0,
         "releases": 0.0,
-        "score": 0.47181579861111117
+        "score": 0.47600000000000003
       },
       "activityScore": null,
-      "capturedAt": "2027-01-01T15:52:51+08:00",
+      "capturedAt": "2027-01-02T15:31:53+08:00",
       "dataComplete": false,
       "description": "A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience. DESKTOP devices only. ",
       "forkDelta": null,
-      "forks": 12065,
+      "forks": 12075,
       "highlights": [
         "基于 Tauri",
         "现代图形界面",
@@ -340,14 +255,14 @@
         "面向桌面设备"
       ],
       "language": "Rust",
-      "pushedAt": "2027-01-01T04:23:10Z",
-      "rank": 4,
+      "pushedAt": "2027-01-02T07:33:16Z",
+      "rank": 3,
       "readmeExcerpt": "<h1 align=\"center\"> <img src=\"./src-tauri/icons/icon.png\" alt=\"Clash\" width=\"128\" /> <br> Continuation of <a href=\"https://github.com/zzzgydi/clash-verge\">Clash Verge</a> <br> </h1> <h3 align=\"center\"> A Clash Meta GUI based on <a href=\"https://github.com/tauri-apps/tauri\">Tauri</a>. </h3> <p align=\"center\"> Languages: <a href=\"./docs/README_en.md\">English</a> · <a href=\"./docs/README_es.md\">Español</a> · <a href=\"./docs/README_fa.md\">فارسی</a> · <a href=\"./docs/README_ja.md\">日本語</a> · <a href=…",
       "repository": "clash-verge-rev/clash-verge-rev",
-      "score": 169478.0,
+      "score": 169726.0,
       "source": "GitHub description/README",
       "starDelta": null,
-      "stars": 169478,
+      "stars": 169726,
       "summary": {
         "cacheKey": "73c611241bfed76a8df1f445",
         "cacheNamespace": "llm:gpt-6.3-astra",
@@ -378,7 +293,7 @@
         "windows"
       ],
       "trendingScore": null,
-      "updatedAt": "2027-01-01T07:46:02Z",
+      "updatedAt": "2027-01-02T07:29:57Z",
       "url": "https://github.com/clash-verge-rev/clash-verge-rev",
       "useCases": [
         "在桌面设备上使用代理",
@@ -387,101 +302,18 @@
     },
     {
       "activity": {
-        "issues": 28.0,
-        "prs": 14.0,
-        "pushes": 3.0,
-        "releases": 0.0,
-        "score": 0.5323196180555556
-      },
-      "activityScore": null,
-      "capturedAt": "2027-01-01T15:52:51+08:00",
-      "dataComplete": false,
-      "description": "A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io",
-      "forkDelta": null,
-      "forks": 10709,
-      "highlights": [
-        "Cross-platform desktop application",
-        "Supports multiple AI coding and agent tools",
-        "One-click API provider switching",
-        "Centralized MCP, Skills, and prompt management",
-        "Built with Tauri 2"
-      ],
-      "language": "Rust",
-      "pushedAt": "2027-01-01T05:11:32Z",
-      "rank": 5,
-      "readmeExcerpt": "<div align=\"center\"> # CC Switch ### The All-in-One Manager for Claude Code, Claude Desktop, Codex, Gemini CLI, Grok Build, OpenCode, OpenClaw, Hermes Agent, Pi, MiniMax Code, Kimi Code, DeepSeek Harness, Antigravity, Oh My Pi, GitHub Copilot CLI, WorkBuddy, WorkBuddy Code, ZCode, Qoder CLI & Step Code **Switch API providers in one click and manage MCP, Skills, and Prompts in one place — no more hand-editing JSON / TOML / YAML config files.** [![Version](https://img.shields.io/github/v/release/…",
-      "repository": "farion1231/cc-switch",
-      "score": 165586.0,
-      "source": "GitHub description/README",
-      "starDelta": null,
-      "stars": 165586,
-      "summary": {
-        "cacheKey": "d09d0fdaded7b99d85bd7d33",
-        "cacheNamespace": "llm:gpt-6.3-astra",
-        "en": "CC Switch is a cross-platform desktop tool for managing Claude Code, Codex, Gemini CLI, OpenCode, DeepSeek Harness, and other AI coding and agent tools. It lets users switch API providers and manage MCP, Skills, and prompts in one place without manually editing JSON, TOML, or YAML configuration files.",
-        "generatedBy": "llm",
-        "highlights": [
-          "Cross-platform desktop application",
-          "Supports multiple AI coding and agent tools",
-          "One-click API provider switching",
-          "Centralized MCP, Skills, and prompt management",
-          "Built with Tauri 2"
-        ],
-        "source": "GitHub description/README",
-        "translationAvailable": true,
-        "useCases": [
-          "Switching between API providers",
-          "Managing configurations for multiple AI tools",
-          "Organizing MCP servers, Skills, and prompts",
-          "Avoiding manual edits to JSON, TOML, and YAML files"
-        ],
-        "zh": "CC Switch 是一款跨平台桌面工具，用于统一管理 Claude Code、Codex、Gemini CLI、OpenCode、DeepSeek Harness 等多种 AI 编程与智能体工具。它支持一键切换 API 供应商，并集中管理 MCP、Skills 和提示词，减少手动修改 JSON、TOML 或 YAML 配置文件的需要。"
-      },
-      "topics": [
-        "ai-tools",
-        "claude-code",
-        "codex",
-        "deepseek-harness",
-        "desktop-app",
-        "grok",
-        "grokbuild",
-        "hermes",
-        "kimi-code",
-        "mcp",
-        "open-source",
-        "opencode",
-        "pi",
-        "provider-management",
-        "rust",
-        "skills",
-        "skills-management",
-        "tauri",
-        "wsl-support"
-      ],
-      "trendingScore": null,
-      "updatedAt": "2027-01-01T07:48:30Z",
-      "url": "https://github.com/farion1231/cc-switch",
-      "useCases": [
-        "Switching between API providers",
-        "Managing configurations for multiple AI tools",
-        "Organizing MCP servers, Skills, and prompts",
-        "Avoiding manual edits to JSON, TOML, and YAML files"
-      ]
-    },
-    {
-      "activity": {
-        "issues": 2.0,
-        "prs": 2.0,
+        "issues": 5.0,
+        "prs": 0.0,
         "pushes": 0.0,
         "releases": 0.0,
-        "score": 0.008
+        "score": 0.010000000000000002
       },
       "activityScore": null,
-      "capturedAt": "2027-01-01T15:52:51+08:00",
+      "capturedAt": "2027-01-02T15:31:53+08:00",
       "dataComplete": false,
       "description": "Stable Diffusion web UI",
       "forkDelta": null,
-      "forks": 30324,
+      "forks": 30321,
       "highlights": [
         "Web-based interface",
         "For Stable Diffusion",
@@ -489,13 +321,13 @@
       ],
       "language": "Python",
       "pushedAt": "2026-03-02T07:00:53Z",
-      "rank": 6,
+      "rank": 4,
       "readmeExcerpt": "# Stable Diffusion web UI A web interface for Stable Diffusion, implemented using Gradio library. ![](screenshot.png) ## Features [Detailed feature showcase with images](https://github.com/AUTOMATIC1111/stable-diffusion-webui/wiki/Features): - Original txt2img and img2img modes - One click install and run script (but you still must install python and git) - Outpainting - Inpainting - Color Sketch - Prompt Matrix - Stable Diffusion Upscale - Attention, specify parts of text that the model should…",
       "repository": "AUTOMATIC1111/stable-diffusion-webui",
-      "score": 165528.0,
+      "score": 165536.0,
       "source": "GitHub description/README",
       "starDelta": null,
-      "stars": 165528,
+      "stars": 165536,
       "summary": {
         "cacheKey": "7ecb4dcee4e51e755a311728",
         "cacheNamespace": "llm:gpt-6.3-astra",
@@ -532,7 +364,7 @@
         "web"
       ],
       "trendingScore": null,
-      "updatedAt": "2027-01-01T07:16:45Z",
+      "updatedAt": "2027-01-02T06:35:21Z",
       "url": "https://github.com/AUTOMATIC1111/stable-diffusion-webui",
       "useCases": [
         "Accessing Stable Diffusion through a web UI"
@@ -540,18 +372,18 @@
     },
     {
       "activity": {
-        "issues": 26.0,
-        "prs": 21.0,
-        "pushes": 7.0,
+        "issues": 22.0,
+        "prs": 32.0,
+        "pushes": 0.0,
         "releases": 0.0,
-        "score": 0.5302435763888889
+        "score": 0.5294619791666666
       },
       "activityScore": null,
-      "capturedAt": "2027-01-01T15:52:51+08:00",
+      "capturedAt": "2027-01-02T15:31:53+08:00",
       "dataComplete": false,
       "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
       "forkDelta": null,
-      "forks": 26083,
+      "forks": 26100,
       "highlights": [
         "Agentic workflow building",
         "RAG pipeline support",
@@ -561,13 +393,13 @@
       ],
       "language": "Python",
       "pushedAt": "2026-12-31T09:52:14Z",
-      "rank": 7,
+      "rank": 5,
       "readmeExcerpt": "<h1 align=\"center\">Build AI agents and workflows with Dify</h1> <p align=\"center\">Use Dify’s open-source visual editor to connect models, tools, and data. Publish a web app or API.</p> <p align=\"center\"> <strong><a href=\"https://cloud.dify.ai\">Try Dify Cloud</a></strong> · <strong><a href=\"#self-host-with-docker-compose\">Self-host with Docker</a></strong> · <a href=\"https://docs.dify.ai/en/home\">Documentation</a> </p> <p align=\"center\"> <a href=\"https://cloud.dify.ai\"><img src=\"./images/GitHub_…",
       "repository": "langgenius/dify",
-      "score": 164061.0,
+      "score": 164103.0,
       "source": "GitHub description/README",
       "starDelta": null,
-      "stars": 164061,
+      "stars": 164103,
       "summary": {
         "cacheKey": "46a6571fcf054b16dfad3254",
         "cacheNamespace": "llm:gpt-6.3-astra",
@@ -611,7 +443,7 @@
         "workflow"
       ],
       "trendingScore": null,
-      "updatedAt": "2027-01-01T07:10:12Z",
+      "updatedAt": "2027-01-02T07:30:45Z",
       "url": "https://github.com/langgenius/dify",
       "useCases": [
         "Building agentic workflows",
@@ -622,179 +454,117 @@
     },
     {
       "activity": {
-        "issues": 29.0,
-        "prs": 34.0,
-        "pushes": 3.0,
-        "releases": 0.0,
-        "score": 0.5728793402777779
-      },
-      "activityScore": null,
-      "capturedAt": "2027-01-01T15:52:51+08:00",
-      "dataComplete": false,
-      "description": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
-      "forkDelta": null,
-      "forks": 23551,
-      "highlights": [
-        "Self-hosted and extensible",
-        "Supports fully offline operation",
-        "Connects to Ollama",
-        "Supports OpenAI-compatible APIs",
-        "Supports Agent Client Protocol",
-        "Available through Python and Docker"
-      ],
-      "language": "Svelte",
-      "pushedAt": "2027-01-01T02:53:16Z",
-      "rank": 8,
-      "readmeExcerpt": "<h2>Open WebUI</h2> <p>Open WebUI is <a href=\"https://docs.openwebui.com/\"><strong>a home for AI</strong></a>: an extensible, easy-to-use, self-hosted platform built to run entirely offline. Connect local models through Ollama, use OpenAI-compatible APIs for local and cloud models, or add agents through <a href=\"https://docs.openwebui.com/features/open-terminal/agents\">Agent Client Protocol (ACP)</a>.</p> [English](README.md) | [简体中文](README.zh.md) | [繁體中文](README.zht.md) | [한국어](README.ko.md)…",
-      "repository": "open-webui/open-webui",
-      "score": 162634.0,
-      "source": "GitHub description/README",
-      "starDelta": null,
-      "stars": 162634,
-      "summary": {
-        "cacheKey": "3735bf76b4af3c7967068294",
-        "cacheNamespace": "llm:gpt-6.3-astra",
-        "en": "Open WebUI is a user-friendly, extensible, self-hosted AI platform that can run fully offline. It connects to local models through Ollama, to local or cloud models through OpenAI-compatible APIs, and can add agents through the Agent Client Protocol.",
-        "generatedBy": "llm",
-        "highlights": [
-          "Self-hosted and extensible",
-          "Supports fully offline operation",
-          "Connects to Ollama",
-          "Supports OpenAI-compatible APIs",
-          "Supports Agent Client Protocol",
-          "Available through Python and Docker"
-        ],
-        "source": "GitHub description/README",
-        "translationAvailable": true,
-        "useCases": [
-          "Access local AI models through a web interface",
-          "Connect local and cloud AI services",
-          "Run an AI interface in offline environments",
-          "Add agent capabilities",
-          "Deploy through Docker or Python"
-        ],
-        "zh": "Open WebUI 是一个易于使用、可扩展的自托管 AI 平台，支持完全离线运行。它可通过 Ollama 连接本地模型，通过兼容 OpenAI 的 API 连接本地或云端模型，也可通过 Agent Client Protocol 添加智能体。"
-      },
-      "topics": [
-        "ai",
-        "llm",
-        "llm-ui",
-        "llm-webui",
-        "llms",
-        "mcp",
-        "ollama",
-        "ollama-webui",
-        "open-webui",
-        "openai",
-        "openapi",
-        "rag",
-        "self-hosted",
-        "ui",
-        "webui"
-      ],
-      "trendingScore": null,
-      "updatedAt": "2027-01-01T07:54:24Z",
-      "url": "https://github.com/open-webui/open-webui",
-      "useCases": [
-        "Access local AI models through a web interface",
-        "Connect local and cloud AI services",
-        "Run an AI interface in offline environments",
-        "Add agent capabilities",
-        "Deploy through Docker or Python"
-      ]
-    },
-    {
-      "activity": {
-        "issues": 87.0,
-        "prs": 0.0,
+        "issues": 2.0,
+        "prs": 1.0,
         "pushes": 0.0,
         "releases": 0.0,
-        "score": 0.6174631944444444
+        "score": 0.006
       },
       "activityScore": null,
-      "capturedAt": "2027-01-01T15:52:51+08:00",
+      "capturedAt": "2027-01-02T15:31:53+08:00",
       "dataComplete": false,
-      "description": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.",
+      "description": "Master the command line, in one page",
       "forkDelta": null,
-      "forks": 24944,
+      "forks": 14830,
       "highlights": [
-        "Runs in the terminal",
-        "Understands the codebase",
-        "Uses natural language commands",
-        "Executes routine coding tasks",
-        "Explains complex code",
-        "Handles Git workflows"
+        "Bash fundamentals and shortcuts",
+        "Input/output redirection and pipelines",
+        "File and filesystem management",
+        "Process and job management",
+        "Remote access with SSH",
+        "Networking and troubleshooting tools",
+        "Regular expressions and text processing",
+        "One-line shell scripts",
+        "OS X and Windows-specific sections"
       ],
-      "language": "TypeScript",
-      "pushedAt": "2026-12-31T21:25:19Z",
-      "rank": 9,
-      "readmeExcerpt": "# Claude Code ![](https://img.shields.io/badge/Node.js-18%2B-brightgreen?style=flat-square) [![npm]](https://www.npmjs.com/package/@anthropic-ai/claude-code) [npm]: https://img.shields.io/npm/v/@anthropic-ai/claude-code.svg?style=flat-square Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows -- all through natural language commands. Use it in your…",
-      "repository": "anthropics/claude-code",
-      "score": 161152.0,
+      "language": null,
+      "pushedAt": "2024-06-25T18:13:44Z",
+      "rank": 6,
+      "readmeExcerpt": "🌍 *[Čeština](README-cs.md) ∙ [Deutsch](README-de.md) ∙ [Ελληνικά](README-el.md) ∙ [English](README.md) ∙ [Español](README-es.md) ∙ [Français](README-fr.md) ∙ [Indonesia](README-id.md) ∙ [Italiano](README-it.md) ∙ [日本語](README-ja.md) ∙ [한국어](README-ko.md) ∙ [polski](README-pl.md) ∙ [Português](README-pt.md) ∙ [Română](README-ro.md) ∙ [Русский](README-ru.md) ∙ [Slovenščina](README-sl.md) ∙ [Українська](README-uk.md) ∙ [简体中文](README-zh.md) ∙ [繁體中文](README-zh-Hant.md)* # The Art of Command Line *No…",
+      "repository": "jlevy/the-art-of-command-line",
+      "score": 163034.0,
       "source": "GitHub description/README",
       "starDelta": null,
-      "stars": 161152,
+      "stars": 163034,
       "summary": {
-        "cacheKey": "901ecc5ce0b4f3e36662cc7b",
+        "cacheKey": "79933dfc7ccdb8666e9b740d",
         "cacheNamespace": "llm:gpt-6.3-astra",
-        "en": "Claude Code is an agentic coding tool that runs in the terminal and understands your codebase. Through natural language commands, it helps users code faster by handling routine tasks, explaining complex code, and managing Git workflows.",
+        "en": "The Art of Command Line is a concise, broad collection of command-line tips, primarily focused on Linux and interactive Bash. It covers fundamentals, everyday usage, file and data processing, system debugging, one-liners, and selected OS X and Windows topics through practical examples.",
         "generatedBy": "llm",
         "highlights": [
-          "Runs in the terminal",
-          "Understands the codebase",
-          "Uses natural language commands",
-          "Executes routine coding tasks",
-          "Explains complex code",
-          "Handles Git workflows"
+          "Bash fundamentals and shortcuts",
+          "Input/output redirection and pipelines",
+          "File and filesystem management",
+          "Process and job management",
+          "Remote access with SSH",
+          "Networking and troubleshooting tools",
+          "Regular expressions and text processing",
+          "One-line shell scripts",
+          "OS X and Windows-specific sections"
         ],
         "source": "GitHub description/README",
         "translationAvailable": true,
         "useCases": [
-          "Speeding up coding tasks",
-          "Automating routine work",
-          "Understanding complex code",
-          "Managing Git workflows"
+          "Learn command-line basics",
+          "Improve interactive Bash productivity",
+          "Manage files and filesystems",
+          "Inspect and control processes",
+          "Debug system and network issues",
+          "Automate tasks with shell one-liners",
+          "Find and install command-line tools",
+          "Build practical Unix command knowledge"
         ],
-        "zh": "Claude Code 是一个运行在终端中的智能编码工具，能够理解代码库，并通过自然语言命令帮助用户更快地编程。它可以执行日常任务、解释复杂代码，并处理 Git 工作流。"
+        "zh": "《命令行的艺术》是一份简洁而全面的命令行技巧汇总，主要面向 Linux 和交互式 Bash，也涵盖部分 OS X、Windows 及其他类 Unix 系统内容。项目通过具体示例介绍命令行基础、日常操作、文件与数据处理、系统调试、单行脚本及更多实用技巧。"
       },
-      "topics": [],
+      "topics": [
+        "bash",
+        "documentation",
+        "linux",
+        "macos",
+        "unix",
+        "windows"
+      ],
       "trendingScore": null,
-      "updatedAt": "2027-01-01T07:04:49Z",
-      "url": "https://github.com/anthropics/claude-code",
+      "updatedAt": "2027-01-02T06:33:20Z",
+      "url": "https://github.com/jlevy/the-art-of-command-line",
       "useCases": [
-        "Speeding up coding tasks",
-        "Automating routine work",
-        "Understanding complex code",
-        "Managing Git workflows"
+        "Learn command-line basics",
+        "Improve interactive Bash productivity",
+        "Manage files and filesystems",
+        "Inspect and control processes",
+        "Debug system and network issues",
+        "Automate tasks with shell one-liners",
+        "Find and install command-line tools",
+        "Build practical Unix command knowledge"
       ]
     },
     {
       "activity": {
-        "issues": 18.0,
-        "prs": 19.0,
-        "pushes": 26.0,
-        "releases": 1.0,
-        "score": 0.5263786458333333
+        "issues": 21.0,
+        "prs": 53.0,
+        "pushes": 12.0,
+        "releases": 0.0,
+        "score": 0.5974293402777777
       },
       "activityScore": null,
-      "capturedAt": "2027-01-01T15:52:51+08:00",
+      "capturedAt": "2027-01-02T15:31:53+08:00",
       "dataComplete": false,
       "description": "The React Framework",
       "forkDelta": null,
-      "forks": 32179,
+      "forks": 32186,
       "highlights": [
         "React 框架",
         "开源项目"
       ],
       "language": "JavaScript",
-      "pushedAt": "2026-12-31T23:41:12Z",
-      "rank": 10,
+      "pushedAt": "2027-01-02T06:37:06Z",
+      "rank": 7,
       "readmeExcerpt": "<div align=\"center\"> <a href=\"https://nextjs.org\"> <picture> <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://assets.vercel.com/image/upload/v1662130559/nextjs/Icon_dark_background.png\"> <img alt=\"Next.js logo\" src=\"https://assets.vercel.com/image/upload/v1662130559/nextjs/Icon_light_background.png\" height=\"128\"> </picture> </a> <h1>Next.js</h1> <a href=\"https://vercel.com\"><img alt=\"Vercel logo\" src=\"https://img.shields.io/badge/MADE%20BY%20Vercel-000000.svg?style=for-the-badge&log…",
       "repository": "vercel/next.js",
-      "score": 144237.0,
+      "score": 144258.0,
       "source": "GitHub description/README",
       "starDelta": null,
-      "stars": 144237,
+      "stars": 144258,
       "summary": {
         "cacheKey": "3e8a9174b273739a34e611dd",
         "cacheNamespace": "llm:gpt-6.3-astra",
@@ -828,14 +598,205 @@
         "vercel"
       ],
       "trendingScore": null,
-      "updatedAt": "2027-01-01T07:42:18Z",
+      "updatedAt": "2027-01-02T06:47:35Z",
       "url": "https://github.com/vercel/next.js",
       "useCases": [
         "构建 React 应用"
       ]
+    },
+    {
+      "activity": {
+        "issues": 0.0,
+        "prs": 3.0,
+        "pushes": 0.0,
+        "releases": 0.0,
+        "score": 0.40490625
+      },
+      "activityScore": null,
+      "capturedAt": "2027-01-02T15:31:53+08:00",
+      "dataComplete": false,
+      "description": "TradingAgents: Towards Agentic Finance Research",
+      "forkDelta": null,
+      "forks": 24365,
+      "highlights": [
+        "面向智能体金融研究",
+        "开源 GitHub 项目",
+        "项目名为 TradingAgents"
+      ],
+      "language": "TypeScript",
+      "pushedAt": "2026-12-29T21:46:53Z",
+      "rank": 8,
+      "readmeExcerpt": "<p align=\"center\"> <a href=\"https://tauric.ai/\"> <picture> <source media=\"(prefers-color-scheme: dark)\" srcset=\"assets/tauric-logo-dark.svg\"> <img src=\"assets/tauric-logo.svg\" alt=\"Tauric Research\" width=\"60%\"> </picture> </a> </p> <p align=\"center\"> <a href=\"https://arxiv.org/abs/2412.20138\"><img alt=\"arXiv\" src=\"https://img.shields.io/badge/arXiv-2412.20138-B31B1B?logo=arxiv\"/></a> <a href=\"https://x.com/TauricResearch\"><img alt=\"X\" src=\"https://img.shields.io/badge/X-TauricResearch-white?log…",
+      "repository": "TauricResearch/TradingAgents",
+      "score": 128236.0,
+      "source": "GitHub description/README",
+      "starDelta": null,
+      "stars": 128236,
+      "summary": {
+        "cacheKey": "8b79372b95c48db3ac8bf8a1",
+        "cacheNamespace": "llm:gpt-6.3-astra",
+        "en": "TradingAgents is an open-source GitHub project focused on agentic finance research. It explores the use of agents in financial research scenarios.",
+        "generatedBy": "llm",
+        "highlights": [
+          "面向智能体金融研究",
+          "开源 GitHub 项目",
+          "项目名为 TradingAgents"
+        ],
+        "source": "GitHub description/README",
+        "translationAvailable": true,
+        "useCases": [
+          "探索智能体在金融研究中的应用",
+          "开展智能体金融研究"
+        ],
+        "zh": "TradingAgents 是一个面向智能体金融研究的开源 GitHub 项目。其目标是探索智能体在金融研究场景中的应用。"
+      },
+      "topics": [
+        "agent",
+        "finance",
+        "investment",
+        "llm",
+        "multiagent",
+        "trading"
+      ],
+      "trendingScore": null,
+      "updatedAt": "2027-01-02T07:28:05Z",
+      "url": "https://github.com/TauricResearch/TradingAgents",
+      "useCases": [
+        "探索智能体在金融研究中的应用",
+        "开展智能体金融研究"
+      ]
+    },
+    {
+      "activity": {
+        "issues": 0.0,
+        "prs": 2.0,
+        "pushes": 0.0,
+        "releases": 0.0,
+        "score": 0.004
+      },
+      "activityScore": null,
+      "capturedAt": "2027-01-02T15:31:53+08:00",
+      "dataComplete": false,
+      "description": ":books: 免费的计算机编程类中文书籍，欢迎投稿",
+      "forkDelta": null,
+      "forks": 28169,
+      "highlights": [
+        "免费中文编程书籍",
+        "欢迎社区投稿"
+      ],
+      "language": null,
+      "pushedAt": "2026-07-29T00:39:06Z",
+      "rank": 9,
+      "readmeExcerpt": "免费的编程中文书籍索引 ============================ [![](https://img.shields.io/github/issues/justjavac/free-programming-books-zh_CN.svg)](https://github.com/justjavac/free-programming-books-zh_CN/issues) [![](https://img.shields.io/github/forks/justjavac/free-programming-books-zh_CN.svg)](https://github.com/justjavac/free-programming-books-zh_CN/network) [![](https://img.shields.io/github/stars/justjavac/free-programming-books-zh_CN.svg)](https://github.com/justjavac/free-programming-books-zh_CN/stargaze…",
+      "repository": "justjavac/free-programming-books-zh_CN",
+      "score": 119894.0,
+      "source": "GitHub description/README",
+      "starDelta": null,
+      "stars": 119894,
+      "summary": {
+        "cacheKey": "7b3ab2395a47772d11a00521",
+        "cacheNamespace": "llm:gpt-6.3-astra",
+        "en": "This repository collects free Chinese-language books on computer programming. Community contributions are welcome.",
+        "generatedBy": "llm",
+        "highlights": [
+          "免费中文编程书籍",
+          "欢迎社区投稿"
+        ],
+        "source": "GitHub description/README",
+        "translationAvailable": true,
+        "useCases": [
+          "查找中文编程学习资料",
+          "推荐免费的中文编程书籍"
+        ],
+        "zh": "该仓库汇集免费的中文计算机编程书籍。项目欢迎社区投稿。"
+      },
+      "topics": [
+        "android",
+        "angular",
+        "books",
+        "free",
+        "ios",
+        "javascript",
+        "kotlin",
+        "pdf",
+        "programming",
+        "python",
+        "react",
+        "react-native",
+        "swift",
+        "vue"
+      ],
+      "trendingScore": null,
+      "updatedAt": "2027-01-02T07:24:10Z",
+      "url": "https://github.com/justjavac/free-programming-books-zh_CN",
+      "useCases": [
+        "查找中文编程学习资料",
+        "推荐免费的中文编程书籍"
+      ]
+    },
+    {
+      "activity": {
+        "issues": 29.0,
+        "prs": 41.0,
+        "pushes": 5.0,
+        "releases": 0.0,
+        "score": 0.5542973958333334
+      },
+      "activityScore": null,
+      "capturedAt": "2027-01-02T15:31:53+08:00",
+      "dataComplete": false,
+      "description": "Deliver web apps with confidence 🚀",
+      "forkDelta": null,
+      "forks": 27461,
+      "highlights": [
+        "Open-source web framework",
+        "Angular source code"
+      ],
+      "language": "TypeScript",
+      "pushedAt": "2026-12-30T22:24:26Z",
+      "rank": 10,
+      "readmeExcerpt": "<h1 align=\"center\">Angular - The modern web developer's platform</h1> <p align=\"center\"> <img src=\"adev/src/assets/images/press-kit/angular_icon_gradient.gif\" alt=\"angular-logo\" width=\"120px\" height=\"120px\"/> <br> <em>Angular is a development platform for building mobile and desktop web applications <br> using TypeScript/JavaScript and other languages.</em> <br> </p> <p align=\"center\"> <a href=\"https://angular.dev/\"><strong>angular.dev</strong></a> <br> </p> <p align=\"center\"> <a href=\"CONTRIBU…",
+      "repository": "angular/angular",
+      "score": 101694.0,
+      "source": "GitHub description/README",
+      "starDelta": null,
+      "stars": 101694,
+      "summary": {
+        "cacheKey": "4cae6d0c05ea944b7b925bb3",
+        "cacheNamespace": "llm:gpt-6.3-astra",
+        "en": "Angular is an open-source framework for building web applications. This repository hosts its source code.",
+        "generatedBy": "llm",
+        "highlights": [
+          "Open-source web framework",
+          "Angular source code"
+        ],
+        "source": "GitHub description/README",
+        "translationAvailable": true,
+        "useCases": [
+          "Build web applications",
+          "Contribute to Angular"
+        ],
+        "zh": "Angular 是一个用于构建 Web 应用的开源框架。该仓库托管 Angular 的源代码。"
+      },
+      "topics": [
+        "angular",
+        "javascript",
+        "pwa",
+        "typescript",
+        "web",
+        "web-framework",
+        "web-performance"
+      ],
+      "trendingScore": null,
+      "updatedAt": "2027-01-02T01:41:33Z",
+      "url": "https://github.com/angular/angular",
+      "useCases": [
+        "Build web applications",
+        "Contribute to Angular"
+      ]
     }
   ],
-  "generatedAt": "2027-01-01T15:52:51+08:00",
+  "generatedAt": "2027-01-02T15:31:53+08:00",
   "period": "weekly",
   "ranking": {
     "approximate": false,

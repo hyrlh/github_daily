@@ -1,0 +1,19 @@
+{
+  "cacheKey": "3a4ad8d347e7448e952a404b",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "An open-source project implementing design patterns in Java. It provides Java examples for examining design pattern implementations.",
+  "generatedBy": "llm",
+  "highlights": [
+    "Java 实现",
+    "设计模式示例",
+    "开源项目"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "学习设计模式",
+    "参考 Java 实现",
+    "查看示例代码"
+  ],
+  "zh": "一个使用 Java 实现设计模式的开源项目。可用于查看设计模式的 Java 实现示例。"
+}

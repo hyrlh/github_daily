@@ -1,0 +1,18 @@
+{
+  "cacheKey": "1df8c7f6150c623f435fad60",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "vLLM is an inference and serving engine for large language models. It focuses on high throughput and memory efficiency.",
+  "generatedBy": "llm",
+  "highlights": [
+    "High-throughput inference",
+    "Memory-efficient execution",
+    "LLM serving engine"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "Serving large language models",
+    "Running LLM inference"
+  ],
+  "zh": "vLLM 是一个用于大型语言模型推理与服务的引擎。它专注于实现高吞吐和高内存效率。"
+}

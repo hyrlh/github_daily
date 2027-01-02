@@ -1,0 +1,29 @@
+{
+  "cacheKey": "077bdff5f23c1c9e021735b0",
+  "cacheNamespace": "llm:gpt-6.3-astra",
+  "en": "A curated collection of Model Context Protocol (MCP) servers for production and experimental use. It organizes servers across categories such as browser automation, databases, cloud platforms, developer tools, file systems, search, and security, and also links to clients, tutorials, and community resources.",
+  "generatedBy": "llm",
+  "highlights": [
+    "Curated MCP server directory",
+    "Organized by functional categories",
+    "Includes local and cloud services",
+    "Lists supported languages and operating systems",
+    "Links to MCP clients and tutorials",
+    "Provides community resources",
+    "Includes official implementation markers",
+    "Synced web-based directory"
+  ],
+  "source": "GitHub description/README",
+  "translationAvailable": true,
+  "useCases": [
+    "Discover MCP servers",
+    "Extend AI with file access",
+    "Connect AI to databases",
+    "Integrate remote APIs",
+    "Automate web browsers",
+    "Explore developer tools",
+    "Find search and security integrations",
+    "Learn MCP setup and usage"
+  ],
+  "zh": "这是一个精选的模型上下文协议（MCP）服务器列表，收录用于生产和实验的服务器实现。项目按浏览器自动化、数据库、云平台、开发者工具、文件系统、搜索、安全等类别组织，并提供客户端、教程、社区资源和说明。"
+}

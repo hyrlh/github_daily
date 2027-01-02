@@ -1,7 +1,7 @@
 {
   "board": "activity",
   "coverage": {
-    "candidateCount": 478,
+    "candidateCount": 484,
     "dataLimitations": "Period deltas are unavailable until a prior snapshot exists.",
     "historyAvailable": true,
     "limitations": "Candidate set is bounded by configured searches and GitHub Search result limits.",
@@ -9,26 +9,26 @@
       {
         "days": 365,
         "filters": [
-          "pushed:>=2026-01-01",
-          "created:>=2026-01-01"
+          "pushed:>=2026-01-02",
+          "created:>=2026-01-02"
         ],
-        "startDate": "2026-01-01"
+        "startDate": "2026-01-02"
       },
       {
         "days": 30,
         "filters": [
-          "pushed:>=2026-12-02",
-          "created:>=2026-12-02"
+          "pushed:>=2026-12-03",
+          "created:>=2026-12-03"
         ],
-        "startDate": "2026-12-02"
+        "startDate": "2026-12-03"
       },
       {
         "days": 7,
         "filters": [
-          "pushed:>=2026-12-25",
-          "created:>=2026-12-25"
+          "pushed:>=2026-12-26",
+          "created:>=2026-12-26"
         ],
-        "startDate": "2026-12-25"
+        "startDate": "2026-12-26"
       }
     ],
     "pages": 1,
@@ -36,12 +36,12 @@
     "queries": [
       "is:public fork:false archived:false",
       "is:public fork:false archived:false stars:>=100",
-      "is:public fork:false archived:false pushed:>=2026-01-01",
-      "is:public fork:false archived:false created:>=2026-01-01",
-      "is:public fork:false archived:false pushed:>=2026-12-02",
-      "is:public fork:false archived:false created:>=2026-12-02",
-      "is:public fork:false archived:false pushed:>=2026-12-25",
-      "is:public fork:false archived:false created:>=2026-12-25"
+      "is:public fork:false archived:false pushed:>=2026-01-02",
+      "is:public fork:false archived:false created:>=2026-01-02",
+      "is:public fork:false archived:false pushed:>=2026-12-03",
+      "is:public fork:false archived:false created:>=2026-12-03",
+      "is:public fork:false archived:false pushed:>=2026-12-26",
+      "is:public fork:false archived:false created:>=2026-12-26"
     ],
     "querySorts": {
       "is:public fork:false archived:false": [
@@ -49,22 +49,22 @@
         "forks",
         "updated"
       ],
-      "is:public fork:false archived:false created:>=2026-01-01": [
+      "is:public fork:false archived:false created:>=2026-01-02": [
         "stars"
       ],
-      "is:public fork:false archived:false created:>=2026-12-02": [
+      "is:public fork:false archived:false created:>=2026-12-03": [
         "stars"
       ],
-      "is:public fork:false archived:false created:>=2026-12-25": [
+      "is:public fork:false archived:false created:>=2026-12-26": [
         "stars"
       ],
-      "is:public fork:false archived:false pushed:>=2026-01-01": [
+      "is:public fork:false archived:false pushed:>=2026-01-02": [
         "updated"
       ],
-      "is:public fork:false archived:false pushed:>=2026-12-02": [
+      "is:public fork:false archived:false pushed:>=2026-12-03": [
         "updated"
       ],
-      "is:public fork:false archived:false pushed:>=2026-12-25": [
+      "is:public fork:false archived:false pushed:>=2026-12-26": [
         "updated"
       ],
       "is:public fork:false archived:false stars:>=100": [
@@ -73,7 +73,7 @@
         "updated"
       ]
     },
-    "rankedCount": 478,
+    "rankedCount": 484,
     "sorts": [
       "stars",
       "forks",
@@ -82,430 +82,104 @@
     "source": "GitHub REST Search API",
     "topN": 10
   },
-  "endDate": "2027-01-01",
+  "endDate": "2027-01-02",
   "entries": [
     {
       "activity": {
-        "issues": 1.0,
-        "prs": 38.0,
-        "pushes": 25.0,
-        "releases": 16.0,
-        "score": 0.648
-      },
-      "activityScore": 0.648,
-      "capturedAt": "2027-01-01T15:52:51+08:00",
-      "dataComplete": false,
-      "description": "Open .kdna Container 0.6.0 specification, schemas, conformance suites, Core admission/crypto SDK, Selective Read SDK, and Python SDK.",
-      "forkDelta": null,
-      "forks": 1,
-      "highlights": [
-        ".kdna Container 0.6.0 specification",
-        "Schemas and conformance suites",
-        "Core admission and cryptography SDK",
-        "Selective Read SDK",
-        "Python SDK",
-        "Apache-2.0 license"
-      ],
-      "language": "JavaScript",
-      "pushedAt": "2027-01-01T07:55:58Z",
-      "rank": 1,
-      "readmeExcerpt": "<div align=\"center\"> <picture> <source media=\"(prefers-color-scheme: dark)\" srcset=\"./docs/assets/kdna-hero-dark.svg\" /> <source media=\"(prefers-color-scheme: light)\" srcset=\"./docs/assets/kdna-hero-light.svg\" /> <img src=\"./docs/assets/kdna-hero-light.svg\" width=\"960\" alt=\"KDNA — Your choices, taste, and judgment deserve a file of their own.\" /> </picture> <p> <a href=\"./LICENSE\"><img src=\"https://img.shields.io/badge/License-Apache--2.0-0F38C4.svg\" alt=\"License: Apache-2.0\" /></a> <a href=\"./…",
-      "repository": "aikdna/kdna",
-      "score": 0.648,
-      "source": "GitHub description/README",
-      "starDelta": null,
-      "stars": 29,
-      "summary": {
-        "cacheKey": "283f09db174f2e819a99ede6",
-        "cacheNamespace": "llm:gpt-6.3-astra",
-        "en": "KDNA is an open, portable, account-free file format for representing human choices, taste, and judgment in .kdna containers (Container 0.6.0). This repository provides the specification, schemas, conformance suites, Core admission and cryptography SDK, Selective Read SDK, and Python SDK.",
-        "generatedBy": "llm",
-        "highlights": [
-          ".kdna Container 0.6.0 specification",
-          "Schemas and conformance suites",
-          "Core admission and cryptography SDK",
-          "Selective Read SDK",
-          "Python SDK",
-          "Apache-2.0 license"
-        ],
-        "source": "GitHub description/README",
-        "translationAvailable": true,
-        "useCases": [
-          "Package structured judgments and decision criteria",
-          "Inspect a lightweight catalog before loading selected entries",
-          "Read relevant judgments with supporting premises and boundaries",
-          "Validate container structure and relationship closure",
-          "Protect private files with offline password encryption",
-          "Use KDNA files across tools and models"
-        ],
-        "zh": "KDNA 是面向人类选择、品味与判断的开放、可迁移、永久免账号文件格式，使用 .kdna 容器（Container 0.6.0）分层组织判断内容。该仓库提供规范、模式、一致性测试套件、Core 接纳与加密 SDK、Selective Read SDK 以及 Python SDK。"
-      },
-      "topics": [
-        "agent-skills",
-        "agents-md",
-        "ai-agents",
-        "aikdna",
-        "claude-code",
-        "codex",
-        "cursor",
-        "file-format",
-        "judgment-assets",
-        "kdna",
-        "local-first",
-        "mcp-server",
-        "model-context-protocol",
-        "open-protocol",
-        "runtime-contract",
-        "selective-read"
-      ],
-      "trendingScore": null,
-      "updatedAt": "2027-01-01T07:46:58Z",
-      "url": "https://github.com/aikdna/kdna",
-      "useCases": [
-        "Package structured judgments and decision criteria",
-        "Inspect a lightweight catalog before loading selected entries",
-        "Read relevant judgments with supporting premises and boundaries",
-        "Validate container structure and relationship closure",
-        "Protect private files with offline password encryption",
-        "Use KDNA files across tools and models"
-      ]
-    },
-    {
-      "activity": {
-        "issues": 91.0,
-        "prs": 0.0,
-        "pushes": 0.0,
-        "releases": 2.0,
-        "score": 0.6466074652777778
-      },
-      "activityScore": 0.646607,
-      "capturedAt": "2027-01-01T15:52:51+08:00",
-      "dataComplete": true,
-      "description": "FTLC is a C and C++ compiler",
-      "forkDelta": 13,
-      "forks": 159,
-      "highlights": [
-        "C/C++ 编译器",
-        "使用 C 和 C++ 开发"
-      ],
-      "language": "C++",
-      "pushedAt": "2027-01-01T07:15:10Z",
-      "rank": 2,
-      "readmeExcerpt": "# FTLC FTLC is a fast C23 and C++23 compiler with its own runtime and library. - Tested against GCC and Clang on tens of millions of programs and real-world projects. - Zero dependencies; static executables for x86-64 Linux (best support), arm64 Linux, macOS, Windows and WebAssembly (WASI). - Optimizes by default and compiles on all cores, direct to machine code. - Clear diagnostics with auto-fixes, built-in lints, and JSON form for tools. - Make it your own: [plugins](docs/plugins.md) run your…",
-      "repository": "rysana-os/ftlc",
-      "score": 0.646607,
-      "source": "GitHub description/README",
-      "starDelta": 86,
-      "stars": 2279,
-      "summary": {
-        "cacheKey": "04addf233866fa67fc14a2a3",
-        "cacheNamespace": "llm:gpt-6.3-astra",
-        "en": "FTLC is a compiler project written in C and C++. It is intended for compiling C and C++ code.",
-        "generatedBy": "llm",
-        "highlights": [
-          "C/C++ 编译器",
-          "使用 C 和 C++ 开发"
-        ],
-        "source": "GitHub description/README",
-        "translationAvailable": true,
-        "useCases": [
-          "编译 C 代码",
-          "编译 C++ 代码"
-        ],
-        "zh": "FTLC 是一个用 C 和 C++ 编写的编译器项目。该项目用于编译 C 和 C++ 代码。"
-      },
-      "topics": [],
-      "trendingScore": null,
-      "updatedAt": "2027-01-01T07:48:02Z",
-      "url": "https://github.com/rysana-os/ftlc",
-      "useCases": [
-        "编译 C 代码",
-        "编译 C++ 代码"
-      ]
-    },
-    {
-      "activity": {
-        "issues": 14.0,
-        "prs": 71.0,
-        "pushes": 2.0,
-        "releases": 3.0,
-        "score": 0.6425
-      },
-      "activityScore": 0.6425,
-      "capturedAt": "2027-01-01T15:52:51+08:00",
-      "dataComplete": false,
-      "description": "High performance ordinary differential equation (ODE) and differential-algebraic equation (DAE) solvers, including neural ordinary differential equations (neural ODEs) and scientific machine learning (SciML)",
-      "forkDelta": null,
-      "forks": 313,
-      "highlights": [
-        "High-performance ODE solvers",
-        "DAE solver support",
-        "Neural ODE support",
-        "Scientific machine learning (SciML)"
-      ],
-      "language": "Julia",
-      "pushedAt": "2027-01-01T07:57:58Z",
-      "rank": 3,
-      "readmeExcerpt": "# OrdinaryDiffEq.jl [![Join the chat at https://julialang.zulipchat.com #sciml-bridged](https://img.shields.io/static/v1?label=Zulip&message=chat&color=9558b2&labelColor=389826)](https://julialang.zulipchat.com/#narrow/stream/279055-sciml-bridged) [![Global Docs](https://img.shields.io/badge/docs-SciML-blue.svg)](https://docs.sciml.ai/OrdinaryDiffEq/stable/) [![codecov](https://codecov.io/gh/SciML/OrdinaryDiffEq.jl/branch/master/graph/badge.svg)](https://app.codecov.io/gh/SciML/OrdinaryDiffEq.j…",
-      "repository": "SciML/OrdinaryDiffEq.jl",
-      "score": 0.6425,
-      "source": "GitHub description/README",
-      "starDelta": null,
-      "stars": 708,
-      "summary": {
-        "cacheKey": "e7f749b36cd3f51dcb919e9c",
-        "cacheNamespace": "llm:gpt-6.3-astra",
-        "en": "OrdinaryDiffEq.jl is a high-performance open-source library for solving ordinary differential equations (ODEs) and differential-algebraic equations (DAEs). It also supports neural ordinary differential equations (neural ODEs) and scientific machine learning (SciML).",
-        "generatedBy": "llm",
-        "highlights": [
-          "High-performance ODE solvers",
-          "DAE solver support",
-          "Neural ODE support",
-          "Scientific machine learning (SciML)"
-        ],
-        "source": "GitHub description/README",
-        "translationAvailable": true,
-        "useCases": [
-          "Solving ordinary differential equations",
-          "Solving differential-algebraic equations",
-          "Developing neural ODEs",
-          "Scientific machine learning"
-        ],
-        "zh": "OrdinaryDiffEq.jl 是一个用于求解常微分方程（ODE）和微分代数方程（DAE）的高性能开源库。它还支持神经常微分方程（Neural ODE）和科学机器学习（SciML）。"
-      },
-      "topics": [
-        "adaptive",
-        "differential-equations",
-        "differentialequations",
-        "event-handling",
-        "hacktoberfest",
-        "high-performance",
-        "julia",
-        "ode",
-        "ordinary-differential-equations",
-        "scientific-machine-learning",
-        "sciml"
-      ],
-      "trendingScore": null,
-      "updatedAt": "2026-12-31T13:38:03Z",
-      "url": "https://github.com/SciML/OrdinaryDiffEq.jl",
-      "useCases": [
-        "Solving ordinary differential equations",
-        "Solving differential-algebraic equations",
-        "Developing neural ODEs",
-        "Scientific machine learning"
-      ]
-    },
-    {
-      "activity": {
-        "issues": 41.0,
-        "prs": 55.0,
-        "pushes": 2.0,
-        "releases": 0.0,
-        "score": 0.63985
-      },
-      "activityScore": 0.63985,
-      "capturedAt": "2027-01-01T15:52:51+08:00",
-      "dataComplete": false,
-      "description": "Métodos, listas de arquivos e ajuda para pesquisar a história da sua família no Brasil. Mande o link no Claude e converse. Cresce com quem usa e contribui.",
-      "forkDelta": null,
-      "forks": 223,
-      "highlights": [
-        "巴西家族史研究",
-        "提供研究方法",
-        "提供文件列表",
-        "包含帮助信息",
-        "支持与 Claude 对话",
-        "可通过使用和贡献发展"
-      ],
-      "language": "Python",
-      "pushedAt": "2027-01-01T04:26:27Z",
-      "rank": 4,
-      "readmeExcerpt": "# Genealogia Brasil ![Genealogia Brasil. Sua família deixou rastro nos papéis. Mande um link no Claude e vá atrás dela. Ao lado, um mapa liga Manaus, Ouro Preto, Curitiba, Caxias do Sul e o outro lado do mar até você: são os lugares de uma família inventada.](docs/capa.png) **Quem eram os pais da sua bisavó?** Você conta o que lembra. O Claude procura, lê o papel antigo, compara e mostra a prova. [<img src=\"docs/botoes/comecar.png\" height=\"42\" alt=\"Começar agora\">](#como-usar-mande-o-link-no-cl…",
-      "repository": "jotage0410/genealogia-brasil",
-      "score": 0.63985,
-      "source": "GitHub description/README",
-      "starDelta": null,
-      "stars": 600,
-      "summary": {
-        "cacheKey": "b40de9d46d1965c3325cb71b",
-        "cacheNamespace": "llm:gpt-6.3-astra",
-        "en": "An open-source project that provides methods, file lists, and help for researching family history in Brazil. Users can send the project link to Claude and converse with it; the project grows through use and contributions.",
-        "generatedBy": "llm",
-        "highlights": [
-          "巴西家族史研究",
-          "提供研究方法",
-          "提供文件列表",
-          "包含帮助信息",
-          "支持与 Claude 对话",
-          "可通过使用和贡献发展"
-        ],
-        "source": "GitHub description/README",
-        "translationAvailable": true,
-        "useCases": [
-          "研究巴西家族历史",
-          "查阅相关文件列表",
-          "获取家族史研究帮助",
-          "将项目链接提供给 Claude 进行对话"
-        ],
-        "zh": "这是一个用于研究巴西家族历史的开源项目，提供方法、文件列表和帮助信息。用户可以将项目链接发送给 Claude 并进行交流；项目也会随着使用和贡献不断发展。"
-      },
-      "topics": [
-        "arquivos-publicos",
-        "brasil",
-        "brazil",
-        "claude",
-        "claude-code",
-        "family-history",
-        "familysearch",
-        "genealogia",
-        "genealogy",
-        "historia"
-      ],
-      "trendingScore": null,
-      "updatedAt": "2027-01-01T05:01:31Z",
-      "url": "https://github.com/jotage0410/genealogia-brasil",
-      "useCases": [
-        "研究巴西家族历史",
-        "查阅相关文件列表",
-        "获取家族史研究帮助",
-        "将项目链接提供给 Claude 进行对话"
-      ]
-    },
-    {
-      "activity": {
         "issues": 0.0,
-        "prs": 37.0,
-        "pushes": 24.0,
-        "releases": 15.0,
-        "score": 0.6365000000000001
+        "prs": 80.0,
+        "pushes": 0.0,
+        "releases": 20.0,
+        "score": 0.7600000000000001
       },
-      "activityScore": 0.6365,
-      "capturedAt": "2027-01-01T15:52:51+08:00",
+      "activityScore": 0.76,
+      "capturedAt": "2027-01-02T15:31:53+08:00",
       "dataComplete": false,
-      "description": "",
+      "description": "Convert, compress, merge and edit images, videos, audio, PDFs and documents offline for Windows, with a PDF, video and audio editor. Free, private, open source, written in Rust.",
       "forkDelta": null,
       "forks": 0,
       "highlights": [
-        "Runs the existing test command in a sandbox before planning",
-        "Runs parallel reviews for safety, security, correctness, and user behavior",
-        "Updates pull request descriptions after repairs",
-        "Reports GitHub check results in the pull request",
-        "Turns run failures into regression tests or local notes"
+        "Offline processing on Windows",
+        "Free and open source",
+        "Written in Rust",
+        "Built-in PDF, video, and audio editors"
       ],
       "language": "Rust",
-      "pushedAt": "2027-01-01T08:04:47Z",
-      "rank": 5,
-      "readmeExcerpt": "# Codeumbrella Codeumbrella is a software factory. You give it a task. It gives the task to workers (AI sessions). They plan, write and check the code. Code goes into `main` only after two things. First, the code agrees with the tests that you gave approval for. Second, you gave approval for the PR. The factory stops two times for you. First, you look at the tests. Second, you give approval for the `pull request` (PR). A goal with the block `conductor` stops for its list and for its PR. A PR is…",
-      "repository": "blueman82/codeumbrella",
-      "score": 0.6365,
+      "pushedAt": "2027-01-02T07:35:53Z",
+      "rank": 1,
+      "readmeExcerpt": "# Morphite ![The Morphite window with eight pictures, the recent files and the options for WEBP](assets/screenshot.png) A file converter for Windows 11 that works offline. It is one 10 MB program written in Rust. FFmpeg and LibreOffice do the video, audio and Office files. ## Install The [latest release](https://github.com/ferdidisanti/morphite/releases/latest) has two versions of the same program: - `morphite-0.30.0-setup.exe` installs Morphite for your user account, without an administrator.…",
+      "repository": "ferdidisanti/morphite",
+      "score": 0.76,
       "source": "GitHub description/README",
       "starDelta": null,
       "stars": 0,
       "summary": {
-        "cacheKey": "c3b096e664e8bf9de9388fa9",
+        "cacheKey": "8fc7f8680c524dc7a112c780",
         "cacheNamespace": "llm:gpt-6.3-astra",
-        "en": "Codeumbrella is a software development tool that assigns AI sessions to plan, write, and check code. It pauses for human approval of the tests and later of the pull request; code can merge into main only after it passes the approved tests and the pull request is approved.",
+        "en": "Morphite is a free, open-source Windows tool written in Rust that converts, compresses, merges, and edits images, video, audio, PDFs, and other documents offline. It focuses on privacy and includes editors for PDFs, video, and audio.",
         "generatedBy": "llm",
         "highlights": [
-          "Runs the existing test command in a sandbox before planning",
-          "Runs parallel reviews for safety, security, correctness, and user behavior",
-          "Updates pull request descriptions after repairs",
-          "Reports GitHub check results in the pull request",
-          "Turns run failures into regression tests or local notes"
+          "Offline processing on Windows",
+          "Free and open source",
+          "Written in Rust",
+          "Built-in PDF, video, and audio editors"
         ],
         "source": "GitHub description/README",
         "translationAvailable": true,
         "useCases": [
-          "Delegate code changes while retaining control over tests and merges",
-          "Validate specification examples in a scratch environment",
-          "Capture recurring failures as regression tests"
+          "Convert image formats",
+          "Compress media files",
+          "Merge PDFs",
+          "Edit video and audio offline"
         ],
-        "zh": "Codeumbrella 是一个由多个 AI 会话协作的软件开发工具，负责规划、编写和检查代码。流程设置两个人工审批点：先批准测试，再批准拉取请求（PR）；只有代码通过已批准的测试且 PR 获批后，才能合并到 main。"
-      },
-      "topics": [],
-      "trendingScore": null,
-      "updatedAt": "2026-11-16T23:27:34Z",
-      "url": "https://github.com/blueman82/codeumbrella",
-      "useCases": [
-        "Delegate code changes while retaining control over tests and merges",
-        "Validate specification examples in a scratch environment",
-        "Capture recurring failures as regression tests"
-      ]
-    },
-    {
-      "activity": {
-        "issues": 33.0,
-        "prs": 58.0,
-        "pushes": 4.0,
-        "releases": 0.0,
-        "score": 0.632
-      },
-      "activityScore": 0.632,
-      "capturedAt": "2027-01-01T15:52:51+08:00",
-      "dataComplete": true,
-      "description": "The Microsoft community Windows Package Manager manifest repository",
-      "forkDelta": 101,
-      "forks": 16580,
-      "highlights": [
-        "Microsoft community repository",
-        "Windows Package Manager manifests",
-        "Community-maintained package metadata"
-      ],
-      "language": null,
-      "pushedAt": "2027-01-01T07:58:11Z",
-      "rank": 6,
-      "readmeExcerpt": "# Windows Package Manager Community Repository [![Gitter](https://img.shields.io/gitter/room/Microsoft/winget-pkgs)](https://gitter.im/Microsoft/winget-pkgs) [![Validation Pipeline Badge](https://img.shields.io/endpoint?url=https://winget-validation-pme-f8gqfjhzacawbecy.z01.azurefd.net/api/GetServiceComponentStatusBadge?component=ValidationPipeline \"Validation Pipeline Badge\")](https://dev.azure.com/shine-oss/winget-pkgs/_build?definitionId=14) [![Publish Pipeline Badge](https://img.shields.io/…",
-      "repository": "microsoft/winget-pkgs",
-      "score": 0.632,
-      "source": "GitHub description/README",
-      "starDelta": 6,
-      "stars": 11539,
-      "summary": {
-        "cacheKey": "6695c15ec9e61bf2abd1aa7a",
-        "cacheNamespace": "llm:gpt-6.3-astra",
-        "en": "microsoft/winget-pkgs is the Microsoft community manifest repository for Windows Package Manager. It centralizes community-maintained package manifests.",
-        "generatedBy": "llm",
-        "highlights": [
-          "Microsoft community repository",
-          "Windows Package Manager manifests",
-          "Community-maintained package metadata"
-        ],
-        "source": "GitHub description/README",
-        "translationAvailable": true,
-        "useCases": [
-          "Store package manifests",
-          "Maintain community package metadata",
-          "Support Windows Package Manager package management"
-        ],
-        "zh": "microsoft/winget-pkgs 是 Windows Package Manager 的微软社区软件包清单仓库。它用于集中管理社区维护的软件包清单。"
+        "zh": "Morphite 是一款用 Rust 编写的免费开源 Windows 工具，可离线转换、压缩、合并和编辑图片、视频、音频、PDF 及其他文档。它注重隐私，并内置 PDF、视频和音频编辑器。"
       },
       "topics": [
-        "hacktoberfest"
+        "audio-converter",
+        "audio-editor",
+        "ffmpeg",
+        "file-compression",
+        "file-converter",
+        "heic-to-jpg",
+        "image-compression",
+        "image-converter",
+        "libreoffice",
+        "offline",
+        "pdf-converter",
+        "pdf-editor",
+        "pdf-merger",
+        "privacy",
+        "rust",
+        "video-compression",
+        "video-converter",
+        "video-editor",
+        "windows",
+        "windows-11"
       ],
       "trendingScore": null,
-      "updatedAt": "2026-12-31T23:50:53Z",
-      "url": "https://github.com/microsoft/winget-pkgs",
+      "updatedAt": "2027-01-02T07:12:23Z",
+      "url": "https://github.com/ferdidisanti/morphite",
       "useCases": [
-        "Store package manifests",
-        "Maintain community package metadata",
-        "Support Windows Package Manager package management"
+        "Convert image formats",
+        "Compress media files",
+        "Merge PDFs",
+        "Edit video and audio offline"
       ]
     },
     {
       "activity": {
-        "issues": 40.0,
-        "prs": 48.0,
-        "pushes": 8.0,
+        "issues": 44.0,
+        "prs": 47.0,
+        "pushes": 6.0,
         "releases": 0.0,
-        "score": 0.626
+        "score": 0.6319899305555555
       },
-      "activityScore": 0.626,
-      "capturedAt": "2027-01-01T15:52:51+08:00",
+      "activityScore": 0.63199,
+      "capturedAt": "2027-01-02T15:31:53+08:00",
       "dataComplete": true,
       "description": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
-      "forkDelta": 26,
-      "forks": 83353,
+      "forkDelta": 23,
+      "forks": 83376,
       "highlights": [
         "AI focused on doing things",
         "Claims support for any OS",
@@ -513,14 +187,14 @@
         "Lobster-themed identity"
       ],
       "language": "TypeScript",
-      "pushedAt": "2027-01-01T07:56:51Z",
-      "rank": 7,
+      "pushedAt": "2027-01-02T07:30:55Z",
+      "rank": 2,
       "readmeExcerpt": "# OpenClaw 🦞 — Your assistant, on your devices, in your chats <p align=\"center\"> <picture> <source media=\"(prefers-color-scheme: light)\" srcset=\"https://raw.githubusercontent.com/openclaw/openclaw/main/docs/assets/openclaw-banner-light.png\"> <img src=\"https://raw.githubusercontent.com/openclaw/openclaw/main/docs/assets/openclaw-banner-dark.png\" alt=\"OpenClaw — EXFOLIATE! EXFOLIATE! Your AI assistant, running on your own devices.\"> </picture> </p> <p align=\"center\"> <a href=\"https://github.com/o…",
       "repository": "openclaw/openclaw",
-      "score": 0.626,
+      "score": 0.63199,
       "source": "GitHub description/README",
-      "starDelta": 57,
-      "stars": 397223,
+      "starDelta": 60,
+      "stars": 397283,
       "summary": {
         "cacheKey": "65c65c55957d1e54a0f7c72b",
         "cacheNamespace": "llm:gpt-6.3-astra",
@@ -550,7 +224,7 @@
         "personal"
       ],
       "trendingScore": null,
-      "updatedAt": "2027-01-01T07:34:01Z",
+      "updatedAt": "2027-01-02T07:20:28Z",
       "url": "https://github.com/openclaw/openclaw",
       "useCases": [
         "Using an AI intended to perform tasks",
@@ -559,205 +233,545 @@
     },
     {
       "activity": {
-        "issues": 0.0,
-        "prs": 57.0,
-        "pushes": 10.0,
-        "releases": 8.0,
-        "score": 0.6240000000000001
+        "issues": 52.0,
+        "prs": 34.0,
+        "pushes": 5.0,
+        "releases": 1.0,
+        "score": 0.6295000000000001
       },
-      "activityScore": 0.624,
-      "capturedAt": "2027-01-01T15:52:51+08:00",
+      "activityScore": 0.6295,
+      "capturedAt": "2027-01-02T15:31:53+08:00",
       "dataComplete": false,
-      "description": "Deterministic, sensor-driven crop steering for Home Assistant: substrate vWC and EC driven P0-P3 irrigation, all set up from the UI with a few clicks!",
+      "description": "Convert PDF, Word, Excel, PowerPoint, HTML and more to Markdown for LLMs, 15–115× faster than MarkItDown. Rust CLI, drop-in Python package and MCP server.",
       "forkDelta": null,
-      "forks": 0,
+      "forks": 1,
       "highlights": [
-        "Deterministic crop steering",
-        "Sensor-driven control",
-        "Uses substrate vWC and EC",
-        "Controls P0–P3 irrigation",
-        "Configured through the Home Assistant UI"
+        "Converts multiple document formats to Markdown",
+        "Designed for LLM workflows",
+        "Rust command-line interface",
+        "Drop-in Python package",
+        "MCP server",
+        "Reported 15–115× speed advantage over MarkItDown"
       ],
-      "language": "HTML",
-      "pushedAt": "2027-01-01T08:04:48Z",
-      "rank": 8,
-      "readmeExcerpt": "# PHASE Control for Home Assistant ![Release](https://img.shields.io/badge/Release-2.0.1-blue) ![Home Assistant](https://img.shields.io/badge/Home%20Assistant-2026.5+-41BDF5) [![Marketplace](https://img.shields.io/badge/Marketplace-PHASE%20Control-7C4DFF)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=Chill-Division&repository=PHASE-Control&category=integration) ![License](https://img.shields.io/badge/License-MIT-green) **PHASE** stands for **Precision Hydration And Steeri…",
-      "repository": "Chill-Division/PHASE-Control",
-      "score": 0.624,
+      "language": "Rust",
+      "pushedAt": "2027-01-02T07:41:39Z",
+      "rank": 3,
+      "readmeExcerpt": "<h1 align=\"center\"><img src=\"docs/images/logo.svg\" width=\"36\" align=\"absmiddle\" alt=\"\"> markitfast</h1> <p align=\"center\"> <strong>Turn PDFs, Office files and web pages into Markdown for LLMs.</strong><br> <strong>15–87× faster</strong> than MarkItDown across 12 formats with both Python APIs loaded on Windows 11.<br> <a href=\"#quick-start\">Quick start</a> · <a href=\"#python\">Python API</a> · <a href=\"#benchmarks\">Benchmarks</a> </p> <p align=\"center\"> Windows 11 CLI · 76–115× across the same 12…",
+      "repository": "AwaleSagar/markitfast",
+      "score": 0.6295,
       "source": "GitHub description/README",
       "starDelta": null,
       "stars": 2,
       "summary": {
-        "cacheKey": "64cbea53ec83a79bc6f97fcb",
+        "cacheKey": "4dc911eac3d8f5cb38162881",
         "cacheNamespace": "llm:gpt-6.3-astra",
-        "en": "PHASE-Control is a deterministic, sensor-driven crop irrigation control project for Home Assistant. It uses substrate volumetric water content (vWC) and electrical conductivity (EC) to control P0–P3 irrigation, with setup available through the user interface.",
+        "en": "markitfast is an open-source project that converts PDFs, Word, Excel, PowerPoint, HTML, and more into Markdown for LLMs. It provides a Rust CLI, a drop-in Python package, and an MCP server, and is described as 15–115× faster than MarkItDown.",
         "generatedBy": "llm",
         "highlights": [
-          "Deterministic crop steering",
-          "Sensor-driven control",
-          "Uses substrate vWC and EC",
-          "Controls P0–P3 irrigation",
-          "Configured through the Home Assistant UI"
+          "Converts multiple document formats to Markdown",
+          "Designed for LLM workflows",
+          "Rust command-line interface",
+          "Drop-in Python package",
+          "MCP server",
+          "Reported 15–115× speed advantage over MarkItDown"
         ],
         "source": "GitHub description/README",
         "translationAvailable": true,
         "useCases": [
-          "Crop irrigation control in Home Assistant",
-          "Sensor-based steering using substrate moisture and EC",
-          "UI-configured P0–P3 irrigation"
+          "Preparing documents for LLM processing",
+          "Batch conversion of office files and PDFs to Markdown",
+          "Integrating document conversion into Python applications",
+          "Using document conversion through an MCP server",
+          "Running conversion from the command line"
         ],
-        "zh": "PHASE-Control 是一个用于 Home Assistant 的确定性、传感器驱动型作物灌溉控制项目。它基于基质体积含水量（vWC）和电导率（EC）控制 P0-P3 灌溉，并可通过用户界面完成设置。"
+        "zh": "markitfast 是一个将 PDF、Word、Excel、PowerPoint、HTML 等文件转换为适合大型语言模型处理的 Markdown 的开源项目。它提供 Rust CLI、可替代使用的 Python 包和 MCP 服务器，项目描述称其速度比 MarkItDown 快 15–115 倍。"
       },
       "topics": [
-        "automation",
-        "crop-steering",
-        "home-assistant",
-        "hydroponics",
-        "irrigation",
-        "irrigation-strategy",
-        "open-source"
+        "cli",
+        "data-ingestion",
+        "document-conversion",
+        "docx",
+        "epub",
+        "html-to-markdown",
+        "llm",
+        "llm-tools",
+        "markdown",
+        "markitdown",
+        "mcp-server",
+        "pdf",
+        "pdf-to-markdown",
+        "pptx",
+        "pyo3",
+        "python",
+        "rag",
+        "rust",
+        "text-extraction",
+        "xlsx"
       ],
       "trendingScore": null,
-      "updatedAt": "2026-11-09T23:18:39Z",
-      "url": "https://github.com/Chill-Division/PHASE-Control",
+      "updatedAt": "2026-12-13T06:01:40Z",
+      "url": "https://github.com/AwaleSagar/markitfast",
       "useCases": [
-        "Crop irrigation control in Home Assistant",
-        "Sensor-based steering using substrate moisture and EC",
-        "UI-configured P0–P3 irrigation"
+        "Preparing documents for LLM processing",
+        "Batch conversion of office files and PDFs to Markdown",
+        "Integrating document conversion into Python applications",
+        "Using document conversion through an MCP server",
+        "Running conversion from the command line"
       ]
     },
     {
       "activity": {
-        "issues": 7.0,
-        "prs": 7.0,
-        "pushes": 16.0,
-        "releases": 19.0,
-        "score": 0.6205
+        "issues": 36.0,
+        "prs": 54.0,
+        "pushes": 6.0,
+        "releases": 0.0,
+        "score": 0.6293289930555555
       },
-      "activityScore": 0.6205,
-      "capturedAt": "2027-01-01T15:52:51+08:00",
+      "activityScore": 0.629329,
+      "capturedAt": "2027-01-02T15:31:53+08:00",
       "dataComplete": false,
-      "description": "Community-curated bundles of Tizen applications. All-in-one releases for easy installation on your Tizen devices.",
+      "description": "Free and Open Source, Distributed, RESTful Search Engine",
       "forkDelta": null,
-      "forks": 147,
+      "forks": 26104,
       "highlights": [
-        "Community-curated Tizen apps",
-        "All-in-one releases"
+        "免费且开源",
+        "分布式架构",
+        "RESTful 接口",
+        "搜索引擎"
       ],
-      "language": "Python",
-      "pushedAt": "2027-01-01T07:57:26Z",
-      "rank": 9,
-      "readmeExcerpt": "# 🌐 Tizen Community Packages [![Sync Tizen Community Packages](https://github.com/Apps2Samsung/tizen-community-packages/actions/workflows/sync-packages.yml/badge.svg)](https://github.com/Apps2Samsung/tizen-community-packages/actions/workflows/sync-packages.yml) [![Code: MIT](https://img.shields.io/badge/Code-MIT-blue.svg)](LICENSE) [![Catalog data: CC BY-SA 4.0](https://img.shields.io/badge/Catalog%20data-CC%20BY--SA%204.0-blue.svg)](LICENSE-DATA) [![Packages](https://img.shields.io/badge/packa…",
-      "repository": "Apps2Samsung/tizen-community-packages",
-      "score": 0.6205,
+      "language": "Java",
+      "pushedAt": "2027-01-02T06:27:28Z",
+      "rank": 4,
+      "readmeExcerpt": "= Elasticsearch Elasticsearch is a distributed search and analytics engine, scalable data store and vector database optimized for speed and relevance on production-scale workloads. Elasticsearch is the foundation of Elastic's open Stack platform. Search in near real-time over massive datasets, perform vector searches, integrate with generative AI applications, and much more. Use cases enabled by Elasticsearch include: * https://www.elastic.co/search-labs/blog/retrieval-augmented-generation-rag[…",
+      "repository": "elastic/elasticsearch",
+      "score": 0.629329,
       "source": "GitHub description/README",
       "starDelta": null,
-      "stars": 458,
+      "stars": 79746,
       "summary": {
-        "cacheKey": "11a72d065efd12b8db13f6d2",
+        "cacheKey": "e7be1fcc1652bc16b0679417",
         "cacheNamespace": "llm:gpt-6.3-astra",
-        "en": "This project offers community-curated bundles of Tizen applications. Its all-in-one releases make it easier to install the bundled apps on Tizen devices.",
+        "en": "Elasticsearch is a free and open-source distributed search engine. It provides search capabilities through RESTful APIs.",
         "generatedBy": "llm",
         "highlights": [
-          "Community-curated Tizen apps",
-          "All-in-one releases"
+          "免费且开源",
+          "分布式架构",
+          "RESTful 接口",
+          "搜索引擎"
         ],
         "source": "GitHub description/README",
         "translationAvailable": true,
         "useCases": [
-          "Browse community-curated Tizen app bundles",
-          "Install bundled apps on Tizen devices"
+          "分布式搜索",
+          "通过 RESTful API 访问搜索功能"
         ],
-        "zh": "该项目收录由社区整理的 Tizen 应用合集。应用以一体化发布包的形式提供，方便在 Tizen 设备上安装。"
+        "zh": "Elasticsearch 是一个免费且开源的分布式搜索引擎。它通过 RESTful API 提供搜索能力。"
+      },
+      "topics": [
+        "elasticsearch",
+        "java",
+        "search-engine"
+      ],
+      "trendingScore": null,
+      "updatedAt": "2027-01-02T05:25:19Z",
+      "url": "https://github.com/elastic/elasticsearch",
+      "useCases": [
+        "分布式搜索",
+        "通过 RESTful API 访问搜索功能"
+      ]
+    },
+    {
+      "activity": {
+        "issues": 36.0,
+        "prs": 54.0,
+        "pushes": 0.0,
+        "releases": 0.0,
+        "score": 0.6265244791666666
+      },
+      "activityScore": 0.626524,
+      "capturedAt": "2027-01-02T15:31:53+08:00",
+      "dataComplete": true,
+      "description": "Métodos, listas de arquivos e ajuda para pesquisar a história da sua família no Brasil. Mande o link no Claude e converse. Cresce com quem usa e contribui.",
+      "forkDelta": 18,
+      "forks": 241,
+      "highlights": [
+        "Researching family history in Brazil",
+        "Methods and guidance",
+        "Lists of files",
+        "Claude conversation support",
+        "Grows through contributions"
+      ],
+      "language": "Python",
+      "pushedAt": "2027-01-02T01:58:14Z",
+      "rank": 5,
+      "readmeExcerpt": "# Genealogia Brasil ![Genealogia Brasil. Sua família deixou rastro nos papéis. Mande um link no Claude e vá atrás dela. Ao lado, um mapa liga Manaus, Ouro Preto, Curitiba, Caxias do Sul e o outro lado do mar até você: são os lugares de uma família inventada.](docs/capa.png) **Quem eram os pais da sua bisavó?** Você conta o que lembra. O Claude procura, lê o papel antigo, compara e mostra a prova. [<img src=\"docs/botoes/comecar.png\" height=\"42\" alt=\"Começar agora\">](#como-usar-mande-o-link-no-cl…",
+      "repository": "jotage0410/genealogia-brasil",
+      "score": 0.626524,
+      "source": "GitHub description/README",
+      "starDelta": 15,
+      "stars": 615,
+      "summary": {
+        "cacheKey": "90ae6e41c4b31c1748ddf6ec",
+        "cacheNamespace": "llm:gpt-6.3-astra",
+        "en": "This open-source project provides methods, file lists, and help for researching family history in Brazil. Users can share its link with Claude to converse about the research, and the project grows through use and contributions.",
+        "generatedBy": "llm",
+        "highlights": [
+          "Researching family history in Brazil",
+          "Methods and guidance",
+          "Lists of files",
+          "Claude conversation support",
+          "Grows through contributions"
+        ],
+        "source": "GitHub description/README",
+        "translationAvailable": true,
+        "useCases": [
+          "Research Brazilian family history",
+          "Consult research methods and help",
+          "Use file lists as research resources",
+          "Discuss the project with Claude"
+        ],
+        "zh": "这是一个用于研究巴西家族历史的开源项目，提供方法、文件列表和帮助信息。用户可以将项目链接提供给 Claude 并进行交流；项目也会随着使用和贡献不断发展。"
+      },
+      "topics": [
+        "arquivos-publicos",
+        "brasil",
+        "brazil",
+        "claude",
+        "claude-code",
+        "family-history",
+        "familysearch",
+        "genealogia",
+        "genealogy",
+        "historia"
+      ],
+      "trendingScore": null,
+      "updatedAt": "2027-01-02T03:47:05Z",
+      "url": "https://github.com/jotage0410/genealogia-brasil",
+      "useCases": [
+        "Research Brazilian family history",
+        "Consult research methods and help",
+        "Use file lists as research resources",
+        "Discuss the project with Claude"
+      ]
+    },
+    {
+      "activity": {
+        "issues": 29.0,
+        "prs": 59.0,
+        "pushes": 0.0,
+        "releases": 0.0,
+        "score": 0.6246842013888888
+      },
+      "activityScore": 0.624684,
+      "capturedAt": "2027-01-02T15:31:53+08:00",
+      "dataComplete": false,
+      "description": "A high-throughput and memory-efficient inference and serving engine for LLMs",
+      "forkDelta": null,
+      "forks": 27152,
+      "highlights": [
+        "High-throughput inference",
+        "Memory-efficient execution",
+        "LLM serving engine"
+      ],
+      "language": "Python",
+      "pushedAt": "2027-01-02T05:25:34Z",
+      "rank": 6,
+      "readmeExcerpt": "<!-- markdownlint-disable MD001 MD041 --> <p align=\"center\"> <picture> <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://raw.githubusercontent.com/vllm-project/vllm/main/docs/assets/logos/vllm-logo-text-dark.png\"> <img alt=\"vLLM\" src=\"https://raw.githubusercontent.com/vllm-project/vllm/main/docs/assets/logos/vllm-logo-text-light.png\" width=55%> </picture> </p> <h3 align=\"center\"> Easy, fast, and cheap LLM serving for everyone </h3> <p align=\"center\"> | <a href=\"https://docs.vllm.ai\">…",
+      "repository": "vllm-project/vllm",
+      "score": 0.624684,
+      "source": "GitHub description/README",
+      "starDelta": null,
+      "stars": 100055,
+      "summary": {
+        "cacheKey": "1df8c7f6150c623f435fad60",
+        "cacheNamespace": "llm:gpt-6.3-astra",
+        "en": "vLLM is an inference and serving engine for large language models. It focuses on high throughput and memory efficiency.",
+        "generatedBy": "llm",
+        "highlights": [
+          "High-throughput inference",
+          "Memory-efficient execution",
+          "LLM serving engine"
+        ],
+        "source": "GitHub description/README",
+        "translationAvailable": true,
+        "useCases": [
+          "Serving large language models",
+          "Running LLM inference"
+        ],
+        "zh": "vLLM 是一个用于大型语言模型推理与服务的引擎。它专注于实现高吞吐和高内存效率。"
+      },
+      "topics": [
+        "amd",
+        "blackwell",
+        "cuda",
+        "deepseek",
+        "deepseek-v3",
+        "gpt",
+        "gpt-oss",
+        "inference",
+        "kimi",
+        "llama",
+        "llm",
+        "llm-serving",
+        "model-serving",
+        "moe",
+        "openai",
+        "pytorch",
+        "qwen",
+        "qwen3",
+        "tpu",
+        "transformer"
+      ],
+      "trendingScore": null,
+      "updatedAt": "2027-01-02T07:15:08Z",
+      "url": "https://github.com/vllm-project/vllm",
+      "useCases": [
+        "Serving large language models",
+        "Running LLM inference"
+      ]
+    },
+    {
+      "activity": {
+        "issues": 42.0,
+        "prs": 45.0,
+        "pushes": 11.0,
+        "releases": 0.0,
+        "score": 0.624
+      },
+      "activityScore": 0.624,
+      "capturedAt": "2027-01-02T15:31:53+08:00",
+      "dataComplete": false,
+      "description": "Lyren is a functional systems language for writing native code and proving properties of programs.",
+      "forkDelta": null,
+      "forks": 12,
+      "highlights": [
+        "函数式系统编程语言",
+        "支持原生代码开发",
+        "支持程序性质证明"
+      ],
+      "language": null,
+      "pushedAt": "2027-01-02T07:37:14Z",
+      "rank": 7,
+      "readmeExcerpt": "# Lyren <p align=\"center\"> <img src=\"site/public/assets/strings.jpg\" width=\"660\" alt=\"Lyren — The fabric of computation. Ivory and blue strings frame the stars of Lyra.\"> </p> <p align=\"center\"> <a href=\"https://lyren.cc/learn/reading/\">Documentation</a> · <a href=\"https://lyren.cc/ja/learn/reading/\">日本語ドキュメント</a> · <a href=\"#get-started\">Get started</a> · <a href=\"lyren/examples/README.md\">Examples</a> · <a href=\"https://lyren.cc/playground/\">Web Playground</a> · <a href=\"https://github.com/ly…",
+      "repository": "lyren-lang/lyren",
+      "score": 0.624,
+      "source": "GitHub description/README",
+      "starDelta": null,
+      "stars": 135,
+      "summary": {
+        "cacheKey": "a4ba9dd45a5b7ce01bf8d3a3",
+        "cacheNamespace": "llm:gpt-6.3-astra",
+        "en": "Lyren is a functional systems language for writing native code. It also supports proving properties of programs.",
+        "generatedBy": "llm",
+        "highlights": [
+          "函数式系统编程语言",
+          "支持原生代码开发",
+          "支持程序性质证明"
+        ],
+        "source": "GitHub description/README",
+        "translationAvailable": true,
+        "useCases": [
+          "编写原生代码",
+          "证明程序性质"
+        ],
+        "zh": "Lyren 是一种函数式系统编程语言，用于编写原生代码。它还支持证明程序的性质。"
+      },
+      "topics": [
+        "algebraic-effects",
+        "compiler",
+        "dependent-types",
+        "formal-verification",
+        "functional-programming",
+        "lyren",
+        "programming-language",
+        "simd",
+        "spir-v",
+        "systems-programming",
+        "webassembly"
+      ],
+      "trendingScore": null,
+      "updatedAt": "2027-01-02T07:10:17Z",
+      "url": "https://github.com/lyren-lang/lyren",
+      "useCases": [
+        "编写原生代码",
+        "证明程序性质"
+      ]
+    },
+    {
+      "activity": {
+        "issues": 32.0,
+        "prs": 55.0,
+        "pushes": 3.0,
+        "releases": 0.0,
+        "score": 0.6239644097222222
+      },
+      "activityScore": 0.623964,
+      "capturedAt": "2027-01-02T15:31:53+08:00",
+      "dataComplete": true,
+      "description": "The Python programming language",
+      "forkDelta": 12,
+      "forks": 36210,
+      "highlights": [
+        "Reference implementation of Python",
+        "Interpreter and standard library source code"
+      ],
+      "language": "Python",
+      "pushedAt": "2027-01-02T07:28:28Z",
+      "rank": 8,
+      "readmeExcerpt": "This is Python version 3.16.0 alpha 3+dev ========================================= .. image:: https://github.com/python/cpython/actions/workflows/build.yml/badge.svg?branch=main&event=push :alt: CPython build status on GitHub Actions :target: https://github.com/python/cpython/actions .. image:: https://dev.azure.com/python/cpython/_apis/build/status/Azure%20Pipelines%20CI?branchName=main :alt: CPython build status on Azure DevOps :target: https://dev.azure.com/python/cpython/_build/latest?defi…",
+      "repository": "python/cpython",
+      "score": 0.623964,
+      "source": "GitHub description/README",
+      "starDelta": 28,
+      "stars": 77139,
+      "summary": {
+        "cacheKey": "5ac5c248e2f6a988923df60d",
+        "cacheNamespace": "llm:gpt-6.3-astra",
+        "en": "CPython is the reference implementation of the Python programming language. This repository contains the source code for the Python interpreter and standard library.",
+        "generatedBy": "llm",
+        "highlights": [
+          "Reference implementation of Python",
+          "Interpreter and standard library source code"
+        ],
+        "source": "GitHub description/README",
+        "translationAvailable": true,
+        "useCases": [
+          "Build Python from source",
+          "Study how Python works",
+          "Contribute to Python development"
+        ],
+        "zh": "CPython 是 Python 编程语言的参考实现。这个仓库包含 Python 解释器和标准库的源代码。"
       },
       "topics": [],
       "trendingScore": null,
-      "updatedAt": "2026-12-31T22:58:30Z",
-      "url": "https://github.com/Apps2Samsung/tizen-community-packages",
+      "updatedAt": "2027-01-02T07:23:36Z",
+      "url": "https://github.com/python/cpython",
       "useCases": [
-        "Browse community-curated Tizen app bundles",
-        "Install bundled apps on Tizen devices"
+        "Build Python from source",
+        "Study how Python works",
+        "Contribute to Python development"
       ]
     },
     {
       "activity": {
-        "issues": 18.0,
-        "prs": 67.0,
-        "pushes": 4.0,
+        "issues": 14.0,
+        "prs": 71.0,
+        "pushes": 11.0,
         "releases": 0.0,
         "score": 0.62
       },
       "activityScore": 0.62,
-      "capturedAt": "2027-01-01T15:52:51+08:00",
-      "dataComplete": true,
-      "description": "Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe.",
-      "forkDelta": 57,
-      "forks": 1372,
+      "capturedAt": "2027-01-02T15:31:53+08:00",
+      "dataComplete": false,
+      "description": "A collaborative list of public APIs for developers",
+      "forkDelta": null,
+      "forks": 2315,
       "highlights": [
-        "Rust and Win32-based",
-        "Windows 10/11 x64 support",
-        "Taskbar and shell replacement",
-        "File manager with NTFS search",
-        "Task manager and disk cleaner",
-        "No .NET or Electron",
-        "13 styles and 15 languages",
-        "Reversible installation changes",
-        "15-minute installation-free trial"
+        "Collaborative project",
+        "List of public APIs",
+        "Designed for developers"
       ],
-      "language": "Rust",
-      "pushedAt": "2027-01-01T07:55:37Z",
-      "rank": 10,
-      "readmeExcerpt": "<p align=\"center\"><img src=\"assets/logo.svg\" alt=\"WinRust\" width=\"120\"></p> <h1 align=\"center\">WinRust</h1> <p align=\"center\"><b>Your Windows, minus the bloat.</b><br>The taskbar, File Explorer, file search and Task Manager rebuilt in Rust: native, tiny and fast.</p> <p align=\"center\"> <a href=\"https://github.com/HuhDept/WinRust/releases/latest\"><img src=\"https://img.shields.io/github/v/release/HuhDept/WinRust?style=for-the-badge&logo=github&label=release&color=B7410E\" alt=\"Latest release\"></a>…",
-      "repository": "HuhDept/WinRust",
+      "language": "JavaScript",
+      "pushedAt": "2027-01-02T07:36:33Z",
+      "rank": 9,
+      "readmeExcerpt": "<!-- <div align=\"center\"> <div> <p align=\"center\"><a href=\"https://publicapis.dev?ref=dr-pa&utm_source=public-apis-repo-readme&utm_medium=referral\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"./assets/public-apis.png\" width=\"130px\"><source media=\"(prefers-color-scheme: light)\" srcset=\"./assets/scrapfly-light-mode.svg\" width=\"130px\"><img alt=\"Scrapfly logo\" src=\"./assets/public-apis.png\" width=\"130px\"></picture></a> </p> <p align=\"center\"><a href=\"https://publicapis.dev?ref=dr-…",
+      "repository": "marcelscruz/public-apis",
       "score": 0.62,
       "source": "GitHub description/README",
-      "starDelta": 666,
-      "stars": 21976,
+      "starDelta": null,
+      "stars": 9894,
       "summary": {
-        "cacheKey": "802b852044891077a4a633ec",
+        "cacheKey": "0f47b85a1706b26050ffdc49",
         "cacheNamespace": "llm:gpt-6.3-astra",
-        "en": "WinRust is a Rust-based Windows shell replacement that provides components including a taskbar, file manager, NTFS search, task manager, and disk cleaner through a single installer. It targets Windows 10/11 x64 and emphasizes native performance, low resource usage, and reversible changes; users should note that it may disable Windows Search, hide the taskbar, or replace the Explorer shell, and the executable is unsigned.",
+        "en": "This is a collaboratively maintained list of public APIs for developers. It brings public APIs together for discovery and reference.",
         "generatedBy": "llm",
         "highlights": [
-          "Rust and Win32-based",
-          "Windows 10/11 x64 support",
-          "Taskbar and shell replacement",
-          "File manager with NTFS search",
-          "Task manager and disk cleaner",
-          "No .NET or Electron",
-          "13 styles and 15 languages",
-          "Reversible installation changes",
-          "15-minute installation-free trial"
+          "Collaborative project",
+          "List of public APIs",
+          "Designed for developers"
         ],
         "source": "GitHub description/README",
         "translationAvailable": true,
         "useCases": [
-          "Replacing parts of the Windows shell",
-          "Browsing files with a custom file manager",
-          "Searching files on NTFS volumes",
-          "Monitoring system performance",
-          "Cleaning disk space",
-          "Customizing the Windows desktop appearance",
-          "Testing a lightweight shell in a virtual machine"
+          "Discover public APIs",
+          "Find APIs for development projects",
+          "Reference available API resources"
         ],
-        "zh": "WinRust 是一个用 Rust 编写的 Windows shell 替代方案，提供任务栏、文件资源管理器、NTFS 文件搜索、任务管理器和磁盘清理等组件，并通过一个安装程序提供。它面向 Windows 10/11 x64，强调原生、轻量、快速和可逆；安装前应注意它可能关闭 Windows 搜索、隐藏任务栏或替换资源管理器外壳，且程序未进行代码签名。"
+        "zh": "这是一个由社区协作维护的公共 API 列表，面向开发者使用。它汇集公共 API，便于开发者查找和参考。"
       },
-      "topics": [],
+      "topics": [
+        "apis",
+        "awesome",
+        "awesome-list",
+        "hacktoberfest",
+        "lists",
+        "open-source",
+        "public-api",
+        "public-apis",
+        "resources"
+      ],
       "trendingScore": null,
-      "updatedAt": "2027-01-01T07:58:06Z",
-      "url": "https://github.com/HuhDept/WinRust",
+      "updatedAt": "2027-01-02T04:27:31Z",
+      "url": "https://github.com/marcelscruz/public-apis",
       "useCases": [
-        "Replacing parts of the Windows shell",
-        "Browsing files with a custom file manager",
-        "Searching files on NTFS volumes",
-        "Monitoring system performance",
-        "Cleaning disk space",
-        "Customizing the Windows desktop appearance",
-        "Testing a lightweight shell in a virtual machine"
+        "Discover public APIs",
+        "Find APIs for development projects",
+        "Reference available API resources"
       ]
+    },
+    {
+      "activity": {
+        "issues": 78.0,
+        "prs": 7.0,
+        "pushes": 0.0,
+        "releases": 0.0,
+        "score": 0.6191248263888889
+      },
+      "activityScore": 0.619125,
+      "capturedAt": "2027-01-02T15:31:53+08:00",
+      "dataComplete": true,
+      "description": "Visual Studio Code",
+      "forkDelta": 6,
+      "forks": 43575,
+      "highlights": [
+        "Project name: Visual Studio Code"
+      ],
+      "language": "TypeScript",
+      "pushedAt": "2027-01-02T06:07:52Z",
+      "rank": 10,
+      "readmeExcerpt": "# Visual Studio Code - Open Source (\"Code - OSS\") [![Feature Requests](https://img.shields.io/github/issues/microsoft/vscode/feature-request.svg)](https://github.com/microsoft/vscode/issues?q=is%3Aopen+is%3Aissue+label%3Afeature-request+sort%3Areactions-%2B1-desc) [![Bugs](https://img.shields.io/github/issues/microsoft/vscode/bug.svg)](https://github.com/microsoft/vscode/issues?utf8=✓&q=is%3Aissue+is%3Aopen+label%3Abug) ## The Repository This repository (\"`Code - OSS`\") is where we (Microsoft)…",
+      "repository": "microsoft/vscode",
+      "score": 0.619125,
+      "source": "GitHub description/README",
+      "starDelta": 50,
+      "stars": 195009,
+      "summary": {
+        "cacheKey": "d00de34fe0bfb7548d706900",
+        "cacheNamespace": "llm:gpt-6.3-astra",
+        "en": "This project is named Visual Studio Code. The provided information does not include further details about its features or usage.",
+        "generatedBy": "llm",
+        "highlights": [
+          "Project name: Visual Studio Code"
+        ],
+        "source": "GitHub description/README",
+        "translationAvailable": true,
+        "useCases": [],
+        "zh": "该项目名为 Visual Studio Code。提供的信息未包含更多功能、特性或使用方式说明。"
+      },
+      "topics": [
+        "editor",
+        "electron",
+        "microsoft",
+        "typescript",
+        "visual-studio-code"
+      ],
+      "trendingScore": null,
+      "updatedAt": "2027-01-02T07:32:05Z",
+      "url": "https://github.com/microsoft/vscode",
+      "useCases": []
     }
   ],
-  "generatedAt": "2027-01-01T15:52:51+08:00",
+  "generatedAt": "2027-01-02T15:31:53+08:00",
   "period": "daily",
   "ranking": {
     "approximate": false,
@@ -769,6 +783,6 @@
       "releases": 0.15
     }
   },
-  "startDate": "2027-01-01",
+  "startDate": "2027-01-02",
   "timezone": "Asia/Shanghai"
 }
